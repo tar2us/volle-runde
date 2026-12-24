@@ -1,0 +1,223 @@
+# So funktioniert Volle Runde innen
+
+Für alle, die am Code arbeiten. Kochrezepte stehen in [ERWEITERN.md](ERWEITERN.md), die Dateiliste in [CLAUDE.md](../CLAUDE.md).
+
+## Datenfluss
+
+```mermaid
+flowchart LR
+  PC["PC: index.html<br>rechnet alles, zeigt die Bühne"] <-->|"/ws/show"| S["server.py<br>reicht nur weiter"]
+  S <-->|"/ws/handy"| H1["Handy: handy.html"]
+  S <-->|"/ws/handy"| H2["Handy: handy.html"]
+```
+
+Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der Server kennt kein Spiel, er liefert Dateien und reicht Nachrichten weiter. Das Handy zeichnet, was der PC schickt, und meldet Tipper zurück. Der PC prüft jede Eingabe nochmals.
+
+- `/` liefert am PC selbst (`localhost`) `index.html`, allen anderen `handy.html`. Auch `/ws/show` geht nur von dort.
+- Ausgeliefert werden nur `.html`, `.js`, `.css` direkt aus `show/` und `.webp` aus `show/bilder/`. Unterordner gehen sonst nicht.
+- Höchstens 40 Handys, 200 000 Bytes pro Nachricht. `/info` nennt die Adressen im WLAN für den QR-Code.
+- Beide Seiten schicken alle paar Sekunden `p`. Als Antwort kommt `p`, oder `x`, wenn die Show fehlt.
+
+**Server und PC** (Hülle um jede Nachricht):
+
+| Richtung | Nachricht | Bedeutung |
+| --- | --- | --- |
+| Server → PC | `{id, ev:'da'}`, `{id, ev:'weg'}` | Handy gekommen oder gegangen |
+| Server → PC | `{ev:'ersetzt'}` | Die Show läuft jetzt in einem anderen Fenster |
+| Server → PC | `{id, m}` | Nachricht `m` von Handy `id` |
+| PC → Server | `{an, m}` | Nachricht `m` an Handy `an` |
+
+**PC → Handy** (das `m`):
+
+| Felder | Bedeutung |
+| --- | --- |
+| `wer`, `stand` | Wer bist du? Das Handy meldet Team, Name und Figur. Passt `stand` nicht zu seiner Version, lädt es sich neu |
+| `m`, `gm`, `teams`, `ich`, `feld`, `tasche`, `stop`, `wo`, `knapp`, `fern`, `regie`, manchmal `bild` | Der ganze Zustand für dieses Handy. `feld` ist der Bildschirm, `tasche` sind die Items, `fern` und `regie` hat nur der Game Master |
+| `st` | Striche vom Mitmalen: `{k, s}` mit `v`, oder `leer`, `zur`, `alles` |
+| `fx` | Angriff eines anderen Teams: `{k, ms, von}` |
+
+**Handy → PC**, unterschieden durch `t`. `k` ist die Kennung der Runde, `ab:1` heisst «abgeschickt»:
+
+| `t` | Felder | Bedeutung |
+| --- | --- | --- |
+| `team`, `fig`, `name` | `f, n, z` / `z` / `n` | Team mit Name und Figur, neue Figur, Teamname in der Einrichtung |
+| `b` | | Buzzer |
+| `abcd`, `liste`, `wahl`, `leute`, `simon` | `k, v` | Nummer der Auswahl |
+| `wette` | `k, v, e` | Auswahl mit Einsatz |
+| `tipp`, `fix` | `k, v` (oder `e`) / `k` | Tipp im Team, für das Team einloggen |
+| `text`, `zahl`, `regler` | `k, v, ab` | Text, Schätzung, Einsatz |
+| `vert`, `sort`, `zaehl` | `k, v, ab` / `k, l, ab` / `k, d, ab` | Jetons, Reihenfolge, plus oder minus eins |
+| `mal` | `k` und `s`, `leer`, `zur`, `tausch` oder `fer` | Zeichnen |
+| `feld`, `ctl` | `k, f` / `k, n, l` | Feld auf der Bühne, Knopf der Bedienleiste |
+| `jk`, `item`, `emo`, `stopp` | `x` / `id, z` / `v` / | Joker, Item, Emoji, Stimme fürs Beenden |
+| `gm` | `an, auto, n` | Game Master werden oder abgeben |
+| `set`, `pkt`, `ton`, `ed`, `regeln`, `fuer`, `ev`, `geb`, `ende`, `f` | `k, v` / `f, d` / `k` / `v` / / `f` / `k` / `f` / `v` / `n, l` | nur Game Master: Einstellung, Punkte, Ton, Edition, Regeln zeigen, für ein Team tippen, Ereignis bestellen, Item schenken, beenden, Knopf drücken |
+
+## Der Zustand
+
+**`G`** ist der Spielstand und wird als Ganzes gespeichert:
+
+- `phase`: `start`, `show` oder `ende`. `laenge`: `kurz`, `normal` oder `omega`. `modus`: Edition.
+- `modi`, `modiG`, `modi18`: gewählte Spiele pro Edition. `fertig`, `fertigG`, `fertig18`: schon gespielte.
+- `opt`: geänderte Einstellungen. Lesen immer mit `opt('name')`, das kennt auch die Vorgaben aus `OPT0`.
+- `sicher`: Sicherung vor dem laufenden Spiel. `naechst`, `platz`, `insider`, `evAlt`, `evPause`: Kleinkram für den Ablauf.
+- `teams[i]`: `n` Name, `p` Punkte, `k` Taste, `f` Farbe, `fig` Figuren, `j` gesetzter Joker, `jk` Joker im Vorrat, `it` Items, `fx` laufende Wirkungen, `s` Statistik für die Auszeichnungen.
+
+`i` ist die Platznummer eines Teams in `G.teams`, `f` die Farbe von 0 bis 5. **Handys kennen Teams nur als `f`**, die Show rechnet mit `i`.
+
+**`H`** ist die Schnittstelle zu den Handys. Bis `handy.js` geladen ist, ist `H` `null`, danach immer da, auch ohne ein einziges Handy. Ob Handys mitspielen, sagen `mitH()` (jedes Team hat eines) und `hDa(i)` (Team i hat eines). Was ein Spiel setzt:
+
+| Feld | Wofür |
+| --- | --- |
+| `H.spiel` | eigene Bildschirme: `feld(i,id)` und `an(i,m,id)`, freiwillig `solo`, `blatt`, `richtig`, `pruef`. `handyRunde()` erledigt das |
+| `H.text` | `{k, w}`: alle tippen einen Text, `w` sammelt pro Farbe |
+| `H.geheim`, `H.solo` | Begriff nur für das Handy von Team i |
+| `H.richtig`, `H.schaetz` | Lösung für den Spickzettel. Nach der Frage wieder `null` |
+
+Nach einer Änderung an `H`, die man nicht auf der Bühne sieht: `H.neu()`.
+
+## Ablauf eines Spiels
+
+`show()` wechselt zwischen `studio()` und `spielen(id)`, bis das Finale kommt. `spielen()` macht der Reihe nach:
+
+1. `sichern()` merkt sich Punkte, Joker und Items in `G.sicher`.
+2. Gesetzte Joker und Endspurt landen in `faktor`, `spielM` friert die Edition ein.
+3. `zufall()` spielt vielleicht ein Ereignis. Danach wird nochmals gesichert.
+4. Vorspann mit `regelText()` und «Los gehts». Dann läuft `s.f()`, das eigentliche Spiel.
+5. Aufräumen: Musik, Uhr, Tasten, `H`, `faktor`, `regel`. Das Spiel kommt in die Liste `fertig`.
+6. `abrechnen()` (Kopfgeld, Bündnis, Nachschub), dann der Zwischenstand.
+
+**Abbrechen:** Jede Wartestelle ist ein Versprechen aus `P((res,off)=>…)`. `abbruch()` hält alle an und wirft `ABBR`. Der Fehler wandert durch das Spiel bis zu `spielen()`, dort ist Schluss.
+
+- `off(fn)` räumt auf, egal ob die Stelle fertig wird oder abgebrochen.
+- `ABBR` nie verschlucken. Wer `catch` braucht, wirft ihn mit `if(e===ABBR)throw e` weiter. Sonst läuft das Spiel unsichtbar weiter. Zum Aufräumen genügt `finally`.
+- Abbruch vor «Los gehts»: `zurueck()` stellt den alten Stand her, das Spiel bleibt offen. Danach gelten die Punkte bis dahin.
+- «Nach dieser Runde» setzt `schlussNach`. Geprüft wird es in `zaehl(runde, von)`, darum ruft jedes Spiel das zu Beginn jeder Runde auf. Den Text «Runde 2 von 5» lesen auch «Spiel beenden» und die Regie.
+- Lädt jemand mitten im Spiel neu, bietet die Startseite «Weiterspielen» an: gleicher Stand, das Spiel beginnt von vorne.
+
+## Punkte
+
+Alles geht durch `punkte(i, p, {still, ohneJ, schild})`. Zurück kommt, was wirklich gebucht wurde.
+
+- **Plus:** `mitJ(i,p)` rechnet `p × (1 + faktor[i])`, der Turbo verdoppelt. `faktor` zählt zusammen: Joker ×3 bringt 2, eine Goldene Runde 1, zusammen ×4. Danach nehmen Robin Hood und der Taschendieb ihren Teil.
+- **Minus:** mal `regel.minus` bei Hochspannung. Ein Schutzschild fängt es ab.
+- `ohneJ:1` umgeht das alles, für Geschenke, Korrekturen und Ereignisse. Mit `schild:1` hilft der Schild trotzdem.
+- `still:1` lässt den Münzklang weg, wenn mehrere Teams zugleich Punkte bekommen.
+- Vor dem Buchen eine Zahl anzeigen? Mit `num(mitJ(i,p))`, sonst stimmt sie mit Joker nicht.
+- `regel` hält Sonderregeln für genau ein Spiel: `dunkel`, `minus`, `robin`, `beute`, `kopf`, `bund`.
+- Minispiele zahlen über `preise()`, das Zwischenspiel setzt dafür `preisF=.5`.
+
+## Wie der Handy-Bildschirm entsteht
+
+Die meisten Spiele wissen nichts von Handys. `roh(i,id)` in `handy.js` schaut auf die Bühne und leitet ab, was Team i sieht. Der erste Treffer gewinnt:
+
+1. Fenster offen: Pause. Einrichtung und Siegerehrung haben eigene Bilder.
+2. `H.spiel`, `H.geheim`, `H.solo`, `H.text`
+3. Läuft `druck()`, zum Beispiel in `buzzer()`: grosser Knopf
+4. Sonst die Bühne, siehe Tabelle
+5. Nichts davon: «Ihr seid dran!», wenn `dran(i)` gesetzt ist, sonst «Schaut auf den Fernseher»
+
+| Auf der Bühne | Handy |
+| --- | --- |
+| `.buzzed` | Wer gerade antwortet |
+| `.pads`, `.pad[data-p]` | Minispiel: ein Handy pro Team spielt |
+| `.sort`, `.wand`, `.kisten`, `.wahl18` | Sortieren, Felder, Kisten, Karten, nur für das Team an der Reihe |
+| `.est` mit `input` (Kennung ein Buchstabe und die Teamnummer, `e0`) | Zahl eintippen, Einheit aus dem ersten `.fact b` |
+| `.est` mit `input type=range` (`er0`) oder `.te[data-i] .stk` | Einsatz wählen |
+| `.vote` mit `[data-t][data-o]` | Auswahl, Texte aus den Knöpfen oder aus `.ant div` |
+| `.vote[data-frage]` mit `[data-n]` | Zählen |
+| `.hub` | Studio mit Jokern |
+| `.intro ul`, `.klist` | Regeln |
+| `.reveal`, `.bumm`, `.topl` | «Schaut auf den Fernseher» statt «Ihr seid dran!» |
+
+- Die Frage kommt aus dem ersten `.q` ohne `aria-label`. Das Blitzduell nutzt `aria-label`, damit das Handy nichts verrät.
+- `.est` und `.vote` gelten nur, solange ein Knopf unten genau einen Text aus `EING` trägt: «Auflösen», «Abstimmen», «Wetten schliessen», «Schätzungen stehen», «Stimmt so», «Einsätze stehen», «Angriff!», «Punkte verteilen». Ein neuer Text gehört dort hinein, sonst bleibt das Handy leer.
+- `data-nurhost` an einer `.vote` heisst: nur PC und Regie dürfen klicken. `data-zu` an `.sort` heisst: fertig.
+- Tippt ein Handy, klickt oder füllt `nachricht()` das passende Element auf der Bühne. Der Code des Spiels merkt keinen Unterschied.
+- Ein `MutationObserver` ruft `neu()` auf, sobald sich etwas ändert. `schub()` fasst 25 ms zusammen und schickt nur, was für dieses Handy anders ist.
+
+Auf dem Handy zeichnet `mal()`: Ändern sich `art` oder `k`, baut `ART[art]` neu auf, sonst passt `FRISCH[art]` nur Kleinigkeiten an. Darum braucht jede Runde ein frisches `k` (`'tq'+nr()`), aber innerhalb der Runde immer dasselbe.
+
+## Mehrere Handys in einem Team
+
+- **Auswahl** (`TIPP`: `abcd`, `liste`, `wette`, `verteil`, `wahl`): Jedes Handy schickt `tipp`, die anderen sehen Name und Tipp. Eingeloggt wird, sobald alle wachen Handys dasselbe sagen (`einig()`) oder jemand «Für unser Team einloggen» drückt (`fix`). `verteil` zeigt nur Tipps, verteilt wird gemeinsam.
+- **Wach** ist, wer nicht zwei Runden nacheinander stumm blieb. So blockiert ein Handy in der Hosentasche niemanden.
+- **Zeit um:** Bei `abcd`, `liste` und `wette` zählt der häufigste Tipp (`H.tippen()`). Bei `wahl` steht er schon vorher als Zwischenstand auf der Bühne.
+- **Text und Zahl:** Alle sehen die Ideen der anderen. Es gilt, was zuletzt abgeschickt wurde.
+- **Zeichnen:** Alle malen auf demselben Blatt. Muss man abgeben, wartet die Runde auf alle, die kürzlich etwas getan haben.
+- **Nur eines kann spielen** (Minispiele, Arena, geheime Begriffe): `spielt(i)` wechselt reihum.
+- **Spiel beenden:** mehr als die Hälfte aller Handys, oder der Game Master allein.
+
+## Uhren und Pausen
+
+Ist ein Fenster offen (`offen()`), steht die Show still. Das klappt nur mit den eigenen Uhren:
+
+| Funktion | Wofür |
+| --- | --- |
+| `uhr(sek, fn)` | Sichtbare Uhr. `stopp()` hält an, `weg()` entfernt, `rest` sagt, wie viel bleibt. Es gibt immer nur eine |
+| `nach(ms, fn)` | wie `setTimeout`, liefert die Aufräumfunktion für `off()` |
+| `bilder(fn)`, `schleife(…)` | Bild für Bild, für Mini- und Arena-Spiele |
+| `buzzer({tick})` | `tick` kommt alle 100 ms, nicht während der Pause |
+| `sleep(ms)` | nur für kurze Auftritte. Läuft bei offenem Fenster weiter, lässt sich aber abbrechen |
+
+- Läuft eine Uhr ab, muss es weitergehen: `uhr(45, zeitUm)` drückt den Hauptknopf. Bei `alleWaehlen()` ist der gesperrt, bis alle gewählt haben. Dort zuerst freigeben, siehe das Beispiel in ERWEITERN.md.
+- `mitPC(sek)` gibt 15 Sekunden mehr pro Team ohne Handy, weil diese nacheinander tippen.
+- Eigene Zeiten durch `speed` teilen, sonst dauern die Tests ewig. `uhr`, `sleep`, `bilder` und `schleife` machen das selbst, `nach` nicht.
+
+## Gespeichertes
+
+Alles liegt im `localStorage` des Browsers. Es hängt an Adresse und Port: Unter `localhost:8081` ist nichts da, was unter `localhost:8080` gespeichert wurde.
+
+| PC | Inhalt |
+| --- | --- |
+| `vr_g` | Spielstand `G` |
+| `vr_used` | schon gespielte Fragen, als Platznummern pro Topf |
+| `vr_setup` | Teams, Programm und Einstellungen fürs nächste Mal |
+| `vr_sieger` | Titelverteidiger |
+| `vr_ton`, `vr_stimme`, `vr_laut`, `vr_fx`, `vr_puffer`, `vr_arena`, `vr_netz` | Ton, Stimme, Lautstärke der Musik, Effekte, Tonpuffer, Arena-Stufe, gewählte Adresse |
+
+Am Handy: `vrh_team`, `vrh_name`, `vrh_figur`, `vrh_gm`, `vrh_tab`, `vrh_rauf`.
+
+Ältere Spielstände müssen ladbar bleiben. Fehlt ein neues Feld in den Teams, ergänzt es `nachruesten()`.
+
+## Editionen
+
+- `modus` ist `normal`, `gaming` oder `heiss` und bestimmt den Look (`heiss` und `gam` als Kürzel). `spielM` ist der Inhalt des laufenden Spiels. `ih()` und `ig()` fragen nach dem Inhalt, `tx(normal, heiss, gaming)` wählt den passenden Text.
+- `sp(id)` liefert ein Spiel mit den Namen und Regeln aus `H18` oder `HG`. `zieh()` nimmt Fragen aus `DATEN18` oder `DATENG`, und wenn der Topf dort fehlt, aus `DATEN`.
+- Wird während eines Spiels umgeschaltet, wechselt nur der Look, neue Fragen gibt es ab dem nächsten Spiel. Ausnahme: Wer 18+ verlässt, beendet das Spiel sofort.
+- «Kampf um die Krone» nimmt auch bei 18+ die normalen Fragen.
+
+## Flüssig bleiben
+
+Die Show läuft oft auf einem Laptop mit hoch auflösendem Bildschirm. Was schon gebremst hat, steht im [CHANGELOG](../CHANGELOG.md):
+
+| Regel | Grund |
+| --- | --- |
+| Dauerbewegung nur mit `transform` und `opacity` | Das erledigt die Grafikkarte. `left`, `width` und Ähnliches vermessen die Seite bei jedem Bild neu |
+| Nie bewegen mit `clip-path`, `mask` oder `filter` auf grossen Flächen | Der PC schneidet jedes Bild neu aus. Zwei Lichtkegel waren der grösste Bremser |
+| Tickender Text gehört in `TICKER` in `show.js` | Sonst passt `fit()` die ganze Szene bis zu 60-mal pro Sekunde neu ein |
+| Steht eine Frage da, hält der Hintergrund still | `buehne()` setzt `.frage`, sobald im HTML genau `class="q"`, `class="bahn"` oder `id="up"` steht |
+| Eigene Bildschleifen auf rund 60 Bilder pro Sekunde begrenzen, wie `kf()` in `fx.js` | An Bildschirmen mit 120 Hertz wird sonst alles doppelt gerechnet |
+| `.spar` in `neu.css` schaltet Schmuck ab | Von Hand, oder automatisch bei zweimal unter rund 40 Bildern pro Sekunde |
+
+`F8` öffnet «Bild und Ton prüfen» mit Bildern pro Sekunde und Aussetzern.
+
+## Stolperfallen
+
+- **Ein Namensraum für alles.** Zwei `const` mit gleichem Namen in zwei Dateien, und nichts läuft mehr. `tests/pruefe.js` findet das. Kurze Namen wie `an`, `st`, `tm`, `num`, `mix`, `alle`, `feld`, `tf`, `zahl` und `nr` sind schon vergeben.
+- **Reihenfolge in `index.html`.** Was beim Laden ausgeführt wird, braucht seine Vorgänger. Funktionen, die erst später laufen, dürfen auf spätere Dateien zugreifen.
+- **`vorgaben.js` und `figuren.js` laufen auch auf dem Handy.** Dort gibt es kein `G`, `H` oder `DATEN`.
+- **Klassen sind Verträge.** Wer `.est`, `.vote`, `.q`, `.fact b`, `.buzzed` oder `.reveal` umbenennt, macht Handys blind. Ein `<b>` in einem frühen `.fact` erscheint bei Schätzfragen als Einheit.
+- **Knopftexte sind Verträge.** `EING` siehe oben. `AUTOL` in `show.js` entscheidet, welche Knöpfe sich von allein drücken dürfen. Nie einen, der etwas bewertet.
+- **Datenattribute auf dem Handy** teilen sich einen einzigen `click`-Empfänger. Vor einem neuen `data-…` in `telefon.js` prüfen, ob es das schon gibt.
+- **`esc()`** um jeden Text aus Daten, Namen und Handys. Regeltexte in `SPIELE` sind die Ausnahme, sie gehen als HTML durch.
+- **`ar_`-Kennungen** sind Platznummern. In `ARENA` nur hinten anfügen.
+- **Unbekannte Klänge** (`S.tippfehler()`) bleiben stumm, ohne Fehlermeldung.
+
+## Prüfen und veröffentlichen
+
+1. Zweig anlegen, ändern, prüfen: `node tests/pruefe.js`, `node tests/fragen.js` und `node tests/spiele.js`. `node tests/browser.js` spielt die Show in einem echten Browser durch, alles Weitere in [tests/README.md](../tests/README.md).
+2. Pull Request öffnen. GitHub prüft ihn mit `.github/workflows/pruefung.yml`. Nur zusammenführen, wenn alles grün ist.
+3. Neue Version: `VERSION` und `STAND` in `vorgaben.js` auf dieselbe Nummer setzen, dazu ein Abschnitt in `CHANGELOG.md`. Gross für Umbauten, mittel für neue Spiele und Funktionen, klein für Korrekturen.
+4. Nach dem Zusammenführen auf `main` markieren: `git tag -a v1.2.0 -m "Version 1.2.0"`, dann `git push origin v1.2.0`. Die Nummer muss zu `VERSION` passen.
+5. `programm.yml` baut daraus die Programme für Windows, Mac-Apple und Mac-Intel, testet jedes mit `tests/programm.py` und hängt es ans Release. Fehlt GitHub ein Intel-Rechner, kommen die anderen trotzdem.

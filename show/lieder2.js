@@ -30,5 +30,5 @@ const LIEDERG=[
 ['Song of Storms (Zelda)','Koji Kondo',170,'D4:.5 F4:.5 D5:2 D4:.5 F4:.5 D5:2 E5:1.5 F5:.5 E5:.5 F5:.5 E5:.5 C5:.5 A4:2'],
 ['Super Mario, unter der Erde','Koji Kondo',200,'C4:.5 C5:.5 A3:.5 A4:.5 Bb3:.5 Bb4:.5 -:3 C4:.5 C5:.5 A3:.5 A4:.5 Bb3:.5 Bb4:.5 -:3 F3:.5 F4:.5 D3:.5 D4:.5 Eb3:.5 Eb4:.5'],
 ['Pac-Man, Startmelodie','Toshio Kai',126,'B4:.25 B5:.25 F#5:.25 D#5:.25 B5:.13 F#5:.37 D#5:.5 C5:.25 C6:.25 G5:.25 E5:.25 C6:.13 G5:.37 E5:.5 B4:.25 B5:.25 F#5:.25 D#5:.25 B5:.13 F#5:.37 D#5:.5 D#5:.13 E5:.13 F5:.25 F5:.13 F#5:.13 G5:.25 G5:.13 G#5:.13 A5:.25 B5:.5'],
-['Siegesfanfare aus Final Fantasy','Nobuo Uematsu',150,'C5:.33 C5:.33 C5:.33 C5 Ab4 Bb4 C5:.67 Bb4:.33 C5:3']
+['Siegesfanfare aus Final Fantasy','Nobuo Uematsu',150,'C5:.33 C5:.33 C5:.33 C5 Ab4 Bb4 C5:.67 Bb4:.33 C5:3'],
 ];

@@ -88,10 +88,20 @@ DIE NEUEN SPIELE
 ES RUCKELT?
 - Die Show merkt meist selbst, wenn der PC nicht nachkommt, und hält dann
   Hintergrund und Schnee still.
-- Von Hand: «Neue Show», «Regeln und Extras», ganz unten bei «Bild» die
-  Effekte auf «Sparsam» stellen. Das geht auch in der Regie am Handy und
+- Von Hand: «Neue Show», «Regeln und Extras», ganz unten bei «Bild und
+  Ton» die Effekte auf «Sparsam» stellen. Das geht auch in der Regie am Handy und
   gilt für diesen PC, bis ihr es wieder ändert.
 - Laptop ans Netzteil anschliessen. Im Akkubetrieb bremst Windows.
+
+PROBLEME MIT DEM TON?
+- Steht oben «Für Ton hier klicken»? Einmal klicken. Der Browser spielt
+  erst Ton ab, wenn jemand am PC geklickt hat.
+- Es kommt nichts: In Windows unten rechts auf den Lautsprecher klicken
+  und den Fernseher oder die Box auswählen.
+- Es knackt: Die Show vergrössert ihren Tonpuffer von allein. Danach
+  klingt es ab dem nächsten Musikstück sauber.
+- F8 öffnet «Bild und Ton prüfen». Dort «Ton testen» oder «Bericht
+  kopieren» und schicken, wenn ihr nicht weiterkommt.
 
 SCHALTER OBEN RECHTS
 - «Stimme»: Eine Computerstimme liest die Fragen vor. Sie braucht eine

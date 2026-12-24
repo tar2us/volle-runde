@@ -7,12 +7,17 @@ const num=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'’');
 // Gleiche Leseregel wie am PC: 1'000, 1.000.000, 2,5
 function zahl(s){s=s.replace(/['’\s]/g,'');if(/^\d{1,3}(\.\d{3}){2,}$/.test(s)||/^\d{1,3}(\.\d{3})+,\d+$/.test(s))s=s.replace(/\./g,'');if(/^\d{1,3}(,\d{3}){2,}$/.test(s))s=s.replace(/,/g,'');return/^\d*[.,]?\d+$|^\d+[.,]$/.test(s)?parseFloat(s.replace(',','.')):NaN}
 /* Bildschirm wach halten, auch ohne https */
-const schlaf=new NoSleep();addEventListener('click',function w(){removeEventListener('click',w);schlaf.enable().catch?.(()=>{})});
+const schlaf=new NoSleep();let wachT=0;
+// Bei jedem Antippen nachschauen: Nach einem Anruf oder App-Wechsel schläft der Bildschirm sonst wieder ein
+addEventListener('click',()=>{if(schlaf.isEnabled&&Date.now()-wachT<600000)return;wachT=Date.now();schlaf.enable()?.catch?.(()=>{wachT=0})});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)wachT=0});
 /* Verbindung */
+// Hat der PC eine neuere Version als diese Seite? Dann einmal neu laden
+const frisch=s=>{try{if(sessionStorage.vrh_stand===s)return true;sessionStorage.vrh_stand=s}catch(e){return true}location.reload();return false};
 const melde=()=>{if(!figur&&wunsch!=null){figur=figZufall();merk.set('figur',figur)}if(wunsch!=null)send({t:'team',f:wunsch,n:name,z:figur});if(gmW)send({t:'gm',an:1,auto:1,n:name})};
-function verbinde(){const s=ws=new WebSocket(`ws://${location.host}/ws/handy`);let puls;const tot=()=>{if(ws!==s)return;clearInterval(puls);ws=null;try{s.close()}catch(e){}if(!wegT)wegT=setTimeout(()=>$('#weg').hidden=false,1500);setTimeout(verbinde,900)};
+function verbinde(){const s=ws=new WebSocket(`ws://${location.host}/ws/handy`);let puls;const tot=()=>{if(ws!==s)return;clearInterval(puls);ws=null;try{s.close()}catch(e){}if(!wegT)wegT=setTimeout(()=>$('#weg').hidden=false,1500);setTimeout(verbinde,900)};setTimeout(()=>{if(ws===s&&s.readyState===0)tot()},6000);
  s.onopen=()=>{letzte=Date.now();puls=setInterval(()=>{if(Date.now()-letzte>11000)return tot();s.send('p')},3000);melde()};
- s.onmessage=e=>{letzte=Date.now();clearTimeout(wegT);wegT=0;if(e.data==='x'){$('#weg').hidden=false;return}$('#weg').hidden=true;if(e.data==='p')return;const n=JSON.parse(e.data);if(n?.wer)melde();else if(n?.st)fremd(n.st);else if(n?.fx)effekt(n.fx);else if(n)mal(n)};s.onclose=s.onerror=tot}
+ s.onmessage=e=>{letzte=Date.now();clearTimeout(wegT);wegT=0;if(e.data==='x'){$('#weg').hidden=false;return}$('#weg').hidden=true;if(e.data==='p')return;const n=JSON.parse(e.data);if(n?.wer){if(n.stand&&n.stand!==STAND&&!frisch(n.stand))return;melde()}else if(n?.st)fremd(n.st);else if(n?.fx)effekt(n.fx);else if(n)mal(n)};s.onclose=s.onerror=tot}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-letzte>6000&&ws){try{ws.close()}catch(e){}}});
 /* Zeichnen: neu aufgebaut wird nur, wenn sich die Aufgabe ändert */
 const kn=(l,d,c='',z)=>`<button class="b ${c}" ${d} ${z?'disabled':''}>${l}</button>`;

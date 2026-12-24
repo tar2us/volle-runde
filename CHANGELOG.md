@@ -2,6 +2,33 @@
 
 Versionen nach dem Muster gross.mittel.klein: gross für Umbauten, mittel für neue Spiele und Funktionen, klein für Korrekturen.
 
+## 1.2.0 (2026-12-24)
+
+Ton, vor allem unter Windows:
+
+- Die Musik wird im Hintergrund vorausberechnet und nur noch abgespielt. Sie stockt nicht mehr, wenn der PC viel zu tun hat.
+- Grösserer Tonpuffer gegen Knacksen. Meldet der Browser trotzdem Aussetzer, wächst er von allein.
+- Wechselt der Fernseher, die Box oder das Kabel, oder hat der PC geschlafen, kommt der Ton von selbst zurück.
+- Fernseher und Bluetooth-Boxen verschlucken seltener den Anfang eines Klangs.
+- Startet jemand die Show vom Handy aus, zeigt der PC «Für Ton hier klicken», statt stumm zu bleiben.
+- «Spiel beenden» stoppt auch laufende Klänge und die Vorlesestimme. Keine Knackser mehr beim Stoppen.
+- Neue Einstellung für die Lautstärke der Musik.
+
+Für lange Abende:
+
+- «Bild und Ton prüfen» (F8 oder in den Einstellungen) zeigt, wo es klemmt. Der Bericht lässt sich kopieren.
+- Der PC bleibt wach, auch wenn alle am Handy spielen.
+- Schliessen oder Neuladen mitten in der Show fragt nach.
+- Ein Handy ohne Empfang bremst die anderen nicht mehr. Halbe Emojis trennen die Verbindung nicht mehr.
+- Ein zweiter Start öffnet die laufende Show, statt eine neue mit leerem Spielstand anzufangen.
+- Uhren stehen still, wenn das Fenster verdeckt war oder der PC geschlafen hat.
+- Zwölf Fragen entfernt, die es in derselben Edition doppelt gab.
+
+Zum Mitentwickeln:
+
+- `docs/ERWEITERN.md`: Rezepte für Fragen, Fotos, Items, Ereignisse und neue Spiele. `docs/AUFBAU.md`: wie alles zusammenhängt.
+- `tests/fragen.js` prüft alle Fragen, `tests/spiele.js`, ob ein Spiel überall eingetragen ist, `tests/browser.js` spielt die ganze Show durch und misst das Tempo. Alles läuft bei jedem Pull Request.
+
 ## 1.1.4 (2026-12-24)
 
 Leichter für alle, die zum ersten Mal spielen:

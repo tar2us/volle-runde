@@ -1,5 +1,7 @@
 // Einstellungen, Spielmischungen, Items und Ereignisse als reine Daten. Diese Datei lesen der Fernseher und das Handy des Game Masters
-const OPT0={mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,spurt:0,stufe:1,items:1,istart:2,inach:'letzte',iaus:[],ev:.45,hilfe:1,evaus:[],fx:'auto'};
+// Gleich wie in der Datei VERSION, tests/pruefe.js vergleicht
+const STAND='1.2.0';
+const OPT0={mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,spurt:0,stufe:1,items:1,istart:2,inach:'letzte',iaus:[],ev:.45,hilfe:1,evaus:[],fx:'auto',laut:.2};
 // g = Gruppe, k = Schlüssel, v = Auswahl [Wert, Text], h = Hilfe, wenn = nur zeigen, falls die andere Einstellung an ist
 const OPTS=[
  {g:'Ablauf',i:'🎬',l:[
@@ -22,8 +24,11 @@ const OPTS=[
   {k:'ev',n:'Wie oft?',v:[[0,'Nie'],[.2,'Selten'],[.45,'Manchmal'],[.8,'Oft']]},
   {k:'hilfe',n:'Aufholhilfe',v:[[0,'Aus'],[1,'Sanft'],[2,'Stark']],h:'Wer weit hinten liegt, hat öfter Glück und im Finale Rückenwind.'},
   {k:'evaus',n:'Diese Ereignisse sind dabei',liste:'EREIG',wenn:'ev'}]},
- {g:'Bild',i:'✨',l:[
-  {k:'fx',n:'Effekte am Fernseher',v:[['auto','Automatisch'],['voll','Volle Pracht'],['spar','Sparsam']],h:'Ruckelt es? «Sparsam» hält Hintergrund und Schnee still. Automatisch schaltet selbst um, wenn der PC ins Schwitzen kommt.'}]}];
+ {g:'Bild und Ton',i:'✨',l:[
+  {k:'fx',n:'Effekte am Fernseher',v:[['auto','Automatisch'],['voll','Volle Pracht'],['spar','Sparsam']],h:'«Sparsam» hält Hintergrund und Schnee still, falls es ruckelt.'},
+  {k:'laut',n:'Musik',v:[[.1,'Leise'],[.2,'Normal'],[.32,'Laut']]}]}];
+// Diese Einstellungen gehören zum PC und nicht zur Show
+const AMGERAET=['fx','laut'];
 const STILE={
  klassisch:{n:'Klassisch',i:'🎩',t:'Nur ihr und euer Können. Keine Items, keine Zufälle.',o:{j2:1,j3:0,j5:0,spurt:0,items:0,ev:0,hilfe:0,finale:'alt',iaus:[],evaus:[]}},
  party:{n:'Party',i:'🎉',t:'Items, Überraschungen und ein Finale mit Krone.',o:{j2:2,j3:1,j5:0,spurt:0,items:1,istart:2,inach:'letzte',ev:.45,hilfe:1,finale:'krone',iaus:[],evaus:[]}},

@@ -1,6 +1,5 @@
 // Einrichtung: Teams, Spielmischung und Regeln. Jede Änderung läuft durch setze(), egal ob sie vom PC oder vom Game Master kommt
-// Die Effekte gehören zum PC und nicht zur Show, darum liegen sie separat
-const opt=k=>{if(k==='fx')return fxWahl();const v=G.opt?.[k];return v===undefined?OPT0[k]:v};
+const opt=k=>{if(AMGERAET.includes(k))return store.get(k,OPT0[k]);const v=G.opt?.[k];return v===undefined?OPT0[k]:v};
 /* Jedes Minispiel und jedes Arena-Spiel gibt es auch einzeln */
 const MINIS=[...Object.keys(mini).map(k=>({id:'mi_'+k,mini:1,n:mini[k].n,g:'petrol',f:async()=>{await mini[k].f();await weiter()},r:[mini[k].r,'Platz eins bringt 300 Punkte.'],...(mini[k].h?{handy:2}:{})})),
  ...ARENA.map((a,i)=>({id:'ar_'+i,mini:1,n:a.n,g:'nacht',f:async()=>{await a.f();await weiter()},get r(){return[stufe?a.r+' '+a.h:a.r,'Platz eins bringt 300 Punkte.']}}))];
@@ -25,7 +24,7 @@ function setze(k,v){const o=G.opt=G.opt||{};
  else if(k==='weg'){const i=G.teams.findIndex(t=>t.f===v);if(i>=0&&G.teams.length>2)G.teams.splice(i,1)}
  else if(k==='name'){const t=G.teams.find(t=>t.f===v?.f);if(t)t.n=String(v.n||'').replace(/\s+/g,' ').slice(0,18)}
  else if(k==='tab')setupTab=Math.max(0,Math.min(2,v|0));
- else{const d=OPTS.flatMap(g=>g.l).find(x=>x.k===k);if(!d)return;if(d.liste){const l=opt(k);o[k]=l.includes(v)?l.filter(x=>x!==v):[...l,v]}else if(k==='fx'){if(d.v.some(x=>x[0]===v)){store.set('fx',v);lahm=false;sparen()}}else if(d.v.some(x=>x[0]===v)){o[k]=v;if(k==='stufe'){stufe=v;try{localStorage.setItem('vr_arena',v)}catch{}}}}
+ else{const d=OPTS.flatMap(g=>g.l).find(x=>x.k===k);if(!d)return;if(d.liste){const l=opt(k);o[k]=l.includes(v)?l.filter(x=>x!==v):[...l,v]}else if(AMGERAET.includes(k)){if(d.v.some(x=>x[0]===v)){store.set(k,v);if(k==='fx'){lahm=false;sparen()}else Ton.setLaut(v)}}else if(d.v.some(x=>x[0]===v)){o[k]=v;if(k==='stufe'){stufe=v;try{localStorage.setItem('vr_arena',v)}catch{}}}}
  if(G.phase==='start'){setupMerk();setupMal?.()}else save();H?.neu()}
 /* Darstellung am Fernseher */
 const optZeile=d=>{const w=opt(d.k);if(d.wenn&&!opt(d.wenn))return'';if(d.liste){const L=d.liste==='ITEMS'?ITEMS:EREIG;return`<div class="oz"><b>${d.n}</b><div class="chips">${Object.entries(L).map(([id,x])=>`<button data-ok="${d.k}" data-ov='"${id}"' aria-pressed="${!w.includes(id)}" title="${esc(x.t)}">${x.i} ${x.n}</button>`).join('')}</div></div>`}
@@ -36,7 +35,7 @@ const setupSpiele=()=>`<section class="card breit"><h2>Was spielt ihr heute?</h2
  <div class="zwei"><div><h3>Wie lange?</h3><div class="seg">${LAENGEN.map(([k,l])=>`<button data-ok="laenge" data-ov='"${k}"' aria-pressed="${G.laenge===k}">${l}</button>`).join('')}</div></div><div><h3>Eigene Fragen</h3><textarea id="ins" rows="2" placeholder="Wer hat in Lissabon den Zug verpasst? = Mia">${esc(G.insider)}</textarea><p class="sm">Eine pro Zeile, Antwort nach dem Gleichheitszeichen.</p></div></div>
  <h3>Im Programm: ${G[mk()].length} ${G[mk()].length===1?'Spiel':'Spiele'}</h3><div class="mm">${liste().filter(s=>!s.mini).map(s=>`<button data-ok="spiel" data-ov='"${s.id}"' aria-pressed="${G[mk()].includes(s.id)}">${sp(s.id).n}</button>`).join('')}</div>
  <details ${opt('mix')==='mini'||G[mk()].some(x=>/^(mi|ar)_/.test(x))?'open':''}><summary>Einzelne Minispiele</summary><div class="mm">${liste().filter(s=>s.mini).map(s=>`<button data-ok="spiel" data-ov='"${s.id}"' aria-pressed="${G[mk()].includes(s.id)}">${sp(s.id).n}</button>`).join('')}</div></details></section>`;
-const setupRegeln=()=>`<section class="card breit"><h2>Wie soll es sich spielen?</h2><div class="mixe drei">${Object.entries(STILE).map(([k,m])=>`<button data-ok="stil" data-ov='"${k}"' aria-pressed="${stilJetzt()===k}"><i>${m.i}</i><b>${m.n}</b><small>${m.t}</small></button>`).join('')}</div><div class="opts">${OPTS.map(g=>`<div><h3>${g.i} ${g.g}</h3>${g.l.map(optZeile).join('')}</div>`).join('')}</div></section>`;
+const setupRegeln=()=>`<section class="card breit"><h2>Wie soll es sich spielen?</h2><div class="mixe drei">${Object.entries(STILE).map(([k,m])=>`<button data-ok="stil" data-ov='"${k}"' aria-pressed="${stilJetzt()===k}"><i>${m.i}</i><b>${m.n}</b><small>${m.t}</small></button>`).join('')}</div><div class="opts">${OPTS.map(g=>`<div><h3>${g.i} ${g.g}</h3>${g.l.map(optZeile).join('')}${g.l.some(d=>d.k==='fx')?'<button class="b kl" type="button" onclick="selbsttest()">Bild und Ton prüfen</button>':''}</div>`).join('')}</div></section>`;
 let tasteOff=null;function einrichten(){const v=store.get('setup',null),l=v?.laenge||'normal';
  G={teams:v?.teams||[0,1,2].map(i=>({n:NAMEN[i],f:i,k:TASTEN[i]})),laenge:l,opt:v?.v3&&v.opt||{},modi:[],modi18:[],modiG:[],fertig:[],fertig18:[],fertigG:[],insider:v?.insider||'',phase:'start'};stufe=opt('stufe');
  if(v?.v3&&opt('mix')==='eigen')for(const k of Object.values(MK))G[k]=(v[k]||[]).filter(id=>SPIELE.some(s=>s.id===id));else mischen(opt('mix'));

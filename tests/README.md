@@ -1,8 +1,20 @@
 # Tests
 
-**Schnell, ohne Browser:** `node tests/pruefe.js`. Läuft bei jedem Push auch auf GitHub.
+Alles braucht nur [Node.js](https://nodejs.org) 22 oder neuer, keine Zusatzpakete. GitHub führt es bei jedem Pull Request aus.
 
-**Virtuelle Handys:** spielen echte Spiele im Browser durch.
+| Befehl | Prüft | Dauer |
+| --- | --- | --- |
+| `node tests/pruefe.js` | Schreibfehler, doppelte Namen, fehlende Dateien, Version | 1 Sekunde |
+| `node tests/fragen.js` | alle Fragen: Felder, Antworten, Dubletten. Mit `--hinweise` auch Kleinigkeiten | 1 Sekunde |
+| `node tests/spiele.js` | ob Spiele, Items, Ereignisse und Einstellungen überall eingetragen sind | 1 Sekunde |
+| `node tests/browser.js` | spielt alle Spiele und das Finale in Chrome oder Edge durch | rund 10 Minuten |
+| `node tests/browser.js --spiele tempo,kuh --handys 0,4` | nur diese Spiele | 1 Minute |
+| `node tests/browser.js --tempo` | Bilder pro Sekunde, zum Vergleichen vor und nach einer Änderung | 1 Minute |
+
+
+## Von Hand im Browser
+
+Virtuelle Handys spielen echte Spiele durch, und du schaust zu.
 
 1. Im Projektordner starten: `python server.py --still` (Adresse steht im Fenster)
 2. In einem zweiten Terminal: `python -m http.server 8094 --bind 127.0.0.1 --directory tests`

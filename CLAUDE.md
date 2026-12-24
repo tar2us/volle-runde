@@ -5,7 +5,9 @@ Quizshow für den Spieleabend. Der PC zeigt `show/index.html` am Fernseher, die 
 ## Befehle
 
 - Starten: `python server.py` (öffnet den Browser, Port ab 8080; mit `--still` ohne Browser, `PORT=8093` wählt den Port)
-- Prüfen: `node tests/pruefe.js`, nach jeder Änderung
+- Prüfen, nach jeder Änderung: `node tests/pruefe.js`, `node tests/fragen.js` (alle Fragen) und `node tests/spiele.js` (ist alles überall eingetragen?)
+- Durchspielen im echten Browser: `node tests/browser.js`, gezielt mit `--spiele tempo,kuh --handys 0,4`. Tempo messen, vorher und nachher: `node tests/browser.js --tempo`
+- Rezepte zum Erweitern: `docs/ERWEITERN.md`. Innenleben: `docs/AUFBAU.md`. Vor neuen Spielen, Fragen, Items oder Ereignissen lesen
 - Fertiges Programm (PyInstaller): baut `.github/workflows/programm.yml` bei jedem Tag `v*`, geprüft mit `tests/programm.py`. Python bleibt für die Entwicklung.
 - Mit virtuellen Handys durchspielen: siehe `tests/README.md`
 
@@ -36,6 +38,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | `handy.js` | PC-Seite der Handys: bestimmt mit `roh()`, was ein Team sieht, nimmt Eingaben an, Game Master |
 | `telefon.js`, `telefon.css` | Handyseite |
 | `figuren.js` | Figuren, für PC und Handy |
+| `selbsttest.js`, `stabil.js` | «Bild und Ton prüfen» (F8), Wachhalten, Schutz vor Versehen, Fehler auffangen |
 | `ton.js`, `fx.js` | Klänge und Musik (`S.name()`), Effekte und Vorlesestimme |
 | `daten*.js`, `flaggen.js`, `lieder2.js`, `logos.js`, `fotos.js` | Fragen und Motive |
 
@@ -47,20 +50,21 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 - Läuft eine Uhr ab, muss etwas passieren: meistens `uhr(sek, zeitUm)`. Zeiten in Spielen mit `nach()` oder `bilder()` statt `setTimeout`, dann stehen sie bei offenem Fenster still.
 - Neulinge mitdenken: Auf jedem Bild muss klar sein, wer jetzt was womit tut. Kurze Hinweise unter den Knöpfen mit `hinweis()`, Tasten der Teams ohne Handy mit `tasten()`.
 - Regeltexte zeigt `regelText()`, im Vorspann erscheinen sie auch auf dem Handy. Ändert sich ein Spiel, auch `SPIELE`, `HG`, `H18` und `RG` prüfen.
+- Ton: Musik rechnet `ton.js` voraus und spielt sie als Ganzes ab. Neue Klänge kurz halten, denn sie entstehen live. Spiele nach Gehör ziehen `Ton.verzug` ab.
 - Buzzer: `buzzer()` und `antwortRunde()`. Eingaben am Handy: `handyRunde()` in `neu.js`.
 - Zeiten durch `speed` teilen, damit die Tests schnell laufen.
 - Flüssig bleiben: Dauerbewegung nur mit `transform` und `opacity`, nie zusammen mit `clip-path`, `mask` oder `filter` auf grossen Flächen. Was im Sparmodus wegfällt, steht unter `.spar` in `neu.css`. Text, der in der Bühne laufend tickt, gehört in `TICKER` in `show.js`. Steht eine Frage da, hält `.frage` den Hintergrund an (gesetzt in `buehne()`).
 - Text aus Daten oder von Handys immer mit `esc()` ins HTML setzen.
 - Fragen mit `zieh(topf, anzahl)` holen, das vermeidet Wiederholungen.
 
-**Neues Spiel:** Funktion schreiben, in `SPIELE` in `start.js` mit Regeln eintragen, Symbol in `ico` ergänzen, bei Bedarf Handyregeln in `RG` in `handy.js`, Spielmischung in `MIXL` in `optionen.js`, Name für Gaming in `HG`.
+**Neues Spiel:** Funktion schreiben, in `SPIELE` in `start.js` mit Regeln eintragen, Symbol in `ico` ergänzen, in `WAHL` (Gaming `WAHLG`, 18+ `WAHL18`) aufnehmen, bei Bedarf Handyregeln in `RG` in `handy.js`, Spielmischung in `MIXL` in `optionen.js`, Name für Gaming in `HG`.
 
-**Neue Fragen:** Format der Nachbareinträge übernehmen und Fakten prüfen.
+**Neue Fragen:** Format der Nachbareinträge übernehmen, unten anhängen und Fakten prüfen.
 
 **Neues Foto:** 480 × 480 als WebP nach `show/bilder/`, Eintrag in `fotos.js`, Urheber und Lizenz in `Bildnachweis.txt`.
 
 ## Zusammenarbeit
 
 - Nie direkt auf `main`, sondern Zweig und Pull Request.
-- Bei sichtbaren Änderungen `CHANGELOG.md` und `LIESMICH.txt` nachführen. Für eine neue Version zusätzlich `VERSION`.
+- Bei sichtbaren Änderungen `CHANGELOG.md` und `LIESMICH.txt` nachführen. Für eine neue Version zusätzlich `VERSION` und `STAND` in `vorgaben.js`.
 - `Start Windows.bat`, `LIESMICH.txt` und `Bildnachweis.txt` behalten Windows-Zeilenenden.

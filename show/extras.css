@@ -30,3 +30,6 @@
 @media(max-width:1100px){.opts{grid-template-columns:1fr 1fr}}@media(max-width:760px){.krone,.zwei,.opts,.einl{grid-template-columns:1fr}.mixe{grid-template-columns:repeat(3,1fr)}}@media(prefers-reduced-motion:reduce){.kf,.b.auto::after{transition:none;animation:none}}
 /* Letzte Gruppe «Bild» als eine Zeile, damit die Einrichtung nicht kleiner werden muss */
 @media(min-width:1101px){.opts>div:nth-child(5),.opts>div:nth-child(5) .oz{grid-column:1/-1;display:flex;align-items:center;gap:14px;margin:0}.opts>div:nth-child(5) .seg{margin:0;flex:none}.opts>div:nth-child(5) h3{margin:0}.opts>div:nth-child(5) .oz>*{margin:0}}
+/* Bild und Ton prüfen */
+#stest{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:16px 0;font-size:18px}#stest dt{font-weight:700}#stest dd{margin:0}#bLaut{background:#2b0f1e;color:#ffc93c;border-radius:99px;padding:0 1em}
+.opts>div:nth-child(5) .oz b{flex:none;white-space:nowrap}.opts>div:nth-child(5) h3{flex:none;white-space:nowrap}

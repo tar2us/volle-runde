@@ -24,7 +24,6 @@ Schlecht erklärt|Junge Frau darf nie zum Coiffeur, und ihr Besuch klettert an d
 Schlecht erklärt|Ein Holzbub lügt, und jeder sieht es ihm sofort an.|Pinocchio
 Schlecht erklärt|Alter Mann bindet Ballone an sein Haus, um den Nachbarn zu entkommen.|Oben
 Schlecht erklärt|Frau freundet sich mit dem Geschirr ihres Entführers an und heiratet ihn am Schluss.|Die Schöne und das Biest
-Um die Ecke|Wie viele Monate haben 28 Tage?|Alle zwölf
 Um die Ecke|Was ist schwerer: ein Kilo Federn oder ein Kilo Blei?|Beides gleich schwer
 Um die Ecke|Wie viele Tiere von jeder Art nahm Moses mit auf die Arche?|Keine, das war Noah
 Um die Ecke|Du überholst beim Rennen den Zweiten. Auf welchem Platz bist du jetzt?|Auf dem zweiten
@@ -157,7 +156,6 @@ Geografie|Welcher Staat ist vollständig von Südafrika umschlossen?|Lesotho|Der
 Geografie|Wie heisst die Hauptstadt von Neuseeland?|Wellington|Viele tippen auf Auckland. Wellington ist die südlichste Hauptstadt eines unabhängigen Staates.
 Geografie|Welche zwei Länder teilen sich die Insel Hispaniola?|Haiti und die Dominikanische Republik|Kolumbus landete dort 1492 auf seiner ersten Reise.
 Geografie|Welche Grossstadt liegt auf zwei Kontinenten, getrennt durch eine Meerenge?|Istanbul|Mitten durch die Stadt fliesst der Bosporus.
-Geografie|Welcher See ist der grösste, der ganz in der Schweiz liegt?|Neuenburgersee|Der Genfersee und der Bodensee sind grösser, gehören aber auch den Nachbarn.
 Wissenschaft|Wie heisst die Einheit für den elektrischen Widerstand?|Ohm|Benannt nach dem Physiker Georg Simon Ohm.
 Wissenschaft|Welches chemische Element trägt das Symbol K?|Kalium|Das K kommt vom lateinischen Kalium, auf Englisch heisst es Potassium.
 Wissenschaft|Welcher Wissenschaftler stellte die drei Gesetze der Planetenbewegung auf?|Johannes Kepler|Er merkte als Erster, dass die Bahnen Ellipsen sind.
@@ -168,7 +166,6 @@ Natur|Welches Säugetier legt Eier und hat einen Schnabel?|Schnabeltier|Die Män
 Natur|Wie heisst das grösste lebende Reptil der Welt?|Leistenkrokodil|Es wird über sechs Meter lang und schwimmt auch im Meer.
 Natur|Wie heissen die Tropfsteine, die von der Decke hängen?|Stalaktiten|Von unten wachsen ihnen die Stalagmiten entgegen. Treffen sie sich, entsteht eine Säule.
 Musik|Welcher Komponist schrieb «Die vier Jahreszeiten»?|Antonio Vivaldi|Er war Priester und wurde wegen seiner Haare «der rote Priester» genannt.
-Musik|Welche Band veröffentlichte 1973 das Album «The Dark Side of the Moon»?|Pink Floyd|Es blieb über 900 Wochen in den US-Charts.
 Musik|Wie hiess der Sänger von Queen mit bürgerlichem Namen?|Farrokh Bulsara|Freddie Mercury kam auf Sansibar zur Welt.
 Film|Wer führte Regie bei «Pulp Fiction»?|Quentin Tarantino|Er spielt im Film auch selbst mit und serviert guten Kaffee.
 Film|Wie heisst der Computer im Film «2001: Odyssee im Weltraum»?|HAL 9000|Verschiebt man jeden Buchstaben um eins, wird aus HAL übrigens IBM.
@@ -181,7 +178,6 @@ Kunst|Welcher Künstler schuf in Florenz die riesige Marmorstatue des David?|Mic
 Geschichte|Wie hiess das Passagierschiff, mit dem die Pilgerväter 1620 nach Amerika fuhren?|Mayflower|An Bord waren gut hundert Passagiere.
 Geschichte|In welcher Stadt wurde 1914 Erzherzog Franz Ferdinand erschossen?|Sarajevo|Das Attentat löste den Ersten Weltkrieg aus.
 Geschichte|Seit welchem Jahr dürfen Frauen in der Schweiz auf nationaler Ebene abstimmen?|1971|Appenzell Innerrhoden führte das kantonale Frauenstimmrecht erst 1990 ein, und nur auf Befehl des Bundesgerichts.
-Sprache|Wie nennt man ein Wort, das vorwärts und rückwärts gleich heisst?|Palindrom|Zum Beispiel Rentner, Reliefpfeiler oder Otto.
 Sprache|Welches ist nach Muttersprachlern die grösste Sprache der Welt?|Mandarin (Chinesisch)|Zählt man die Fremdsprachler mit, liegt Englisch vorne.
 Sport|Welche Farbe hat die Mitte einer olympischen Bogenschiess-Zielscheibe?|Gelb (Gold)|Von innen nach aussen: Gelb, Rot, Blau, Schwarz, Weiss.
 Sport|In welcher Sportart gibt es den Ryder Cup?|Golf|Alle zwei Jahre spielt Europa gegen die USA.
@@ -196,7 +192,6 @@ Mythologie|Wie heisst in der griechischen Sage der Fährmann in die Unterwelt?|C
 /* Bust!: Frage | Antwort | Einheit | Bust-Faktor | Zusatz | Quelle */
 DATEN.bust.push(...zeilen(`
 Wie viele Knochen hat ein erwachsener Mensch?|206|Knochen|1.5|Babys starten mit rund 300. Viele wachsen mit der Zeit zusammen.|Allgemeinwissen
-Wie viele Tasten hat ein normales Klavier?|88|Tasten|1.5|52 weisse und 36 schwarze.|Allgemeinwissen
 Wie hoch ist der Eiffelturm heute mit Antennen in Metern?|330|Meter|1.5|Im Sommer ist er wegen der Wärme ein paar Zentimeter höher.|toureiffel.paris
 Wie viele Jahre dauerte der Hundertjährige Krieg?|116|Jahre|1.3|Von 1337 bis 1453, mit Pausen.|Allgemeinwissen
 Wie viele Kilometer beträgt der Erdumfang am Äquator?|40075|Kilometer|1.5|Ein Meter war ursprünglich als Zehnmillionstel der Strecke vom Pol zum Äquator gedacht.|Allgemeinwissen
@@ -220,7 +215,6 @@ Wie viele Folgen hat die Sitcom «Friends»?|236|Folgen|1.4|Zehn Staffeln, Schlu
 Wie viele Oscars gewann Walt Disney persönlich, Ehrenpreise eingerechnet?|26|Oscars|2|So viele hat bis heute sonst niemand.|Academy Awards
 In wie vielen Tagen reist Phileas Fogg im Roman von Jules Verne um die Erde?|80|Tage|1.2|Er meint zuerst, er habe einen Tag zu lang gebraucht.|Jules Verne
 Wie viele Karten braucht man beim normalen Schieber-Jass?|36|Karten|1.2|Neun pro Person.|Allgemeinwissen
-Wie viele Felder hat ein Schachbrett?|64|Felder|1.2|Zählt man alle Quadrate, auch die grossen, sind es 204.|Allgemeinwissen
 Wie viele Meter lang ist ein olympisches Schwimmbecken?|50|Meter|1.2|Und 25 Meter breit.|World Aquatics
 Wie viele Dimples (kleine Dellen) hat ein typischer Golfball?|336|Dellen|2|Üblich sind 300 bis 500. Ohne Dellen flöge er nur halb so weit.|Titleist
 Wie viele Gramm wiegt ein Tennisball?|58|Gramm|1.6|Erlaubt sind 56 bis 59,4 Gramm.|ITF
