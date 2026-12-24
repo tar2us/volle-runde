@@ -8,7 +8,6 @@ fragen('quiz','schweiz',`
 1|Was sagt man in der Deutschschweiz zum Fahrrad?|Velo|Töff|Trotti|Chaise
 1|Was ist ein «Töff»?|Ein Motorrad|Ein Traktor|Ein Trottinett|Ein Ruderboot
 1|Was ist ein «Natel»?|Ein Mobiltelefon|Ein Fernseher|Eine Zahnbürste|Ein Taschenrechner
-1|Was ist ein «Glacé»?|Eine Eiscreme|Ein Fenster|Ein Handschuh|Eine Brille
 1|Was sind «Finken» in der Schweiz?|Hausschuhe|Handschuhe|Mützen|Socken
 1|Welcher Berg ist für seine Pyramidenform berühmt und steht bei Zermatt?|Matterhorn|Säntis|Pilatus|Rigi
 1|Welche Farbe hat das Kreuz auf der Schweizer Flagge?|Weiss|Rot|Gelb|Schwarz
@@ -94,13 +93,13 @@ fragen('quiz','schweiz',`
 1|Welcher Grossverteiler hat ein grosses oranges M als Zeichen?|Migros|Coop|Denner|Volg
 1|Welche Wurst gilt als Nationalwurst der Schweiz?|Cervelat|Weisswurst|Merguez|Chipolata
 1|Wie heisst der freche Papagei mit der Baskenmütze?|Globi|Papa Moll|Pingu|Titeuf
-1|Wie heisst der tollpatschige Schweizer Comic-Vater mit einem Haar?|Papa Moll|Globi|Pingu|Schellen-Ursli
+1|Wie heisst der tollpatschige Schweizer Comic-Vater mit Glatze und Kugelbauch?|Papa Moll|Globi|Pingu|Schellen-Ursli
 1|Welches Tier ist Pingu?|Ein Pinguin|Ein Papagei|Ein Seehund|Ein Eisbär
 1|Was läutet Schellen-Ursli?|Eine Glocke|Ein Alphorn|Eine Trompete|Eine Trommel
 1|Was wirft man an der Fasnacht?|Räppli oder Konfetti|Reis|Schneebälle|Blumenerde
 2|Wie heissen die Umhängeglocken der Kühe auch?|Treicheln|Hellebarden|Tschäppel|Trotten
 2|Welcher Ort im Berner Oberland ist für Holzschnitzerei berühmt?|Brienz|Zermatt|Gstaad|Davos
-2|Wie heisst der Zahnradberg, auf den ab 1871 die erste Bergbahn Europas fuhr?|Rigi|Pilatus|Jungfrau|Gornergrat
+2|Auf welchen Berg fuhr ab 1871 die erste Bergbahn Europas?|Rigi|Pilatus|Jungfrau|Gornergrat
 2|Welche Zahnradbahn gilt als steilste der Welt?|Pilatusbahn|Rigibahn|Jungfraubahn|Gornergratbahn
 2|Wie heisst der langsame Panoramazug zwischen Zermatt und St. Moritz?|Glacier Express|Bernina Express|Golden Pass|Voralpen-Express
 2|Welcher Zug fährt über den Berninapass nach Tirano?|Bernina Express|Glacier Express|Trans-Europ-Express|Arlberg Express
@@ -119,7 +118,7 @@ fragen('quiz','schweiz',`
 2|Was isst man bei der «Metzgete»?|Blut- und Leberwurst|Fischknusperli|Käseschnitten|Wildpfeffer
 2|Woraus besteht Bündnerfleisch?|Rindfleisch|Schweinefleisch|Lammfleisch|Hirschfleisch
 2|Wie heisst der Bündner Eintopf mit Mangoldwickeln?|Capuns|Maluns|Pizokel|Plain in Pigna
-2|Welche Biscuits kommen aus Basel und duften nach Gewürz und Kirsch?|Läckerli|Willisauer Ringli|Tirggel|Brunsli
+2|Welche Biscuits kommen aus Basel und duften nach Gewürz und Kirsch?|Läckerli|Willisauer Ringli|Tirggel|Mailänderli
 2|Welche harten Ringe aus dem Luzernischen sind ein Guetzli?|Willisauer Ringli|Läckerli|Kägi fret|Mailänderli
 2|Aus welchem Material ist die Hülle eines echten Cervelats traditionell?|Rinderdarm|Schafsdarm|Bienenwachs|Kunststoff
 2|Welche Bonbons fragen «Wer hat’s erfunden?»?|Ricola|Sugus|Läkerol|Halter
@@ -131,7 +130,6 @@ fragen('quiz','schweiz',`
 2|Welche Farbe hat die Tausendernote?|Violett|Grün|Blau|Rot
 2|Welcher Wind bläst kalt aus Nordosten über das Mittelland?|Bise|Föhn|Mistral|Bora
 2|Was versteht man unter «Vernehmlassung»?|Anhörung zu einem Gesetzesentwurf|Verhör durch die Polizei|Kündigung einer Wohnung|Ende einer Sitzung
-2|Wie viele Unterschriften braucht ein fakultatives Referendum auf Bundesebene?|50’000|10’000|100’000|200’000
 2|Wie viele Unterschriften braucht eine eidgenössische Volksinitiative?|100’000|50’000|75’000|150’000
 2|Wer wählt den Bundesrat?|Die Bundesversammlung|Das Volk|Die Kantone|Das Bundesgericht
 3|Wo hat das Bundesstrafgericht seinen Sitz?|Bellinzona|Lausanne|Bern|Chur
@@ -164,7 +162,7 @@ fragen('quiz','schweiz',`
 3|Welcher Schweizer Physiker flog 1931 im Ballon bis in die Stratosphäre?|Auguste Piccard|Bertrand Piccard|Paul Scherrer|Felix Bloch
 3|Welcher Schweizer entdeckte 1943 die Wirkung von LSD?|Albert Hofmann|Paul Müller|Leopold Ruzicka|Tadeus Reichstein
 3|Wer gründete 1925 die Migros?|Gottlieb Duttweiler|Alfred Escher|Karl Schweri|Emil Frey
-3|Welche Schweizerin war die erste Ärztin des Landes und gründete eine Pflegerinnenschule?|Marie Heim-Vögtlin|Emilie Kempin-Spyri|Iris von Roten|Gertrud Kurz
+3|Welche Schweizerin war die erste Ärztin des Landes und half beim Aufbau einer Pflegerinnenschule?|Marie Heim-Vögtlin|Emilie Kempin-Spyri|Iris von Roten|Gertrud Kurz
 3|Welche Schrift entwarf Max Miedinger 1957?|Helvetica|Arial|Times|Frutiger
 3|Wer entwarf die Bahnhofsuhr der SBB?|Hans Hilfiker|Max Bill|Adrian Frutiger|Willy Guhl
 3|In welchem Ort liess Gessler laut Sage seinen Hut auf eine Stange hängen?|Altdorf|Schwyz|Stans|Brunnen
@@ -180,7 +178,6 @@ fragen('quiz','schweiz',`
 2|Welche Schweizer Stadt nennt man auch «Eulachstadt»?|Winterthur|Aarau|Olten|Thun
 2|Welche Stadt gilt als Schweizer Eisenbahnknoten mit dem Kilometer null?|Olten|Zürich|Bern|Basel
 2|Welches Schloss steht im Wasser bei Montreux?|Chillon|Thun|Hallwyl|Oberhofen
-2|Welcher See liegt zwischen Thun und Interlaken?|Thunersee|Brienzersee|Bielersee|Sempachersee
 2|Zwischen welchen zwei Seen liegt Interlaken?|Thuner- und Brienzersee|Zürich- und Walensee|Bieler- und Murtensee|Sarner- und Lungernsee
 2|Welcher Berg gilt als Zürcher Hausberg?|Uetliberg|Säntis|Rigi|Bachtel
 2|Welcher Berg gilt als Berner Hausberg?|Gurten|Niesen|Napf|Moléson
@@ -296,11 +293,10 @@ fragen('quiz','schweiz',`
 2|In welchem Tal liegen Corippo und Lavertezzo mit seiner Doppelbogenbrücke?|Verzascatal|Maggiatal|Bergell|Val Müstair
 3|Welcher Ort gilt als geografischer Mittelpunkt der Schweiz?|Älggi-Alp|Rütli|Napf|Melchsee-Frutt
 3|Wo wurde 1955 das erste Autobahnstück der Schweiz eröffnet?|Bei Luzern|Bei Zürich|Bei Genf|Bei Bern
-3|Welche beiden Städte verband 1847 die «Spanisch-Brötli-Bahn»?|Zürich und Baden|Bern und Thun|Basel und Liestal|Genf und Nyon
+3|Welche beiden Städte verband die «Spanisch-Brötli-Bahn»?|Zürich und Baden|Bern und Thun|Basel und Liestal|Genf und Nyon
 3|Welcher Tunnel war von 1906 bis 1982 der längste Eisenbahntunnel der Welt?|Simplontunnel|Gotthardtunnel|Lötschbergtunnel|Furkatunnel
 3|Auf welchen Aussichtsberg fahren im Berner Oberland noch planmässig Dampfzüge?|Brienzer Rothorn|Schynige Platte|Männlichen|Stockhorn
 3|Welcher Kanton senkte 2007 als erster das Stimmrechtsalter auf 16?|Glarus|Genf|Basel-Stadt|Jura
-3|Welche Spirituose wurde nach einer Abstimmung von 1908 fast 100 Jahre verboten?|Absinth|Kirsch|Grappa|Enzian
 3|Wer ist auf der Vorderseite des Fünflibers abgebildet?|Ein Alphirt|Wilhelm Tell|Winkelried|Niklaus von Flüe
 3|Was symbolisiert die 200-Franken-Note der neunten Serie?|Materie|Wasser|Wind|Sprache
 3|Welches Thema hat die 50-Franken-Note der neunten Serie?|Wind|Licht|Zeit|Wasser
@@ -326,25 +322,24 @@ fragen('quiz','schweiz',`
 2|Was macht man, wenn man «glettet»?|Bügeln|Rutschen|Streicheln|Streiten
 3|Welcher Komponist schrieb die Melodie des Schweizerpsalms?|Alberich Zwyssig|Othmar Schoeck|Arthur Honegger|Hans Georg Nägeli
 3|Wie hiess die frühere Schweizer Hymne auf die Melodie von «God Save the King»?|Rufst du, mein Vaterland|Trittst im Morgenrot daher|O mein Heimatland|Das Beresinalied
-1|Wer durfte 1971 über die Einführung des Frauenstimmrechts abstimmen?|Nur Männer|Alle Erwachsenen|Nur Verheiratete|Nur das Parlament
+1|Wer durfte in der Schweiz über die Einführung des Frauenstimmrechts abstimmen?|Nur Männer|Alle Erwachsenen|Nur Verheiratete|Nur das Parlament
 3|Welche Bundesratspartei entstand 1971 aus BGB und Demokraten?|SVP|FDP|CVP|SP
 3|Welches Dorf wurde 1806 von einem riesigen Bergsturz verschüttet?|Goldau|Elm|Plurs|Brienz
 3|Welcher Kanton hat ein schwarz-weisses, waagrecht geteiltes Wappen?|Freiburg|Tessin|Solothurn|Zug
 3|Durch welches Felsloch bei Elm scheint die Sonne im Frühling und Herbst auf den Kirchturm?|Martinsloch|Drachenloch|Wildkirchli|Mürtschenloch
-3|Wer sollte laut Sage auf dem Vrenelisgärtli einen Garten anlegen?|Eine übermütige Frau|Ein verliebter Mönch|Ein geiziger Riese|Ein verirrter Bischof
+3|Wer wollte laut Sage auf dem Vrenelisgärtli einen Garten anlegen?|Eine übermütige Frau|Ein verliebter Mönch|Ein geiziger Riese|Ein verirrter Bischof
 3|Welche Vögel verfolgten der Legende nach die Mörder des heiligen Meinrad?|Zwei Raben|Zwei Adler|Zwei Tauben|Zwei Eulen
 3|Woraus baut der Senn in vielen Blüemlisalp-Sagen übermütig eine Treppe?|Aus Käse|Aus Eis|Aus Knochen|Aus Silber
 3|Was wird im «Sennentuntschi» lebendig?|Eine Puppe|Ein Kuhschädel|Ein Schneemann|Ein Butterfass
 3|In welcher Stadt erinnert der «Chindlifrässer» an eine Schreckfigur?|Bern|Basel|Luzern|Zug
 3|Welche Schweizer Künstlerin zerschlägt im Video «Ever Is Over All» Autoscheiben?|Pipilotti Rist|Meret Oppenheim|Sylvie Fleury|Miriam Cahn
 3|Von wem stammt die «Pelztasse»?|Meret Oppenheim|Sophie Taeuber-Arp|Pipilotti Rist|Angelika Kauffmann
-3|Welche Outdoormarke hat ihren Sitz in Seon im Aargau?|Mammut|Jack Wolfskin|Salewa|Bergans
+3|Welche Outdoormarke hatte ihren Sitz jahrzehntelang in Seon im Aargau?|Mammut|Jack Wolfskin|Salewa|Bergans
 3|Wie heisst die grösste Schweizer Höhle im Muotatal?|Hölloch|Beatushöhlen|Kristallhöhle|Nidlenloch
 3|Welcher See liegt zuoberst im Oberengadin beim Malojapass?|Silsersee|Silvaplanersee|St. Moritzersee|Davosersee
 3|Welche Bahnlinie ist seit 2008 mit Albula zusammen Welterbe?|Bernina|Furka|Lötschberg|Centovalli
 3|Durch welchen Tunnel führt ab Klosters der Autoverlad ins Engadin?|Vereina|Albula|Furka|San Bernardino
 3|Wann führten die SBB den Taktfahrplan landesweit ein?|1982|1962|1972|1999
-2|Welcher Bundesrat zeigte 1988 am Fernsehen, wie man sparsam Eier kocht?|Adolf Ogi|Otto Stich|Willi Ritschard|Hans Hürlimann
 2|Mit welchem Baum hielt Adolf Ogi seine Neujahrsansprache 2000?|Mit einem Tännchen|Mit einer Palme|Mit einer Eiche|Mit einem Bonsai
 2|Was sagte Adolf Ogi, wenn er sich herzlich freute?|Freude herrscht!|Potz Blitz!|Hopp Schwiiz!|Alles paletti!
 2|Wie viele autofreie Sonntage gab es in der Schweiz während der Ölkrise 1973?|Drei|Einen|Zwölf|Dreissig
@@ -372,7 +367,6 @@ fragen('blitz','schweiz',`
 1|Wie sagt man in der Schweiz zur Fahrkarte?|Billett
 1|Wie heisst der Schweizer Nationalcircus?|Knie
 1|Welche Waffe benutzte Wilhelm Tell?|Armbrust
-1|Welche Frucht schoss Tell seinem Sohn vom Kopf?|Apfel
 1|Wie sagt man auf Schweizerdeutsch zu Kartoffeln?|Härdöpfel
 2|Wie sagt man in der Schweiz zum Bahnsteig?|Perron
 2|Wie heisst in der Schweiz der Hausmeister?|Abwart
@@ -413,9 +407,9 @@ n|In der Schweiz sind alle vier Landessprachen etwa gleich verbreitet.|Rätoroma
 j|Die Schweiz verbot Absinth fast hundert Jahre lang.|Es galt von 1910 bis 2005, dann durfte die Grüne Fee zurück.
 j|Das Matterhorn wurde bei der Erstbesteigung zum Drama, vier Männer starben beim Abstieg.|1865 riss das Seil, die Seilhälfte liegt heute in Zermatt im Museum.
 n|Heidi ist in den Büchern ein Mädchen aus dem Emmental.|Sie lebt oberhalb von Maienfeld in Graubünden.
-j|Die Schweizer Armee setzte noch Anfang der 1990er-Jahre Brieftauben ein.|Danach gab es Protest von Taubenfreunden im ganzen Land.
+j|Die Schweizer Armee setzte noch Anfang der 1990er-Jahre Brieftauben ein.|1994 beschloss sie das Ende. Ein Komitee wollte die Tauben mit einer Initiative retten, aber ohne Erfolg.
 j|Der Teilchenbeschleuniger am CERN liegt teilweise in Frankreich.|Der Tunnel misst rund 27 Kilometer und unterquert die Grenze.
-j|Im Sommer 1980 gingen die Uhren in der Schweiz anders als in allen Nachbarländern.|Das Stimmvolk hatte 1978 das Zeitgesetz abgelehnt. Die Sommerzeit kam erst 1981, bis dahin war die Schweiz eine Zeitinsel.
+j|Im Sommer 1980 gingen die Uhren in der Schweiz anders als in allen grossen Nachbarländern.|Das Stimmvolk hatte 1978 das Zeitgesetz abgelehnt. Die Sommerzeit kam erst 1981, bis dahin war die Schweiz eine Zeitinsel.
 n|Auf der Schweizer Flagge reicht das weisse Kreuz bis an den Rand.|Das Kreuz steht frei in der Mitte. Bis zum Rand reicht es zum Beispiel bei den Flaggen von Dänemark und Schweden.
 n|Je schneller der Böögg seinen Kopf verliert, desto schöner wird nachweislich der Sommer.|Eine schöne Bauernregel, aber mit dem echten Sommerwetter hat die Brenndauer nichts zu tun.
 j|Die ersten Schweizer Soldatenmesser kamen aus Deutschland.|Die erste Bestellung ging nach Solingen. Karl Elsener aus dem Kanton Schwyz wollte das ändern und lieferte ab 1891 selbst.
@@ -432,11 +426,10 @@ n|Die Kapellbrücke in Luzern hat alle ihre Balken aus dem Mittelalter behalten.
 j|In Graubünden wurde das Auto erst nach rund zehn Volksabstimmungen erlaubt.|Von 1900 bis 1925 galt im ganzen Kanton ein Autoverbot. Erst dann gab es eine knappe Mehrheit fürs Auto.
 `);
 fragen('bluff','schweiz',`
-Womit ist der Kopf des Zürcher Bööggs gefüllt?|Mit Knallkörpern|Mit Konfetti;Mit Holzwolle und Mehl;Mit Popcorn;Mit alten Steuerrechnungen|Je schneller er explodiert, desto schöner soll der Sommer werden.
+Womit ist der Kopf des Zürcher Bööggs gefüllt?|Mit Knallkörpern|Mit Konfetti;Mit Mehl;Mit Popcorn;Mit alten Steuerrechnungen|Je schneller er explodiert, desto schöner soll der Sommer werden.
 Welche Tiere kämpfen im Wallis um den Titel der Königin?|Eringerkühe|Schwarznasenschafe;Murmeltiere;Geissen;Maultiere|Die Kühe klären die Rangordnung von sich aus, verletzt wird dabei selten eine.
-Was müssen Gemeinden laut altem Schweizer Zivilschutzrecht fast allen Einwohnern bieten können?|Einen Platz im Schutzraum|Einen Parkplatz;Einen Gemüsegarten;Ein Velo;Ein Brennholzlager|In der Schweiz gibt es rechnerisch mehr Schutzplätze als Menschen.
 Was hortet die Schweiz unter anderem als Pflichtlager für Krisen?|Kaffee|Schokolade;Fonduegabeln;Wein;Kerzen|Dazu kommen etwa Getreide, Zucker, Speiseöl und Medikamente.
-Was wird in Bern beim «Zibelemärit» neben Zwiebeln geworfen?|Konfetti|Kartoffeln;Knoblauch;Münzen;Nüsse|Am Nachmittag gibt es eine grosse Konfettischlacht.
+Womit bewerfen sich die Leute in Bern am «Zibelemärit»?|Mit Konfetti|Mit Kartoffeln;Mit Knoblauch;Mit Münzen;Mit Nüssen|Am Nachmittag gibt es eine grosse Konfettischlacht.
 Was wurde 1939 an der Landesausstellung zur Sensation, weil man damit über den Zürichsee schwebte?|Eine Seilbahn|Ein Zeppelin;Ein Riesenballon;Eine Rutschbahn;Ein Glasboot|Die Schwebebahn hing an zwei hohen Türmen.
 Was schüttete eine Genferin 1602 der Legende nach einem Angreifer auf den Kopf?|Heisse Suppe|Pfeffer;Mist;Kuhglocken;Käse|Die Mère Royaume soll gleich den ganzen Topf hinterhergeworfen haben.
 Was darf in Schweizer Mietshäusern vielerorts laut Hausordnung einen festen Plan haben und Streit auslösen?|Das Waschen|Das Lüften;Das Singen;Das Backen;Das Duschen am Montag|Der Waschplan ist fast eine Institution.
@@ -445,13 +438,13 @@ Was schlagen Leute in Sursee mit Säbel und verbundenen Augen herunter?|Eine tot
 Als was tarnte die Schweizer Armee viele ihrer Bunker?|Als hübsche Chalets|Als kleine Kapellen;Als riesige Tannen;Als alte Postautos;Als bunte Karusselle|Theatermaler malten Fenster, Läden und Holz auf den Beton. Aus 20 Metern Entfernung sollte die Täuschung halten.
 Worauf hatte Wim Ouboter Lust, als ihm die Idee fürs Micro-Trottinett kam?|Auf eine Bratwurst|Auf ein Bad im See;Auf ein kühles Bier;Auf ein Fondue;Auf einen Kinofilm|So erzählt er es: Der Zürcher Sternengrill war zu weit zum Laufen und zu nah fürs Auto.
 Was soll den Schweizer Chemiker Jacques Brandenberger auf Cellophan gebracht haben?|Ein Weinfleck|Ein nasser Hund;Ein kaputtes Fenster;Ein Spinnennetz;Ein matschiges Brot|Im Restaurant sah er, wie Wein ein Tischtuch ruinierte. Er wollte Stoff wasserfest machen, dabei löste sich die Schicht als Folie ab.
-Was packt man am Rhonegletscher im Sommer in weisse Tücher?|Das Eis|Die Wegweiser;Die Kühe;Die Felsen;Die Parkbänke|Die hellen Vliese werfen das Sonnenlicht zurück und bremsen rund um die Eisgrotte das Schmelzen.
+Was packte man am Rhonegletscher jahrelang im Sommer in weisse Tücher?|Das Eis|Die Wegweiser;Die Kühe;Die Felsen;Die Parkbänke|Die hellen Vliese warfen das Sonnenlicht zurück und bremsten rund um die Eisgrotte das Schmelzen. Inzwischen sind sie weg.
 Was feiern die Silvesterchläuse im Appenzeller Hinterland am 13. Januar?|Noch einmal Silvester|Den Geburtstag der Kuh;Das Ende der Fasnacht;Den Tag des Käses;Die erste Heuernte|Dort lebt der alte julianische Kalender weiter. Darum wird zweimal gechlaust, am 31. Dezember und am 13. Januar.
-Was stahlen Jura-Separatisten 1984 aus einem Museum in Interlaken?|Einen Wurfstein|Einen Käsekessel;Ein Alphorn;Einen Skischuh;Eine Kuhglocke|Der 83.5 Kilo schwere Unspunnenstein tauchte 2001 wieder auf. 2005 wurde er noch einmal gestohlen.
+Was stahlen Jura-Separatisten 1984 aus einem Museum in Unterseen bei Interlaken?|Einen Wurfstein|Einen Käsekessel;Ein Alphorn;Einen Skischuh;Eine Kuhglocke|Der Unspunnenstein tauchte 2001 wieder auf. 2005 wurde er noch einmal gestohlen.
 Was verschob man 1973 in Göschenen um 127 Meter, damit die Autobahn Platz hatte?|Einen Felsblock|Eine Kapelle;Einen Friedhof;Ein Wirtshaus;Einen Wasserfall|Der Teufelsstein ist gemäss Sage vom Teufel persönlich dorthin getragen worden.
 Was führte Bundesrat Adolf Ogi 1988 am Fernsehen vor?|Sparsames Eierkochen|Richtiges Jodeln;Schnelles Skiwachsen;Leises Staubsaugen;Korrektes Kuhmelken|Wenig Wasser, Deckel drauf, Platte früh abstellen: So warb er fürs Energiesparen.
 Worin schwimmen in Basel Kleider und Handy im Rhein mit?|In einem Fisch|In einem Gummistiefel;In einem Bierfass;In einem Kochtopf;In einem Fussball|Der Wickelfisch ist ein wasserdichter Schwimmsack in Fischform und eine Basler Erfindung.
-Was wird im Februar in Scuol bewacht, damit es Nachbardörfer nicht entführen?|Ein Strohmann|Ein Maibaum;Ein Schneebär;Ein Zuchtstier;Ein Käselaib|Der Hom Strom wird am ersten Samstag im Februar verbrannt. Früher wurde er tatsächlich schon gestohlen.
+Was verbrennt man in Scuol am ersten Samstag im Februar?|Einen Strohmann|Einen Maibaum;Einen Holzbären;Einen alten Schlitten;Einen Heuwagen|Er heisst Hom Strom. Früher baute jeder Dorfteil seinen eigenen, und alle wollten den grössten und schönsten.
 Wogegen kämpfte eine Schweizer Partei bei den Wahlen 2011?|Gegen PowerPoint|Gegen Krawatten;Gegen Karaoke;Gegen Schnürsenkel;Gegen Hawaii-Pizza|Die Anti-PowerPoint-Partei trat zu den Nationalratswahlen an und warb für den Flipchart.
 Was passierte 2024 mit Nemos ESC-Trophäe kurz nach dem Sieg?|Sie zerbrach|Sie schmolz;Sie wurde gestohlen;Sie fiel ins Meer;Sie wurde verwechselt|Beim Feiern auf der Bühne ging das Glasmikrofon kaputt. Es gab sofort Ersatz.
 `);

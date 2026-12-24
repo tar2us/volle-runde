@@ -28,7 +28,7 @@ fragen('quiz','alltag',`
 2|Welche Brüder gründeten Adidas und Puma?|Dassler|Aldi|Marx|Grimm
 2|Wer gründete Facebook?|Mark Zuckerberg|Jeff Bezos|Jack Dorsey|Larry Page
 2|Wer gründete Amazon?|Jeff Bezos|Elon Musk|Bill Gates|Steve Jobs
-2|Wer stellte 2007 das erste iPhone vor?|Steve Jobs|Tim Cook|Steve Wozniak|Bill Gates
+2|Wer stellte das erste iPhone vor?|Steve Jobs|Tim Cook|Steve Wozniak|Bill Gates
 2|Wie heisst Twitter seit 2023?|X|Threads|Meta|Bird
 2|Wie heisst der Mutterkonzern von Facebook seit 2021?|Meta|Alphabet|X Corp|ByteDance
 2|Aus welchem Land stammt TikTok?|China|USA|Südkorea|Japan
@@ -66,7 +66,7 @@ fragen('quiz','alltag',`
 3|Wie heisst der Erfinder des Zauberwürfels?|Ernő Rubik|Alexei Paschitnow|Shigeru Miyamoto|Klaus Teuber
 3|Wer programmierte 1984 «Tetris»?|Alexei Paschitnow|Shigeru Miyamoto|Ernő Rubik|John Carmack
 3|Wer erfand «Die Siedler von Catan»?|Klaus Teuber|Reiner Knizia|Uwe Rosenberg|Wolfgang Kramer
-3|Welche Modemarke wurde von Coco gegründet?|Chanel|Dior|Hermès|Prada
+2|Welche Modemarke wurde von Coco gegründet?|Chanel|Dior|Hermès|Prada
 3|In welchem heutigen Land kam Jeans-Pionier Levi Strauss zur Welt?|Deutschland|Schweiz|Österreich|USA
 1|Wie viele Tage hat eine Woche?|Sieben|Fünf|Sechs|Acht
 1|Welcher Tag kommt nach Dienstag?|Mittwoch|Montag|Donnerstag|Freitag
@@ -76,7 +76,6 @@ fragen('quiz','alltag',`
 1|Welcher Monat ist der letzte im Jahr?|Dezember|Januar|November|Oktober
 1|Was tut man mit einer Briefmarke?|Aufkleben|Aufessen|Anzünden|Aufblasen
 1|Was macht der Osterhase laut Tradition?|Eier verstecken|Geschenke einpacken|Zähne sammeln|Socken füllen
-2|Welche Marke hat einen angebissenen Apfel als Logo?|Apple|Samsung|Huawei|Nokia
 2|Welche Marke hat drei Streifen als Logo?|Adidas|Nike|Puma|Fila
 2|Welche Marke hat eine grüne Meerjungfrau im Logo?|Starbucks|Rolex|Lacoste|Tic Tac
 2|Welches Tier zeigt das Logo von Ferrari?|Pferd|Stier|Löwe|Jaguar
@@ -172,7 +171,6 @@ fragen('quiz','alltag',`
 2|Welcher Edelstein ist violett?|Amethyst|Smaragd|Rubin|Türkis
 2|Woraus besteht Leder?|Aus Tierhaut|Aus Baumrinde|Aus Pilzen|Aus Baumwolle
 2|Woher kommt Seide?|Von Raupen|Von Spinnen|Von Schafen|Von Baumwolle
-3|Was ergeben gegenüberliegende Seiten eines Spielwürfels zusammen?|Sieben|Sechs|Acht|Fünf
 3|Wie viele Fächer hat ein europäischer Roulettekessel?|37|36|38|40
 3|Wer gründete Apple zusammen mit Steve Jobs?|Steve Wozniak|Bill Gates|Tim Cook|Paul Allen
 2|Welche Heldin mit Zopf erforscht in Videospielen Gräber?|Lara Croft|Samus Aran|Chun-Li|Aloy
@@ -229,7 +227,6 @@ fragen('quiz','alltag',`
 1|Welche Süssigkeit formt man beim Kauen zu einer Blase?|Kaugummi|Lakritze|Karamell|Marzipan
 1|Was dreht man bei «Twister», um den nächsten Zug zu bestimmen?|Einen Zeiger|Einen Würfel|Eine Münze|Eine Sanduhr
 1|Wer bringt vielen Schweizer Kindern an Heiligabend die Geschenke?|Das Christkind|Der Osterhase|Der Böögg|Die Zahnfee
-2|Woher stammt der Name des Frisbees?|Von einer Kuchenbäckerei|Von einem Hund|Von einer Strandbar|Von einem Piloten
 2|Wer erfand die Playmobil-Figur?|Hans Beck|Klaus Teuber|Artur Fischer|Reiner Knizia
 2|Aus welchem Land kommt die Holzeisenbahn Brio?|Schweden|Dänemark|Finnland|Deutschland
 2|Welches Spiel aus Kanada fragt nach Wissen und sammelt farbige Ecken?|Trivial Pursuit|Tabu|Activity|Pictionary
@@ -351,7 +348,6 @@ fragen('quiz','alltag',`
 3|Bis zu welcher Grösse brauchen Kinder unter 12 im Auto einen Kindersitz?|150 cm|120 cm|135 cm|165 cm
 3|Welche Firma druckt die Schweizer Banknoten?|Orell Füssli|Swissmint|Ringier|Giesecke+Devrient
 3|Welche lateinischen Worte stehen am Rand des Fünflibers?|Dominus providebit|Carpe diem|Pecunia non olet|In vino veritas
-3|Welche Schweizer Münze gilt sogar mit Jahrgang 1879 noch als Zahlungsmittel?|10-Rappen-Stück|50-Rappen-Stück|2-Franken-Stück|Fünfliber
 `);
 fragen('blitz','alltag',`
 2|Wie heisst das Brettspiel, bei dem man Strassen kauft und ins Gefängnis muss?|Monopoly
@@ -364,7 +360,7 @@ fragen('blitz','alltag',`
 2|Wie heisst die virtuelle Assistentin von Amazon?|Alexa
 2|Wie heisst die Sprachassistentin von Apple?|Siri
 2|Welches Würfelspiel kennt «Grosse Strasse» und «Full House»?|Yatzy
-2|Wie heisst das Kartenlegen gegen sich selbst?|Patience
+2|Wie heisst das Kartenlegen gegen sich selbst?|Patience (Solitär)
 2|Welcher Feiertag erinnert in den USA am 4. Juli an die Freiheit?|Unabhängigkeitstag
 1|Welche Farbe hat das Feuerwehrauto?|Rot
 1|Welches Kinderspiel braucht nur Stift, Papier und einen Buchstaben, oft auch mit «Beruf» und «Tier»?|Stadt Land Fluss
@@ -388,12 +384,12 @@ fragen('blitz','alltag',`
 2|Welcher Browser hat einen Fuchs im Logo?|Firefox
 2|Welche Schriftart aus Microsoft-Programmen gilt als die meistverspottete?|Comic Sans
 2|Wie heisst das Spiel, bei dem man Begriffe erklärt, ohne verbotene Wörter zu sagen?|Tabu
-3|Wie heisst das Haustier-Ding aus den 70ern, das nur ein Stein war?|Pet Rock
+3|Wie hiess das Haustier aus den 70ern, das nur ein Stein war?|Pet Rock
 3|Was heisst die Abkürzung PDF ausgeschrieben?|Portable Document Format
 3|Wie heisst die Katze, die mit Regenbogen und Pop-Tart durchs All fliegt?|Nyan Cat
 3|Welche Firma baute die Spielkonsole Dreamcast?|Sega
 3|Wie heisst die Heldin der Spielreihe «Metroid»?|Samus Aran
-3|Welches Videoformat verlor in den 80ern gegen VHS?|Betamax
+3|Welches Videoformat von Sony verlor in den 80ern gegen VHS?|Betamax
 3|In welcher Stadt spielt der Grossteil von «GTA V»?|Los Santos
 1|Welches Emoji-Tier hält sich Augen, Ohren oder Mund zu?|Der Affe
 1|Welches Kartenspiel hat Karten mit +4 und Farbwahl?|Uno
@@ -402,7 +398,6 @@ fragen('blitz','alltag',`
 2|Wie heisst das Musikspiel mit Plastikgitarre und fünf bunten Tasten?|Guitar Hero
 2|Welche Plastikschuhe mit Löchern werden geliebt und verspottet?|Crocs
 2|Welches Karten-Sammelspiel startete 1993 und heisst wie Zauberei?|Magic: The Gathering
-2|Welches Spiel endet, wenn der Holzturm umfällt?|Jenga
 2|Welche Automarke stellt den Panda her?|Fiat
 2|Welche Automarke heisst wie eine Raubkatze?|Jaguar
 2|Welche Buchstaben stehen für die Schweiz auf dem Kleber am Autoheck?|CH
@@ -433,7 +428,7 @@ n|Barfuss Auto fahren ist in der Schweiz verboten.|Das Gesetz schreibt keine Sch
 n|Am Schweizer Fussgängerstreifen muss man die Hand heben, um Vortritt zu bekommen.|Es reicht, wenn man erkennbar hinüber will. Ein Handzeichen braucht es nicht.
 n|Mikrowellen garen das Essen von innen nach aussen.|Die Wellen dringen nur wenige Zentimeter ein. Der Rest wird durch Wärmeleitung warm.
 n|Im Inkognito-Modus sieht der Internetanbieter nicht, welche Seiten man besucht.|Der Modus löscht nur die Spuren auf dem eigenen Gerät.
-n|Wer auf der endenden Spur bis ganz nach vorne fährt, macht es falsch.|Genau so soll es sein: Erst am Ende der Spur fädelt man im Reissverschluss ein.
+n|Wer auf der endenden Spur bis ganz nach vorne fährt, macht es falsch.|Genau so soll es sein: Erst am Ende der Spur fädelt man im Reissverschluss ein. Bei stockendem Verkehr ist das seit 2021 Pflicht.
 n|Der Valentinstag ist eine Erfindung der Blumenläden.|Als Tag der Liebenden taucht er schon im 14. Jahrhundert beim Dichter Geoffrey Chaucer auf.
 n|Das Telefon ist älter als das Faxgerät.|Alexander Bain liess schon 1843 einen Vorläufer des Fax patentieren. Das Telefon folgte 1876.
 n|Moderne Handyakkus sollte man vor dem Laden immer ganz leeren.|Das galt für alte Nickel-Cadmium-Akkus. Lithium-Akkus mögen es lieber halb voll.
@@ -441,16 +436,16 @@ n|Moderne Handyakkus sollte man vor dem Laden immer ganz leeren.|Das galt für a
 fragen('bluff','alltag',`
 Wofür wurde der hohe Absatz ursprünglich getragen?|Zum Reiten|Zum Tanzen;Gegen Ratten;Zum Traubenstampfen;Gegen Hochwasser|Persische Reiter hielten sich damit besser im Steigbügel.
 Was wollte Spencer Silver erfinden, als der Leim der Post-its entstand?|Einen besonders starken Kleber|Einen Radiergummi;Einen Lack für Schiffe;Einen Fliegenfänger;Eine Zahnfüllung|Es klebte kaum. Ein Kollege nutzte ihn dann für Buchzeichen im Gesangbuch.
-Als was wurde das Mundwasser Listerine früher auch angepriesen?|Als Bodenreiniger|Als Haarwuchsmittel;Als Salatsauce;Als Frostschutz;Als Parfüm|Es war ursprünglich ein Desinfektionsmittel für Operationen.
+Als was wurde das Mundwasser Listerine früher auch angepriesen?|Als Bodenreiniger|Als Pflanzendünger;Als Salatsauce;Als Frostschutz;Als Schuhcreme|Es war ursprünglich ein Desinfektionsmittel für Operationen.
 Womit wollte Graham Bell Anrufe am Telefon beantworten?|Ahoi|Achtung;Wer da;Guten Tag;Hurra|Durchgesetzt hat sich Edisons «Hello».
 Welches Spielzeug wurde von einem Ingenieur mit einer heruntergefallenen Feder erfunden?|Slinky|Jo-Jo;Frisbee;Hula-Hoop;Zauberwürfel|1943 purzelte sie elegant vom Regal und die Idee war da.
 Womit wischte man sich im alten Rom auf öffentlichen Toiletten vermutlich ab?|Mit einem Schwamm am Stock|Mit Papyrus;Mit Lorbeerblättern;Mit Sand;Mit einer Feder|Manche Forschende meinen, der Schwamm sei eher für die Toilette selbst gewesen.
 Wofür war das kleine Täschchen in der Jeans ursprünglich da?|Für die Taschenuhr|Für Streichhölzer;Für Kautabak;Für ein Ersatzknopf-Set;Für Goldnuggets|Uhren am Handgelenk trugen Männer erst später.
-Was wurde 48 Jahre nach der Konservendose erfunden?|Der Dosenöffner|Der Deckel;Das Etikett;Der Blechlöffel;Der Vorratsschrank|Davor nahm man Hammer und Meissel.
+Was wurde erst fast 50 Jahre nach der Konservendose erfunden?|Der Dosenöffner|Der Deckel;Das Etikett;Der Blechlöffel;Der Vorratsschrank|Davor nahm man Hammer und Meissel.
 Als was begann das Spielzeug Frisbee seine Karriere?|Als Kuchenform|Als Hut;Als Radkappe;Als Schneeteller;Als Wurfscheibe für Hunde|Studenten warfen die leeren Formen der Frisbie Pie Company herum.
-Welches Gerät erfand Josephine Cochrane, weil ihr das Personal Porzellan zerschlug?|Den Geschirrspüler|Den Tellerwärmer;Den Servierwagen;Das Abtropfgitter;Den Spülschwamm|Sie zeigte ihn 1893 an der Weltausstellung in Chicago.
+Welches Gerät erfand Josephine Cochrane, weil ihr feines Porzellan beim Abwaschen Schaden nahm?|Den Geschirrspüler|Den Tellerwärmer;Den Servierwagen;Das Abtropfgitter;Den Spülschwamm|Sie zeigte ihn 1893 an der Weltausstellung in Chicago.
 Woraus schnitzt man in Oaxaca in Mexiko am 23. Dezember ganze Krippenszenen?|Aus Rettichen|Aus Seife;Aus Avocados;Aus Kerzen;Aus Kakteen|Die «Nacht der Rettiche» ist ein Wettbewerb seit 1897. Die Riesenexemplare werden extra dafür gezogen.
-Womit fahren viele Leute in Caracas im Advent zur Frühmesse?|Mit Rollschuhen|Mit Traktoren;Mit Einrädern;Mit Eseln;Mit Bobby-Cars|Für die Frühmessen vor Weihnachten wurden dort sogar Strassen für den Verkehr gesperrt.
+Womit fuhren viele Leute in Caracas nach altem Brauch im Advent zur Frühmesse?|Mit Rollschuhen|Mit Traktoren;Mit Einrädern;Mit Eseln;Mit Bobby-Cars|Für die Frühmessen vor Weihnachten wurden dort sogar Strassen für den Verkehr gesperrt.
 Was versteckt man in Norwegen nach altem Brauch an Heiligabend?|Die Besen|Die Schuhe;Die Löffel;Die Spiegel;Die Katzen|Sonst holen sich Hexen und böse Geister die Besen für einen Flug durch die Nacht.
 Was hängt in der Ukraine als Glücksbringer am Christbaum?|Spinnweben|Knoblauchzöpfe;Hufeisen;Fischgräten;Rossschwänze|Laut Legende schmückte eine Spinne den Baum einer armen Familie, und die Fäden wurden zu Silber und Gold.
 Wie hiess die berühmte «Grumpy Cat» wirklich?|Tardar Sauce|Lady Pickles;Madame Mustard;Sour Cream;Miss Vinegar|Ihr mürrisches Gesicht kam von einer Form von Kleinwuchs. Schlecht gelaunt war sie nicht.
@@ -460,11 +455,11 @@ Was bekam die Firma Karhu laut Firmenlegende neben Geld für die drei Streifen v
 Womit spaziert man in Kolumbien an Silvester um den Block, um viel zu reisen?|Mit einem leeren Koffer|Mit einem offenen Schirm;Mit einem brennenden Schuh;Mit einem nassen Handtuch;Mit einem alten Globus|Wer den Koffer um Mitternacht ausführt, soll im neuen Jahr viel unterwegs sein.
 Wie viel bekam die Studentin Carolyn Davidson 1971 für das Nike-Logo?|35 Dollar|Ein Paar Turnschuhe;1’000 Dollar;Ein Abendessen;500 Dollar|Später schenkte ihr Nike als Dank Aktien und einen Ring mit dem Swoosh.
 Womit handelte Samsung in seinen ersten Jahren ab 1938?|Mit Trockenfisch und Nudeln|Mit Knöpfen und Garn;Mit Särgen und Kerzen;Mit Seife und Besen;Mit Pilzen und Honig|Elektronik kam erst Ende der 60er-Jahre dazu.
-Wofür warb Kleenex in den 1920ern, bevor die Tücher als Nastuch galten?|Zum Abschminken|Zum Brillenputzen;Zum Kaffeefiltern;Zum Schuhepolieren;Zum Geschenkeeinpacken|Erst als viele Kunden hineinschnäuzten, drehte die Firma die Werbung um.
-Was passiert dem riesigen Strohbock im schwedischen Gävle immer wieder?|Er wird angezündet|Er wird gestohlen;Er wird aufgefressen;Er wird rosa bemalt;Er wird umarmt|Seit 1966 hat er viele Weihnachten nicht überlebt, trotz Kameras und Wachen.
+Wozu dienten Kleenex-Tücher laut der Werbung in den 1920ern, bevor sie als Nastuch galten?|Zum Abschminken|Zum Brillenputzen;Zum Kaffeefiltern;Zum Schuhepolieren;Zum Geschenkeeinpacken|Erst als viele Kunden hineinschnäuzten, drehte die Firma die Werbung um.
+Was passiert dem riesigen Weihnachtsbock im schwedischen Gävle immer wieder?|Er wird angezündet|Er wird gestohlen;Er wird versteigert;Er wird rosa bemalt;Er wird umarmt|Seit 1966 hat er viele Weihnachten nicht überlebt, trotz Kameras und Wachen.
 `);
 fragen('bust','alltag',`
-Wie viele Züge reichen höchstens, um jeden Zauberwürfel zu lösen?|20|Züge|2|Mathematiker nennen das Gottes Zahl.
+Wie viele Züge braucht es höchstens, um einen beliebig verdrehten Zauberwürfel zu lösen?|20|Züge|2|Mathematiker nennen das Gottes Zahl.
 Wie viele Steine hat ein Dominospiel mit den Augen null bis sechs?|28|Steine|1.6|Jede Kombination kommt genau einmal vor.
 Wie viele Felder hat das Monopoly-Spielbrett?|40|Felder|1.4|Am häufigsten landet man im Gefängnis.
 Wie viele Tasten hat eine Standardtastatur mit Zahlenblock ungefähr?|105|Tasten|1.5|Die amerikanische hat meist eine weniger.
@@ -477,8 +472,8 @@ Wie viele Autos kamen 2024 in der Schweiz auf 1’000 Leute?|535|Autos|1.25|Das 
 Wie viele Steine hat ein klassisches chinesisches Mah-Jongg-Spiel?|144|Steine|1.5|Dazu gehören auch acht Blumen- und Jahreszeitensteine.
 Wie viele Quadrate jeder Grösse stecken insgesamt in einem Schachbrett?|204|Quadrate|1.6|Es sind 64 kleine, 49 mit zwei Feldern Seitenlänge und so weiter bis zum ganzen Brett.
 Wie viele Sekunden dauert das allererste YouTube-Video?|19|Sekunden|2|Mitgründer Jawed Karim steht darin im Zoo von San Diego vor den Elefanten.
-Wie viele Augen hat ein Dominospiel mit 28 Steinen insgesamt?|168|Augen|1.5|Jede Zahl von null bis sechs kommt genau achtmal vor.
-Wie viele Franken kostete die Schweizer Autobahnvignette bei der Einführung 1985?|30|Franken|1.3|Seit 1995 kostet sie 40 Franken.
+Wie viele Augen hat ein Dominospiel mit den Feldern null bis sechs insgesamt?|168|Augen|1.5|Jede Zahl von null bis sechs kommt genau achtmal vor.
+Wie viele Franken kostete die Schweizer Autobahnvignette bei der Einführung?|30|Franken|1.3|Das war 1985. Seit 1995 kostet sie 40 Franken.
 Wie viele Meter Anhalteweg ergibt die Fahrschul-Faustregel bei Tempo 100?|130|Meter|1.35|30 Meter Reaktionsweg und 100 Meter Bremsweg auf trockener Strasse.
 Wie viele Landschaftskärtchen hat das Grundspiel «Carcassonne» ohne Erweiterung?|72|Kärtchen|1.4|Das Startkärtchen ist mitgezählt.
 In welchem Jahr wurde Nintendo gegründet?|1889|Jahr|1.02|Im gleichen Jahr ging in Paris der Eiffelturm auf.
@@ -487,7 +482,7 @@ Wie viele Zeichen durfte ein Tweet in den Anfangsjahren höchstens haben?|140|Ze
 `);
 fragen('top','alltag',`
 n|Die 4 Geister in Pac-Man|Blinky;Pinky;Inky;Clyde|Clyde ist der orange und der unberechenbarste von allen.
-n|Die 6 Verdächtigen im klassischen deutschen Cluedo|Fräulein Gloria=Fräulein Ming;Oberst von Gatow;Frau Weiss;Reverend Grün=Herr Grün;Baronin von Porz;Professor Bloom|Das Opfer ist immer der Hausherr.
+n|Die 6 Verdächtigen im klassischen deutschen Cluedo|Fräulein Gloria=Fräulein Ming;Oberst von Gatow;Frau Weiss;Reverend Grün=Herr Grün=Direktor Grün;Baronin von Porz;Professor Bloom|Das Opfer ist immer der Hausherr.
 n|Die 8 Figuren in «Mario Kart 64»|Mario;Luigi;Peach=Prinzessin Peach;Toad;Yoshi;Donkey Kong=DK;Wario;Bowser|Das Spiel erschien 1996 in Japan für das Nintendo 64.
 n|Die 4 Symbole auf den Aktionstasten der PlayStation|Dreieck;Kreis;Kreuz=X;Quadrat=Viereck|In Japan stand der Kreis lange für Ja und das Kreuz für Nein.
 n|Die 6 deutschen Jugendwörter von 2020 bis 2025|Lost;Cringe;Smash;Goofy;Aura;Das crazy=Crazy|2019 fiel die Wahl aus.
@@ -495,7 +490,7 @@ n|Die 6 deutschen Jugendwörter von 2020 bis 2025|Lost;Cringe;Smash;Goofy;Aura;D
 fragen('werbinich','alltag',`
 Ding|Tamagotchi|1996 kam es in Japan auf den Markt und wurde weltweit zum Hit.|Mein Name mischt das japanische Wort für Ei mit dem englischen für Uhr.|Viele Schulen haben mich verboten.|Ich habe drei Knöpfe und einen winzigen Bildschirm.|Vergisst du mich, werde ich krank oder sterbe.|Ich bin das piepsende Haustier am Schlüsselanhänger.
 Ding|Autobahnvignette|Seit August 2023 gibt es sie auch elektronisch.|Mich gibt es seit 1985.|Ich gelte vierzehn Monate, bin aber nach einem Jahr benannt.|Jedes Jahr wechsle ich die Farbe.|Ohne mich gibt es 200 Franken Busse.|Ich klebe an der Windschutzscheibe und koste 40 Franken.
-Tier|Grumpy Cat|Eigentlich hiess sie Tardar Sauce. Sie starb 2019.|Ich kam 2012 in Arizona zur Welt.|Der Bruder meiner Besitzerin stellte mit einem Foto das Netz auf den Kopf.|Es gab mich als Buch, als Plüschtier und sogar in einem Weihnachtsfilm.|Ich war klein gewachsen und hatte einen Unterbiss.|Ich bin die mürrischste Katze des Internets.
+Tier|Grumpy Cat|Sie starb 2019 mit sieben Jahren.|Ich kam 2012 in Arizona zur Welt.|Der Bruder meiner Besitzerin stellte mit einem Foto das Netz auf den Kopf.|Es gab mich als Buch, als Plüschtier und sogar in einem Weihnachtsfilm.|Ich war klein gewachsen und hatte einen Unterbiss.|Ich bin die mürrischste Katze des Internets.
 Figur|Pac-Man|Entworfen hat ihn der Japaner Toru Iwatani.|In Japan schrieb man mich zuerst mit «Puck».|Ich kam 1980 in die Spielhallen.|Grosse Punkte machen mich kurz unbesiegbar.|Vier bunte Geister jagen mich durchs Labyrinth.|Ich bin gelb, rund und fresse alles.
 Ding|Furby|Er kam 1998 in den USA in die Läden und war bald ausverkauft.|Der US-Geheimdienst NSA verbannte mich einst aus seinen Büros.|Anfangs rede ich nur meine eigene Sprache, später auch deine.|Ich habe grosse Ohren, einen Schnabel und klappernde Augen.|Ausschalten kann man mich nicht so einfach, zum Leid vieler Eltern.|Ich bin das plappernde Pelzwesen der späten 90er.
 `);

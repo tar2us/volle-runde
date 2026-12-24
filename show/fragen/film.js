@@ -71,8 +71,7 @@ fragen('quiz','film',`
 3|Wie heisst die Papierfirma in der US-Serie «The Office»?|Dunder Mifflin|Initech|Paper Street|Wernham Hogg
 3|Welche Serie spielt in der Werbebranche der 1960er-Jahre?|Mad Men|Suits|Boardwalk Empire|Billions
 3|In welcher Stadt spielt «Peaky Blinders» vor allem?|Birmingham|Manchester|Liverpool|Glasgow
-1|Welches Tier ist Mickey?|Maus|Ratte|Hamster|Biber
-1|Wie heisst die Freundin von Mickey Maus?|Minnie|Daisy|Klarabella|Molly
+1|Wie heisst die Freundin von Micky Maus?|Minnie|Daisy|Klarabella|Molly
 1|Womit kämpfen Jedi-Ritter?|Mit Lichtschwertern|Mit Bögen|Mit Hämmern|Mit Zauberstäben
 1|Wer lebt in einer Ananas unter dem Meer?|SpongeBob|Patrick|Thaddäus|Nemo
 1|Aus welcher Sendung kommen Ernie und Bert?|Sesamstrasse|Teletubbies|Muppet Show|Löwenzahn
@@ -158,7 +157,7 @@ fragen('quiz','film',`
 2|Welcher Film handelt von einem Boxerkampf im Untergrund, über den man nicht spricht?|Fight Club|Rocky|Snatch|Million Dollar Baby
 2|Welcher Film mit Leonardo DiCaprio zeigt einen Kampf mit einem Bären?|The Revenant|Shutter Island|Django Unchained|Blood Diamond
 2|Welcher Film zeigt Leonardo DiCaprio als Börsenmakler?|The Wolf of Wall Street|Wall Street|The Big Short|Der grosse Gatsby
-2|Welcher Film handelt von blauen Wesen auf dem Planeten Pandora?|Avatar|Dune|Oblivion|Prometheus
+2|Welcher Film handelt von blauen Wesen auf dem Mond Pandora?|Avatar|Dune|Oblivion|Prometheus
 2|In welchem Film lebt Tom Hanks am Flughafen?|Terminal|Cast Away|Sully|Philadelphia
 2|In welchem Film pflanzt Matt Damon Kartoffeln auf dem Mars?|Der Marsianer|Interstellar|Gravity|Elysium
 2|In welchem Film treibt Sandra Bullock im All?|Gravity|Interstellar|Der Marsianer|Ad Astra
@@ -168,7 +167,7 @@ fragen('quiz','film',`
 2|In welchem Film stellt ein Nachtwächter fest, dass die Ausstellung lebt?|Nachts im Museum|Jumanji|Toy Story|Small Soldiers
 2|In welchem Film trägt Julia Roberts hohe Stiefel und trifft Richard Gere?|Pretty Woman|Notting Hill|Erin Brockovich|Die Braut, die sich nicht traut
 2|In welchem Film hat Hugh Grant eine Reisebuchhandlung?|Notting Hill|Tatsächlich … Liebe|About a Boy|Vier Hochzeiten und ein Todesfall
-3|Welcher Film von Christopher Nolan läuft rückwärts erzählt?|Memento|Insomnia|Prestige|Following
+3|Welchen Film erzählt Christopher Nolan zu grossen Teilen rückwärts?|Memento|Insomnia|Prestige|Following
 3|Wer führte bei «Uhrwerk Orange» Regie?|Stanley Kubrick|Roman Polański|Sidney Lumet|Ken Russell
 3|Wer führte bei «Der Pianist» Regie?|Roman Polański|Andrzej Wajda|Miloš Forman|István Szabó
 3|Wer führte bei «Einer flog über das Kuckucksnest» Regie?|Miloš Forman|Stanley Kubrick|Robert Altman|Mike Nichols
@@ -207,7 +206,6 @@ fragen('quiz','film',`
 1|Womit fliegt Karlsson vom Dach durch Stockholm?|Mit einem Propeller|Mit einem Besen|Mit einem Teppich|Mit einem Ballon
 1|Welche Farbe hat das Fell von Sulley aus «Die Monster AG»?|Blau mit Lila|Rot mit Gelb|Grün mit Braun|Schwarz mit Weiss
 1|Was sammeln die Monster in «Die Monster AG» zuerst als Energie?|Kinderschreie|Sonnenlicht|Schnarchen|Pupse
-1|Welcher Zauberschüler trägt eine Narbe in Blitzform?|Harry Potter|Ron Weasley|Draco Malfoy|Neville Longbottom
 1|Was für Tiere sind Susi und Strolch?|Hunde|Katzen|Füchse|Mäuse
 1|Was für ein Tier ist Kung Fu Panda Pos Ziehvater, der Nudelkoch?|Eine Gans|Eine Ziege|Eine Ente|Eine Schildkröte
 1|Welcher Hund in den Simpsons hat einen weihnachtlichen Namen?|Knecht Ruprecht|Christkind|Rudolf|Samichlaus
@@ -227,7 +225,6 @@ fragen('quiz','film',`
 2|Was ist Herr von Unruh in Disneys «Die Schöne und das Biest»?|Eine Uhr|Ein Leuchter|Eine Teekanne|Ein Schrank
 2|Wie heisst die Figur, die in «Alles steht Kopf» blau ist und alles schwer nimmt?|Kummer|Freude|Wut|Ekel
 2|Welches Tier bedient in «Zoomania» am Schalter des Verkehrsamts?|Ein Faultier|Eine Schildkröte|Ein Koala|Ein Pandabär
-1|Welcher Fisch leidet in «Findet Nemo» an Vergesslichkeit?|Dorie|Marlin|Khan|Bruce
 2|Wie heisst der Hai in «Findet Nemo», der keine Fische mehr fressen will?|Bruce|Marlin|Hammer|Khan
 1|Was schneidet Mulan mit dem Schwert ab, bevor sie ins Heer zieht?|Ihre Haare|Ihren Gürtel|Einen Ast|Eine Fahne
 2|Welches Tier ist Robin Hood im Disney-Film von 1973?|Ein Fuchs|Ein Bär|Ein Wolf|Ein Löwe
@@ -244,8 +241,6 @@ fragen('quiz','film',`
 1|Worin wohnt Peter Lustig in «Löwenzahn»?|In einem Bauwagen|In einem Hausboot|In einem Leuchtturm|In einem Zelt
 2|Welche Farbe hat die Latzhose von Peter Lustig in «Löwenzahn»?|Blau|Rot|Grün|Orange
 2|Was für ein Handwerker ist Meister Eder?|Schreiner|Schuhmacher|Schmied|Schlosser
-2|Welcher Fernsehhase liebt Rüebli und fragt nach dem Befinden vom Doktor?|Bugs Bunny|Felix|Klopfer|Roger Rabbit
-2|Wen jagt der Kojote bei den Looney Tunes vergeblich?|Den Road Runner|Bugs Bunny|Speedy Gonzales|Daffy Duck
 2|Welche Firma liefert dem Kojoten seine untauglichen Geräte?|ACME|Duff|Wonka|Globex
 2|Womit bringt Martha in «Die Herbstzeitlosen» ihr Emmentaler Dorf in Aufruhr?|Mit Dessous|Mit Schnaps|Mit Tattoos|Mit Glücksspiel
 2|Wer spielt in «Die Schweizermacher» den gutmütigen Einbürgerungsbeamten Moritz Fischer?|Emil Steinberger|Walo Lüönd|Mathias Gnädinger|Jörg Schneider
@@ -346,7 +341,6 @@ fragen('quiz','film',`
 fragen('blitz','film',`
 2|In welchem Film nimmt Neo eine Pille und erwacht in der wirklichen Welt?|Matrix
 2|Welche Serie begleitet Jon Schnee und die Drachenmutter Daenerys?|Game of Thrones
-3|In welchem Film sieht ein Junge tote Menschen, und Bruce Willis hilft ihm?|The Sixth Sense
 2|Wie heisst der Zauberlehrling mit der runden Brille?|Harry Potter
 2|In welchem Film tanzt John Travolta im weissen Anzug in der Disco?|Saturday Night Fever
 2|In welchem Film sagt Johnny: «Mein Baby gehört zu mir»?|Dirty Dancing
@@ -389,7 +383,7 @@ fragen('blitz','film',`
 3|Nach welchem Pionier heissen Geräuschemacher beim Film auf Englisch?|Jack Foley
 3|Welche Westschweizer Stadt hat am Seeufer eine Chaplin-Statue?|Vevey
 3|Wie heisst der Kater, der in Ripleys Raumschiff das «Alien» überlebt?|Jones (Jonesy)
-3|Welche Berliner Filmstadt südwestlich der Stadt ist das älteste Grossfilmstudio der Welt?|Babelsberg
+3|Welche Filmstadt in Potsdam bei Berlin ist das älteste Grossfilmstudio der Welt?|Babelsberg
 3|Welcher Preis geht an die schlechtesten Filme des Jahres?|Goldene Himbeere
 3|Wie heisst die kleine angeschlagene Tasse in «Die Schöne und das Biest»?|Tassilo
 3|Welches Tier ist in Venedig der Hauptpreis des Filmfestivals?|Löwe
@@ -407,12 +401,12 @@ fragen('echt','film',`
 n|Im Film «Casablanca» sagt jemand «Play it again, Sam».|So wörtlich fällt der Satz nie.
 j|Der Schauspieler Christopher Lee spielte Saruman und kannte Tolkien persönlich.|Er war ihm einmal in einem Pub in Oxford begegnet.
 j|Im Film «Titanic» zeichnete James Cameron das Bild von Rose selbst.|Die Hand, die man zeichnen sieht, ist seine.
-j|Toto, der Hund aus dem «Zauberer von Oz», verdiente mehr als manche Darsteller der Munchkins.|Rund 125 Dollar pro Woche standen etwa 50 gegenüber.
+j|Toto, der Hund aus dem «Zauberer von Oz», verdiente mehr als manche Darsteller der Munchkins.|Rund 125 Dollar pro Woche standen laut einem Buch zum Film etwa 50 gegenüber.
 n|Walt Disney liegt eingefroren unter dem Disneyland.|Er wurde 1966 eingeäschert.
 j|In «Psycho» sieht man zum ersten Mal in einem grossen Hollywoodfilm eine WC-Spülung.|1960 galt das als ziemlich gewagt.
 n|Die Szene mit dem fliegenden Fahrrad stammt aus «Star Wars».|Sie ist aus «E.T.» und wurde zum Logo von Spielbergs Firma.
 j|Die Stimme von Darth Vader stammt nicht vom Mann im Anzug.|David Prowse spielte, James Earl Jones sprach.
-j|Eine Gage von einer Million Dollar ging zuerst an Elizabeth Taylor.|Sie bekam sie für «Cleopatra», verhandelt um 1960.
+j|Elizabeth Taylor bekam als erste Schauspielerin eine Million Dollar für einen Film.|Es war die Gage für «Cleopatra», verhandelt um 1960.
 j|Der weisse Hai ist im Film erst nach über einer Stunde richtig zu sehen.|Der mechanische Hai war ständig kaputt.
 n|Die Oscars hiessen von Anfang an offiziell so.|Offiziell heissen sie Academy Awards, der Spitzname setzte sich in den 1930ern durch.
 j|In frühen Drehbüchern von «Zurück in die Zukunft» war die Zeitmaschine ein Kühlschrank.|Spielberg fürchtete, Kinder könnten sich zu Hause in Kühlschränke einsperren. Und ein Auto fährt besser davon.
@@ -425,7 +419,6 @@ j|Die Statue von Bernd dem Brot wurde einmal entführt.|2009 verschwand sie vor 
 j|Walt Disney sprach Micky Maus jahrelang selbst.|Bis in die 1940er lieh er der Maus seine Stimme. Danach übernahm sein Geräuschemacher Jimmy MacDonald.
 n|Darth Vader sagt im englischen Original: «Luke, I am your father».|Er sagt «No, I am your father». Den Namen Luke hat das Publikum dazugedichtet.
 n|Captain Kirk sagt in der alten Serie ständig genau «Beam me up, Scotty».|Der Satz fällt in der Originalserie nie genau so. Es gibt nur ähnliche Befehle.
-n|In den ersten «Star Wars»-Filmen steckt hinter Darth Vader ein einziger Schauspieler.|David Prowse trug das Kostüm, James Earl Jones lieh ihm die Originalstimme, und unter der Maske zeigte Sebastian Shaw das Gesicht.
 n|Die goldbemalte Schauspielerin aus «Goldfinger» starb am Set, weil ihre Haut nicht atmen konnte.|Shirley Eaton lebte noch jahrzehntelang. 2003 trat sie sogar bei den «MythBusters» auf, um die Legende zu beerdigen.
 n|Der Gangsterfilm, den Kevin allein zu Haus schaut, ist ein echter Krimi aus den 1940ern.|«Angels with Filthy Souls» wurde extra für «Kevin – Allein zu Haus» gedreht, an einem einzigen Tag.
 n|Wickie von den starken Männern ist ein Mädchen.|Trotz langer Haare und Rock ist Wickie ein Bub. Schon im schwedischen Kinderbuch von Runer Jonsson.
@@ -435,13 +428,13 @@ n|Im Vorspann von MGM brüllt seit den 1920ern immer derselbe Löwe.|Es waren me
 fragen('bluff','film',`
 Woraus bestand das Blut in der Duschszene von «Psycho»?|Aus Schokoladensirup|Aus Randensaft;Aus Tinte;Aus Rotwein;Aus Ketchup|In Schwarz-Weiss sah das am besten aus.
 Womit wurde das Knacken der schlüpfenden Raptor-Eier in «Jurassic Park» gemacht?|Mit Eiscornets|Mit Walnüssen;Mit Lederschuhen;Mit rohen Spaghetti;Mit Knallfolie|Für die Schreie der Raptoren wurden auch Schildkröten bei der Paarung aufgenommen.
-Welche Pflanze war das Geräusch-Geheimnis für brechende Knochen in vielen Filmen?|Stangensellerie|Bambus;Kürbis;Lauch;Rhabarber|Gefrorener Sellerie knackt besonders eklig.
+Welche Pflanze war das Geräusch-Geheimnis für brechende Knochen in vielen Filmen?|Stangensellerie|Bambus;Kürbis;Lauch;Rhabarber|In Leder gewickelt klingt der Sellerie sogar nach Knochen unter der Haut.
 Was regnet es am Ende von «Magnolia»?|Frösche|Münzen;Fische;Popcorn;Schuhe|Hinweise auf die Bibelstelle sind im ganzen Film versteckt.
-Was war das Schnee-Material im «Zauberer von Oz» von 1939?|Asbest|Salz;Kokosflocken;Puderzucker;Gänsefedern|Damals galt der Stoff als praktisch und feuerfest.
+Welches Material diente im Filmklassiker «Citizen Kane» als Schnee?|Asbest|Salz;Kokosflocken;Puderzucker;Gänsefedern|Damals galt der Stoff als praktisch und feuerfest.
 Was war King Kong im Film von 1933 meistens in Wirklichkeit?|Eine kleine Puppe|Ein Mann auf Stelzen;Ein echter Gorilla;Ein Schattenspiel;Ein Bär im Kostüm|Sie war nur rund 45 Zentimeter hoch und wurde Bild für Bild bewegt.
 Aus welchen Tierlauten entstand unter anderem das Brüllen des T. rex in «Jurassic Park»?|Einem jungen Elefanten|Einem Esel im Tunnel;Einem Hahn;Einer Gans im Zoo;Einem Seehund|Dazu kamen Tiger und Alligator.
-Woraus wurde der Coderegen in «Matrix» gemacht?|Aus Sushi-Rezepten|Aus Telefonbüchern;Aus Fahrplänen;Aus der Bibel;Aus Steuerformularen|Der Designer erzählte, er habe Zeichen aus Kochbüchern seiner Frau gescannt.
-Was bekam Sean Connery als Bond bei jedem Film aufgesetzt?|Ein Toupet|Farbige Linsen;Falsche Ohren;Eine falsche Nase;Ein künstliches Kinn|Seine Haare lichteten sich schon früh.
+Woraus entstand laut dem Designer der Coderegen in «Matrix»?|Aus Sushi-Rezepten|Aus Telefonbüchern;Aus Fahrplänen;Aus der Bibel;Aus Steuerformularen|Simon Whiteley erzählte, er habe Zeichen aus japanischen Kochbüchern seiner Frau gescannt. Lesen kann man die Rezepte nicht.
+Was bekam Sean Connery als Bond für die Kamera aufgesetzt?|Ein Toupet|Farbige Linsen;Falsche Ohren;Eine falsche Nase;Ein künstliches Kinn|Seine Haare lichteten sich schon früh.
 Was war am Set von «Der Zauberer von Oz» für den ersten Zinnmann gefährlich?|Die Schminke|Der Hut;Das Klavier;Der Regen;Die Schuhe|Er atmete Aluminiumpulver ein, kam ins Spital und wurde ersetzt.
 Welche Farbe hatte der Anzug des unsichtbaren «Predator» bei den Dreharbeiten?|Knallrot|Neongrün;Himmelblau;Silbern;Schwarz|Rot hebt sich vom grünen Dschungel am besten ab.
 Was war die Maske des Mörders in «Halloween» (1978) ursprünglich?|Eine Captain-Kirk-Maske|Eine Nixon-Maske;Eine Elvis-Maske;Eine Frankenstein-Maske;Eine Clown-Maske|Das Team kaufte sie billig, sprühte sie weiss und vergrösserte die Augenlöcher. William Shatner hatte also Pate gestanden.
@@ -453,9 +446,9 @@ Woraus bestand das Funkgerät von Qui-Gon Jinn in «Star Wars: Episode I»?|Aus 
 Woraus bestand der Griff von Lukes erstem Lichtschwert?|Aus einem alten Kamerablitz|Aus einer Velopumpe;Aus einem Wasserhahn;Aus einem Staubsaugerrohr;Aus einem Mikrofonständer|Es war der Batteriegriff eines Graflex-Blitzgeräts. Seither sind diese alten Teile unter Sammlern gesucht.
 Welches Tier steckt im Heulen der TIE-Jäger aus «Star Wars»?|Ein Elefant|Ein Esel;Ein Wolf;Ein Pfau;Ein Seelöwe|Ben Burtt mischte Elefantenrufe mit dem Rauschen eines Autos auf nasser Strasse.
 Was brummt im Lichtschwert-Geräusch von «Star Wars» mit?|Ein alter Filmprojektor|Ein Bienenstock;Ein Kühlschrank;Ein Zahnarztbohrer;Ein Rasenmäher|Ben Burtt kombinierte den Motor eines Projektors mit dem Brummen eines Fernsehers.
-Wessen Augen halfen beim Entwurf von Yoda?|Die von Albert Einstein|Die von Mahatma Gandhi;Die von Pablo Picasso;Die von Winston Churchill;Die von Charlie Chaplin|Maskenbildner Stuart Freeborn mischte sein eigenes Gesicht mit Einsteins Augenpartie, damit Yoda weise wirkt.
+Welche Berühmtheit war ein Vorbild für das Gesicht von Yoda?|Albert Einstein|Mahatma Gandhi;Pablo Picasso;Winston Churchill;Charlie Chaplin|Maskenbildner Stuart Freeborn mischte sein eigenes Gesicht mit Zügen von Einstein, damit Yoda klug wirkt.
 Woraus war das Pferdeherz, das Daenerys in «Game of Thrones» isst?|Aus einer Art Gummibärchenmasse|Aus Wassermelone und Randensaft;Aus gefärbtem Marzipan;Aus Rindsleber mit Honig;Aus Tofu mit Himbeersauce|Emilia Clarke musste rund 28 Stück anbeissen. Geschmeckt habe es nach Bleichmittel und roher Pasta.
-Woraus war das blaue Crystal Meth in den ersten Staffeln von «Breaking Bad»?|Aus Kandiszucker|Aus Badesalz;Aus Glassplittern;Aus Eiswürfeln;Aus Waschpulver|Eine Confiserie in Albuquerque machte es mit Zuckerwatte-Aroma. Die Hauptdarsteller naschten davon.
+Woraus war das Crystal Meth in den ersten Staffeln von «Breaking Bad»?|Aus Kandiszucker|Aus Badesalz;Aus Glassplittern;Aus Eiswürfeln;Aus Waschpulver|Eine Confiserie in Albuquerque machte es mit Zuckerwatte-Aroma. Anfangs war es noch durchsichtig, das Blau kam erst später.
 Wer rannte in vielen Laufszenen von «Forrest Gump» anstelle von Tom Hanks?|Sein Bruder Jim|Ein Olympiasieger;Der Regisseur;Sein Nachbar;Ein Briefträger|Jim Hanks sieht ihm nicht nur ähnlich. Er spricht auch oft Woody in Spielen und Spielzeugen.
 Nach wem benannte das Team den mechanischen «Weissen Hai»?|Nach Spielbergs Anwalt|Nach Spielbergs Hund;Nach dem Studiochef;Nach dem Hafenmeister;Nach Spielbergs Zahnarzt|Der Hai hiess Bruce. Auch der Hai in «Findet Nemo» trägt darum diesen Namen.
 `);

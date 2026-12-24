@@ -35,7 +35,6 @@ fragen('quiz','koerper',`
 2|Was behandelt eine Dermatologin?|Die Haut|Die Zähne|Die Knochen|Die Augen
 2|Was behandelt ein Kardiologe?|Das Herz|Die Nieren|Die Ohren|Die Nerven
 2|Wen behandelt eine Pädiaterin?|Kinder|Schwangere|Tiere|Betagte
-2|Welche Nummer wählt man in der Schweiz für die Ambulanz?|144|117|118|143
 2|Was ist Karies?|Zahnfäule|Zahnfleischbluten|Mundgeruch|Zähneknirschen
 2|Wer sieht weit entfernte Dinge unscharf?|Kurzsichtige|Weitsichtige|Farbenblinde|Nachtaktive
 3|Wie nennt man Zähneknirschen in der Fachsprache?|Bruxismus|Karies|Gingivitis|Halitosis
@@ -53,11 +52,8 @@ fragen('quiz','koerper',`
 3|Was bedeutet Tachykardie?|Zu schneller Herzschlag|Zu langsamer Herzschlag|Zu hoher Blutdruck|Zu flache Atmung
 3|Wie nennt man die Unfähigkeit, Gesichter zu erkennen?|Prosopagnosie|Alexie|Anosmie|Dyskalkulie
 3|Was fehlt jemandem mit Anosmie?|Der Geruchssinn|Der Gleichgewichtssinn|Das Gehör|Das Farbsehen
-3|Was erlebt jemand mit Synästhesie zum Beispiel?|Töne haben Farben|Zeit läuft rückwärts|Alles wirkt winzig|Schmerz fehlt ganz
-3|Nach welcher Stadt ist die Sympathie von Geiseln für ihre Täter benannt?|Stockholm|Oslo|Helsinki|Kopenhagen
 3|Was beschreibt der Dunning-Kruger-Effekt?|Unwissende überschätzen sich|Gruppen helfen seltener|Müde lernen besser|Lob macht faul
 3|Wessen Bedürfnisse bilden eine berühmte Pyramide?|Maslows|Freuds|Jungs|Skinners
-3|Welcher Schweizer prägte die Begriffe introvertiert und extravertiert?|Carl Gustav Jung|Eugen Bleuler|Hermann Rorschach|Auguste Forel
 3|Welcher Schweizer erfand den Tintenklecks-Test?|Hermann Rorschach|Carl Gustav Jung|Jean Piaget|Eugen Bleuler
 3|Welche Krankheit wurde 1980 von der WHO für ausgerottet erklärt?|Pocken|Masern|Tuberkulose|Kinderlähmung
 3|Wem gelang 1967 in Kapstadt die erste Herztransplantation von Mensch zu Mensch?|Christiaan Barnard|René Favaloro|Åke Senning|Ferdinand Sauerbruch
@@ -85,16 +81,16 @@ fragen('quiz','koerper',`
 2|Was fehlt dem Körper bei Diabetes Typ 1?|Insulin|Adrenalin|Hämoglobin|Vitamin C
 2|Was löst Heuschnupfen aus?|Pollen|Viren|Bakterien|Kälte
 2|Wogegen helfen Antibiotika?|Bakterien|Viren|Allergien|Heimweh
-2|Was gähnt ein Mensch besonders leicht nach?|Das Gähnen anderer|Ein Niesen|Ein Lachen|Ein Husten
+2|Wovon muss man besonders leicht selbst gähnen?|Vom Gähnen anderer|Vom Niesen anderer|Vom Lachen anderer|Vom Husten anderer
 2|Wo befindet sich der Meniskus?|Im Knie|In der Schulter|Im Ohr|Im Handgelenk
 2|Wo findet man die Bandscheiben?|Zwischen den Wirbeln|Im Knie|In der Hüfte|Im Kiefer
 2|Was ist ein Hexenschuss?|Plötzlicher Schmerz im Rücken|Eine Verbrennung|Ein Nasenbluten|Ein Schlaganfall
 2|Was passiert beim Schluckauf?|Das Zwerchfell zuckt|Der Magen dreht sich|Die Lunge verklebt|Das Herz stolpert
 2|Welcher Sinn sitzt im Innenohr, neben dem Hören?|Gleichgewicht|Geschmack|Tastsinn|Geruch
-2|Wie nennt man Weitergabe von Eigenschaften durch Gene?|Vererbung|Verdauung|Impfung|Ansteckung
+2|Wie nennt man die Weitergabe von Eigenschaften durch Gene?|Vererbung|Verdauung|Impfung|Ansteckung
 2|Was messen die zwei Zahlen wie 120 zu 80?|Blutdruck|Blutzucker|Puls|Sauerstoff
 2|Wie nennt man es, wenn jemand schlafend herumläuft?|Schlafwandeln|Schlafkoma|Tagträumen|Hypnose
-2|Welche Angst meint «Akrophobie»?|Höhenangst|Flugangst vor Vögeln|Platzangst|Angst vor Wasser
+2|Welche Angst meint «Akrophobie»?|Höhenangst|Flugangst|Platzangst|Angst vor Wasser
 3|Wie heisst der Muskel, mit dem wir vor allem atmen?|Zwerchfell|Bizeps|Trapezmuskel|Schneidermuskel
 3|Wie heisst die Stammzellen-Spende gegen Leukämie umgangssprachlich?|Knochenmarkspende|Plasmaspende|Nierenspende|Hautspende
 3|Wie nennt man die starke Verkleinerung der Pupille bei Licht?|Pupillenreflex|Lidschluss|Schielen|Star
@@ -102,16 +98,15 @@ fragen('quiz','koerper',`
 3|Wie lang ist die Schwangerschaft beim Menschen, ab letzter Periode gerechnet?|40 Wochen|36 Wochen|44 Wochen|32 Wochen
 3|Was untersucht ein Urologe?|Harnwege|Gehirn|Blut|Lunge
 3|Welches Experiment von Stanley Milgram ist berühmt?|Eines zum Gehorsam|Eines zum Schlaf|Eines mit Marshmallows|Eines mit Hunden
-3|Welches Süsse mussten Kinder in einem Stanford-Test liegen lassen?|Marshmallow|Gummibärchen|Schokolade|Lutscher
 3|Wie heisst die Neigung, nur Bestätigendes wahrzunehmen?|Bestätigungsfehler|Rückschaufehler|Halo-Effekt|Ankereffekt
 2|Welche Farbe können Menschen mit Farbsehschwäche oft schlecht von Rot unterscheiden?|Grün|Blau|Weiss|Schwarz
 3|Welcher Nerv wird beim Karpaltunnelsyndrom eingeklemmt?|Mittelarmnerv|Ischiasnerv|Sehnerv|Trigeminus
 3|Welcher Nerv zieht vom Rücken bis ins Bein und tut oft weh?|Ischiasnerv|Vagusnerv|Sehnerv|Ellennerv
 3|Welche Zellen der Netzhaut erkennen Farben?|Zapfen|Stäbchen|Ganglien|Thrombozyten
-3|Wie heisst die Herzkammer-Untersuchung per Strommessung kurz?|EKG|EEG|MRT|CT
+3|Wie heisst die Messung der elektrischen Herzaktivität kurz?|EKG|EEG|MRT|CT
 3|Was misst ein EEG?|Hirnströme|Herzströme|Blutzucker|Lungenvolumen
 3|Welches Hormon nennt man auch Kuschelhormon?|Oxytocin|Cortisol|Adrenalin|Thyroxin
-3|Welches gilt als wichtiges Stresshormon neben Adrenalin?|Cortisol|Oxytocin|Melatonin|Insulin
+3|Welches Hormon gilt neben Adrenalin als wichtiges Stresshormon?|Cortisol|Oxytocin|Melatonin|Insulin
 3|Welcher Halswirbel trägt den Kopf und heisst wie ein Titan?|Atlas|Prometheus|Kronos|Hyperion
 2|Wie nennt man den Arzt für Knochen und Gelenke?|Orthopäde|Kardiologe|Dermatologe|Neurologe
 2|Wie nennt man den Arzt für Nerven und Gehirn?|Neurologe|Orthopäde|Urologe|Internist
@@ -127,8 +122,8 @@ fragen('quiz','koerper',`
 2|Was ist bei Asthma verengt?|Die Atemwege|Die Speiseröhre|Der Darm|Die Harnröhre
 2|Welcher Muskel gilt als grösster des Körpers?|Der grosse Gesässmuskel|Der Bizeps|Der Kaumuskel|Der Wadenmuskel
 2|Was ist ein «Musikantenknochen»?|Ein Nerv am Ellbogen|Ein Knochen am Ohr|Ein Muskel im Hals|Ein Finger beim Geigen
-2|Womit begann Florence Nightingale berühmt zu werden?|Mit der Krankenpflege|Mit der Zahnmedizin|Mit dem Röntgen|Mit der Impfung
-3|Wie heisst der Eid, der Ärzten zugeschrieben wird?|Hippokratischer Eid|Sokratischer Eid|Galenischer Eid|Rütlischwur
+2|Wodurch wurde Florence Nightingale berühmt?|Durch die Krankenpflege|Durch die Zahnmedizin|Durch das Röntgen|Durch die Impfung
+2|Wie heisst der Eid, der Ärzten zugeschrieben wird?|Hippokratischer Eid|Sokratischer Eid|Galenischer Eid|Rütlischwur
 3|Welcher Arzt forderte im 19. Jahrhundert in Wien das Händewaschen?|Ignaz Semmelweis|Robert Koch|Rudolf Virchow|Joseph Lister
 3|Welcher Forscher entdeckte 1882 den Erreger der Tuberkulose?|Robert Koch|Louis Pasteur|Emil von Behring|Paul Ehrlich
 3|Gegen welche Krankheit entwickelte Jonas Salk eine Impfung?|Kinderlähmung|Pocken|Masern|Tollwut
@@ -160,14 +155,14 @@ fragen('quiz','koerper',`
 1|Was hat jemand «auf den Zähnen», der sich nichts gefallen lässt?|Haare|Gold|Moos|Pfeffer
 2|Was ist an der Ames-Raum-Täuschung verblüffend?|Personen wirken verschieden gross|Farben verschwinden|Bilder beginnen zu ticken|Böden wirken flüssig
 2|Welche zwei Dinge zeigt die Kippfigur «Rubinsche Vase»?|Vase und zwei Gesichter|Vase und Schlange|Vase und zwei Hände|Vase und Baum
-2|Bei welcher Täuschung wirken gleich lange Linien wegen der Pfeilspitzen verschieden lang?|Müller-Lyer-Täuschung|Hermann-Gitter|Necker-Würfel|Penrose-Treppe
+3|Bei welcher Täuschung wirken gleich lange Linien wegen der Pfeilspitzen verschieden lang?|Müller-Lyer-Täuschung|Hermann-Gitter|Necker-Würfel|Penrose-Treppe
 2|Was sieht man beim Hermann-Gitter an den Kreuzungen, obwohl nichts da ist?|Graue Flecken|Rote Kreuze|Kleine Gesichter|Drehende Räder
 2|Wie heisst es, wenn man in Wolken oder Steckdosen Gesichter erkennt?|Pareidolie|Synästhesie|Amnesie|Hypnose
 2|Welche Frage spaltete 2015 das Internet bei einem Foto?|Kleid: blau-schwarz oder weiss-gold|Schuh: links oder rechts|Hund: Muffin oder Pudel|Hut: rund oder eckig
-2|Wie heisst der Effekt, dass man «ga» sieht, «ba» hört und «da» versteht?|McGurk-Effekt|Halo-Effekt|Stroop-Effekt|Mozart-Effekt
+3|Wie heisst der Effekt, dass man «ga» sieht, «ba» hört und «da» versteht?|McGurk-Effekt|Halo-Effekt|Stroop-Effekt|Mozart-Effekt
 2|Was ist beim Stroop-Test schwierig?|Schriftfarben von Farbwörtern nennen|Mit Links rückwärts schreiben|Auf einem Bein rechnen|Düfte blind erkennen
 2|Was wird bei der Gummihand-Illusion vorgegaukelt?|Eine fremde Hand gehört zu mir|Die Hand wird durchsichtig|Die Finger werden heiss wie Feuer|Die Hand wächst nach
-2|Wie heisst der Sinn, mit dem man blind weiss, wo die eigenen Arme sind?|Propriozeption|Thermozeption|Olfaktorik|Akkommodation
+3|Wie heisst der Sinn, mit dem man blind weiss, wo die eigenen Arme sind?|Propriozeption|Thermozeption|Olfaktorik|Akkommodation
 2|Welcher Geschmack wird mit dem japanischen Wort «umami» bezeichnet?|Herzhaft|Metallisch|Säuerlich|Scharf
 2|Welcher Eindruck ist streng genommen kein Geschmack, sondern ein Schmerzreiz?|Scharf|Bitter|Salzig|Sauer
 2|Wie nennt man einen Traum, in dem man weiss, dass man träumt?|Klartraum|Wachtraum|Halbtraum|Rohtraum
@@ -194,22 +189,19 @@ fragen('quiz','koerper',`
 2|Was tut jemand, der «prokrastiniert»?|Aufgaben aufschieben|Dauernd reden|Alles sammeln|Zu schnell essen
 2|Wie heisst der Denkfehler, weiterzumachen, nur weil schon viel Geld drinsteckt?|Versunkene Kosten|Verlorener Anker|Goldener Käfig|Blinder Fleck
 2|Mit wie vielen Tintenklecks-Tafeln arbeitet der klassische Rorschach-Test?|10|4|25|52
-2|Aus welchem Land stammte der Erfinder des Rorschach-Tests?|Schweiz|Österreich|Schweden|USA
 2|Wie heisst die oberste Stufe der bekannten Maslow-Bedürfnispyramide?|Selbstverwirklichung|Sicherheit|Wertschätzung|Zugehörigkeit
 2|Mit welchen Wörtern beschrieb der Schweizer C. G. Jung zwei Persönlichkeitstypen?|Introvertiert und extravertiert|Analog und digital|Optimist und Pessimist|Alpha und Beta
 2|Welche Tierkrankheit nutzte Edward Jenner 1796 als Schutz vor den Pocken?|Kuhpocken|Schweinepest|Hühnercholera|Pferdehusten
-2|Was zeigte Wilhelm Conrad Röntgens berühmte Aufnahme vom Dezember 1895?|Die Hand seiner Frau|Das Herz seines Hundes|Den Fuss seines Sohnes|Seinen eigenen Schädel
+2|Was zeigte Wilhelm Conrad Röntgens berühmteste frühe Aufnahme?|Die Hand seiner Frau|Das Herz seines Hundes|Den Fuss seines Sohnes|Seinen eigenen Schädel
 2|Welches Organ wurde 1954 als erstes erfolgreich von Mensch zu Mensch verpflanzt?|Niere|Herz|Leber|Lunge
 2|Welcher Wirkstoff steckt in Aspirin?|Acetylsalicylsäure|Paracetamol|Ibuprofen|Codein
 2|Aus welchem Material war eine der ältesten bekannten Zehenprothesen aus Ägypten?|Holz und Leder|Gold und Glas|Ton und Stroh|Eisen und Horn
-2|Welches Tier setzt man auch heute noch zur Behandlung mancher Blutstauungen ein?|Blutegel|Zecken|Regenwürmer|Mücken
 2|Welche Vitaminmangel-Krankheit führt bei Kindern zu weichen Knochen?|Rachitis|Skorbut|Pellagra|Beriberi
 2|Was trugen Pestärzte im 17. Jahrhundert in der Schnabelmaske?|Duftende Kräuter|Kleine Glocken|Lebende Bienen|Getrocknete Fische
 2|Wo drückt man bei einer stark blutenden Wunde am Arm zuerst?|Direkt auf die Wunde|Unter die Achsel|Auf den Handrücken|Auf den anderen Arm
 2|Wie oft pro Minute drückt man bei der Herzdruckmassage eines Erwachsenen?|100 bis 120 Mal|30 bis 50 Mal|60 bis 80 Mal|160 bis 200 Mal
-2|Welcher Bee-Gees-Hit hat das passende Tempo für die Herzdruckmassage?|Stayin’ Alive|How Deep Is Your Love|Massachusetts|Words
+2|Welcher Bee-Gees-Hit ist die bekannte Eselsbrücke für das Tempo der Herzdruckmassage?|Stayin’ Alive|How Deep Is Your Love|Massachusetts|Words
 2|Wie viele Beatmungen folgen bei Erwachsenen auf 30 Herzdruckmassagen?|2|5|10|15
-2|Wie beugt man den Kopf bei Nasenbluten richtig?|Nach vorne|Nach hinten|Ganz nach links|Ganz nach rechts
 2|Welches englische Merkwort hilft beim Erkennen eines Schlaganfalls?|FAST|SLOW|STOP|HELP
 2|Wo sitzt der Trizeps, an den die meisten im Fitnesscenter denken?|Hinten am Oberarm|Vorne am Oberschenkel|Unten am Rücken|Seitlich am Bauch
 2|Welcher Muskel wird im Fitnesscenter gern «Lats» genannt?|Der breite Rückenmuskel|Der gerade Bauchmuskel|Der grosse Brustmuskel|Der Wadenmuskel
@@ -219,7 +211,7 @@ fragen('quiz','koerper',`
 2|Welcher Körperteil hat eine Lunula, einen kleinen hellen Halbmond?|Fingernagel|Augapfel|Ohrläppchen|Bauchnabel
 2|Wo sitzt das Philtrum, eine kleine Rinne im Gesicht?|Zwischen Nase und Oberlippe|Hinter dem Ohr|Unter der Ferse|Unter dem Kinn
 2|Was zieht sich bei Gänsehaut zusammen?|Winzige Muskeln an den Haaren|Adern in der Leber|Nägel an den Fingern|Knorpel in der Nase
-2|Wie heisst eine weisse Haarsträhne wegen fehlender Pigmente in der Fachsprache?|Poliosis|Alopezie|Psoriasis|Skoliose
+3|Wie heisst eine weisse Haarsträhne wegen fehlender Pigmente in der Fachsprache?|Poliosis|Alopezie|Psoriasis|Skoliose
 2|Was ist bei Alopezie das Problem?|Haarausfall|Mundgeruch|Schwitzen|Schwerhörigkeit
 2|Was bedeutet «Halitose»?|Mundgeruch|Heiserkeit|Haarausfall|Hautröte
 2|Welche Zähne heissen auch Canini?|Eckzähne|Schneidezähne|Backenzähne|Weisheitszähne
@@ -242,7 +234,6 @@ fragen('quiz','koerper',`
 3|Welche Zellen im Innenohr wandeln Schall in Nervensignale um?|Haarzellen|Stäbchenzellen|Purkinjezellen|Gliazellen
 3|Welche Röhre verbindet Mittelohr und Rachen und hilft beim Druckausgleich?|Eustachische Röhre|Fallopische Röhre|Gehörgang|Bogengang
 3|Was tun Menschen mit Trichotillomanie zwanghaft?|Sich Haare ausreissen|Sachen anzünden|Dinge zählen|Heimlich stehlen
-3|Woran leidet jemand mit Aphantasie?|An fehlenden inneren Bildern|An zu vielen Träumen|An fehlendem Durst|An gestörtem Gehör
 3|Was glaubt man beim Capgras-Syndrom?|Nahestehende seien Doppelgänger|Man sei unsichtbar|Man sei ein Tier|Möbel seien lebendig
 3|Welches Syndrom lässt eine Hand scheinbar ein Eigenleben führen?|Alien-Hand-Syndrom|Tourette-Syndrom|Raynaud-Syndrom|Marfan-Syndrom
 3|Nach welcher Romanfigur heisst das Syndrom, bei dem Dinge zu gross oder klein wirken?|Alice im Wunderland|Gulliver|Nils Holgersson|Peter Pan
@@ -270,7 +261,7 @@ fragen('quiz','koerper',`
 3|Was nahm John Snow 1854 in London als Cholera-Quelle ins Visier?|Eine Wasserpumpe|Eine Bäckerei|Einen Fischmarkt|Eine Kirche
 3|Wofür erhielt der Berner Chirurg Theodor Kocher 1909 den Nobelpreis?|Arbeiten zur Schilddrüse|Künstliche Hüften|Das erste Herzgerät|Blutgruppen
 3|Welcher Wiener entdeckte um 1900 die Blutgruppen A, B und 0?|Karl Landsteiner|Theodor Billroth|Clemens von Pirquet|Julius Wagner-Jauregg
-3|Mit welchem Stoff zeigte William Morton 1846 in Boston eine öffentliche Narkose?|Äther|Lachgas|Chloroform|Morphium
+3|Mit welchem Stoff zeigte William Morton in Boston seine berühmte öffentliche Narkose?|Äther|Lachgas|Chloroform|Morphium
 3|Welches Medikament wurde 1922 erstmals erfolgreich einem Jungen mit Diabetes gespritzt?|Insulin|Kortison|Penicillin|Heparin
 3|Wie heisst der Handgriff mit Bauchstössen gegen das Ersticken?|Heimlich-Manöver|Valsalva-Manöver|Epley-Manöver|Rautek-Griff
 3|Wofür dient der Rautek-Griff?|Zum Wegziehen einer Person|Zum Einrenken der Schulter|Zum Abbinden des Arms|Zum Messen des Pulses
@@ -287,7 +278,7 @@ fragen('quiz','koerper',`
 2|Wie heisst ein eitriges Knötchen am Augenlid?|Gerstenkorn|Maiskorn|Reiskorn|Pfefferkorn
 2|Was nennt man medizinisch «Hypertonie»?|Bluthochdruck|Überhitzung|Übergewicht|Überstreckung
 2|Was hört man bei einem Tinnitus?|Geräusche ohne Schallquelle|Nur hohe Töne|Nur die eigene Stimme|Stimmen aus dem Nebenzimmer
-2|Was bedeutet «Hypochonder»?|Er hält sich ständig für krank|Er lügt aus Gewohnheit|Er kann nichts wegwerfen|Er redet im Schlaf
+2|Was ist typisch für einen Hypochonder?|Er fürchtet ständig, krank zu sein|Er lügt aus Gewohnheit|Er kann nichts wegwerfen|Er redet im Schlaf
 2|Wie heisst es, wenn man Nebenwirkungen spürt, nur weil man sie erwartet?|Noceboeffekt|Halo-Effekt|Domino-Effekt|Rebound-Effekt
 3|Wie heisst der Effekt, dass ein schöner Mensch auch gleich klüger wirkt?|Halo-Effekt|Barnum-Effekt|Zeigarnik-Effekt|Priming-Effekt
 3|Welcher Effekt lässt vage Horoskope erstaunlich treffend wirken?|Barnum-Effekt|Halo-Effekt|Stroop-Effekt|Hawthorne-Effekt
@@ -331,7 +322,6 @@ fragen('blitz','koerper',`
 2|Wovor fürchtet man sich bei Aquaphobie?|Wasser
 2|Wie heisst das englische Wort für ein kurzes, erholsames Schläfchen am Arbeitsplatz?|Powernap
 2|Welche Drüse am Hals hat die Form eines Schmetterlings?|Schilddrüse
-2|Welcher grosse Nerv zieht vom Rücken durch das Gesäss ins Bein?|Ischias
 2|In welchem Körperteil liegt der Karpaltunnel?|Handgelenk
 2|Wie nennt man Zahnspangen-Fachleute mit einem langen Wort?|Kieferorthopäden
 2|Welche Fussfehlstellung hat kaum ein Fussgewölbe?|Plattfuss
@@ -346,7 +336,6 @@ fragen('blitz','koerper',`
 3|Welche Fehlsichtigkeit nennt man Myopie?|Kurzsichtigkeit
 3|Wie nennt man altersbedingte Weitsichtigkeit in der Fachsprache?|Presbyopie
 3|Welcher Knochen heisst lateinisch «Clavicula»?|Schlüsselbein
-3|Wie heisst die Augenkrankheit mit getrübter Linse?|Grauer Star (Katarakt)
 3|Welches Fachgebiet kümmert sich um die Krankheiten älterer Menschen?|Geriatrie
 3|Wie heisst der Fachbegriff für Nasenbluten?|Epistaxis
 3|Welcher Knochen heisst medizinisch «Scapula»?|Schulterblatt
@@ -356,7 +345,7 @@ fragen('echt','koerper',`
 n|Vom Knacken mit den Fingern bekommt man Arthrose.|Studien fanden keinen Zusammenhang. Es knacken Gasblasen in der Gelenkflüssigkeit.
 j|Ein Arzt knackte jahrzehntelang nur mit einer Hand, um das Arthrose-Gerücht zu prüfen.|Donald Unger tat es gut 60 Jahre lang und bekam dafür den Ig-Nobelpreis.
 j|Am Morgen ist man etwas grösser als am Abend.|Tagsüber werden die Bandscheiben zusammengedrückt, das macht etwa einen Zentimeter.
-n|Zucker macht Kinder nachweislich zappelig.|Blindstudien fanden keinen Effekt. Eltern sehen ihn, weil sie ihn erwarten.
+n|Zucker macht Kinder nachweislich zappelig.|Blindstudien fanden insgesamt keinen Effekt. Eltern sehen ihn wohl, weil sie ihn erwarten.
 j|Gähnen kann ansteckend sein, wenn man nur darüber liest.|Habt ihr gerade gegähnt?
 n|Kalt und nass werden allein löst eine Erkältung aus.|Dafür braucht es Viren. Kälte kann die Abwehr höchstens schwächen.
 n|Auf der Zunge gibt es für jeden Geschmack eine eigene Zone.|Alle Bereiche mit Geschmacksknospen erkennen alle Geschmäcker.
@@ -375,7 +364,6 @@ j|Im alten Ägypten machte man Schwangerschaftstests mit Getreide und Urin.|Stim
 j|Sich selbst richtig zu kitzeln, klappt bei den meisten Menschen nicht.|Stimmt. Das Gehirn sagt die eigene Berührung voraus und dämpft den Reiz.
 j|Die Hornhaut des Auges hat normalerweise keine Blutgefässe.|Stimmt. Nur so bleibt sie durchsichtig. Sauerstoff holt sie sich vor allem direkt aus der Luft.
 j|Eigentlich sieht das Auge die Welt auf dem Kopf.|Stimmt. Das Bild auf der Netzhaut ist umgekehrt. Erst das Gehirn macht daraus die gewohnte Ansicht.
-n|Fingerknacken führt zu Arthrose.|Falsch. Studien fanden keinen Zusammenhang. Arzt Donald Unger knackte jahrzehntelang nur an einer Hand und bekam dafür den Ig-Nobelpreis.
 n|Wer Schlafwandler weckt, bringt sie in Lebensgefahr.|Falsch. Sie sind höchstens verwirrt oder erschrecken. Am besten führt man sie sanft zurück ins Bett.
 n|Haare und Nägel wachsen nach dem Tod weiter.|Falsch. Die Haut trocknet aus und zieht sich zurück. Darum sehen Nägel und Stoppeln nur länger aus.
 n|George Washington hatte ein Gebiss aus Holz.|Falsch. Seine Prothesen bestanden unter anderem aus Elfenbein, Metall und menschlichen Zähnen.
@@ -390,10 +378,9 @@ Wie schwer ist das Gehirn eines Erwachsenen ungefähr?|1350|Gramm|1.4|Es verbrau
 Wie lang ist der Dünndarm eines Erwachsenen ungefähr?|6|Meter|1.7|Gemessen ohne Muskelspannung. Im lebenden Körper ist er kürzer.
 Wie viele Haare hat ein Mensch durchschnittlich auf dem Kopf?|100000|Haare|2|Blonde haben meist etwas mehr, Rothaarige weniger.
 Wie viele Haare verliert man pro Tag normalerweise höchstens?|100|Haare|2|Keine Panik also beim Blick in die Bürste.
-Wie viele Milliarden Nervenzellen hat das Gehirn ungefähr?|86|Milliarden|1.8|Lange sagte man 100, bis jemand richtig zählte.
+Wie viele Milliarden Nervenzellen hat das Gehirn ungefähr?|86|Milliarden|1.8|Lange sagte man 100. Auch 86 ist eine Schätzung, sie stammt von 2009.
 Wie viele Mal atmet ein Erwachsener in Ruhe pro Minute ungefähr?|14|Atemzüge|1.7|Das sind rund 20’000 am Tag.
-Wie viele Liter Speichel bildet ein Mensch pro Tag ungefähr?|1|Liter|2|In einem Leben füllt das locker ein paar Badewannen.
-Wie viele Kilometer lang wären alle Blutgefässe aneinandergereiht, ganz grob geschätzt?|100000|Kilometer|2.5|Neuere Schätzungen liegen teils tiefer.
+Wie viele Liter Speichel bildet ein Mensch pro Tag ungefähr?|1|Liter|2|In einem langen Leben füllt das weit über hundert Badewannen.
 Wie viele Mal blinzelt man pro Minute ungefähr?|15|Mal|1.8|Vor dem Bildschirm viel seltener.
 In welchem Jahr fand in Boston die berühmte öffentliche Operation mit Äthernarkose statt?|1846|Jahr|1.015|Der Saal heisst heute Ether Dome und steht noch immer.
 Wie lang waren die Fingernägel von Diana Armstrong 2022 alle zusammen, in Metern?|13|Meter|1.6|Sie liess sie seit den 1990er-Jahren wachsen. Der längste einzelne Nagel mass über einen Meter.
@@ -404,17 +391,15 @@ Wie lang waren die Schuhe von Robert Wadlow, dem grössten Menschen der Geschich
 Wie schwer war die Eisenstange, die 1848 durch den Kopf von Phineas Gage flog?|6|kg|1.6|Sie war über einen Meter lang. Gage überlebte und lebte noch fast zwölf Jahre.
 Wie viel Prozent der Studierenden spürten 2012 in einer Studie schon Phantom-Vibrationen vom Handy?|89|Prozent|1.2|Das Handy vibrierte gar nicht. Die meisten störte es kaum.
 Wie alt wurde Jeanne Calment, der älteste Mensch mit belegtem Alter?|122|Jahre|1.05|Die Französin lebte von 1875 bis 1997 und soll noch Vincent van Gogh getroffen haben.
-Wie lang war der längste je gemessene Bart in Zentimetern?|533|cm|1.4|Er gehörte Hans Langseth und liegt heute im Smithsonian in Washington.
-Wie viel Prozent gingen bei Milgrams berühmtem Versuch bis zum stärksten Stromstoss?|65|Prozent|1.2|Die Schläge waren nicht echt, aber die Teilnehmer wussten das nicht.
+Wie lang war der längste je gemessene Bart in Zentimetern?|533|cm|1.4|Er gehörte Hans Langseth, gemessen wurde 1927 nach seinem Tod. Heute besitzt ihn das Smithsonian in Washington.
+Wie viel Prozent gingen in der bekanntesten Variante von Milgrams Versuch bis zum stärksten Stromstoss?|65|Prozent|1.2|Die Schläge waren nicht echt. Wie viele Teilnehmer das ahnten, ist umstritten. In anderen Varianten brachen viel mehr ab.
 Wie viele Tage dauerte das auf zwei Wochen geplante Stanford-Prison-Experiment?|6|Tage|1.35|Es wurde 1971 abgebrochen. Heute wird es auch wegen seiner Methode stark kritisiert.
 In welchem Jahr entdeckte Röntgen seine Strahlen?|1895|Jahr|1.01|Er nannte sie X-Strahlen, wie im Englischen bis heute.
 Wie viele Millimeter wächst ein Fingernagel im Monat ungefähr?|3|mm|1.7|Zehennägel wachsen deutlich langsamer.
 `);
 fragen('bluff','koerper',`
 Was liess sich der Mediziner Barry Marshall schmecken, um seine Theorie zu beweisen?|Eine Bakterienbrühe|Rohe Schnecken;Einen Liter Essig;Zehn rohe Eier;Alten Käse|Er bekam eine Magenentzündung und später den Nobelpreis.
-Was fehlt manchen Menschen vollständig, was «Aphantasie» heisst?|Bilder im Kopf|Angst;Heimweh;Hunger;Musikgehör|Auf «Stell dir einen Apfel vor» sehen sie nichts.
-Was taten Zuschauer in einem berühmten Versuch nicht, während sie Ballwürfe zählten?|Einen Gorilla bemerken|Atmen;Sich an Farben erinnern;Stillsitzen;Blinzeln|Rund die Hälfte übersah die Person im Affenkostüm.
-Was kann ein Mensch mit der Störung «Foreign Accent Syndrome» nach einer Hirnverletzung plötzlich haben?|Einen fremden Akzent|Eine Linkshand;Grüne Augen;Perfektes Gehör;Angst vor Buchstaben|Weltweit sind nur rund hundert Fälle beschrieben.
+Was fehlt Menschen mit «Aphantasie»?|Bilder im Kopf|Angst;Heimweh;Hunger;Musikgehör|Auf «Stell dir einen Apfel vor» sehen sie nichts.
 Was empfahl man im 19. Jahrhundert kranken Reichen gern gegen fast alles?|Einen Aufenthalt am Meer|Einen Umzug in den Keller;Tägliches Bellen;Ein Bad in Bier;Das Tragen von Blei|Seeluft auf Rezept machte viele Badeorte erst gross.
 Womit behandelt man heute manchmal wieder schlecht heilende Wunden?|Mit Fliegenmaden|Mit Schneckenhäusern;Mit Spinnennetzen;Mit Bienenwachskerzen;Mit Hefe|Die Larven fressen nur totes Gewebe und lassen gesundes in Ruhe.
 Welches Tier setzen Chirurgen noch heute ein, um gestaute Finger zu retten?|Blutegel|Ameisen;Putzerfische;Regenwürmer;Zecken|Sie verbessern den Blutfluss nach dem Annähen.
@@ -424,14 +409,13 @@ Was blies man Ertrunkenen im 18. Jahrhundert in London zur Rettung in den Hinter
 Welche Tiere brachte Mary Toft 1726 angeblich zur Welt?|Kaninchen|Ferkel;Igel;Entenküken;Katzen|Sogar der Chirurg des Königs fiel darauf herein, bis sie den Schwindel gestand.
 Wonach suchte der junge Sigmund Freud 1876 in rund 400 Aalen?|Nach Hoden|Nach Gehirnen;Nach Zähnen;Nach Giftdrüsen;Nach Ohren|Wochenlang schnitt er in Triest Aale auf. Das Ergebnis blieb unklar.
 Was trank der Medizinstudent Stubbins Ffirth um 1804 für seine Forschung?|Erbrochenes von Gelbfieberkranken|Schweiss von Matrosen;Wasser aus Pestbrunnen;Blut von Fledermäusen;Tinte aus Gefängnissen|Er wollte zeigen, dass Gelbfieber nicht ansteckend ist. Übertragen wird es durch Mücken.
-Woher stammten viele Zähne für Gebisse im frühen 19. Jahrhundert?|Von gefallenen Soldaten|Von geschlachteten Ziegen;Von gestrandeten Delfinen;Von ägyptischen Mumien;Von alten Zirkuspferden|Nach der Schlacht von 1815 sprach man von «Waterloo-Zähnen».
-Wofür entwickelten zwei schottische Ärzte im 18. Jahrhundert eine Säge mit Kette?|Für Eingriffe bei Geburten|Für hartes Brot;Für gefrorenes Fleisch;Für kaputte Kutschen;Für dicke Gipsverbände|Das handbetriebene Gerät durchtrennte Knorpel und Knochen am Becken.
+Woher stammten viele Zähne für Gebisse im frühen 19. Jahrhundert?|Von gefallenen Soldaten|Von geschlachteten Ziegen;Von gestrandeten Delfinen;Von ägyptischen Mumien;Von alten Zirkuspferden|Später nannte man sie «Waterloo-Zähne», nach der Schlacht von 1815.
+Wofür nutzte der schottische Arzt John Aitken im 18. Jahrhundert eine Säge mit Kette?|Für Eingriffe bei Geburten|Für hartes Brot;Für gefrorenes Fleisch;Für kaputte Kutschen;Für dicke Gipsverbände|Das handbetriebene Gerät durchtrennte Knorpel und Knochen am Becken.
 Wie hiess Hermann Rorschach, der Erfinder des Tintenklecks-Tests, unter Schulfreunden?|Klex|Tinte;Schmetterling;Pinsel;Fleck|Er liebte schon als Schüler das Spiel mit Klecksbildern.
 Woraus bestand das erste Stethoskop von René Laennec 1816?|Aus gerolltem Papier|Aus einem Kuhhorn;Aus einem Gartenschlauch;Aus einer Flöte;Aus einer Weinflasche|Später drechselte er Hörrohre aus Holz.
 Was schob sich der Arzt Werner Forssmann 1929 selbst bis ins Herz?|Einen dünnen Schlauch|Eine lange Nadel;Eine Klaviersaite;Einen Seidenfaden;Eine Glasröhre|Sein Chef hatte es verboten. 1956 bekam er dafür den Nobelpreis.
 Was hatte eine Norwegerin, nachdem sie 1941 ein Bombensplitter am Kopf traf?|Einen deutschen Akzent|Ein perfektes Gehör;Eine tiefe Männerstimme;Ein fotografisches Gedächtnis;Einen dauernden Schluckauf|Das Fremdsprachen-Akzent-Syndrom ist sehr selten. Sie war nie in Deutschland gewesen.
 Was glauben manche Menschen mit dem Cotard-Syndrom?|Dass sie tot sind|Dass sie fliegen können;Dass sie aus Glas sind;Dass sie Könige sind;Dass sie schrumpfen|Die sehr seltene Störung tritt oft mit schweren Depressionen auf.
-Was bewahrt das Smithsonian vom Norweger Hans Langseth auf?|Seinen über fünf Meter langen Bart|Seine riesigen Fussnägel;Seinen goldenen Zahnstocher;Seine gewaltigen Holzschuhe;Seine vier Weisheitszähne|Mit 5,33 Metern gilt er als längster Bart, der je gemessen wurde.
 Für wen erfand Earle Dickson um 1920 das Heftpflaster mit Mull?|Für seine Frau beim Kochen|Für seinen Hund beim Jagen;Für seinen Sohn beim Klettern;Für seinen Chef beim Rasieren;Für seine Mutter beim Nähen|Sie schnitt und verbrannte sich laut Firmengeschichte ständig in der Küche.
 `);
 fragen('top','koerper',`
@@ -446,5 +430,5 @@ Person|Sigmund Freud|Seine letzten Lebensmonate verbrachte er im Exil in London.
 Person|Wilhelm Conrad Röntgen|Er liess seine Entdeckung nicht patentieren.|Ich studierte in Zürich, obwohl ich keine Matura hatte.|Ich bekam 1901 den allerersten Physik-Nobelpreis.|Meine Frau Bertha hielt für mich ihre Hand hin, samt Ring.|Auf Englisch heisst meine Entdeckung «X-rays».|Dank mir sieht man im Spital gebrochene Knochen auf einem Bild.
 Person|Florence Nightingale|Ihr Geburtstag am 12. Mai ist heute der Internationale Tag der Pflege.|Ich wurde nach meiner italienischen Geburtsstadt benannt.|Ich setzte früh auf Statistik und farbige Diagramme.|Im Krimkrieg kümmerte ich mich um verwundete Soldaten.|Man nannte mich «Die Dame mit der Lampe».|Ich gelte als Begründerin der modernen Krankenpflege.
 Figur|Die Zahnfee|In Spanien und Frankreich übernimmt eine Maus diese Arbeit.|Ich arbeite nur nachts und hinterlasse nie eine Quittung.|Dwayne Johnson musste 2010 in einem Film meinen Job machen.|Mein Arbeitsplatz ist unter dem Kopfkissen.|Kinder zwischen fünf und zwölf sind meine besten Kunden.|Für Milchbeisserchen lasse ich Geld da.
-Ding|Heftpflaster|Der Mitarbeiter Earle Dickson kam um 1920 auf die Idee.|Mein Erfinder kaufte bei Johnson & Johnson Baumwolle ein.|Eine tollpatschige Köchin soll der Grund für mich sein.|Ich habe in der Mitte ein kleines Kissen.|Beim Abziehen gilt: schnell oder langsam, beides ziept.|Ich klebe auf kleinen Schnittwunden.
+Ding|Heftpflaster|Der Mitarbeiter Earle Dickson kam um 1920 auf die Idee, Klebeband und Mull zu verbinden.|Der Mann hinter mir war Baumwolleinkäufer bei Johnson & Johnson.|Laut Firmenlegende verdanke ich mein Dasein einer Frau, die sich in der Küche ständig verletzte.|Ich habe in der Mitte ein kleines Kissen.|Beim Abziehen gilt: schnell oder langsam, beides ziept.|Ich klebe auf kleinen Schnittwunden.
 `);

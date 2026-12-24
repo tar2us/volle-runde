@@ -77,7 +77,6 @@ fragen('quiz','wissen',`
 3|Wie heisst der Kryptograf hinter der Maschine, die Enigma-Codes knackte?|Alan Turing|Claude Shannon|John von Neumann|Konrad Zuse
 3|Wer baute 1941 mit der Z3 einen frühen programmierbaren Computer?|Konrad Zuse|Alan Turing|Steve Wozniak|Charles Babbage
 3|Wer meldete 1876 das Telefon zum Patent an?|Alexander Graham Bell|Thomas Edison|Samuel Morse|Guglielmo Marconi
-3|Was ist die nächste Zahl der Fibonacci-Folge nach 5, 8, 13?|21|18|20|26
 3|Wie nennt man eine Zahl, die sich nicht als Bruch schreiben lässt?|Irrational|Imaginär|Negativ|Prim
 3|Wie viele Flächen hat ein Dodekaeder?|Zwölf|Zehn|Acht|Zwanzig
 3|Mit welcher Skala misst man die Schärfe von Chilis?|Scoville|Mohs|Beaufort|Kelvin
@@ -118,7 +117,7 @@ fragen('quiz','wissen',`
 2|Wofür steht die Abkürzung KI?|Künstliche Intelligenz|Kritische Information|Kabelloses Internet|Kleiner Informatiker
 2|Wofür steht «WLAN» sinngemäss?|Drahtloses lokales Netz|Weltweites langes Netz|Weiches Licht am Netz|Wilder Laptop-Anschluss
 2|Was macht eine Firewall am Computer?|Sie schützt vor Zugriffen|Sie kühlt den Prozessor|Sie löscht Viren vom Stick|Sie speichert Fotos
-2|Nach welchem Tier ist der Browser von Mozilla benannt?|Fuchs|Panda|Wolf|Luchs
+3|Welches Tier heisst auf Englisch auch «Firefox» und gab dem Browser den Namen?|Der Kleine Panda|Der Rotfuchs|Der Polarfuchs|Der Luchs
 3|Welcher Wissenschaftler ordnete 1869 das Periodensystem?|Dmitri Mendelejew|Antoine Lavoisier|John Dalton|Marie Curie
 3|Welches Edelgas ist radioaktiv und kann in Kellern vorkommen?|Radon|Argon|Xenon|Krypton
 3|Welches Metall gewinnt man aus Bauxit?|Aluminium|Titan|Zink|Nickel
@@ -162,10 +161,10 @@ fragen('quiz','wissen',`
 2|Wie viele Tage braucht die Erde für einen Lauf um die Sonne ungefähr?|365|30|24|180
 2|Was dreht sich in 24 Stunden einmal um sich selbst?|Die Erde|Die Sonne|Der Mond|Der Jupiter
 2|Wie heisst das Teleskop, das 2021 startete und goldene Spiegel hat?|James Webb|Hubble|Kepler|Euclid
-3|Was ergibt die Wurzel aus 144?|12|14|11|16
+2|Was ergibt die Wurzel aus 144?|12|14|11|16
 3|Was ist zwei hoch zehn?|1024|1000|512|2048
 3|Wie heisst der Winkel zwischen 90 und 180 Grad?|Stumpf|Spitz|Gestreckt|Überstumpf
-3|Wie heisst die Linie vom Mittelpunkt zum Rand eines Kreises?|Radius|Durchmesser|Sehne|Tangente
+2|Wie heisst die Linie vom Mittelpunkt zum Rand eines Kreises?|Radius|Durchmesser|Sehne|Tangente
 3|Wie heisst ein Viereck mit genau einem Paar paralleler Seiten meistens?|Trapez|Raute|Rechteck|Drachen
 3|Welche Programmiersprache trägt den Namen einer indonesischen Insel?|Java|Bali|Lombok|Sumatra
 3|Wer schuf 1991 den Kern des Betriebssystems Linux?|Linus Torvalds|Richard Stallman|Bill Gates|Dennis Ritchie
@@ -185,13 +184,13 @@ fragen('quiz','wissen',`
 3|Wie heisst der Effekt, dass Tropfen auf einer sehr heissen Herdplatte tanzen?|Leidenfrost-Effekt|Mpemba-Effekt|Coriolis-Effekt|Magnus-Effekt
 3|Welcher Effekt lässt einen angeschnittenen Fussball um die Mauer fliegen?|Magnus-Effekt|Leidenfrost-Effekt|Tyndall-Effekt|Seebeck-Effekt
 3|Nach wem ist der Mpemba-Effekt benannt, bei dem heisses Wasser schneller gefrieren soll?|Nach einem Schüler aus Tansania|Nach einem Koch aus dem Kongo|Nach einem Gletscher in Kenia|Nach einer Glacefabrik in Ghana
-2|Was bleibt übrig, wenn man rotes, grünes und blaues Licht gleich stark mischt?|Weiss|Schwarz|Braun|Violett
+2|Was entsteht, wenn man rotes, grünes und blaues Licht gleich stark mischt?|Weiss|Schwarz|Braun|Violett
 2|Warum fallen Hammer und Feder auf dem Mond gleich schnell?|Es gibt praktisch keine Luft|Der Mond ist magnetisch|Die Feder wird dort schwerer|Es gibt keine Schwerkraft
 1|Was macht ein Heissluftballon, wenn der Pilot den Brenner aufdreht?|Er steigt|Er sinkt|Er dreht sich im Kreis|Er bremst ab
 3|Wodurch schwebt ein Magnet über einem stark gekühlten Supraleiter?|Durch den Meissner-Effekt|Durch den Doppler-Effekt|Durch den Placebo-Effekt|Durch den Treibhauseffekt
 2|Was dämpft den Schall nach frischem Schneefall?|Die Luft zwischen den Flocken|Das Salz im Schnee|Die Farbe des Schnees|Die elektrische Ladung der Flocken
 3|Wie heisst das Pfeifen oder Singen von Drähten im Wind nach einem griechischen Windgott?|Äolische Töne|Hermetische Töne|Orphische Töne|Dionysische Töne
-2|Weshalb fährt ein Eiskunstläufer bei der Pirouette die Arme ein?|Damit er schneller dreht|Damit er langsamer dreht|Damit er leichter wird|Damit er höher springt
+2|Weshalb zieht ein Eiskunstläufer bei der Pirouette die Arme an den Körper?|Damit er schneller dreht|Damit er langsamer dreht|Damit er leichter wird|Damit er höher springt
 2|Was treibt eine Lavalampe an?|Wärme|Magnetismus|Schall|Unterdruck
 1|Welches Haushaltsgerät erwärmt Essen vor allem, indem es Wassermoleküle bewegt?|Mikrowelle|Toaster|Raclette-Öfeli|Fonduerechaud
 2|Womit entdeckt ein Rauchmelder in der Wohnung meistens den Rauch?|Mit Licht|Mit einem Geruchssensor|Mit einem Mikrofon|Mit einem Magneten
@@ -215,7 +214,6 @@ fragen('quiz','wissen',`
 2|Welche Farbe gibt eine Kupferverbindung einem Feuerwerk typischerweise?|Blaugrün|Rot|Weiss|Gelb
 3|Welches Element ist neben Quecksilber bei 20 Grad flüssig?|Brom|Jod|Chlor|Gallium
 2|Bei welchem Metall reicht die Wärme der Hand, um es zu schmelzen?|Gallium|Zinn|Blei|Zink
-2|Welcher pH-Wert ist neutral?|7|0|1|14
 2|Welcher Planet dreht sich am schnellsten um sich selbst?|Jupiter|Merkur|Venus|Mars
 2|Welche Farbe hat ein Sonnenuntergang auf dem Mars?|Bläulich|Grün|Pink|Tiefrot
 2|Was ist ein «Weisser Zwerg»?|Der Rest eines Sterns|Ein vereister Mond|Ein junger Komet|Ein Krater auf Merkur
@@ -225,7 +223,6 @@ fragen('quiz','wissen',`
 3|Wie heisst die Grenze in 100 Kilometern Höhe, die oft als Beginn des Weltalls gilt?|Kármán-Linie|Roche-Grenze|Kuipergürtel|Van-Allen-Gürtel
 2|Welches Instrument spielte Astronaut Chris Hadfield zu «Space Oddity» auf der Raumstation?|Eine Gitarre|Eine Violine|Eine Trompete|Ein Akkordeon
 3|Wie heisst das Material aus fast nur Luft, mit dem die Sonde Stardust Kometenstaub einfing?|Aerogel|Styropor|Graphen|Kevlar
-2|Weshalb schweben Astronauten auf der Raumstation?|Sie fallen ständig um die Erde|Die Erde zieht dort nicht mehr|Die Station pumpt Helium hinein|Magnete heben sie an
 2|Wie oft umrundet die Internationale Raumstation die Erde an einem Tag etwa?|16-mal|1-mal|4-mal|48-mal
 2|Was ist ein Lichtjahr?|Eine Strecke|Eine Zeitspanne|Eine Helligkeit|Eine Geschwindigkeit
 3|Wie heisst die Raumsonde, die 2015 als erste an Pluto vorbeiflog?|New Horizons|Juno|Cassini|Galileo
@@ -235,7 +232,6 @@ fragen('quiz','wissen',`
 1|Welche Seite des Mondes sehen wir von der Erde aus?|Immer dieselbe|Jeden Monat eine andere|Nur die Nordseite|Im Winter die Rückseite
 3|Was brachte die Sonde Chang’e 6 im Jahr 2024 als erste zur Erde?|Gestein von der Mondrückseite|Eis vom Südpol des Mars|Staub vom Ring des Saturn|Gas aus der Venusatmosphäre
 2|Welche Tiere flogen 1968 mit Zond 5 um den Mond?|Schildkröten|Hunde|Affen|Katzen
-2|Was schoss Astronaut Alan Shepard 1971 auf dem Mond durch die Gegend?|Golfbälle|Tennisbälle|Pingpongbälle|Pfeile
 3|Warum ging die Marssonde «Climate Orbiter» 1999 verloren?|Einheiten wurden verwechselt|Ein Meteorit traf sie|Die Batterie war falsch gepolt|Ein Virus löschte die Software
 2|Wofür steht «URL» im Internet?|Uniform Resource Locator|Universal Router Line|United Remote Login|User Request List
 1|Was bedeutet «Strg» auf der deutschen Tastatur?|Steuerung|Strang|Störung|Strong
@@ -270,7 +266,7 @@ fragen('quiz','wissen',`
 3|Wie heisst das Band, das nur eine einzige Seite hat?|Möbiusband|Penroseband|Eulerband|Escherband
 2|Was kommt im Deutschen nach der Milliarde, wenn man mal tausend rechnet?|Billion|Trillion|Billiarde|Zillion
 3|Wie viele Farben reichen, damit auf jeder flachen Landkarte Nachbarländer verschieden aussehen?|4|3|6|9
-3|Welche Form decken Bienenwaben ab, weil so am wenigsten Wachs nötig ist?|Sechseck|Achteck|Fünfeck|Dreieck
+2|Welche Form haben die Zellen einer Bienenwabe, weil so am wenigsten Wachs nötig ist?|Sechseck|Achteck|Fünfeck|Dreieck
 2|Wie viele verschiedene Reihenfolgen gibt es für fünf Bücher im Regal?|120|25|50|5
 1|Was ist die Hälfte von einem Dutzend?|6|5|8|12
 1|Wie viele Minuten hat ein ganzer Tag?|1440|1200|2400|3600
@@ -301,13 +297,13 @@ fragen('quiz','wissen',`
 1|Was treibt ein Windrad an?|Bewegte Luft|Warmes Wasser|Sonnenlicht|Erdwärme
 2|Was macht ein Pumpspeicherkraftwerk mit überschüssigem Strom?|Wasser bergauf pumpen|Wasser zum Kochen bringen|Batterien vergraben|Eis herstellen
 2|Was wird auf der Stromrechnung in Kilowattstunden angegeben?|Energie|Spannung|Stromstärke|Widerstand
-3|Welches Element steckt als Brennstoff in den meisten Kernkraftwerken?|Uran|Radium|Polonium|Blei
+2|Welches Element steckt als Brennstoff in den meisten Kernkraftwerken?|Uran|Radium|Polonium|Blei
 3|Was verschmilzt in der Sonne zu Helium?|Wasserstoff|Sauerstoff|Kohlenstoff|Lithium
 1|Welches Gerät braucht zum Betrieb am meisten Leistung?|Wasserkocher|LED-Lampe|Handy-Ladegerät|Radiowecker
 3|Woraus kochte Hennig Brand literweise den Phosphor, als er Gold suchte?|Aus Urin|Aus Rotwein|Aus Ochsenblut|Aus Seewasser
 3|Was wollte William Perkin herstellen, als er 1856 versehentlich violetten Farbstoff bekam?|Chinin|Aspirin|Dynamit|Seife
 2|Was verlor der dänische Astronom Tycho Brahe in einem Duell?|Ein Stück der Nase|Ein Ohr|Den linken Daumen|Einen Fuss
-3|Was tropft in Brisbane seit 1927 so langsam, dass es nur etwa alle zehn Jahre fällt?|Pech|Honig|Glas|Quecksilber
+3|Was tropft bei einem Versuch von 1927 in Brisbane so langsam, dass nur etwa alle zehn Jahre ein Tropfen fällt?|Pech|Honig|Glas|Quecksilber
 3|Welcher Süssstoff wurde entdeckt, weil ein Chemiker sich vor dem Essen nicht die Hände wusch?|Saccharin|Stevia|Xylit|Agavensirup
 2|Wie viele Dezibel mehr bedeuten zehnmal so viel Schallleistung?|10|1|100|1000
 2|Was misst man mit einem Hygrometer?|Luftfeuchtigkeit|Blutdruck|Erdbeben|Höhe über Meer
@@ -331,7 +327,7 @@ fragen('quiz','wissen',`
 1|Was macht eine Wärmepumpe im Haus?|Sie heizt|Sie wäscht|Sie lüftet den Keller aus|Sie filtert Regenwasser
 1|Wie heisst der Beruf, bei dem man Programme für Computer schreibt?|Programmierer|Elektriker|Optiker|Typograf
 1|Was zeigt eine Wasserwaage an?|Ob etwas gerade steht|Wie schwer Wasser ist|Wie tief ein See ist|Ob Wasser sauber ist
-1|Welcher Verkehr fährt auf Schienen?|Das Tram|Die Fähre|Der Trolleybus|Das Postauto
+1|Welches Verkehrsmittel fährt auf Schienen?|Das Tram|Die Fähre|Der Trolleybus|Das Postauto
 2|Was hat ein Trolleybus auf dem Dach, das einem normalen Bus fehlt?|Stangen zur Fahrleitung|Einen Kamin|Ein Windrad|Einen Wassertank
 2|Was passiert mit einem Ballon, den man in den Tiefkühler legt?|Er schrumpft|Er wächst|Er platzt sofort|Er wird leitfähig
 3|Wie viele Möglichkeiten hat ein vierstelliger Zahlencode mit den Ziffern 0 bis 9?|10’000|1’000|9’999|40
@@ -345,26 +341,26 @@ fragen('blitz','wissen',`
 3|Wie heisst der Punkt um ein Schwarzes Loch, ab dem nichts mehr entkommt?|Ereignishorizont
 3|Welches Edelgas leuchtet in Reklameröhren rot-orange?|Neon
 1|Wie heisst das Gerät, mit dem man kleine Dinge vergrössert anschaut, etwa Bakterien?|Mikroskop
-2|Wie heisst der Vorgang, bei dem Wasser zu Dampf wird?|Verdampfen
+2|Wie heisst der Vorgang, bei dem Wasser zu Dampf wird?|Verdampfen (Verdunsten, Sieden)
 2|Wie heisst die Theorie vom Anfang des Universums?|Urknall
 2|Welche Strahlen machen Sonnenbrand?|UV-Strahlen
-2|Wie nennt man einen Roboter ohne Pilot am Himmel?|Drohne
+2|Wie nennt man ein Fluggerät, das ohne Pilot an Bord fliegt?|Drohne
 3|Welche Kraft hält ein Flugzeug in der Luft?|Auftrieb
 2|Wie heisst das Metall mit dem Zeichen Al?|Aluminium
 2|Wie heisst der Planet zwischen Erde und Jupiter?|Mars
-1|Welches Gerät druckt Gegenstände Schicht für Schicht?|3D-Drucker
+1|Welches Gerät baut Gegenstände aus Kunststoff Schicht für Schicht auf?|3D-Drucker
 1|Wie heisst der Schutzanzug, den man beim Ausstieg ins All trägt?|Raumanzug
 1|Wie heisst die Rechnungsart, bei der man etwas zusammenzählt?|Addition (Addieren)
-1|Wie nennt man einen Schirm, der Springer sanft zur Erde bringt?|Fallschirm
+1|Womit landet man sanft, wenn man aus einem Flugzeug springt?|Fallschirm
 1|Welcher Knopf auf dem Computer erzeugt den Abstand zwischen zwei Wörtern?|Leertaste
 3|Wie heisst das Phänomen, wenn eine Brücke im Takt der Schritte immer stärker schwingt?|Resonanz
 1|Welches Gerät macht aus Papierseiten Bilddateien?|Scanner
 1|Welches Teil einer Lokomotive holt den Strom aus der Fahrleitung?|Stromabnehmer (Pantograf)
-1|Welche Zahl ergibt mit jeder anderen multipliziert immer null?|Null
+1|Welche Zahl kann man zu jeder anderen addieren, ohne dass sich etwas ändert?|Null
 1|Wie heisst die freie Enzyklopädie im Internet, bei der alle mitschreiben dürfen?|Wikipedia
 2|Wie heisst der Übergang von gasförmig zu flüssig?|Kondensieren (Kondensation)
 2|Wie heisst ein Stoff, der eine Reaktion beschleunigt, ohne selbst verbraucht zu werden?|Katalysator
-2|Wie heisst der Punkt beim Hebel, um den sich alles dreht?|Drehpunkt
+2|Wie heisst beim Hebel die feste Stelle, um die er schwenkt?|Drehpunkt (Angelpunkt)
 2|Welche Kraft drückt uns im Karussell scheinbar nach aussen?|Fliehkraft (Zentrifugalkraft)
 2|Welches Gerät macht mit Hilfe von Schallwellen die Tiefe unter dem Schiff messbar?|Echolot (Sonar)
 2|Wie heisst ein Fahrzeug, das Benzin- und Elektromotor kombiniert?|Hybrid
@@ -383,25 +379,25 @@ fragen('blitz','wissen',`
 2|Wie heisst die russische Raumstation, die 2001 kontrolliert abstürzte?|Mir
 2|Wie heisst das Raumfahrtprogramm der NASA, das nach Apolls Zwillingsschwester benannt ist?|Artemis
 3|Wie heisst der Punkt, an dem ein Planet der Sonne am nächsten ist?|Perihel
-3|Wie heisst der Zahlenraum mit der Basis 16, den Informatiker gern nutzen?|Hexadezimalsystem
+3|Wie heisst das Zahlensystem mit der Basis 16, das Informatiker gern nutzen?|Hexadezimalsystem
 3|Welches Element trägt das Symbol Sn?|Zinn
 3|Welche Einheit misst den Lichtstrom einer Lampe?|Lumen
 3|Mit welcher Einheit gibt man den Luftdruck im Wetterbericht meistens an?|Hektopascal
 3|Wie heisst die Einheit für elektrische Ladung?|Coulomb
 3|Wie nennt man eine astronomische Strecke von rund 3,26 Lichtjahren?|Parsec
-3|Wie heisst die Wissenschaft von den tiefen Temperaturen?|Kryotechnik (Kryogenik)
+3|Wie heisst die Wissenschaft von den sehr tiefen Temperaturen?|Kryogenik (Kryotechnik, Tieftemperaturphysik)
 3|Wie heisst ein Quadrat aus Zahlen, bei dem jede Zeile, Spalte und Diagonale gleich viel ergibt?|Magisches Quadrat
-3|Wie heisst der schwarze Kasten, in dem Flugdaten aufgezeichnet werden und der eigentlich orange ist?|Blackbox (Flugschreiber)
+2|Welches orange Gerät im Flugzeug zeichnet Daten auf und hilft nach einem Absturz bei der Aufklärung?|Blackbox (Flugschreiber)
 3|Wie hiess das Überschallflugzeug von Briten und Franzosen?|Concorde
 2|Wie heisst die Bewegungsenergie mit dem Fachwort?|Kinetische Energie
 `);
 fragen('echt','wissen',`
 n|Blitze schlagen nie zweimal am gleichen Ort ein.|Das Empire State Building trifft es rund 20 bis 25 Mal im Jahr.
-j|Der Eiffelturm ist im Sommer einige Zentimeter höher als im Winter.|Eisen dehnt sich bei Wärme aus, das macht bis zu etwa 15 Zentimeter.
+j|Der Eiffelturm ist im Sommer einige Zentimeter höher als im Winter.|Eisen dehnt sich bei Wärme aus. Rechnerisch macht das bei 30 Grad Unterschied rund 10 Zentimeter.
 n|Einstein war schlecht in Mathematik.|Er war schon als Jugendlicher ausgezeichnet darin.
 n|Im Weltall würde man ohne Anzug sofort explodieren.|Der Körper schwillt an, und man verliert nach etwa 15 Sekunden das Bewusstsein.
 j|Ein Teelöffel eines Neutronensterns würde Milliarden Tonnen wiegen.|Nichts Greifbares im All ist dichter gepackt.
-j|Gummienten halfen, Meeresströmungen zu erforschen.|1992 gingen rund 29’000 Badetiere über Bord und trieben um die halbe Welt.
+j|Badeenten aus Plastik halfen, Meeresströmungen zu erforschen.|1992 gingen rund 29’000 Badetiere über Bord und trieben um die halbe Welt.
 j|Saturn würde in einer riesigen Badewanne schwimmen.|Seine mittlere Dichte ist kleiner als die von Wasser.
 n|Wasser leitet Strom nur, wenn es warm ist.|Entscheidend sind gelöste Salze. Ganz reines Wasser leitet kaum.
 j|Man kann Diamanten verbrennen.|Sie bestehen aus Kohlenstoff und werden mit genug Hitze und Sauerstoff zu CO₂.
@@ -425,15 +421,15 @@ n|Nach fünfmal Rot beim Roulette ist Schwarz deutlich wahrscheinlicher.|Falsch.
 `);
 fragen('bluff','wissen',`
 Worin entdeckte Alexander Fleming 1928 das Penicillin?|In einer verschimmelten Laborschale|In altem Brot;In einem Mäusekäfig;In einer Suppe;In einem nassen Schuh|Alexander Fleming kam aus den Ferien zurück und fand Schimmel in seinen Kulturen.
-Was schmolz in der Tasche von Percy Spencer und brachte ihn auf den Mikrowellenofen?|Ein Schokoriegel|Ein Stück Butter;Eine Kerze;Ein Kaugummi;Ein Käsebrot|Er stand 1945 neben einem aktiven Magnetron.
+Was schmolz in der Tasche von Percy Spencer und brachte ihn auf den Mikrowellenofen?|Ein Schokoriegel|Ein Stück Butter;Eine Kerze;Ein Kaugummi;Ein Käsebrot|Laut Legende stand er 1945 neben einem aktiven Magnetron.
 Wonach riecht das Weltall laut mehreren Astronauten?|Nach angebratenem Steak|Nach frischem Schnee;Nach Vanille;Nach Zahnpasta;Nach nassem Hund|Der Geruch haftet nach Ausseneinsätzen am Anzug, auch heisses Metall wird genannt.
 Was tut der Wecker, der 2005 einen Ig-Nobelpreis gewann?|Er rennt weg|Er weint;Er schrumpft;Er betet;Er spritzt Wasser|Er heisst Clocky und rollt vom Nachttisch.
-Was entpuppte sich 2015 als Quelle rätselhafter Radiosignale am Parkes-Teleskop?|Die Mikrowelle in der Küche|Den Rasenmäher;Den Kaffeeautomaten;Einen Türsummer;Das Radio des Hauswarts|Das Signal kam, wenn jemand die Tür zu früh öffnete.
+Was entpuppte sich 2015 als Quelle rätselhafter Radiosignale am Parkes-Teleskop?|Die Mikrowelle in der Küche|Der Rasenmäher;Der Kaffeeautomat;Ein Türsummer;Das Radio des Hauswarts|Das Signal kam, wenn jemand die Tür zu früh öffnete.
 Was spielte Alan Shepard 1971 auf dem Mond?|Golf|Frisbee;Fussball;Boccia;Badminton|Er schlug zwei Bälle mit einem umgebauten Werkzeug.
 Wonach ist die Programmiersprache Python benannt?|Nach einer Komikertruppe|Nach einer Schlange;Nach einem Schiff;Nach einem griechischen Gott;Nach einem Haustier|Ihr Erfinder Guido van Rossum mag Monty Python.
 Was klebte 1947 im Logbuch eines Computers als «erster echter Bug»?|Eine Motte|Eine Spinne;Ein Kaugummi;Ein Käfer;Eine Fliege|Das Wort Bug für Fehler war aber schon älter.
-Was baute Benjamin Franklin neben dem Blitzableiter?|Schwimmflossen für die Hände|Ein U-Boot;Ein Fahrrad;Einen Heissluftballon;Eine Schreibmaschine|Er schwamm schon als Junge für sein Leben gern.
-Womit bekämpft man in Kaliforniens Stauseen Verdunstung und schlechtes Wasser?|Mit schwarzen Plastikbällen|Mit Seerosen;Mit Öl;Mit Segeltüchern;Mit Eisblöcken|2015 rollten in Los Angeles 96 Millionen davon ins Wasser.
+Was baute Benjamin Franklin schon als Junge?|Schwimmpaddel für die Hände|Ein U-Boot;Ein Fahrrad;Einen Heissluftballon;Eine Schreibmaschine|Er schwamm für sein Leben gern. Die Holzbrettchen machten ihn schneller, aber die Handgelenke wurden müde.
+Was kippte Los Angeles 2015 gegen Verdunstung und schlechtes Wasser in einen Stausee?|Schwarze Plastikbälle|Seerosen;Olivenöl;Segeltücher;Eisblöcke|Am Ende schwammen dort 96 Millionen davon.
 Welches Geräusch schickte die NASA 1977 auf der goldenen Schallplatte der Voyager-Sonden ins All?|Einen Kuss|Einen Rülpser;Ein Schnarchen;Einen Schluckauf;Ein Niesen|Gute Kussgeräusche waren schwer aufzunehmen. Am Ende war es ein Kuss auf die Wange von Ann Druyan.
 Was schmuggelte Astronaut John Young 1965 in der Raumkapsel Gemini 3 ins All?|Ein Sandwich mit Fleisch|Ein Fläschchen mit Whisky;Ein Foto von Elvis;Ein Kartenspiel mit Pin-ups;Ein Glas mit Essiggurken|Es war ein Corned-Beef-Sandwich. Wegen der Brösel gab es danach sogar Ärger in der Politik.
 Womit legte eine 75-jährige Georgierin 2011 das Internet in Armenien lahm?|Mit einem Spaten|Mit einem Drachen;Mit einem Traktor;Mit einem Föhn;Mit einer Ziege|Laut Behörden suchte sie nach Altmetall und kappte dabei ein Glasfaserkabel. Sie bestritt es.
@@ -448,7 +444,7 @@ Was wollte die US-Luftwaffe Ende der 1950er im geheimen «Projekt A119» prüfen
 Wovon war die Steuerung von Hedy Lamarrs Torpedo-Patent abgeschaut?|Vom Selbstspielklavier|Vom Kuckucksuhrwerk;Vom Strickmuster;Vom Karussellmotor;Vom Orgelpfeifenspiel|Mitentwickler George Antheil war Komponist. Das Patent nutzt 88 Frequenzen, so viele wie Klaviertasten.
 `);
 fragen('bust','wissen',`
-Wie viele Kilometer ist der Mond im Schnitt von der Erde entfernt?|384400|Kilometer|1.6|Alle anderen Planeten würden nebeneinander knapp dazwischen passen.
+Wie viele Kilometer ist der Mond im Schnitt von der Erde entfernt?|384400|Kilometer|1.6|Nebeneinander hätten etwa 30 Erden dazwischen Platz.
 Wie schnell ist der Schall in der Luft bei 20 Grad?|343|Meter pro Sekunde|1.5|Darum hört man den Donner etwa drei Sekunden pro Kilometer nach dem Blitz.
 Wie viele Elemente hat das Periodensystem?|118|Elemente|1.4|Das letzte heisst Oganesson.
 Wie viele Erdtage dauert ein Jahr auf dem Mars?|687|Tage|1.6|Man hätte dort also nur alle zwei Jahre Geburtstag.

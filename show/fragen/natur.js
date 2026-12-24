@@ -12,9 +12,9 @@ fragen('quiz','natur',`
 1|Wo tragen Kängurus ihre Jungen?|Im Beutel|Im Maul|Auf dem Kopf|In einem Nest
 1|Welches Tier hat schwarze und weisse Streifen?|Zebra|Leopard|Giraffe|Tapir
 1|Welches Tier ist das höchste der Welt?|Giraffe|Elefant|Strauss|Kamel
-1|Welche Tiere halten kopfüber hängend Schlaf?|Fledermäuse|Eulen|Igel|Marder
+1|Welche Tiere schlafen kopfüber hängend?|Fledermäuse|Eulen|Igel|Marder
 1|Was tun Igel im Winter?|Sie halten Winterschlaf|Sie fliegen nach Süden|Sie wechseln die Stacheln|Sie leben im Wasser
-1|Woraus besteht das Horn, aus dem Haare und Fingernägel sind?|Keratin|Kalk|Zucker|Stärke
+2|Aus welchem Stoff bestehen Haare und Fingernägel vor allem?|Keratin|Kalk|Zucker|Stärke
 1|Welcher Baum hat Eicheln?|Eiche|Buche|Ahorn|Birke
 1|Welcher Baum hat eine weisse Rinde?|Birke|Tanne|Eiche|Linde
 1|Welche Farbe hat eine reife Banane?|Gelb|Blau|Violett|Weiss
@@ -58,9 +58,7 @@ fragen('quiz','natur',`
 2|Mit welcher Skala misst man die Windstärke?|Beaufort|Richter|Mohs|Scoville
 2|Wie heisst der warme Fallwind am Alpenrand?|Föhn|Bise|Mistral|Passat
 2|Wie heissen Tropfsteine, die von der Decke hängen?|Stalaktiten|Stalagmiten|Stromatolithen|Geysire
-2|Was tritt bei einem Vulkanausbruch aus, solange es noch unter der Erde ist?|Magma|Lava|Basalt|Bims
-3|Welches Tier hat würfelförmigen Kot?|Wombat|Kapybara|Alpaka|Erdferkel
-3|Welches Tier kann sein Leben neu beginnen und gilt als biologisch unsterblich?|Eine Qualle|Ein Seestern|Eine Schildkröte|Ein Hummer
+2|Wie heisst geschmolzenes Gestein, solange es noch unter der Erde ist?|Magma|Lava|Basalt|Bims
 3|Welches Wirbeltier wird wohl am ältesten, teils mehrere Hundert Jahre?|Grönlandhai|Riesenschildkröte|Grönlandwal|Blauwal
 3|Wie viele Halswirbel hat eine Giraffe?|Sieben|Vierzehn|Zwölf|Einundzwanzig
 3|Welches ist das grösste Nagetier der Welt?|Wasserschwein|Biber|Stachelschwein|Nutria
@@ -80,7 +78,7 @@ fragen('quiz','natur',`
 3|Welche Frucht ist botanisch gesehen eine Beere?|Banane|Himbeere|Erdbeere|Brombeere
 3|Welches Mineral ist auf der Mohs-Skala das härteste?|Diamant|Topas|Quarz|Korund
 3|Wie heisst der Urkontinent, in dem einst alle Landmassen vereint waren?|Pangäa|Gondwana|Laurasia|Atlantis
-3|In welchem Erdzeitalter starben die grossen Dinosaurier aus?|Am Ende der Kreidezeit|Am Ende des Juras|Am Ende der Trias|Im Perm
+3|Wann starben die grossen Dinosaurier aus?|Am Ende der Kreidezeit|Am Ende des Juras|Am Ende der Trias|Im Perm
 1|Welches Tier sagt «Muh»?|Kuh|Schaf|Pferd|Ente
 1|Welches Tier hat einen Rüssel?|Elefant|Nilpferd|Giraffe|Büffel
 1|Welches Tier ist für seine Langsamkeit bekannt?|Faultier|Gepard|Antilope|Windhund
@@ -109,7 +107,7 @@ fragen('quiz','natur',`
 2|Welcher Baum liefert den Saft für kanadischen Sirup?|Ahorn|Birke|Buche|Kiefer
 2|Welche Pflanze fängt Insekten mit zuklappenden Blättern?|Venusfliegenfalle|Brennnessel|Distel|Mimose
 2|Wie heisst eine extrem hohe Welle nach einem Seebeben?|Tsunami|Taifun|Monsun|Strudel
-2|Womit misst man die Stärke eines Erdbebens auf der bekanntesten Skala?|Richterskala|Beaufortskala|Mohsskala|Celsiusskala
+2|Welche Skala ist die bekannteste für die Stärke von Erdbeben?|Richterskala|Beaufortskala|Mohsskala|Celsiusskala
 2|Wie heisst ein Wirbelsturm im Atlantik?|Hurrikan|Taifun|Zyklon|Monsun
 2|Wie heisst ein Wirbelsturm im Nordwestpazifik?|Taifun|Hurrikan|Tornado|Passat
 2|Wie heissen die Lichter am Himmel im hohen Norden?|Polarlichter|Irrlichter|Elmsfeuer|Glühwürmchen
@@ -121,12 +119,12 @@ fragen('quiz','natur',`
 3|Auf welcher Insel lebte der Dodo?|Mauritius|Madagaskar|Neuseeland|Réunion
 3|Wie viele Mal schlägt ein Kolibri etwa mit den Flügeln pro Sekunde?|50|5|500|2
 3|Was heisst Tyrannosaurus rex?|König der Tyrannenechsen|Schreckliche Königsechse|Räuber der Nacht|Grosse Donnerechse
-3|Welcher Dinosaurier hatte drei Hörner?|Triceratops|Stegosaurus|Brachiosaurus|Ankylosaurus
+2|Welcher Dinosaurier hatte drei Hörner?|Triceratops|Stegosaurus|Brachiosaurus|Ankylosaurus
 3|Aus welcher Schicht der Atmosphäre kommt unser Wetter?|Troposphäre|Stratosphäre|Mesosphäre|Thermosphäre
 1|Welches Tier gilt als König der Tiere?|Löwe|Elefant|Adler|Bär
 2|Welche Tiere machen einen «Schwänzeltanz»?|Bienen|Ameisen|Libellen|Grillen
 3|Welcher Wal hat das grösste Gehirn aller Tiere?|Pottwal|Blauwal|Orca|Buckelwal
-3|Welche Zugvögel fliegen in V-Formation über uns weg?|Wildgänse|Schwalben|Spatzen|Mauersegler
+2|Welche Zugvögel fliegen in V-Formation über uns weg?|Wildgänse|Schwalben|Spatzen|Mauersegler
 3|Welcher Vogel kann monatelang fliegen, ohne zu landen?|Mauersegler|Schwan|Uhu|Rotkehlchen
 3|Welches Tier hält Winterruhe statt Winterschlaf?|Eichhörnchen|Igel|Siebenschläfer|Murmeltier
 3|Zu welcher Tiergruppe gehört die Kellerassel?|Krebstiere|Insekten|Spinnentiere|Würmer
@@ -145,9 +143,9 @@ fragen('quiz','natur',`
 2|Welches Tier kann den Kopf in den Panzer ziehen?|Schildkröte|Schnabeltier|Gecko|Igel
 2|Welches Tier wirft sein Geweih jedes Jahr ab?|Hirsch|Steinbock|Gämse|Mufflon
 2|Welches Tier frisst bei uns am liebsten Haselnüsse und versteckt sie?|Eichhörnchen|Marder|Fuchs|Dachs
-2|Welcher Vogel ist in der Schweiz als «Agerschte» bekannt?|Elster|Amsel|Dohle|Star
+2|Welcher Vogel ist in der Schweiz als «Ägerschte» bekannt?|Elster|Amsel|Dohle|Star
 2|Welches Tier heisst in Mundart «Güggel»?|Hahn|Gans|Truthahn|Taube
-2|Welches Tier heisst in Mundart «Munggä»?|Murmeltier|Maulwurf|Marienkäfer|Dachs
+2|Welches Tier heisst in Mundart «Mungg»?|Murmeltier|Maulwurf|Marienkäfer|Dachs
 2|Wie viele Flügel hat eine Biene?|Vier|Zwei|Sechs|Acht
 2|Wie heisst die Larve des Maikäfers?|Engerling|Made|Raupe|Nymphe
 2|Welches Tier glüht in Sommernächten?|Glühwürmchen|Grille|Nachtfalter|Maikäfer
@@ -156,15 +154,14 @@ fragen('quiz','natur',`
 2|Welcher Nadelbaum hat hängende Zapfen?|Fichte|Tanne|Eibe|Wacholder
 2|Welcher heimische Nadelbaum hat rote, giftige Beeren?|Eibe|Lärche|Arve|Föhre
 2|Welche Pflanze brennt auf der Haut?|Brennnessel|Klee|Farn|Schilf
-2|Welche Pflanze verwendet man für Mohnbrötchen?|Schlafmohn|Sonnenblume|Leinkraut|Kümmel
+2|Welche Pflanze liefert Samen fürs Brötchen und den Rohstoff für Opium?|Schlafmohn|Sonnenblume|Lein|Kümmel
 3|Welches Gift enthält der Kugelfisch?|Tetrodotoxin|Botulinum|Curare|Arsen
 3|Welche Haiart ist mit rund sechs Metern der grösste räuberische Fisch?|Weisser Hai|Tigerhai|Hammerhai|Blauhai
 3|Welcher Vulkan verdunkelte 1815 den Himmel und brachte ein Jahr ohne Sommer?|Tambora|Krakatau|Vesuv|Ätna
 3|Wie heisst das Gestein, auf dem man schreiben kann und das aus Meerestieren entstand?|Kreide|Granit|Basalt|Schiefer
 3|Welches Gestein schwimmt auf Wasser?|Bimsstein|Marmor|Granit|Gneis
 3|Aus welchem Gestein wird Marmor?|Kalkstein|Sandstein|Granit|Schiefer
-3|Woraus besteht Bernstein?|Aus Harz|Aus Lava|Aus Quarz|Aus Salz
-2|Welches Tier trägt Hörner, die es nie abwirft?|Steinbock|Hirsch|Reh|Elch
+2|Woraus besteht Bernstein?|Aus Harz|Aus Lava|Aus Quarz|Aus Salz
 1|Welches Tier schaufelt die Erdhügel in den Rasen?|Maulwurf|Igel|Dachs|Hamster
 1|Womit fängt eine Kreuzspinne ihre Beute?|Mit einem Netz|Mit einer Fallgrube|Mit der Zunge|Mit Scheren
 1|Welche Blume wird nach der Blüte zum Schirmchen, das Kinder wegpusten?|Löwenzahn|Gänseblümchen|Margerite|Klatschmohn
@@ -185,7 +182,7 @@ fragen('quiz','natur',`
 1|Wie heisst eine Blüte, bevor sie aufgeht?|Knospe|Wurzel|Ranke|Zwiebel
 2|Welchen Vogel nennt man an Schweizer Seen «Taucherli»?|Blässhuhn|Höckerschwan|Lachmöwe|Graureiher
 2|Welches Tier heisst in Mundart «Heugümper»?|Heuschrecke|Feldhase|Laubfrosch|Feldmaus
-2|Welche Tierchen heissen im Berndeutschen «Umbeisse»?|Ameisen|Asseln|Zecken|Spinnen
+2|Welche Tierchen heissen in manchen Mundarten «Umbeisse»?|Ameisen|Asseln|Zecken|Spinnen
 2|Welches Tier meint man im Berndeutschen mit «Gusti»?|Ein Jungrind|Ein Jungschaf|Einen Zuchthahn|Ein Hausschwein
 2|Welches Tier ist in der Mundart eine «Chrott»?|Kröte|Krähe|Krabbe|Kreuzotter
 2|Was pflückt man im Frühling, wenn man in Mundart «Schlüsselblüemli» sammelt?|Primeln|Tulpen|Narzissen|Krokusse
@@ -295,7 +292,7 @@ fragen('quiz','natur',`
 3|Wie heissen die unverdaulichen Reste, die eine Eule hochwürgt?|Gewölle|Guano|Losung|Gelege
 3|Welcher Wintergast übernachtet manchmal zu Hunderttausenden in einem einzigen Schweizer Wald?|Bergfink|Kranich|Mauersegler|Tannenhäher
 3|Wie nennt man Vogelkinder, die sofort nach dem Schlüpfen herumlaufen?|Nestflüchter|Nesthocker|Ästlinge|Standvögel
-3|Welcher Vogel mauert das Weibchen beim Brüten in der Baumhöhle ein?|Nashornvogel|Tukan|Wiedehopf|Pelikan
+3|Bei welchem Vogel brütet das Weibchen eingemauert in einer Baumhöhle?|Nashornvogel|Tukan|Wiedehopf|Pelikan
 3|Welcher flugunfähige Papagei lebt in Neuseeland und ist nachts aktiv?|Kakapo|Kea|Kiwi|Kakadu
 3|Welcher Vogel legt im Verhältnis zum Körper eines der grössten Eier?|Kiwi|Strauss|Schwan|Albatros
 3|Welcher Vogel führt Menschen in Afrika zu wilden Bienennestern?|Honiganzeiger|Madenhacker|Webervogel|Sekretär
@@ -317,7 +314,7 @@ fragen('quiz','natur',`
 3|Welches Tier trägt sein Geweih mitten im Winter noch im Bast?|Reh|Rothirsch|Damhirsch|Sikahirsch
 3|Bei welchem Waldtier ruht der Keim nach der Paarung mehrere Monate, bevor er weiterwächst?|Reh|Wildschwein|Rothirsch|Feldhase
 3|Welches Raubtier galt in der Schweiz als ausgerottet und kam ab 1971 zurück?|Luchs|Fuchs|Dachs|Baummarder
-3|Welches Wappentier wurde ab 1906 mit geschmuggelten Tieren aus Italien neu angesiedelt?|Steinbock|Gämse|Rothirsch|Murmeltier
+3|Welches Wappentier kehrte dank Jungtieren zurück, die man ab 1906 aus Italien schmuggelte?|Steinbock|Gämse|Rothirsch|Murmeltier
 3|Welche Pflanze hat Samen, die als Vorbild für den Klettverschluss dienten?|Klette|Distel|Hagebutte|Waldmeister
 3|Welche Riesenblüte aus Südostasien riecht nach Aas und hat keine Blätter?|Rafflesia|Seerose|Hibiskus|Strelitzie
 3|Welchem Baum macht seit rund 2008 ein eingeschleppter Pilz in der Schweiz schwer zu schaffen?|Esche|Buche|Hasel|Birke
@@ -359,10 +356,8 @@ fragen('blitz','natur',`
 1|Welches Tier baut Waben aus Wachs?|Biene
 1|Welcher Baum steht an Weihnachten oft in der Stube?|Tanne
 1|Wie heisst das Weibchen vom Hirsch?|Hirschkuh
-1|Welches Nachttier ruft «Schuhu»?|Uhu (oder Eule)
 1|Welches Haustier legt fast jeden Tag ein Ei?|Huhn
 1|Wie heisst das gefrorene Wasser, das im Winter spitz von der Dachrinne hängt?|Eiszapfen
-1|Welche Pflanze sticht, speichert Wasser und steht gern auf Fensterbänken?|Kaktus
 2|Welches Tier meint man in Mundart mit «Chüngel»?|Kaninchen
 2|Welcher schnelle blaue Vogel taucht an Schweizer Flüssen nach Fischchen?|Eisvogel
 2|Welcher Hirsch hat ein schaufelförmiges Geweih und lebt in Skandinavien?|Elch
@@ -377,7 +372,6 @@ fragen('blitz','natur',`
 2|Welches Insekt hat Zangen am Hinterteil und kriecht laut Legende ins Ohr?|Ohrwurm
 2|Welches Krabbeltier überträgt im Wald Borreliose?|Zecke
 2|Was liegt im Herbst als graue Decke über dem Mittelland, während die Berge Sonne haben?|Hochnebel (oder Nebelmeer)
-2|Welches Tier frisst im Zoo fast nur Bambus?|Grosser Panda
 2|Welche Wissenschaft beschäftigt sich mit dem Wetter?|Meteorologie
 3|Welche Wissenschaft erforscht versteinerte Lebewesen?|Paläontologie
 3|Welcher Strauch liefert Blüten für Sirup und schwarze Beeren?|Holunder
@@ -388,8 +382,7 @@ fragen('blitz','natur',`
 3|Welche Säure verspritzen Waldameisen zur Verteidigung?|Ameisensäure
 3|Wie heisst die Erdschicht direkt unter der Erdkruste?|Erdmantel
 3|Wie heisst der wertvolle Klumpen aus dem Darm des Pottwals, der in Parfüms landete?|Ambra
-3|Welche Affen baden im Winter in Japans heissen Quellen?|Makaken
-1|Welches Tier spinnt sich in einen Kokon ein und wird zum Falter?|Raupe
+3|Welche Affen baden im Winter in Japans heissen Quellen?|Makaken (oder Schneeaffen)
 2|Welche Raubkatze mit Pinselohren lebt in Schweizer Wäldern?|Luchs
 2|Welches Nagetier der Alpen pfeift schrill, wenn der Adler kommt?|Murmeltier
 2|Welcher Greifvogel über unseren Feldern hat einen tief gegabelten Schwanz?|Rotmilan
@@ -438,22 +431,22 @@ Was schenken manche Pinguinmännchen ihrer Angebeteten?|Einen Stein|Eine Feder;E
 Wie nennt man auf Englisch eine Gruppe Flamingos?|A flamboyance|A ballet;A blush;A cocktail;A legion|Flamboyance bedeutet so viel wie Extravaganz.
 Wie nennt man auf Englisch eine Gruppe Krähen?|A murder|A funeral;A gossip;A shadow;A court|Der Ausdruck stammt aus alten Jagdbüchern.
 Womit verteidigt sich die Texas-Krötenechse gegen Kojoten?|Sie spritzt Blut aus den Augen|Sie wirft den Kopf ab;Sie rülpst Feuerameisen aus;Sie bellt;Sie klebt sich am Boden fest|Das Blut schmeckt Hunden und Kojoten widerlich.
-Womit atmen einige Schildkröten unter Wasser zusätzlich?|Mit dem Hintern|Mit dem Panzer;Mit den Krallen;Mit den Ohren;Mit den Augen|Sie nehmen über die Kloake Sauerstoff auf, das hilft etwa im Winter.
-Was tun Delfine manchmal mit Kugelfischen?|Sie reichen sie herum|Sie tragen sie als Hut;Sie putzen sich damit;Sie verstecken sie im Sand;Sie schenken sie Haien|Forschende vermuten, dass das Gift sie leicht berauscht.
-Was sammelt der männliche Seidenlaubenvogel für seine Balz?|Blaue Gegenstände|Goldene Käfer;Runde Kiesel;Rote Beeren;Schneckenhäuser|Er nimmt auch Flaschendeckel und Trinkhalme.
-Was macht ein Regenbogenlori gern, wenn er vergorene Früchte frisst?|Er torkelt betrunken|Er fängt an zu bellen;Er wechselt die Farbe;Er schläft kopfüber;Er baut zwei Nester|Betrunkene Papageien landen in Australien regelmässig in Pflegestationen.
+Womit atmen einige Schildkröten unter Wasser zusätzlich?|Mit dem Hintern|Mit dem Panzer;Mit den Krallen;Mit den Ohren;Mit den Augen|Die Fitzroy-Schildkröte in Australien holt so bis zu 70 Prozent ihres Sauerstoffs aus dem Wasser.
+Was tun Delfine manchmal mit Kugelfischen?|Sie reichen sie herum|Sie tragen sie als Hut;Sie putzen sich damit;Sie verstecken sie im Sand;Sie schenken sie Haien|So zeigte es ein BBC-Film. Ob das Gift sie wirklich berauscht, ist umstritten.
+Was sammelt der männliche Seidenlaubenvogel vor allem für seine Balz?|Blaue Gegenstände|Goldene Käfer;Runde Kiesel;Rote Beeren;Tannenzapfen|Er nimmt auch Flaschendeckel und Trinkhalme.
+Wie wirken manche Regenbogenloris in Australien, nachdem sie vergorenen Nektar geschleckt haben?|Wie betrunken|Wie versteinert;Wie frisch verliebt;Wie hypnotisiert;Wie aufgeblasen|Sie torkeln und fallen vom Ast. Nicht immer ist Alkohol schuld: Auch eine rätselhafte Lähmung macht Loris zu schaffen.
 Wie schlafen Pottwale?|Senkrecht im Wasser|Auf dem Meeresgrund;Im Kreis schwimmend;Kopfüber am Eis;Auf der Seite im Tang|Sie stehen dabei wie Säulen, oft nur kurz.
-Was tun manche Ziegen, wenn sie erschrecken?|Sie fallen steif um|Sie wechseln die Farbe;Sie bellen;Sie klettern aufeinander;Sie rülpsen Feuer|Bei den «Ohnmachtsziegen» verkrampfen die Muskeln, bewusstlos sind sie nicht.
+Was tun manche Ziegen, wenn sie erschrecken?|Sie fallen steif um|Sie wechseln die Farbe;Sie bellen;Sie klettern aufeinander;Sie stellen sich auf die Hinterbeine|Bei den «Ohnmachtsziegen» verkrampfen die Muskeln, bewusstlos sind sie nicht.
 Womit verteidigt sich der Bombardierkäfer?|Mit heissem Spray|Mit Klebefäden;Mit Pfeifen;Mit Lichtblitzen;Mit Stachelwurf|Er mischt Chemikalien im Hinterleib, der Strahl ist rund 100 Grad heiss.
 Was benutzen Seeotter als Tasche für ihren Lieblingsstein?|Eine Hautfalte unter dem Arm|Eine Muschel;Ihre Backen;Einen Algenbeutel;Ihr Ohr|Mit dem Stein knacken sie Muscheln.
-Was klauen Kea-Papageien in Neuseeland gern von Autos?|Gummidichtungen|Rückspiegel;Nummernschilder;Radkappen;Antennenbälle|Die frechen Bergpapageien nehmen fast alles auseinander.
+Was klauen Kea-Papageien in Neuseeland gern von Autos?|Gummidichtungen|Zündschlüssel;Nummernschilder;Radkappen;Tankdeckel|Die frechen Bergpapageien nehmen fast alles auseinander.
 Was tun Wellensittiche, wenn ein Artgenosse gähnt?|Mitgähnen|Wegfliegen;Laut singen;Augen schliessen;Kopf einziehen|Ansteckendes Gähnen ist bei Wellensittichen in Versuchen nachgewiesen.
-Womit putzt eine Giraffe ihre Nasenlöcher?|Mit der eigenen Zunge|Mit einem Vogel;Mit dem Hinterhuf;Mit einem Ast;Mit der Schwanzquaste|Die Zunge ist bis zu einem halben Meter lang.
+Womit putzt eine Giraffe ihre Nasenlöcher?|Mit der eigenen Zunge|Mit einem Vogel;Mit dem Hinterhuf;Mit einem Ast;Mit der Schwanzquaste|Auf Videos sieht man, wie sie damit richtig in der Nase bohrt.
 Was setzen sich Dekorateurkrabben auf den Panzer?|Lebende Schwämme und Algen|Perlen und Münzen;Kleine Fische;Leere Eierschalen;Nassen Sand|Häkchen am Panzer halten den Schmuck fest. So geht die Krabbe als Stück Riff durch.
 Was trägt die Boxerkrabbe als Waffe in den Scheren?|Lebende Seeanemonen|Spitze Steine;Tote Fische;Seeigelstacheln;Scherben|Sie wedelt damit wie mit Pompons. Darum heisst sie auch Pompon-Krabbe.
 Wonach riecht das Hinterteil des Binturongs?|Nach Popcorn|Nach Vanille;Nach Minze;Nach Knoblauch;Nach Kaffee|Sein Urin enthält denselben Duftstoff wie frisches Popcorn.
-Welches Körperteil des Wombats dient als Schutzschild gegen Raubtiere?|Der Hintern|Die Ohren;Der Bauch;Die Stirn;Die Zunge|Er taucht kopfvoran in den Bau und verschliesst ihn mit seinem Knorpelpo.
-Was tragen Einsiedlerkrebse heute immer wieder als Haus?|Plastikmüll|Muschelhälften;Korallenstücke;Kokosnüsse;Tote Krabben|Forschende fanden auf Fotos aus aller Welt Krebse in Deckeln und Flaschenhälsen.
+Welches Körperteil des Wombats dient als Schutzschild gegen Raubtiere?|Der Hintern|Die Ohren;Der Bauch;Die Stirn;Die Zunge|Er taucht kopfvoran in den Bau und verschliesst ihn mit seinem zähen Hinterteil.
+Was tragen Einsiedlerkrebse heute immer wieder als Haus?|Plastikmüll|Tannenzapfen;Vogeleier;Fischköpfe;Tote Seesterne|Forschende fanden auf Fotos aus aller Welt Krebse in Deckeln und Flaschenhälsen.
 Womit wehrt der Schleimaal hungrige Haie ab?|Mit literweise Schleim|Mit starken Stromstössen;Mit giftigen Stacheln;Mit schwarzer Tinte;Mit lauten Knallgeräuschen|Der Schleim quillt im Wasser auf und verstopft dem Angreifer die Kiemen.
 Womit verständigen sich Heringe nachts vermutlich?|Mit Furzgeräuschen|Mit Zähneknirschen;Mit Lichtblitzen;Mit Flossenklatschen;Mit Pfiffen|Sie lassen hörbar Luft aus dem Hinterteil. Die Entdeckung gewann einen Ig-Nobelpreis.
 Was schenkt das Männchen der Listspinne dem Weibchen?|Eine eingepackte Fliege|Einen Wassertropfen;Eine Blüte;Ein leeres Netz;Einen Kieselstein|Manche schummeln und packen etwas Wertloses in die Seide ein.
@@ -480,19 +473,19 @@ Wie stark war die Windböe, die 1990 auf dem Grossen St. Bernhard gemessen wurde
 Wie schwer war der Weltrekord-Kürbis von 2023?|1247|Kilo|1.6|Der Züchter aus Minnesota taufte ihn «Michael Jordan».
 Wie hoch schwappte 1958 der Tsunami in der Lituya Bay in Alaska den Hang hinauf?|524|Meter|1.8|Ein Felssturz löste die Welle aus. Sie riss die Bäume am Gegenhang bis weit oben weg.
 Wie breit war die grösste Rafflesia-Blüte, die Anfang 2020 gemeldet wurde?|111|Zentimeter|1.4|Sie blühte auf Sumatra und roch, wie alle ihre Verwandten, nach Aas.
-Wie viele Baumstämme stehen laut Landesforstinventar ungefähr im Schweizer Wald?|497|Millionen|1.7|Gezählt wird ab 12 Zentimeter Durchmesser. Das sind rund 55 Bäume pro Person.
+Wie viele lebende Baumstämme stehen laut Landesforstinventar ungefähr im Schweizer Wald?|497|Millionen|1.7|Gezählt wird ab 12 Zentimeter Durchmesser. Das sind rund 55 Bäume pro Person.
 Wie viele Prozent der Schweiz sind mit Wald bedeckt?|32|Prozent|1.25|Rund ein Drittel des Landes. Auf der Alpensüdseite ist es deutlich mehr als im Mittelland.
 Wie tief tauchte der Rekord-Kaiserpinguin?|564|Meter|1.5|Gemessen in der Antarktis. Kein anderer Vogel ist nachweislich tiefer getaucht.
 Wie gross ist das Auge eines Riesenkalmars im Durchmesser etwa?|27|Zentimeter|1.4|Es ist etwa so gross wie ein Fussball und hilft wohl, Pottwale rechtzeitig zu sehen.
 Wie viele Tage blieb ein Mauersegler in einer schwedischen Studie am Stück fast ganz in der Luft?|314|Tage|1.4|Die Vögel fressen, trinken und paaren sich im Flug. Zum Brüten müssen sie dann doch landen.
 Wie viele Vogelarten gibt es weltweit ungefähr?|11000|Arten|1.6|Je nach Zählweise schwankt die Zahl etwas.
-Wie warm war es beim Schweizer Hitzerekord von 2003 in Grono?|41.5|Grad|1.06|Das Dorf im Misox hält die Marke seit dem 11. August 2003.
+Wie warm war es beim Schweizer Hitzerekord von 2003 in Grono?|41.5|Grad|1.06|Das Dorf im Misox hält die Marke seit dem 11. August 2003. Mit heutiger Messtechnik wären es laut MeteoSchweiz rund 40,5 Grad.
 `);
 fragen('top','natur',`
 j|Die 8 häufigsten Baumarten im Schweizer Wald (Stammzahl, Inventar 2009 bis 2017)|Fichte=Rottanne;Buche=Rotbuche;Weisstanne=Tanne;Lärche;Bergahorn=Ahorn;Esche;Waldföhre=Föhre;Edelkastanie=Kastanie|Allein die Fichte stellt über ein Drittel aller Stämme.
-n|Die 8 Bärenarten der Welt|Eisbär;Braunbär=Grizzly;Amerikanischer Schwarzbär=Schwarzbär;Kragenbär=Asiatischer Schwarzbär;Lippenbär;Malaienbär=Sonnenbär;Brillenbär;Grosser Panda=Panda|Der Koala fehlt zu Recht: Er ist ein Beuteltier.
-n|Die 10 Minerale der Härteskala von Mohs|Talk;Gips;Kalzit=Calcit;Fluorit=Flussspat;Apatit;Orthoklas=Feldspat;Quarz;Topas;Korund;Diamant|Jedes Mineral ritzt alle, die weicher sind. Talk schafft gar keines, Diamant alle.
-n|Die «Big Five» der afrikanischen Safari (5 Tiere)|Löwe;Leopard;Elefant;Nashorn;Büffel=Kaffernbüffel|Der Name stammt von Grosswildjägern, die diese Tiere zu Fuss besonders gefährlich fanden.
+n|Die 8 Bärenarten der Welt|Eisbär=Polarbär;Braunbär=Grizzly;Amerikanischer Schwarzbär=Schwarzbär;Kragenbär=Asiatischer Schwarzbär;Lippenbär;Malaienbär=Sonnenbär;Brillenbär;Grosser Panda=Panda=Pandabär=Riesenpanda|Der Koala fehlt zu Recht: Er ist ein Beuteltier.
+n|Die 10 Minerale der Härteskala von Mohs|Talk;Gips;Kalzit=Calcit=Kalkspat;Fluorit=Flussspat;Apatit;Orthoklas=Feldspat=Kalifeldspat;Quarz;Topas;Korund;Diamant|Jedes Mineral ritzt alle, die weicher sind. Talk schafft gar keines, Diamant alle.
+n|Die «Big Five» der afrikanischen Safari (5 Tiere)|Löwe;Leopard;Elefant=Afrikanischer Elefant;Nashorn;Büffel=Kaffernbüffel=Afrikanischer Büffel|Der Name stammt von Grosswildjägern, die diese Tiere zu Fuss besonders gefährlich fanden.
 n|Die 5 lebenden Arten der Gattung Panthera, der Grosskatzen|Löwe;Tiger;Leopard;Jaguar;Schneeleopard=Irbis|Gepard und Puma gehören nicht zu dieser Gattung.
 `);
 fragen('werbinich','natur',`
