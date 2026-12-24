@@ -112,9 +112,17 @@ async function ton(oeffne) {
   const s = await oeffne();
   const spuren = await s.js(`(async()=>{const st=await navigator.mediaDevices.getDisplayMedia({video:true,audio:true,preferCurrentTab:true}),ac=new AudioContext();await ac.resume();
     const a=ac.createAnalyser(),b=new Float32Array(a.fftSize=2048);ac.createMediaStreamSource(new MediaStream(st.getAudioTracks())).connect(a);window.PEG=0;setInterval(()=>{a.getFloatTimeDomainData(b);for(const x of b)PEG=Math.max(PEG,Math.abs(x))},30);return st.getAudioTracks().length})()`);
+  // Erst klicken, wenn der Knopf ruhig steht: Beim Mithören blendet der Browser eine Leiste ein, und alles rutscht
+  await s.js("window.KLICKS=[];for(const t of['pointerdown','click'])addEventListener(t,e=>KLICKS.push(t+' '+(e.target.id||e.target.className||e.target.tagName)),true)");
   const klick = async wahl => {
-    const p = await s.js(`(()=>{const r=document.querySelector(${JSON.stringify(wahl)}).getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2}})()`);
+    const ort = () => s.js(`(()=>{const e=document.querySelector(${JSON.stringify(wahl)});if(!e)return null;const r=e.getBoundingClientRect();return{x:Math.round(r.x+r.width/2),y:Math.round(r.y+r.height/2)}})()`);
+    let p = await ort();
+    for (let i = 0; i < 20; i++) { await warte(300); const q = await ort(); if (p && q && p.x === q.x && p.y === q.y) break; p = q; }
+    if (!p) throw new Error(`Knopf ${wahl} fehlt. Klicks bisher: ${await s.js('KLICKS.join(", ")')}`);
+    await s.ruf('Input.dispatchMouseEvent', { type: 'mouseMoved', ...p });
     for (const type of ['mousePressed', 'mouseReleased']) await s.ruf('Input.dispatchMouseEvent', { type, ...p, button: 'left', clickCount: 1 });
+    await warte(200);
+    console.log(`Klick auf ${wahl} bei ${p.x}/${p.y}: ${await s.js('KLICKS.splice(0).join(", ")')}, Fenster ${await s.js('innerWidth+" × "+innerHeight')}`);
   };
   let schlecht = 0;
   const hoere = async (name, ms, soll = true) => {
