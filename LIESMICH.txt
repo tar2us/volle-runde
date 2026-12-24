@@ -96,8 +96,19 @@ EINMALIG
 - Windows warnt eventuell vor einer unbekannten Datei:
   «Weitere Informationen», dann «Trotzdem ausführen».
 - Fragt die Windows-Firewall nach, private Netzwerke zulassen.
-- Mac blockiert die Datei: Systemeinstellungen, Datenschutz & Sicherheit,
-  ganz unten «Trotzdem öffnen».
+- Mac blockiert das Programm. Das ist normal und nur beim ersten Mal nötig:
+  1. «Volle Runde» doppelklicken, die Warnung mit «Fertig» schliessen.
+     Nicht in den Papierkorb legen.
+  2. Systemeinstellungen, «Datenschutz & Sicherheit», ganz nach unten scrollen.
+  3. «Trotzdem öffnen» anklicken und bestätigen. Fehlt der Knopf, Schritt 1
+     wiederholen.
+  Klappt es nicht, oder heisst es «beschädigt»: das Programm «Terminal»
+  öffnen, die nächste Zeile mit einem Leerschlag am Ende eingeben, den
+  entpackten Ordner ins Fenster ziehen und Enter drücken.
+     xattr -dr com.apple.quarantine
+- Mac fragt nach eingehenden Verbindungen oder dem lokalen Netzwerk: erlauben.
+- Mac sagt, das Programm werde nicht unterstützt: Es ist das falsche Zip.
+  «Mac-Apple» ist für M1 und neuer, «Mac-Intel» für ältere Macs.
 
 HANDY FINDET DIE SHOW NICHT?
 - PC und Handy müssen im selben WLAN sein, nicht im Gäste-WLAN.

@@ -50,7 +50,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
-          gh release create "$GITHUB_REF_NAME" --verify-tag --title "Volle Runde ${GITHUB_REF_NAME#v}" --notes "Zip für euer System herunterladen, ganz entpacken und «Volle Runde» doppelklicken. Python braucht ihr nicht. Fehlt ein System, wird es noch gebaut. Was neu ist, steht in CHANGELOG.md." || echo "Release gibt es schon"
+          gh release create "$GITHUB_REF_NAME" --verify-tag --title "Volle Runde ${GITHUB_REF_NAME#v}" --notes-file .github/release-text.md || echo "Release gibt es schon"
           for i in 1 2 3 4 5; do
             gh release upload "$GITHUB_REF_NAME" "Volle-Runde-${{ matrix.name }}.zip" --clobber && exit 0
             sleep 5

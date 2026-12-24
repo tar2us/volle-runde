@@ -9,7 +9,7 @@ Es gibt drei Editionen: Normal, Gaming und 18+ (nur für Erwachsene).
 **Fertiges Programm, ohne Python:**
 
 1. Unter [Releases](https://github.com/tar2us/volle-runde/releases/latest) das passende Zip laden: Windows, Mac-Apple (M1 und neuer) oder Mac-Intel. Fehlt Mac-Intel, hatte GitHub keinen Rechner dafür frei, dann geht es mit dem Quellcode.
-2. Ganz entpacken und «Volle Runde» doppelklicken. Beim ersten Mal warnt das System vor einem unbekannten Programm, siehe [LIESMICH.txt](LIESMICH.txt).
+2. Ganz entpacken und «Volle Runde» doppelklicken. Beim ersten Mal warnt das System vor einem unbekannten Programm, die Lösung steht direkt beim Download und in der [LIESMICH.txt](LIESMICH.txt).
 3. «Neue Show» wählen und den QR-Code mit den Handys scannen.
 
 **Aus dem Quellcode, mit [Python](https://www.python.org/downloads/) 3.8 oder neuer:** Repository klonen, dann `Start Windows.bat` oder `Start Mac.command` doppelklicken. Linux: `python3 server.py`.
