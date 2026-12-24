@@ -11,3 +11,4 @@ GitHub prüft jeden Pull Request automatisch. Bitte nur zusammenführen, wenn di
 
 1. Nummer in `VERSION` erhöhen und die Änderungen in `CHANGELOG.md` eintragen
 2. Nach dem Zusammenführen auf `main` markieren: `git tag -a v1.1.0 -m "Version 1.1.0"`, dann `git push origin v1.1.0`
+3. GitHub baut daraus die Programme für Windows und Mac, testet sie und legt sie unter «Releases» ab. Das dauert einige Minuten.

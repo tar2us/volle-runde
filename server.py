@@ -207,6 +207,8 @@ def main():
         except OSError:
             continue
     else:
+        if getattr(sys, 'frozen', False):       # als fertiges Programm ginge das Fenster sonst sofort zu
+            input('Kein freier Port gefunden. Bitte den PC neu starten. Enter schliesst das Fenster.')
         sys.exit('Kein freier Port gefunden. Bitte den PC neu starten.')
     print('\n  VOLLE RUNDE laeuft.\n')
     print(f'  Auf diesem PC:   http://localhost:{port}')

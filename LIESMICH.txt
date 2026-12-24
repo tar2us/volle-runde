@@ -2,8 +2,10 @@
 
 START
 1. Zip-Datei ganz entpacken (Windows: Rechtsklick, «Alle extrahieren»).
-2. Windows: «Start Windows.bat» doppelklicken.
-   Mac: «Start Mac.command» doppelklicken.
+2. «Volle Runde» doppelklicken. Das ist das fertige Programm, Python braucht
+   es nicht.
+   Habt ihr stattdessen den Quellcode: «Start Windows.bat» oder
+   «Start Mac.command» doppelklicken.
 3. Die Show öffnet sich im Browser. PC an den Fernseher anschliessen, Vollbild.
 4. «Neue Show», dann den QR-Code mit den Handys scannen und das Team antippen.
    Eine Person tippt dort auf «Ich bin Game Master». Ab dann steuert sie
@@ -89,7 +91,7 @@ SCHALTER OBEN RECHTS
 - Auf dem Handy könnt ihr zwischendurch Emojis auf den Fernseher schicken.
 
 EINMALIG
-- Python wird gebraucht (gratis). Fehlt es, sagt euch das Startfenster,
+- Nur beim Quellcode wird Python gebraucht (gratis). Fehlt es, sagt euch das Startfenster,
   was zu tun ist. Auf dem Mac bietet das System die Installation selbst an.
 - Windows warnt eventuell vor einer unbekannten Datei:
   «Weitere Informationen», dann «Trotzdem ausführen».

@@ -6,3 +6,6 @@ Thumbs.db
 .env
 .claude/settings.local.json
 CLAUDE.local.md
+build/
+dist/
+*.spec
