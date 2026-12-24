@@ -391,6 +391,45 @@ fragen('blitz','natur',`
 2|Welche Bäume liefern Kork für Weinflaschen?|Korkeichen
 3|Welches ist das grösste Nagetier Europas?|Biber
 3|Wie heisst die Zeit, in der Hirsche röhren?|Brunft (oder Brunst)
+1|Welche Vögel gurren auf dem Bahnhofplatz?|Tauben
+2|Wie heisst das Fett unter der Haut von Walen und Robben?|Blubber
+2|Welcher Vogel klaut im Volksmund alles, was glänzt?|Elster
+2|Welcher schwarze Vogel mit gelbem Schnabel singt im Frühling vom Dachgiebel?|Amsel
+2|Wie heisst der Vorgang, bei dem Pflanzen aus Licht Zucker machen?|Fotosynthese
+2|Wie heisst die Paarungszeit der Wildschweine in der Jägersprache?|Rauschzeit
+2|Welche Blume ist giftig, blüht im Herbst wie ein Krokus und verwirrt damit alle?|Herbstzeitlose
+2|Wie heisst der dauerhaft gefrorene Boden in Sibirien und in den hohen Alpen?|Permafrost
+2|Wie heissen Steine aus dem All, die auf der Erde landen?|Meteoriten
+2|Wie heissen die Zapfen, die in Tropfsteinhöhlen vom Boden nach oben wachsen?|Stalagmiten
+2|Welches Tier häutet sich und lässt ein durchsichtiges «Hemd» zurück?|Schlange
+2|Wie heisst die Behausung, die Bienen aus Wachs bauen und mit Honig füllen?|Wabe
+2|Welcher heimische Greifvogel rüttelt an Ort in der Luft und nistet gern an Kirchtürmen?|Turmfalke
+2|Welche Affen sind mit ihrem blau-roten Gesicht die buntesten der Welt?|Mandrill
+3|Welche Pflanze schliesst ihre Blätter, sobald man sie berührt?|Mimose
+3|Welche Meeressäuger gelten als Vorbild der Meerjungfrauen?|Seekühe
+3|Wie heisst der versteinerte Verwandte der Tintenfische mit Schneckenschale?|Ammonit
+3|Wie heisst die Haut am Geweih, solange es wächst?|Bast
+3|Welche Tierart ist der grösste Lurch der Welt?|Riesensalamander
+3|Wie heissen Tiere, die sowohl männlich als auch weiblich sind?|Zwitter (Hermaphroditen)
+3|Wie heisst der heftige Schneesturm Nordamerikas?|Blizzard
+3|Welcher Marder trägt im Winter ein weisses Fell für Königsmäntel?|Hermelin
+3|Welches Raubtier ist trotz seiner Bärenfigur ein Marder und ist nach seinem Appetit benannt?|Vielfrass
+3|Welche Tiere nennt man Lagomorpha?|Hasenartige
+1|Welches Tier schreit «I-A»?|Esel
+1|Welche Blume mit spitzen Stacheln schenkt man am Valentinstag?|Rose
+1|Welcher kleine Vogel mit orangeroter Brust hüpft im Winter durch den Garten?|Rotkehlchen
+1|Wie heisst die weisse, gefrorene Schicht, die man am Morgen von der Wiese kratzen könnte?|Reif
+1|Welche Pflanze klappt über Fliegen zu wie eine Falle?|Venusfliegenfalle
+2|Welche Vögel sollen im alten Rom mit Geschnatter das Kapitol gerettet haben?|Gänse
+2|Welcher Strauch mit stachligen Blättern und roten Beeren schmückt in England das Weihnachtsfest?|Stechpalme
+2|Welche weisse Gartenblume blüht mitten im Winter und erinnert im Namen an Weihnachten?|Christrose
+2|Wie heissen die Fangarme einer Qualle?|Tentakel
+2|Wie heisst der Meeresboden an der Nordsee, der bei Ebbe trockenliegt?|Watt
+2|Welche Raubtiere Afrikas klingen, als würden sie kichern?|Hyänen
+2|Wie heisst das Fleisch toter Tiere, das Geier fressen?|Aas
+3|Mit welchem Harz kitten Bienen die Ritzen in ihrem Stock?|Propolis
+3|Wie heisst der Trichter im Boden, der in Karstgebieten durch Einsturz oder Auflösung entsteht?|Doline
+3|Was ist der «Wurm» im Apfel meistens: die Raupe welches Falters?|Apfelwickler
 `);
 fragen('echt','natur',`
 j|Seeotter halten sich beim Schlafen manchmal an den Pfoten.|So treiben sie nicht auseinander. Oft wickeln sie sich auch in Seetang.
@@ -424,6 +463,26 @@ n|Die Punkte auf dem Marienkäfer zeigen, wie alt er ist.|Falsch. Die Zahl der P
 n|Igel spiessen Äpfel auf ihre Stacheln und tragen sie als Vorrat heim.|Falsch. Igel legen gar keine Vorräte an und fressen vor allem Insekten und Würmer.
 n|Maulwürfe fressen im Garten die Rüebli und Blumenwurzeln.|Falsch. Sie fressen Würmer und Larven. An den Wurzeln nagen eher Wühlmäuse.
 n|Ein Igel im Garten freut sich über ein Schälchen Milch.|Falsch. Igel vertragen den Milchzucker nicht und bekommen Durchfall. Wasser ist richtig.
+j|Ziegen haben waagrechte, fast rechteckige Pupillen.|Stimmt. So haben sie beinahe Rundumsicht und entdecken Feinde schon beim Grasen.
+j|Grosse Tümmler rufen einander mit einer Art Namen.|Stimmt. Jeder Delfin hat einen eigenen Pfiff. Hört er ihn von anderen, gibt er Antwort.
+j|Pferde können sich nicht übergeben.|Stimmt. Ein kräftiger Muskel am Mageneingang lässt nichts zurück. Darum sind Koliken so gefährlich.
+j|Der grösste Teil der Antarktis gilt als Wüste.|Stimmt. Im Innern fällt weniger Niederschlag als in vielen heissen Wüsten. Nur schmilzt er nicht.
+j|In der Sahara hat es schon geschneit.|Stimmt. In der algerischen Stadt Aïn Sefra lagen die Dünen schon mehrmals unter einer weissen Decke.
+j|Ein Specht kann seine Zunge um den ganzen Schädel wickeln.|Stimmt. Ihr Knochengerüst läuft bei vielen Arten hinten um den Kopf herum bis zur Stirn.
+n|Kleidermotten fressen als erwachsene Falter Löcher in den Pullover.|Falsch. Die Falter fressen gar nichts mehr. Den Schaden machen ihre Larven.
+n|Hunde sehen die Welt nur schwarz-weiss.|Falsch. Sie sehen Blau und Gelb. Nur Rot und Grün können sie schlecht unterscheiden.
+n|Wölfe heulen den Vollmond an.|Falsch. Sie heulen, um das Rudel zu rufen oder das Revier zu markieren, bei jedem Mond.
+n|Blühende Sonnenblumen drehen sich den ganzen Tag mit der Sonne.|Falsch. Das tun nur junge Pflanzen. Ausgewachsene schauen fast immer nach Osten.
+j|Manche Schmetterlinge trinken die Tränen von Schildkröten.|Stimmt. Im Amazonasgebiet holen sie sich so Salz, das im Regenwald knapp ist.
+j|Seesterne haben kein Gehirn.|Stimmt. Ein Nervenring und Nerven in den Armen reichen völlig, sogar zum Knacken von Muscheln.
+j|Kolibris fallen in kalten Nächten in eine Art Winterschlaf.|Stimmt. Ihr Herz schlägt dann viel langsamer, sonst würden sie bis zum Morgen verhungern.
+j|Honigbienen können lernen, dass null weniger ist als eins.|Stimmt. Das zeigte ein Versuch in Australien 2018. Kinder brauchen dafür ein paar Jahre.
+n|Chamäleons nehmen einfach die Farbe des Untergrunds an, auf dem sie sitzen.|Falsch. Die Farbe zeigt vor allem Stimmung und Temperatur. Auf einem Schachbrett werden sie nicht kariert.
+n|Stachelschweine schiessen ihre Stacheln auf Angreifer.|Falsch. Die Stacheln sitzen nur locker und bleiben bei Berührung stecken.
+n|Eulen können ihren Kopf einmal ganz im Kreis drehen.|Falsch. Bei rund 270 Grad ist Schluss. Das ist immer noch dreimal so viel wie bei uns auf einer Seite.
+n|Das Wasser im Lavabo dreht sich in Australien wegen der Erdrotation andersherum.|Falsch. Dafür ist ein Lavabo viel zu klein. Bei Wirbelstürmen stimmt es aber.
+n|Nach den Gesetzen der Physik dürfte eine Hummel gar nicht fliegen.|Falsch. Die alte Rechnung behandelte ihre Flügel wie starre Tragflächen. In Wahrheit erzeugen sie Wirbel, die Auftrieb geben.
+n|Eisbären jagen in der Wildnis Pinguine.|Falsch. Eisbären leben in der Arktis, Pinguine fast nur auf der Südhalbkugel. Sie treffen sich nie.
 `);
 fragen('bluff','natur',`
 Welche Form hat der Kot von Wombats?|Würfel|Spiralen;Sterne;Ringe;Perlenketten|So rollt er nicht weg, wenn sie damit ihr Revier markieren.
@@ -487,6 +546,14 @@ n|Die 8 Bärenarten der Welt|Eisbär=Polarbär;Braunbär=Grizzly;Amerikanischer 
 n|Die 10 Minerale der Härteskala von Mohs|Talk;Gips;Kalzit=Calcit=Kalkspat;Fluorit=Flussspat;Apatit;Orthoklas=Feldspat=Kalifeldspat;Quarz;Topas;Korund;Diamant|Jedes Mineral ritzt alle, die weicher sind. Talk schafft gar keines, Diamant alle.
 n|Die «Big Five» der afrikanischen Safari (5 Tiere)|Löwe;Leopard;Elefant=Afrikanischer Elefant;Nashorn;Büffel=Kaffernbüffel=Afrikanischer Büffel|Der Name stammt von Grosswildjägern, die diese Tiere zu Fuss besonders gefährlich fanden.
 n|Die 5 lebenden Arten der Gattung Panthera, der Grosskatzen|Löwe;Tiger;Leopard;Jaguar;Schneeleopard=Irbis|Gepard und Puma gehören nicht zu dieser Gattung.
+n|Die 5 klassischen Gruppen der Wirbeltiere|Säugetiere=Säuger;Vögel;Reptilien=Kriechtiere;Amphibien=Lurche;Fische|Streng genommen gehören die Vögel zu den Reptilien, denn sie stammen von Dinosauriern ab.
+n|Die 12 Perioden der Erdgeschichte seit dem Kambrium|Kambrium;Ordovizium;Silur;Devon;Karbon;Perm;Trias;Jura;Kreide;Paläogen;Neogen;Quartär|Wir leben im Quartär. Früher fasste man Paläogen und Neogen als Tertiär zusammen.
+n|Die 7 westlichen Sternzeichen, die nach echten Tieren heissen|Widder;Stier;Krebs;Löwe;Skorpion;Steinbock;Fische|Der Steinbock ist ein Grenzfall: In der Antike hatte er hinten einen Fischschwanz.
+n|Die 5 lebenden Nashornarten|Breitmaulnashorn=Weisses Nashorn;Spitzmaulnashorn=Schwarzes Nashorn;Panzernashorn=Indisches Nashorn;Java-Nashorn;Sumatra-Nashorn|Das Sumatra-Nashorn hat ein zottiges Fell und ist die kleinste Art.
+n|Die 4 Mägen einer Kuh|Pansen;Netzmagen=Haube;Blättermagen=Psalter;Labmagen|Nur der letzte ist ein echter Magen mit Säure. Aus ihm stammt das Lab für den Käse.
+n|Die 5 Stockwerke der Atmosphäre|Troposphäre;Stratosphäre;Mesosphäre;Thermosphäre;Exosphäre|Unser Wetter spielt sich fast ganz im untersten ab. Die Raumstation ISS kreist im zweitobersten.
+n|Die 10 Wolkengattungen der Meteorologie|Cirrus=Federwolke;Cirrocumulus;Cirrostratus;Altocumulus;Altostratus;Nimbostratus=Regenwolke;Stratocumulus;Stratus=Schichtwolke;Cumulus=Haufenwolke;Cumulonimbus=Gewitterwolke|Fast alle Namen baut man aus nur fünf lateinischen Bausteinen.
+n|Die 4 Lebensphasen eines Schmetterlings|Ei;Raupe=Larve;Puppe=Verpuppung;Falter=Schmetterling=Imago|In der Puppe löst sich ein grosser Teil der Raupe auf und wird neu zusammengebaut.
 `);
 fragen('werbinich','natur',`
 Tier|Grottenolm|Forschende schätzen, dass er bis zu 100 Jahre alt werden kann.|Ich kann jahrelang ohne Futter auskommen.|Früher hielten mich manche für das Junge eines Drachen.|Ich bin blass, blind und trage mein Leben lang Kiemen.|Ich bin ein Lurch aus den Höhlen Sloweniens.|Mein erster Namensteil ist ein anderes Wort für Höhle.
@@ -494,4 +561,134 @@ Tier|Mauersegler|Seine Jungen lassen sich aus dem Nest fallen und fliegen sofort
 Tier|Regenwurm|In einer guten Wiese leben Hunderte pro Quadratmeter.|Ich habe weder Augen noch Lunge und atme durch die Haut.|Charles Darwin schrieb ein ganzes Buch über meine Arbeit.|Ich bin Männchen und Weibchen zugleich.|Ich lockere den Gartenboden und fresse welkes Laub.|Wenn es giesst, siehst du mich auf dem Trottoir, und Angler mögen mich.
 Ding|Mistel|Ihre Beeren sind so klebrig, dass man daraus früher Vogelleim machte.|Die Druiden sollen mich mit goldener Sichel geschnitten haben.|Vögel verbreiten meine klebrigen Samen.|Ich bin im Winter grün, während mein Wirt kahl dasteht.|Ich wachse als Kugel hoch oben in Bäumen und zapfe sie an.|An Weihnachten hängt man mich auf und küsst sich darunter.
 Ding|Bernstein|In seinem Innern bleiben manchmal Mücken, Ameisen oder sogar Federn erhalten.|Die alten Griechen nannten mich Elektron.|Ich schwimme in stark salzigem Wasser.|Aus mir bestand ein ganzes Prunkzimmer bei Sankt Petersburg.|Ich trage oft uralte Insekten in mir.|Ich bin goldgelbes, versteinertes Harz von der Ostsee.
+Tier|Kuckuck|Der Teufel wird in Redensarten durch ihn ersetzt.|Haarige Raupen, die andere verschmähen, fresse ich besonders gern.|Den Winter verbringe ich im tropischen Afrika.|Kaum geschlüpft, werfe ich meine Stiefgeschwister aus dem Nest.|Meine Eier lasse ich von anderen ausbrüten.|Ich rufe meinen eigenen Namen und wohne auch in Schwarzwälder Uhren.
+Tier|Steinbock|Die ersten Tiere für die Schweiz liess man ab 1906 aus Italien herausschmuggeln.|Früher machte man aus fast jedem Teil von mir Medizin, und das bekam mir schlecht.|Nur am Gran Paradiso überlebte ein kleiner Rest von uns.|Bei den Männchen können die Hörner rund einen Meter lang werden.|Ich klettere über Staumauern und Felswände, als gäbe es keine Schwerkraft.|Ich bin ein Sternzeichen und stehe im Wappen von Graubünden.
+Ding|Löwenzahn|Ein Verwandter aus Kasachstan liefert Kautschuk für Veloreifen.|Aus meiner gerösteten Wurzel machte man in Notzeiten Kaffee-Ersatz.|Auf Französisch erinnert mein Name ans Bettnässen.|Meine jungen Blätter landen im Frühlingssalat.|Aus meinen gelben Blüten kocht man einen Sirup, der an Honig erinnert.|Am Schluss werde ich zur Pusteblume.
+Ding|Blitz|In der Schweiz sieht man ihn im Tessin besonders oft.|Im Sand hinterlasse ich manchmal Röhren aus Glas.|Meistens bin ich nur wenige Zentimeter dick, aber kilometerlang.|Ich bin rund fünfmal so heiss wie die Oberfläche der Sonne.|Benjamin Franklin erfand gegen mich eine Stange fürs Dach.|Kurz nach mir donnert es.
+Ding|Regenbogen|Der zweite, schwächere Bogen darüber zeigt die Farben in umgekehrter Reihenfolge.|Deine Nachbarin sieht streng genommen nie genau denselben wie du.|In der nordischen Sage war ich die Brücke zu den Göttern.|Wer mich sehen will, muss die Sonne im Rücken haben.|An meinem Ende soll ein Topf voll Gold stehen.|Ich bin bunt und brauche Sonne und Tropfen zugleich.
+Tier|Biber|Er kann rund eine Viertelstunde unter Wasser bleiben.|Meine Zähne sind orange, weil Eisen darin steckt.|In der Fastenzeit galt ich früher als Fisch und durfte auf den Teller.|In der Schweiz war ich ausgerottet, ab 1956 setzte man mich wieder aus.|Mein Schwanz ist platt und voller Schuppen.|Ich fälle Bäume und baue Dämme.
+Ort|Vesuv|An seinen Hängen wächst der Wein «Lacryma Christi».|Mein letzter Ausbruch war 1944, mitten im Krieg.|Für die Bahn auf meinen Gipfel schrieb man das Lied «Funiculì, Funiculà».|Rund um mich herum wohnen Hunderttausende, obwohl ich nur schlafe.|Von mir aus sieht man den ganzen Golf von Neapel.|Im Jahr 79 begrub ich Pompeji unter Asche.
+Ding|Diamant|Bei genug Hitze und Sauerstoff verbrennt er zu Kohlendioxid.|Meistens entstand ich mehr als hundert Kilometer unter deinen Füssen.|Ich bestehe aus demselben Element wie eine Bleistiftmine.|Mein Gewicht gibt man in Karat an.|Ich ritze jedes andere natürliche Mineral.|Marilyn Monroe besang mich als besten Freund der Frau.
+Tier|Eichhörnchen|Eine graue Verwandte aus Amerika verdrängt es in England.|Meine Hinterfüsse kann ich nach hinten drehen, darum klettere ich auch kopfüber den Stamm hinunter.|Mein Nest nennt man Kobel, und ich habe gern mehrere davon.|Im Winter wachsen mir Pinsel an den Ohren.|Einen Teil meiner Vorräte finde ich nie wieder, daraus wachsen dann Bäume.|Ich habe einen buschigen Schwanz und sammle Nüsse.
+Tier|Elefant|Seine Backenzähne werden im Leben fünfmal ersetzt.|Mit den Füssen spüre ich Rufe, die kilometerweit durch den Boden wandern.|Ich trage mein Kind rund 22 Monate im Bauch.|Mit Hannibal zog ich über die Alpen.|Meine Ohren sind auch eine Klimaanlage.|Ich bin das grösste Landtier und habe einen Rüssel.
+Ding|Kaktus|Einer davon liefert die Drachenfrucht.|Fast alle meine Arten stammen aus Amerika.|Auf der Flagge von Mexiko sitzt ein Adler auf mir.|Meine Blätter habe ich zu Dornen umgebaut.|Bei mir verzeihst du dir, wenn du wochenlang nicht giesst.|Ich steche und stehe trotzdem auf vielen Fensterbrettern.
+Tier|Storch|Zum Kühlen spritzt er sich Kot auf die Beine.|Ich habe kaum eine Stimme und mache darum anders Lärm.|1950 brütete ich in der Schweiz nicht mehr, in Altreu holte man mich zurück.|Mein Nest auf dem Kirchendach kann Hunderte Kilo wiegen.|Ich klappere mit dem Schnabel.|Angeblich bringe ich die Babys.
+Tier|Zecke|Mit einem Organ an den Vorderbeinen riecht sie ihre Opfer.|In meinem ganzen Leben brauche ich nur etwa drei Mahlzeiten.|Als Larve habe ich sechs Beine, später acht.|Ich warte im hohen Gras, bis jemand vorbeistreift.|Gegen eine der Krankheiten, die ich übertrage, kannst du dich impfen lassen.|Nach dem Waldspaziergang suchst du mich in der Kniekehle.
+Ding|Edelweiss|Seine nächsten Verwandten wachsen in den Hochebenen Asiens.|Was du für meine Blütenblätter hältst, sind in Wahrheit Hochblätter.|Ein feiner Filz schützt mich vor dem Austrocknen.|Höhere Offiziere der Schweizer Armee tragen mich als Stern auf dem Rangabzeichen.|In «The Sound of Music» singt man ein Lied über mich.|Ich bin der weisse Stern unter den Alpenblumen.
+Tier|Lachs|Bis Basel schwamm er früher in Massen den Rhein hinauf.|Meinen Geburtsort finde ich mit der Nase wieder.|Ich komme im Süsswasser zur Welt und werde im Meer gross.|Viele von uns sterben kurz nach der Hochzeit.|Ich springe Wasserfälle hoch, wo oben manchmal ein Bär wartet.|Geräuchert liege ich rosa auf deinem Brunch-Toast.
+Ding|Fliegenpilz|Rentiere fressen ihn mit Genuss.|Am liebsten lebe ich in Partnerschaft mit Birken oder Fichten.|Heftiger Regen kann mir die Tupfen vom Kopf waschen.|Früher legte man mich in gesüsste Milch, um Insekten loszuwerden.|An Silvester bringe ich aus Marzipan Glück, im Wald Bauchweh.|Ich trage einen roten Hut mit weissen Punkten.
+`);
+fragen('wand','natur',`
+Kinderstube|Namen für Tierkinder|Wie heisst das frisch geschlüpfte Kind der Henne?|Küken|Wie heisst das Junge der Stute?|Fohlen|Wie heisst das gepunktete Junge des Rehs?|Kitz|Wie heisst das gestreifte Junge des Wildschweins?|Frischling|Wie heisst die dicke, weisse Larve des Maikäfers?|Engerling
+Er und Sie|Männchen und Weibchen|Wie heisst eine männliche Katze?|Kater|Wie heisst ein weibliches Pferd?|Stute|Wie heisst eine männliche Biene?|Drohne|Wie heisst das Männchen der Stockente?|Erpel|Wie nennen Jäger einen weiblichen Fuchs?|Fähe
+Bauen ohne Baugesuch|Wohnungen der Tiere|Worin brüten die meisten Singvögel ihre Eier aus?|Nest|Wie heisst die unterirdische Wohnung von Fuchs und Dachs?|Bau|Wie heisst das riesige Nest eines Adlers?|Horst|Wie heisst das kugelige Nest des Eichhörnchens?|Kobel|Wie heisst die flache Mulde, in die sich der Feldhase duckt?|Sasse
+Acht Beine, null Angst|Alles über Spinnen|Was spinnt eine Kreuzspinne, um Fliegen zu fangen?|Netz|Welche giftige Spinne heisst wie eine Frau in Trauer?|Schwarze Witwe|Welche kleine Spinne baut kein Fangnetz und hüpft ihre Beute einfach an?|Springspinne|Welche haarige Spinne hat ihren Namen von der italienischen Stadt Taranto?|Tarantel|Wie heissen die Kieferklauen der Spinnen in der Fachsprache?|Cheliceren
+Zähne zeigen|Haie und ihre Verwandten|Welche Körperteile ersetzt ein Hai sein Leben lang immer wieder?|Zähne|In welchem Spielberg-Film sorgt ein Hai am Badestrand von Amity für Panik?|Der weisse Hai|Welcher Hai heisst wegen seiner Streifen wie eine Raubkatze?|Tigerhai|Welche flachen Verwandten der Haie gleiten wie fliegende Teppiche durchs Meer?|Rochen|Welcher Hai aus dem kalten Norden wird vermutlich älter als 250 Jahre?|Grönlandhai (Eishai)
+Bitte anschnallen|Besondere Vögel|Welcher Vogel schlägt mit seinen Schwanzfedern ein Rad?|Pfau|Welcher Vogel wird erst durch sein Futter rosa?|Flamingo|Welcher Winzling schwirrt beim Trinken vor der Blüte auf der Stelle?|Kolibri|Welcher Meeresvogel hat die grösste Flügelspannweite?|Wanderalbatros (Albatros)|Welcher langbeinige Greifvogel Afrikas jagt zu Fuss und tritt Schlangen tot?|Sekretär
+Hut ab|Pilze|Welcher Pilz liegt das ganze Jahr in Weiss oder Braun im Laden?|Champignon|Welchen teuren Pilz erschnüffeln Hunde unter der Erde?|Trüffel|Womit vermehren sich Pilze anstelle von Samen?|Sporen|Welchen Pilz mit riesigem Schirm kann man panieren wie ein Schnitzel?|Parasol (Riesenschirmling)|Wie heisst die Partnerschaft zwischen Pilzen und Baumwurzeln?|Mykorrhiza
+Auf dem Holzweg|Bäume|Aus dem Saft welches Baums macht man in Kanada Sirup?|Ahorn|Welcher Baum lässt seine langen Zweige am Seeufer bis ins Wasser hängen?|Trauerweide (Weide)|Welcher Baum trägt im Frühling Blütenkerzen und im Herbst braune Kugeln, die man nicht essen kann?|Rosskastanie|Welcher dicke Baum Afrikas speichert Wasser im Stamm?|Affenbrotbaum (Baobab)|Welcher giftige Nadelbaum lieferte früher das beste Holz für Langbogen?|Eibe
+Steinreich|Edelsteine|Welcher Edelstein ist der härteste?|Diamant|Welcher Edelstein ist rot und reimt sich auf «Kamin»?|Rubin|Welcher grüne Edelstein kommt oft aus Kolumbien?|Smaragd|Wie heisst violetter Quarz?|Amethyst|Zu welchem Mineral gehören Rubin und Saphir?|Korund
+Dicke Luft|Wind und Wetter|Wie heissen die Eiskörner, die im Sommergewitter Autos verbeulen?|Hagel|Welcher kalte Nordostwind pfeift durchs Schweizer Mittelland?|Bise|Welche Luftschicht schützt uns vor der UV-Strahlung der Sonne?|Ozonschicht|Welcher kalte Wind fegt durchs untere Rhonetal ans Mittelmeer?|Mistral|Wie heisst die mächtige Gewitterwolke in der Fachsprache?|Cumulonimbus
+Leider vergriffen|Ausgestorbene Tiere|Welcher zottelige Verwandte des Elefanten lebte in der Eiszeit?|Mammut|Welcher plumpe Vogel von Mauritius konnte nicht fliegen?|Dodo|Welche Raubkatze der Urzeit hatte riesige, gebogene Eckzähne?|Säbelzahntiger (Säbelzahnkatze)|Welches Wildrind ist der Urahn unserer Kühe?|Auerochse (Ur)|Welcher gestreifte Beuteljäger starb 1936 in einem Zoo in Hobart aus?|Beutelwolf (Tasmanischer Tiger)
+Finger weg!|Gift in der Natur|Welche Pflanze verpasst nackten Wädli juckende Quaddeln?|Brennnessel|Welches Tier trägt seinen Giftstachel am Schwanz und leuchtet im UV-Licht?|Skorpion|Welche giftige Gartenblume liefert einen Wirkstoff fürs Herz?|Fingerhut|Welcher Fisch darf in Japan nur von geprüften Köchen zubereitet werden?|Kugelfisch (Fugu)|Welche Bergpflanze mit helmförmigen Blüten gilt als giftigste Europas?|Eisenhut
+Nachtschicht|Tiere der Dunkelheit|Welches Säugetier flattert nachts mit Ultraschall durch den Garten?|Fledermaus|Welche Vögel können den Kopf um rund 270 Grad drehen?|Eulen|Welcher Käfer blinkt an Sommerabenden im Gebüsch?|Glühwürmchen (Leuchtkäfer)|Welches Tier heisst in der Fabel Grimbart?|Dachs|Welcher Lemur klopft Äste ab und angelt Larven mit dem dünnen Mittelfinger?|Aye-Aye (Fingertier)
+Down Under|Tiere aus Australien|Welches Tier hüpft mit dem Jungen im Beutel durchs Land?|Känguru|Wie heisst der australische Wildhund?|Dingo|Welches Tier hinterlässt würfelförmigen Kot?|Wombat|Welcher Vogel tönt, als würde er sich kaputtlachen?|Kookaburra (Lachender Hans)|Welcher Laufvogel hat einen blauen Hals und einen Helm auf dem Kopf?|Kasuar
+Nah am Wasser gebaut|Leben im Meer|Welches ist das grösste Tier der Welt?|Blauwal|Welches Meerestier hat meistens fünf Arme und keinen Kopf?|Seestern|Bei welchem Fisch wird das Männchen schwanger?|Seepferdchen|Welcher Wal trägt einen langen, gedrehten Stosszahn?|Narwal|Welcher Kopffüsser lebt in einer aufgerollten Schale mit Gaskammern?|Nautilus (Perlboot)
+Bei Fuss!|Hunderassen|Welcher Hund ist weiss mit schwarzen Tupfen?|Dalmatiner|Welcher Schweizer Hund wurde als Lawinenretter berühmt?|Bernhardiner|Welcher kurzbeinige Hund wurde für die Jagd im Dachsbau gezüchtet?|Dackel|Welcher schwarz-weiss-braune Hund zog früher Milchkarren in die Käserei?|Berner Sennenhund|Welche Rasse aus China hat eine blauschwarze Zunge?|Chow-Chow
+Schnurrhaar-Alarm|Katzen, gross und klein|Welche Raubkatze trägt eine Mähne?|Löwe|Welche Katze mit Pinselohren lebt wieder in Schweizer Wäldern?|Luchs|Wie nennt man einen Leoparden mit schwarzem Fell?|Schwarzer Panther (Panther)|Welche Katzenrasse ist nach dem alten Namen Thailands benannt?|Siamkatze|Welche Raubkatze Südamerikas knackt sogar Schädel von Kaimanen?|Jaguar
+Tierisch laut|Tiere und ihre Stimmen|Welches Tier kräht frühmorgens auf dem Miststock?|Hahn|Was macht eine Katze, wenn sie zufrieden vor sich hin vibriert?|Schnurren|Welches Tier röhrt im Herbst durch den Wald?|Hirsch|Wer warnt in den Alpen die ganze Sippe mit einem schrillen Pfiff?|Murmeltier|Welches Huftier bellt im Schweizer Wald wie ein heiserer Hund, wenn es erschrickt?|Reh
+`);
+fragen('reihe','natur',`
+Sortiere diese Tiere nach der Dauer ihrer Trächtigkeit|am kürzesten|am längsten|Goldhamster=rund 16 Tage;Kaninchen=rund 31 Tage;Hund=rund 63 Tage;Schaf=rund 150 Tage;Pferd=rund 340 Tage
+Sortiere diese Tiere nach ihrem Spitzentempo|am langsamsten|am schnellsten|Weinbergschnecke=rund 0.003 km/h;Riesenschildkröte=rund 0.3 km/h;Hausmaus=rund 13 km/h;Hauskatze=rund 48 km/h;Gepard=rund 100 km/h
+Sortiere diese Tiere danach, wie alt sie ungefähr werden|am wenigsten alt|am ältesten|Hausmaus=rund 2 Jahre;Meerschweinchen=rund 7 Jahre;Hauskatze=rund 15 Jahre;Afrikanischer Elefant=rund 65 Jahre;Galápagos-Riesenschildkröte=über 100 Jahre
+Sortiere diese Tiere nach der Anzahl ihrer Beine|am wenigsten|am meisten|Strauss=2 Beine;Pferd=4 Beine;Marienkäfer=6 Beine;Skorpion=8 Beine;Flusskrebs=10 Beine
+Sortiere diese Tiere nach der Zahl ihrer Augen|am wenigsten|am meisten|Regenwurm=0 Augen;Hauskatze=2 Augen;Honigbiene=5 Augen;Kreuzspinne=8 Augen;Jakobsmuschel=bis zu 200 Augen
+Sortiere diese Säugetiere nach ihrem Gewicht|am leichtesten|am schwersten|Etruskerspitzmaus=rund 2 Gramm;Hausmaus=rund 20 Gramm;Eichhörnchen=rund 300 Gramm;Igel=rund 1 Kilo;Dachs=rund 10 Kilo
+Sortiere diese Dinosaurier nach ihrer Körperlänge|am kürzesten|am längsten|Compsognathus=rund 1 Meter;Velociraptor=rund 2 Meter;Triceratops=rund 8.5 Meter;Tyrannosaurus=rund 12.5 Meter;Diplodocus=rund 26 Meter
+Sortiere diese Minerale nach ihrer Härte auf der Mohs-Skala|am weichsten|am härtesten|Talk=Härte 1;Kalzit=Härte 3;Apatit=Härte 5;Quarz=Härte 7;Diamant=Härte 10
+Sortiere diese Erdzeitalter nach ihrem Beginn|am ältesten|am jüngsten|Kambrium=vor rund 540 Mio. Jahren;Karbon=vor rund 360 Mio. Jahren;Trias=vor rund 252 Mio. Jahren;Jura=vor rund 201 Mio. Jahren;Kreide=vor rund 145 Mio. Jahren
+Sortiere diese Vulkane nach ihrer Höhe|am niedrigsten|am höchsten|Stromboli=924 Meter;Vesuv=1281 Meter;Ätna=rund 3400 Meter;Popocatépetl=rund 5400 Meter;Ojos del Salado=6893 Meter
+Sortiere diese Vulkanausbrüche nach dem Jahr|am frühesten|am spätesten|Vesuv begräbt Pompeji=79;Tambora in Indonesien=1815;Krakatau in Indonesien=1883;Mount St. Helens in den USA=1980;Eyjafjallajökull in Island=2010
+Sortiere diese Tiere nach ihrer grössten Tauchtiefe|am wenigsten tief|am tiefsten|Eisvogel=rund 1 Meter;Seeotter=rund 100 Meter;Kaiserpinguin=564 Meter;Pottwal=rund 2000 Meter;Cuvier-Schnabelwal=2992 Meter
+Wer schläft wie lange? Sortiere nach Stunden pro Tag|am kürzesten|am längsten|Wilder Elefant=rund 2 Stunden;Kuh=rund 4 Stunden;Mensch=rund 8 Stunden;Hauskatze=rund 13 Stunden;Koala=rund 20 Stunden
+Sortiere diese Säugetiere nach der Zahl ihrer Zähne|am wenigsten|am meisten|Maus=16 Zähne;Kaninchen=28 Zähne;Mensch=32 Zähne;Hund=42 Zähne;Nordamerikanisches Opossum=50 Zähne
+Wessen Herz schlägt wie schnell? Sortiere nach dem Ruhepuls|am langsamsten|am schnellsten|Elefant=rund 30 pro Minute;Mensch=rund 70 pro Minute;Hauskatze=rund 150 pro Minute;Meerschweinchen=rund 250 pro Minute;Maus=rund 600 pro Minute
+Sortiere diese Gehölze danach, wie hoch sie werden können|am niedrigsten|am höchsten|Krautweide=rund 5 Zentimeter;Haselstrauch=rund 5 Meter;Hängebirke=rund 25 Meter;Fichte=rund 50 Meter;Küstenmammutbaum=rund 116 Meter
+Sortiere diese Bäume danach, wie alt sie werden können|am wenigsten alt|am ältesten|Birke=rund 120 Jahre;Rotbuche=rund 300 Jahre;Linde=rund 1000 Jahre;Riesenmammutbaum=rund 3200 Jahre;Langlebige Kiefer=rund 4800 Jahre
+Wann blüht was im Mittelland? Sortiere übers Jahr|am frühesten|am spätesten|Schneeglöckchen=Februar;Kirschbaum=April;Schwarzer Holunder=Juni;Sonnenblume=August;Herbstzeitlose=September
+Sortiere diese Vögel nach ihrer Flügelspannweite|am kleinsten|am grössten|Zaunkönig=rund 15 Zentimeter;Amsel=rund 36 Zentimeter;Mäusebussard=rund 120 Zentimeter;Steinadler=rund 210 Zentimeter;Wanderalbatros=rund 330 Zentimeter
+Wer flattert wie schnell? Sortiere nach Flügelschlägen|am langsamsten|am schnellsten|Weissstorch=2 bis 3 pro Sekunde;Kohlweissling=rund 10 pro Sekunde;Grosse Libelle=rund 30 pro Sekunde;Honigbiene=rund 230 pro Sekunde;Stechmücke=rund 500 pro Sekunde
+Sortiere diese Vögel nach ihrer Brutdauer|am kürzesten|am längsten|Amsel=rund 13 Tage;Huhn=21 Tage;Weissstorch=rund 33 Tage;Steinadler=rund 44 Tage;Wanderalbatros=rund 78 Tage
+Seit wann lebt das Tier beim Menschen? Sortiere|am längsten|am kürzesten|Hund=seit rund 15’000 Jahren;Schaf=seit rund 10’000 Jahren;Pferd=seit rund 4’200 Jahren;Truthahn=seit rund 2’000 Jahren;Goldhamster=seit rund 100 Jahren
+Sortiere nach dem Jahr der Rückkehr in die freie Schweizer Natur|am frühesten|am spätesten|Steinbock=1911;Biber=1956;Luchs=1971;Wolf=1995;Braunbär=2005
+Sortiere danach, wie heiss es dort wird|am kühlsten|am heissesten|Brutnest im Bienenstock=rund 35 Grad;Wasser im Kochtopf=rund 100 Grad;Lava auf Hawaii=rund 1’150 Grad;Erdkern=rund 5’500 Grad;Blitzkanal=rund 30’000 Grad
+`);
+fragen('raus','natur',`
+Blauwal;Delfin;Schwertwal|Walhai|Die drei anderen sind Säugetiere und müssen zum Atmen auftauchen. Der Walhai ist ein Fisch.
+Garnele;Languste;Hummer|Jakobsmuschel|Die drei anderen sind Krebstiere mit Beinen und Fühlern. Die Jakobsmuschel ist ein Weichtier.
+Blaumeise;Kohlmeise;Tannenmeise|Ameise|Die drei anderen sind Vögel. In der Ameise steckt nur das Wort Meise.
+Fichte;Weisstanne;Waldföhre|Lärche|Die drei anderen sind immergrün. Die Lärche wirft im Herbst alle Nadeln ab.
+Elefant;Walross;Narwal|Nashorn|Die drei anderen tragen Stosszähne, also echte Zähne. Das Horn des Nashorns besteht aus dem Stoff unserer Fingernägel.
+Basalt;Bimsstein;Obsidian|Marmor|Die drei anderen entstehen aus vulkanischer Schmelze. Marmor ist umgewandelter Kalkstein.
+Rubin;Saphir;Smaragd|Bernstein|Die drei anderen sind Minerale. Bernstein ist versteinertes Baumharz.
+Fliegenpilz;Knollenblätterpilz;Satansröhrling|Steinpilz|Die drei anderen sind giftig. Der Steinpilz gehört in den Risotto.
+Kreuzotter;Aspisviper;Hornotter|Ringelnatter|Die drei anderen sind giftige Vipern. Die Ringelnatter ist harmlos.
+Zauneidechse;Gecko;Chamäleon|Feuersalamander|Die drei anderen sind Reptilien. Der Feuersalamander ist ein Amphibium.
+Biene;Wespe;Hornisse|Schwebfliege|Die drei anderen haben vier Flügel und können stechen. Die Schwebfliege verkleidet sich nur so.
+Tulpe;Narzisse;Krokus|Sonnenblume|Die drei anderen treiben im Frühling aus Zwiebel oder Knolle. Die Sonnenblume wächst aus dem Samen und blüht im Sommer.
+Rothirsch;Reh;Elch|Gämse|Die drei anderen tragen ein Geweih, das jedes Jahr abfällt. Die Gämse behält ihre Hörner.
+Seelöwe;Seehund;See-Elefant|Seepferdchen|Die drei anderen sind Robben. Das Seepferdchen ist ein Fisch.
+Mauersegler;Rauchschwalbe;Nachtigall|Haussperling|Die drei anderen sind Zugvögel und überwintern in Afrika. Der Spatz bleibt da.
+Triceratops;Stegosaurus;Brachiosaurus|Tyrannosaurus|Die drei anderen frassen Pflanzen. Der Tyrannosaurus frass eher sie.
+Diplodocus;Velociraptor;Iguanodon|Ichthyosaurus|Die drei anderen sind Dinosaurier. Der Ichthyosaurus war ein Meeresreptil und zählt nicht dazu.
+Föhn;Mistral;Bora|Tornado|Die drei anderen sind Winde einer bestimmten Region. Ein Tornado ist ein Wirbelsturm.
+Cumulus;Cirrus;Stratus|Citrus|Die drei anderen sind Wolken. Citrus ist die Gattung von Zitrone und Orange.
+Haselnuss;Eichel;Buchecker|Erdnuss|Die drei anderen sind Nussfrüchte von Bäumen und Sträuchern. Die Erdnuss ist eine Hülsenfrucht und reift im Boden.
+Karpfen;Hecht;Egli|Hering|Die drei anderen schwimmen in Schweizer Seen. Der Hering ist ein Meeresfisch.
+Schimpanse;Gorilla;Bonobo|Pavian|Die drei anderen sind Menschenaffen ohne Schwanz. Der Pavian hat einen.
+Uhu;Waldkauz;Schleiereule|Turmfalke|Die drei anderen sind Eulen. Der Turmfalke jagt am Tag.
+Efeu;Hopfen;Waldrebe|Rhododendron|Die drei anderen sind Kletterpflanzen. Der Rhododendron steht als Strauch auf eigenen Beinen.
+Kaninchen;Feldhase;Schneehase|Meerschweinchen|Die drei anderen sind Hasenartige. Das Meerschweinchen ist ein Nagetier.
+Krake;Kalmar;Nautilus|Seestern|Die drei anderen sind Kopffüsser. Der Seestern ist ein Stachelhäuter und hat nicht einmal einen Kopf.
+Regenwurm;Blutegel;Wattwurm|Engerling|Die drei anderen sind Ringelwürmer. Der Engerling wird einmal ein Käfer.
+Fingerhut;Eisenhut;Maiglöckchen|Gänseblümchen|Die drei anderen sind stark giftig. Das Gänseblümchen darf in den Salat.
+`);
+fragen('emoji','natur',`
+Zusammengesetztes Wort|👃📯|Nashorn|Schweres Tier aus Afrika und Asien, das man besser nicht reizt.
+Zusammengesetztes Wort|🖋️🐟|Tintenfisch|Schreibt keine Briefe, hätte aber den Vorrat dafür.
+Zusammengesetztes Wort|👄🤾|Maulwurf|Er ruiniert jeden perfekten Rasen.
+Zusammengesetztes Wort|🔥🦎|Feuersalamander|Schwarz-gelber Waldbewohner, der Regen liebt.
+Zusammengesetztes Wort|🌕🐟|Mondfisch|Tonnenschwerer Meeresbewohner, rund wie eine Scheibe.
+Zusammengesetztes Wort|🐦🕷️|Vogelspinne|Acht haarige Beine, für viele ein Albtraum.
+Begriff|🙏⛪🦗|Gottesanbeterin|Sie wirkt fromm, ist aber eine eiskalte Jägerin.
+Zusammengesetztes Wort|🦚👁️|Pfauenauge|Schmetterling, der auf den Flügeln zurückstarrt.
+Zusammengesetztes Wort|🐈🌿|Katzenminze|Ein Kraut, das Stubentiger schwindlig macht.
+Redewendung|🐄⬅️🧊|Die Kuh vom Eis holen|Ein heikles Problem gerade noch lösen.
+Redewendung|🐔😂🐔🤣|Da lachen ja die Hühner|So lächerlich ist der Vorschlag.
+Redewendung|🪰🪰1️⃣👋💥|Zwei Fliegen mit einer Klappe schlagen|Sehr effizient: einmal arbeiten, doppelt erledigt.
+Redewendung|1️⃣🐦❌☀️🏖️|Eine Schwalbe macht noch keinen Sommer|Ein gutes Zeichen allein beweist noch nichts.
+Redewendung|🥰🦋🦋🦋|Schmetterlinge im Bauch haben|Dieses Kribbeln kennt jeder, der frisch verliebt ist.
+`);
+fragen('finale','natur',`
+Welches Metall transportiert im Blut des Kraken den Sauerstoff?|Kupfer|Darum ist Krakenblut blau. Bei uns erledigt das Eisen den Job, und das Blut wird rot.
+Welches Tier steckt nach der gängigsten Erklärung im Namen der Kanarischen Inseln?|Hund|Lateinisch «canis» heisst Hund. So erklärte es schon Plinius, ganz sicher ist es nicht. Der Kanarienvogel heisst jedenfalls nach den Inseln.
+Wie heisst der Superkontinent, auf dem die ersten Dinosaurier lebten?|Pangäa|Man hätte damals zu Fuss von der heutigen Schweiz bis in die Antarktis spazieren können.
+Nach welchem deutschen Naturforscher heisst die kalte Meeresströmung vor Peru?|Alexander von Humboldt|Nach ihm heissen auch ein Pinguin, ein Kalmar und sogar ein Gebiet auf dem Mond.
+Welcher Laubbaum starb im 20. Jahrhundert fast überall in Europa an einem Pilz, den Käfer verbreiten?|Ulme|Weil Forscherinnen in den Niederlanden den Erreger fanden, heisst die Krankheit englisch «Dutch elm disease».
+Welcher Schwede führte die zweiteiligen lateinischen Namen für Tiere und Pflanzen ein?|Carl von Linné|Ein unscheinbares Unkraut taufte er nach seinem Kritiker Siegesbeck: Siegesbeckia.
+Welcher Vogel hat Augen, die grösser sind als sein Gehirn?|Strauss|Jedes Auge misst rund fünf Zentimeter. Kein anderes Landtier hat grössere.
+Welches Insekt liefert den roten Farbstoff Karmin?|Schildlaus (Cochenille)|Die Läuse sitzen auf Kakteen. Als E 120 färben sie Süssigkeiten und Lippenstifte.
+Welche Gans überquert auf ihrem Zug den Himalaja?|Streifengans|Gemessen wurden Flüge auf über 7’000 Metern. Ihr Blut bindet Sauerstoff besonders gut.
+Welcher Forscher stellte 1912 die Theorie der wandernden Kontinente vor?|Alfred Wegener|Der Meteorologe wurde lange belächelt. Er starb 1930 in Grönland, Jahrzehnte bevor man ihm recht gab.
+Welche Robbe jagt in der Antarktis Pinguine und heisst wie eine Raubkatze?|Seeleopard|Einem Fotografen bot ein Weibchen 2006 tagelang Pinguine an, als müsste es ihn füttern.
+Welcher Käfer ist der grösste Mitteleuropas?|Hirschkäfer|Sein Geweih ist ein riesiger Oberkiefer. Zum Beissen taugt es kaum, zum Ringen umso mehr.
+Welches Gas aus Vulkanen und Schwefelquellen stinkt nach faulen Eiern?|Schwefelwasserstoff|Tückisch: In hoher Konzentration betäubt es die Nase, und man riecht die Gefahr nicht mehr.
+Welche fleischfressende Pflanze lässt Insekten in einen Krug voller Verdauungssaft rutschen?|Kannenpflanze|Auf Borneo benutzen Spitzhörnchen manche Arten als WC und düngen sie damit.
+Welches Reptil der Galápagos-Inseln weidet Algen im Meer ab?|Meerechse|Überschüssiges Salz niest sie aus. Oft trocknet es als weisse Perücke auf dem Kopf.
+In der Rinde welches Baums steckt ein natürlicher Verwandter von Aspirin?|Weide|Schon in der Antike nutzte man sie gegen Schmerzen. Von ihrem Namen «Salix» kommt die Salicylsäure.
+Welcher Pilz bildet in Oregon eines der grössten Lebewesen der Erde?|Hallimasch|Sein Geflecht ist fast zehn Quadratkilometer gross und wohl mehrere tausend Jahre alt.
+Zu welcher Baumart gehört der Wald «Pando» in Utah, der ein einziges Lebewesen ist?|Zitterpappel (Espe)|Rund 47’000 Stämme teilen sich ein einziges Wurzelwerk.
+Welche Giftschlange baut für ihre Eier ein Nest aus Laub?|Königskobra|Sie bewacht es wochenlang. Ausserdem ist sie die längste Giftschlange der Welt.
+Welches seltene Metall in einer Tonschicht verriet den Asteroiden, der die Dinosaurier traf?|Iridium|Es ist auf der Erde sehr selten, in Asteroiden häufiger. Die Spur fanden 1980 Vater und Sohn Alvarez.
 `);

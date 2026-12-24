@@ -340,6 +340,46 @@ fragen('blitz','koerper',`
 3|Wie heisst der Fachbegriff für Nasenbluten?|Epistaxis
 3|Welcher Knochen heisst medizinisch «Scapula»?|Schulterblatt
 3|Wie heisst die Angst, lebendig begraben zu werden?|Taphephobie
+1|Welches Körperteil rümpft man, wenn etwas stinkt?|Nase
+1|Welches Gerät zeigt an, ob man Fieber hat?|Fieberthermometer
+1|Womit putzt man sich bei Schnupfen die Nase?|Taschentuch
+1|Ergänze die Redensart: Er ist mit allen … gewaschen?|Wassern
+1|Welche Körperteile schlottern sprichwörtlich vor Angst?|Knie
+1|Womit nimmt man im Bad einen Splitter aus dem Finger?|Pinzette
+1|Was bekommt man, wenn man zu lange ohne Creme in der Sonne liegt?|Sonnenbrand
+1|Was tut man mit offenem Mund, wenn man müde ist?|Gähnen
+1|Welcher Körperteil verbindet Kopf und Rumpf?|Hals
+1|Wohin sprüht man das Deo?|Unter die Achseln
+2|Wie heisst das Gelenk, das Oberschenkel und Becken verbindet?|Hüfte
+2|Welches Fahrzeug mit zwei grossen Rädern hilft Menschen, die nicht gehen können?|Rollstuhl
+2|Welcher Beruf hilft Frauen bei der Geburt?|Hebamme
+2|Welche Tierchen krabbeln in Schulklassen von Kopf zu Kopf?|Läuse
+2|Wie nennt man das Loch im Zahn mit einem Fachwort?|Karies
+2|Welche Allergie plagt viele, wenn die Gräser blühen?|Heuschnupfen
+2|Welche Untersuchung schiebt einen in eine laute Röhre mit starkem Magnet?|MRI (MRT)
+2|Welcher Arzt untersucht Tote, um die Todesursache zu finden?|Pathologe (Rechtsmediziner)
+2|Mit welchem Schnitt kommen Babys durch die Bauchdecke zur Welt?|Kaiserschnitt
+2|Welches Organ verbindet das ungeborene Kind mit der Mutter?|Plazenta (Mutterkuchen)
+2|Wie heisst der Zettel, mit dem man in der Apotheke Medikamente abholt?|Rezept
+2|Welche Fachleute passen in der Schweiz Brillen an?|Optiker
+2|Welche Behandlung arbeitet mit feinen Nadeln und stammt aus China?|Akupunktur
+2|Welche Krankheit verbreiten in den Tropen Anopheles-Mücken?|Malaria
+2|Wie heisst die weiche Stelle am Schädel eines Neugeborenen?|Fontanelle
+2|Welcher Körperteil heisst auf Englisch «ankle»?|Knöchel (Fussgelenk)
+2|Wie heisst das Bild, das eine Schwangere vom Ungeborenen nach Hause nimmt?|Ultraschallbild
+2|Welche Zeckenkrankheit kündigt sich oft mit einem roten Ring auf der Haut an?|Borreliose
+3|Wie heisst der Kaumuskel in der Fachsprache?|Masseter
+3|Wie heisst der Fachbegriff für Schwindel?|Vertigo
+3|Wie heissen die feinsten Blutgefässe des Körpers?|Kapillaren
+3|Welcher Botenstoff fehlt im Gehirn bei der Parkinson-Krankheit?|Dopamin
+3|Wie heissen die winzigen Lungenbläschen in der Fachsprache?|Alveolen
+3|Welcher Knochen heisst lateinisch «Sternum»?|Brustbein
+3|Welcher Knochen heisst lateinisch «Mandibula»?|Unterkiefer
+3|Welches Fachgebiet behandelt Nieren und Dialyse-Patienten?|Nephrologie
+3|Wie heisst der Knochen am unteren Ende der Wirbelsäule, ein Rest des Schwanzes?|Steissbein
+3|Welcher Fachbegriff steht für zu niedrigen Blutdruck?|Hypotonie
+3|Ein Mangel an welchem Vitamin löst die Krankheit Beriberi aus?|Vitamin B1 (Thiamin)
+3|Wie heisst der Ringmuskel am Magenausgang?|Pförtner (Pylorus)
 `);
 fragen('echt','koerper',`
 n|Vom Knacken mit den Fingern bekommt man Arthrose.|Studien fanden keinen Zusammenhang. Es knacken Gasblasen in der Gelenkflüssigkeit.
@@ -370,6 +410,26 @@ n|George Washington hatte ein Gebiss aus Holz.|Falsch. Seine Prothesen bestanden
 n|Blut in den Venen ist blau.|Falsch. Es ist dunkelrot. Blau wirken die Adern nur, weil die Haut das Licht unterschiedlich zurückwirft.
 n|Kreative Menschen denken mit der rechten Hirnhälfte, logische mit der linken.|Falsch. Einzelne Aufgaben sind zwar verteilt, aber beide Hälften arbeiten bei fast allem zusammen.
 n|Bei Nasenbluten sollte man den Kopf in den Nacken legen.|Falsch. Dann läuft das Blut in den Rachen. Besser nach vorne beugen und die Nasenflügel zudrücken.
+j|Für eine berüchtigte Hirnoperation, die Lobotomie, gab es einen Nobelpreis.|Stimmt. Der Portugiese Egas Moniz bekam ihn 1949. Heute gilt der Eingriff als dunkles Kapitel der Medizin.
+j|Bei einer Nierentransplantation bleiben die alten Nieren meistens im Körper.|Stimmt. Die neue Niere kommt zusätzlich hinein, und zwar unten ins Becken.
+j|Bei manchen gesunden Menschen schlägt das Herz auf der rechten Seite.|Stimmt. Beim Situs inversus sind sogar alle Organe spiegelverkehrt angeordnet. Viele erfahren es nur durch Zufall.
+j|Zu viel Wasser zu trinken, kann lebensgefährlich sein.|Stimmt. Wer in kurzer Zeit viele Liter trinkt, verdünnt das Salz im Blut. Das Gehirn kann dann anschwellen.
+j|Im Körper leben ungefähr so viele Bakterien, wie er eigene Zellen hat.|Stimmt. Es sind je rund 30 bis 40 Billionen. Die oft gehörte Angabe «zehnmal mehr Bakterien» ist überholt.
+j|Ob Ohrenschmalz feucht oder trocken ist, bestimmt vor allem ein einziges Gen.|Stimmt. In Ostasien ist es meistens trocken und krümelig, in Europa meistens feucht.
+j|Ärzte trugen im 19. Jahrhundert oft Schwarz statt Weiss.|Stimmt. Schwarz galt als feierlich. Der weisse Kittel setzte sich erst mit der Idee der Keimfreiheit durch.
+j|Man kann mit nur einer Hälfte des Grosshirns leben.|Stimmt. Bei schwerster Epilepsie wird Kindern manchmal eine Hälfte entfernt oder abgetrennt. Die andere übernimmt vieles.
+j|Der Wirkstoff im Faltenmittel Botox ist eines der stärksten bekannten Gifte.|Stimmt. Er stammt von Bakterien und lähmt Muskeln. In der Medizin nutzt man winzige Mengen.
+j|Die Magensäure ist so stark, dass sich der Magen ohne Schutz selbst verdauen würde.|Stimmt. Eine Schleimschicht schützt die Magenwand, und ihre Zellen erneuern sich alle paar Tage.
+n|Sigmund Freud erhielt den Nobelpreis für Medizin.|Falsch. Er wurde mehrmals vorgeschlagen, ging aber immer leer aus. Dafür bekam er 1930 den Goethepreis.
+n|Bei einer Blinddarm-Operation wird normalerweise der Blinddarm entfernt.|Falsch. Heraus kommt nur der Wurmfortsatz, ein kleines Anhängsel. Der eigentliche Blinddarm bleibt drin.
+n|Wer ein graues Haar ausreisst, bekommt dafür zwei neue.|Falsch. Aus dieser Haarwurzel wächst wieder nur eines nach, und das ist meistens auch grau.
+n|Gebärdensprache ist auf der ganzen Welt gleich.|Falsch. Es gibt weit über hundert. Allein in der Schweiz sind es drei, eine pro grosse Sprachregion.
+n|Antibiotika helfen gegen eine gewöhnliche Erkältung.|Falsch. Erkältungen kommen von Viren, und gegen Viren sind Antibiotika machtlos.
+n|Ohrenkerzen ziehen das Ohrenschmalz heraus.|Falsch. Der braune Rest stammt von der Kerze selbst. Dafür drohen Verbrennungen.
+n|Schürfwunden heilen am besten offen an der Luft.|Falsch. Feucht gehaltene Wunden unter einem Pflaster heilen in der Regel schneller und mit weniger Narben.
+n|Die roten Blutkörperchen des Menschen haben einen Zellkern.|Falsch. Sie werfen ihn beim Reifen ab. So bleibt mehr Platz für den Farbstoff, der den Sauerstoff trägt.
+n|Der Musikantenknochen ist der kleinste Knochen im Arm.|Falsch. Er ist gar kein Knochen. Am Ellbogen trifft man einen Nerv, und darum kribbelt es so fies.
+n|Ein Mensch schluckt im Schlaf rund acht Spinnen pro Jahr.|Falsch. Dafür gibt es keinerlei Belege. Atem und Herzschlag eines Schlafenden schrecken Spinnen eher ab.
 `);
 fragen('bust','koerper',`
 Wie oft schlägt ein Herz an einem Tag ungefähr?|100000|Schläge|1.8|Bei rund 70 Schlägen pro Minute.
@@ -424,6 +484,12 @@ n|Die vier Temperamente der antiken Lehre|Sanguiniker=sanguinisch;Choleriker=cho
 n|Die fünf «Big Five» der Persönlichkeit|Offenheit;Gewissenhaftigkeit;Extraversion;Verträglichkeit;Neurotizismus=emotionale Labilität|Auf Englisch ergibt das Merkwort OCEAN.
 n|Sieben Basisemotionen nach Paul Ekman|Freude=Glück;Wut=Ärger;Ekel;Angst=Furcht;Verachtung;Trauer=Traurigkeit;Überraschung|Ekman untersuchte dafür Gesichtsausdrücke auf der ganzen Welt.
 n|Die fünf Finger einer Hand|Daumen;Zeigefinger;Mittelfinger;Ringfinger;Kleiner Finger|Der Daumen hat nur zwei Glieder, alle anderen drei.
+n|Die fünf klassischen Sinne|Sehen=Sehsinn;Hören=Gehör;Riechen=Geruch;Schmecken=Geschmack;Tasten=Fühlen=Tastsinn|Dazu kommen weitere, etwa Gleichgewicht, Temperatur und Schmerz.
+n|Die fünf Abschnitte der Wirbelsäule|Halswirbelsäule=Hals;Brustwirbelsäule=Brust;Lendenwirbelsäule=Lenden;Kreuzbein=Kreuz;Steissbein=Steiss|Kreuzbein und Steissbein bestehen aus zusammengewachsenen Wirbeln.
+n|Die vier fettlöslichen Vitamine|Vitamin A=A;Vitamin D=D;Vitamin E=E;Vitamin K=K|Der Körper kann sie speichern. Darum kann man sie auch überdosieren.
+j|Die sechs häufigsten Elemente im Körper nach Gewicht|Sauerstoff;Kohlenstoff;Wasserstoff;Stickstoff;Kalzium;Phosphor|Sie machen zusammen rund 99 Prozent des Körpergewichts aus.
+n|Die vier grossen Lappen der Grosshirnrinde|Stirnlappen=Frontallappen;Scheitellappen=Parietallappen;Schläfenlappen=Temporallappen;Hinterhauptslappen=Okzipitallappen|Gesehen wird ganz hinten: Der Hinterhauptslappen verarbeitet, was die Augen liefern.
+n|Die vier Herzklappen|Aortenklappe;Pulmonalklappe;Mitralklappe=Bikuspidalklappe;Trikuspidalklappe|Die beiden typischen Herztöne entstehen vor allem, wenn diese Klappen zugehen.
 `);
 fragen('werbinich','koerper',`
 Person|Sigmund Freud|Seine letzten Lebensmonate verbrachte er im Exil in London.|Als Student schnitt ich in Triest Hunderte Aale auf.|1938 floh ich vor den Nazis nach London.|Ich lebte und arbeitete jahrzehntelang an der Berggasse 19 in Wien.|Ich schrieb «Die Traumdeutung».|Meine Patienten lagen auf der Couch, und ich begründete die Psychoanalyse.
@@ -431,4 +497,131 @@ Person|Wilhelm Conrad Röntgen|Er liess seine Entdeckung nicht patentieren.|Ich 
 Person|Florence Nightingale|Ihr Geburtstag am 12. Mai ist heute der Internationale Tag der Pflege.|Ich wurde nach meiner italienischen Geburtsstadt benannt.|Ich setzte früh auf Statistik und farbige Diagramme.|Im Krimkrieg kümmerte ich mich um verwundete Soldaten.|Man nannte mich «Die Dame mit der Lampe».|Ich gelte als Begründerin der modernen Krankenpflege.
 Figur|Die Zahnfee|In Spanien und Frankreich übernimmt eine Maus diese Arbeit.|Ich arbeite nur nachts und hinterlasse nie eine Quittung.|Dwayne Johnson musste 2010 in einem Film meinen Job machen.|Mein Arbeitsplatz ist unter dem Kopfkissen.|Kinder zwischen fünf und zwölf sind meine besten Kunden.|Für Milchbeisserchen lasse ich Geld da.
 Ding|Heftpflaster|Der Mitarbeiter Earle Dickson kam um 1920 auf die Idee, Klebeband und Mull zu verbinden.|Der Mann hinter mir war Baumwolleinkäufer bei Johnson & Johnson.|Laut Firmenlegende verdanke ich mein Dasein einer Frau, die sich in der Küche ständig verletzte.|Ich habe in der Mitte ein kleines Kissen.|Beim Abziehen gilt: schnell oder langsam, beides ziept.|Ich klebe auf kleinen Schnittwunden.
+Ding|Bauchnabel|Forschende fanden in 60 Exemplaren über 2’000 Arten von Bakterien.|Künstler stritten, ob Adam und Eva mich überhaupt haben durften.|In mir wohnen erstaunlich viele Bakterienarten.|Ich bin eigentlich eine Narbe.|Manche schmücken mich mit einem Piercing.|In mir sammeln sich gern Fusseln vom T-Shirt.
+Ding|Leber|Sie ist das schwerste innere Organ und kann nachwachsen.|Bei Prometheus frass ein Adler an mir.|Wenn man einen Teil von mir spendet, wachse ich wieder nach.|Ich stelle Galle her.|Ich sitze rechts im Oberbauch und baue Gifte ab.|Nach einem feuchtfröhlichen Abend habe ich am meisten zu tun.
+Ding|Gehirn|Es verbraucht rund ein Fünftel der Energie, obwohl es nur etwa zwei Prozent wiegt.|Ich selbst spüre keinen Schmerz.|Im alten Ägypten zog man mich bei der Mumifizierung oft durch die Nase heraus.|Ich schwimme in einer klaren Flüssigkeit.|Ich brauche rund ein Fünftel deiner Energie, auch auf dem Sofa.|Zombies haben mich zum Fressen gern, und du denkst gerade mit mir.
+Ding|Weisheitszahn|Bei manchen Menschen ist er gar nicht erst angelegt.|Bei manchen Menschen gibt es mich gar nie.|In Fachkreisen heisse ich dritter Molar.|Oft liege ich quer und habe zu wenig Platz.|Meist tauche ich erst nach dem 17. Geburtstag auf.|Wenn man mich zieht, gibt es Hamsterbacken, aber dümmer wird man nicht.
+Ding|Brille|Die ersten Exemplare entstanden im späten 13. Jahrhundert in Italien.|Ich entstand im späten 13. Jahrhundert in Italien, noch ohne Bügel.|Früher waren meine Gläser oft aus geschliffenem Bergkristall oder Beryll.|Im Winter laufe ich beim Eintreten gern an.|Oft sucht man mich, obwohl man mich auf dem Kopf hat.|Ich sitze auf der Nase und helfe beim Lesen.
+Ding|Stethoskop|René Laennec erfand es 1816. Das erste bestand aus zusammengerolltem Papier.|Mein Erfinder war Franzose und wollte sein Ohr nicht an die Brust einer Patientin legen.|Ganz am Anfang war ich nur eine Papierrolle, dann ein Holzrohr.|Mein Name bedeutet auf Griechisch etwa «Brust-Betrachter».|Meine Metallscheibe ist oft unangenehm kalt.|Ärztinnen tragen mich um den Hals und hören mit mir das Herz ab.
+Person|Louis Pasteur|Der Chemiker rettete 1885 den neunjährigen Joseph Meister vor der Tollwut.|Ich war kein Arzt, sondern Chemiker.|Ich rettete die französische Seidenindustrie vor einer Raupenkrankheit.|1885 bekam ein von einem Hund gebissener Bub meine neue Impfung.|Ein Institut in Paris trägt meinen Namen.|Auf Milchpackungen steckt mein Name im Wort für kurzes Erhitzen.
+Person|Paracelsus|Von ihm stammt der Gedanke, dass allein die Dosis das Gift ausmacht.|In Basel warf ich 1527 ein ehrwürdiges Medizinbuch ins Feuer.|Ich hielt Vorlesungen auf Deutsch statt auf Latein.|Eigentlich hiess ich Theophrastus von Hohenheim.|Ich kam um 1493 in Einsiedeln zur Welt.|Von mir stammt der Gedanke, dass allein die Dosis das Gift macht.
+Ding|Zunge|Sie besteht aus mehreren Muskeln und trägt Tausende Geschmacksknospen.|Mein Abdruck gilt als so einzigartig wie ein Fingerabdruck.|Ich bestehe aus acht Muskelpaaren und kann mich in fast jede Richtung biegen.|Bei Giraffen bin ich dunkel und fast einen halben Meter lang.|Beim Arzt muss ich raus, während du «Aaa» sagst.|Albert Einstein streckte mich auf einem berühmten Foto heraus.
+`);
+fragen('wand','koerper',`
+Kopfsache|Rund ums Gehirn|Welche Nuss sieht aus wie ein kleines Gehirn?|Walnuss|Welche Kopfschmerzen kommen oft mit Übelkeit und Lichtempfindlichkeit?|Migräne|Welche häufigste Form der Demenz trägt den Namen eines deutschen Arztes?|Alzheimer|Wie heissen die Kontaktstellen zwischen zwei Nervenzellen?|Synapsen|Welche Zellen stützen und versorgen im Gehirn die Nervenzellen?|Gliazellen
+Zahn der Zeit|Zähne und Zahnarzt|Welches Drahtgestell rückt schiefe Zähne gerade?|Zahnspange|Welche Zähne kommen als letzte, wenn überhaupt?|Weisheitszähne|Welcher Stoff in der Zahnpasta schützt den Schmelz vor Karies?|Fluorid|Wie heisst die Entzündung des Zahnfleischs in der Fachsprache?|Gingivitis|Wie heisst die knochenähnliche Schicht unter dem Zahnschmelz?|Dentin (Zahnbein)
+Ganz Ohr|Hören und Ohren|Welcher weiche Teil des Ohrs trägt meistens den Schmuck?|Ohrläppchen|Welche Stäbchen aus dem Bad gehören nicht in den Gehörgang?|Wattestäbchen|Welche dünne Haut im Ohr schwingt mit, wenn Schall ankommt?|Trommelfell|In welcher Einheit gibt man an, wie laut etwas ist?|Dezibel|Wie heisst die Hörschnecke im Innenohr in der Fachsprache?|Cochlea
+Augenblick mal|Sehen und Augen|Was trägt man direkt auf dem Auge, wenn man keine Brille will?|Kontaktlinsen|Wie heissen die Härchen am Rand der Augenlider?|Wimpern|Wie heisst die schwarze Öffnung in der Mitte des Auges?|Pupille|In welcher Einheit gibt man die Stärke einer Brille an?|Dioptrien|Wie heisst der Grüne Star in der Fachsprache?|Glaukom
+Hand drauf|Hände und Finger|Welcher Finger sitzt direkt neben dem Daumen?|Zeigefinger|Welche Spur einer Fingerkuppe sucht die Polizei am Tatort?|Fingerabdruck|Wie nennt man die Pflege von Händen und Nägeln?|Maniküre|Wie viele Knochen hat der Daumen ohne Mittelhand?|Zwei|Welcher Handwurzelknochen bricht am häufigsten?|Kahnbein
+Gut zu Fuss|Füsse und Zehen|Was zieht man zwischen Fuss und Schuh an?|Socken|Welche Sehne am Fuss heisst wie ein griechischer Held?|Achillessehne|Wie nennt man die Pflege von Füssen und Zehennägeln?|Pediküre|Welches ist der grösste Knochen im Fuss?|Fersenbein|Wie heisst die schief stehende Grosszehe in der Fachsprache?|Hallux valgus
+Herzensangelegenheit|Herz und Kreislauf|Was spürt man, wenn man zwei Finger ans Handgelenk legt?|Puls|Welcher Wert wird mit einer Manschette am Oberarm gemessen?|Blutdruck|Welches kleine Gerät unter der Haut hält das Herz im Takt?|Herzschrittmacher|Wie heisst die grösste Schlagader des Körpers?|Aorta|Wie heisst die Phase, in der sich das Herz zusammenzieht?|Systole
+Knochenarbeit|Das Skelett|Welche gebogenen Knochen schützen Herz und Lunge?|Rippen|Welcher harte weisse Verband stellt einen Bruch ruhig?|Gips|Was sitzt als Stossdämpfer zwischen den Wirbeln?|Bandscheiben|Wie heisst der Knochenschwund in der Fachsprache?|Osteoporose|Welcher Knochen heisst lateinisch «Patella»?|Kniescheibe
+Starke Sache|Muskeln und Training|Welcher Muskel wölbt sich, wenn man stolz den Oberarm anspannt?|Bizeps|Wie heisst das Trainingsgerät aus Griff und zwei Gewichten?|Hantel|Welche Halteübung auf Unterarmen und Zehen stärkt den Rumpf?|Plank (Unterarmstütz)|Womit sind Muskeln am Knochen befestigt?|Sehnen|Welches Eiweiss zieht im Muskel am Aktin?|Myosin
+Stilles Örtchen|WC und Badezimmer|Was hamsterten im Frühling 2020 viele Leute fürs Bad?|WC-Papier|Welches Becken neben dem WC dient zum Waschen untenrum?|Bidet|Welches gebogene Rohr hält Gestank aus dem Abfluss zurück?|Siphon|In welchem Monat ist der Welttoilettentag?|November|Für welche Königin baute ihr Patensohn um 1596 ein Spülklosett?|Elisabeth I.
+Haarige Sache|Haare und Bärte|Wer schneidet einem beruflich die Haare?|Coiffeur|Wie heisst der Bart, der nur über der Oberlippe wächst?|Schnauz|Welche weissen Flöckchen vom Kopf sieht man auf dunklen Kleidern?|Schuppen|Bei welcher Aktion wachsen im Herbst Schnäuze für die Männergesundheit?|Movember|Aus welchem Eiweiss bestehen Haare zum grössten Teil?|Keratin
+Doktorlatein|Fachwörter übersetzt|Was hat man bei einer «Influenza»?|Grippe|Was hat man bei einer «Fraktur»?|Knochenbruch|Was hat man bei «Cephalgie»?|Kopfschmerzen|Was hat man bei einer «Commotio cerebri»?|Gehirnerschütterung|Was hat man bei «Pertussis»?|Keuchhusten
+Kittel und Köpfe|Medizin von früher|Welcher Arzt der Antike gab dem berühmten Eid den Namen?|Hippokrates|Welches Verfahren lässt einen die Operation verschlafen?|Narkose|Welcher Franzose steckt im Wort für kurz erhitzte, haltbarere Milch?|Louis Pasteur|Den Erreger welcher Krankheit stellte Robert Koch 1882 vor?|Tuberkulose|Welcher Arzt verlangte 1847 in Wien, die Hände mit Chlorkalk zu waschen?|Ignaz Semmelweis
+Gute Nacht|Schlaf und Traum|Welches nächtliche Geräusch nervt den Bettnachbarn am meisten?|Schnarchen|Wie heisst das Mittagsschläfchen in Spanien?|Siesta|Welches Hormon kündigt dem Körper die Nacht an?|Melatonin|Wofür steht das R im «REM-Schlaf»?|Rapid|Welcher griechische Gott der Träume steckt im Wort Morphium?|Morpheus
+Bauchgefühl|Magen, Darm und Co.|Was knurrt, wenn man Hunger hat?|Magen|In welchem Körperteil beginnt die Verdauung?|Mund|Welche Flüssigkeit aus der Leber hilft beim Verdauen von Fett?|Galle|Wie heissen die winzigen Ausstülpungen der Dünndarmwand?|Zotten|Welcher Darmteil liegt zwischen Zwölffingerdarm und Krummdarm?|Leerdarm (Jejunum)
+Rot sehen|Rund ums Blut|Welcher Graf aus Transsilvanien trinkt am liebsten Blut?|Dracula|Was bildet sich beim Heilen auf einer Schürfwunde?|Kruste (Schorf)|Welches Metall steckt im roten Blutfarbstoff?|Eisen|Wie heisst die Bluterkrankheit in der Fachsprache?|Hämophilie|Welches Eiweiss bildet das Fasernetz in einem Blutgerinnsel?|Fibrin
+`);
+fragen('reihe','koerper',`
+Sortiere diese Medizin-Premieren nach dem Jahr|am ältesten|am neusten|Stethoskop=1816;Öffentliche Narkose mit Äther=1846;Röntgenbild=1895;Insulin für einen Patienten=1922;CT-Aufnahme eines Patienten=1971
+Wogegen gab es zuerst eine Impfung?|am frühsten|am spätesten|Pocken=1796;Tollwut=1885;Kinderlähmung=1955;Masern=1963;HP-Viren (HPV)=2006
+Sortiere diese Transplantationen nach dem Jahr, in dem sie erstmals glückten|am frühsten|am spätesten|Hornhaut des Auges=1905;Niere=1954;Herz=1967;Hand=1998;Teil eines Gesichts=2005
+Wie viele Knochen stecken darin?|am wenigsten|am meisten|Oberarm=1 Knochen;Unterarm=2 Knochen;Zeigefinger=3 Knochen;Handwurzel=8 Knochen;Ganze Hand=27 Knochen
+Sortiere nach dem Gewicht bei Erwachsenen|am leichtesten|am schwersten|Augapfel=rund 7 g;Schilddrüse=rund 20 g;Eine Niere=rund 150 g;Herz=rund 300 g;Gehirn=rund 1’400 g
+Sortiere nach der Länge bei Erwachsenen|am kürzesten|am längsten|Luftröhre=rund 11 cm;Speiseröhre=rund 25 cm;Rückenmark=rund 45 cm;Dickdarm=rund 1.5 m;Dünndarm=rund 4 m
+Wie schnell erneuert sich das im Körper?|am schnellsten|am langsamsten|Zellen der Darmschleimhaut=rund 4 Tage;Blutplättchen=rund 9 Tage;Oberhaut=rund 4 Wochen;Rote Blutkörperchen=rund 120 Tage;Skelett=rund 10 Jahre
+Sortiere nach dem pH-Wert|am sauersten|am wenigsten sauer|Magensaft=rund 1.5;Hautoberfläche=rund 5;Speichel=rund 6.7;Blut=rund 7.4;Saft der Bauchspeicheldrüse=rund 8.2
+Wann wurde der Erreger entdeckt?|am frühsten|am spätesten|Lepra=1873;Tuberkulose=1882;Pest=1894;Syphilis=1905;Aids=1983
+Sortiere nach der Grösse|am kleinsten|am grössten|Grippevirus=rund 0.0001 mm;Darmbakterium E. coli=rund 0.002 mm;Rotes Blutkörperchen=rund 0.0075 mm;Menschliche Eizelle=rund 0.1 mm;Kopflaus=rund 3 mm
+Wann schafft ein Kind das ungefähr?|am frühsten|am spätesten|Zurücklächeln=rund 6 Wochen;Frei sitzen=rund 7 Monate;Erste freie Schritte=rund 12 Monate;Zwei-Wort-Sätze=rund 2 Jahre;Erster Wackelzahn=rund 6 Jahre
+Seit wann gibt es diese Marken?|am ältesten|am neusten|Listerine=1879;Aspirin=1899;Nivea-Creme=1911;Tampax=1936;Viagra=1998
+Sortiere diese Bad-Erfindungen nach dem Jahr|am ältesten|am neusten|Patent fürs Spülklosett=1775;Gillette mit Wechselklinge=1903;Zahnbürste mit Nylonborsten=1938;Elektrische Zahnbürste Broxodent=1954;WC-Ente=1980
+Woraus besteht der Körper? Sortiere nach dem Anteil am Gewicht|am wenigsten|am meisten|Kalzium=rund 1.5 %;Stickstoff=rund 3 %;Wasserstoff=rund 10 %;Kohlenstoff=rund 18 %;Sauerstoff=rund 65 %
+Wer bekam den Medizin-Nobelpreis zuerst?|am frühsten|am spätesten|Robert Koch=1905;Frederick Banting=1923;Alexander Fleming=1945;Francis Crick=1962;Barry Marshall=2005
+Sortiere diese Ärzte nach dem Geburtsjahr|am frühsten|am spätesten|Hippokrates=um 460 v. Chr.;Galen=um 129;Avicenna=um 980;Paracelsus=um 1493;Ferdinand Sauerbruch=1875
+Wie lange dauert das im Körper?|am kürzesten|am längsten|Ein Blinzeln=rund 0.2 Sekunden;Ein Herzschlag in Ruhe=rund 0.9 Sekunden;Blut einmal im Kreis=rund 1 Minute;Ein Schlafzyklus=rund 90 Minuten;Essen von vorne bis hinten=rund 1 bis 3 Tage
+Wie viel Flüssigkeit ist es pro Tag?|am wenigsten|am meisten|Tränen ohne Weinen=rund 1 ml;Schweiss ohne Sport=rund 0.5 l;Urin=rund 1.5 l;Filtrat der Nieren=rund 180 l;Vom Herz gepumptes Blut=rund 7’000 l
+`);
+fragen('raus','koerper',`
+Hammer;Amboss;Steigbügel|Schnecke|Die drei sind Gehörknöchelchen im Mittelohr. Die Schnecke liegt im Innenohr.
+Elle;Speiche;Oberarmknochen|Wadenbein|Die drei Knochen stecken im Arm, das Wadenbein im Unterschenkel.
+Insulin;Adrenalin;Testosteron|Hämoglobin|Die drei sind Hormone. Hämoglobin ist der rote Blutfarbstoff.
+Bizeps;Trizeps;Deltamuskel|Achillessehne|Die drei sind Muskeln an Arm und Schulter.
+Masern;Mumps;Röteln|Tetanus|Gegen die drei schützt die MMR-Impfung, und alle drei sind Viruskrankheiten. Tetanus kommt von Bakterien.
+Speiseröhre;Magen;Dünndarm|Luftröhre|Durch die drei wandert das Essen. Die Luftröhre gehört zur Atmung.
+Aorta;Halsschlagader;Lungenarterie|Hohlvene|Die drei führen als Arterien vom Herzen weg. Die Hohlvene führt zum Herzen hin.
+Arachnophobie;Klaustrophobie;Akrophobie|Kleptomanie|Die drei sind Ängste: vor Spinnen, engen Räumen und Höhe. Kleptomanie ist ein Drang zum Stehlen.
+Sigmund Freud;Carl Gustav Jung;Alfred Adler|Robert Koch|Die drei prägten die Tiefenpsychologie. Koch erforschte Bakterien.
+Louis Pasteur;Edward Jenner;Jonas Salk|Wilhelm Conrad Röntgen|Die drei entwickelten Impfungen: gegen Tollwut, Pocken und Kinderlähmung.
+Zink;Eisen;Kalzium|Biotin|Die drei sind Mineralstoffe. Biotin ist ein Vitamin.
+Iris;Netzhaut;Linse|Trommelfell|Die drei gehören zum Auge, das Trommelfell zum Ohr.
+Paracetamol;Ibuprofen;Acetylsalicylsäure|Penicillin|Die drei sind Schmerzmittel. Penicillin ist ein Antibiotikum.
+Dermatologie;Kardiologie;Neurologie|Graphologie|Die drei sind Fachgebiete der Medizin. Die Graphologie deutet Handschriften.
+Oberhaut;Lederhaut;Unterhaut|Netzhaut|Die drei sind Schichten der Haut. Die Netzhaut liegt im Auge.
+Tischbein;Stuhlbein;Klavierbein|Nasenbein|Auf den drei Beinen steht ein Möbel oder Instrument. Das Nasenbein ist ein Knochen.
+Hühnerauge;Überbein;Gerstenkorn|Löwenmaul|Die drei sind kleine Leiden am Körper. Das Löwenmaul ist eine Gartenblume.
+Liegestütz;Klimmzug;Dips|Kniebeuge|Die drei trainieren vor allem Arme und Oberkörper, die Kniebeuge die Beine.
+REM-Schlaf;Tiefschlaf;Leichtschlaf|Winterschlaf|Die drei Phasen durchläuft der Mensch jede Nacht. Winterschlaf halten nur Tiere.
+Pest;Cholera;Tuberkulose|Grippe|An den drei Krankheiten sind Bakterien schuld, an der Grippe Viren.
+Herz;Zunge;Zwerchfell|Leber|Die drei bestehen vor allem aus Muskeln. Die Leber ist eine Drüse.
+Süss;Sauer;Bitter|Scharf|Die drei sind Geschmacksrichtungen. Scharf ist ein Schmerzreiz.
+Fingernägel;Kopfhaare;Wimpern|Zähne|Die drei bestehen vor allem aus Keratin. Zähne bestehen aus Schmelz und Zahnbein.
+Sehnerv;Hörnerv;Riechnerv|Ischiasnerv|Die drei sind Hirnnerven am Kopf. Der Ischiasnerv zieht ins Bein.
+Theodor Kocher;Werner Arber;Rolf Zinkernagel|Jean Piaget|Alle vier sind Schweizer. Nur die ersten drei bekamen den Medizin-Nobelpreis.
+Kobra;Krieger;Herabschauender Hund|Hampelmann|Die drei sind Yoga-Haltungen. Der Hampelmann ist eine Turnübung.
+`);
+fragen('emoji','koerper',`
+Redewendung|🐸🗣️😶|Einen Frosch im Hals haben|So klingt man, wenn die Stimme kratzt.
+Redewendung|💇🔛🦷|Haare auf den Zähnen haben|Mit so jemandem legt man sich besser nicht an.
+Redewendung|👁️👁️🦷🦷|Auge um Auge, Zahn um Zahn|Vergeltung nach biblischer Art.
+Redewendung|🤚🧼✋|Eine Hand wäscht die andere|Hilfst du mir, helf ich dir.
+Redewendung|🛏️👈🦶😠|Mit dem linken Fuss aufstehen|So erklärt man schlechte Laune am Morgen.
+Redewendung|💃🕺👃|Jemandem auf der Nase herumtanzen|Das machen freche Kinder mit zu lieben Lehrern.
+Redewendung|🥶🦶🦶|Kalte Füsse bekommen|Passiert manchen kurz vor der Hochzeit.
+Redewendung|🤚➡️🔥|Für jemanden die Hand ins Feuer legen|Ein sehr heisser Vertrauensbeweis.
+Redewendung|🟩👍🪴|Einen grünen Daumen haben|Davon profitiert jeder Balkon.
+Redewendung|😱❤️⬇️👖|Das Herz rutscht in die Hose|Ein grosser Schreck, mitten in der Kleidung.
+Redewendung|2️⃣👈✋|Zwei linke Hände haben|Möbel aufbauen lässt man hier lieber andere.
+Redewendung|🙈👤⬇️🏖️|Den Kopf in den Sand stecken|Dem Vogel Strauss sagt man es zu Unrecht nach.
+Redewendung|🧱🧱👂👂|Die Wände haben Ohren|Hier flüstert man besser.
+Redewendung|👀❌🧠❌|Aus den Augen, aus dem Sinn|Wer weg ist, geht schnell vergessen.
+Redewendung|🪨⬇️❤️😮‍💨|Jemandem fällt ein Stein vom Herzen|Das ist pure Erleichterung.
+Redewendung|🌅⏰🥇👄|Morgenstund hat Gold im Mund|Langschläfer hören das ungern.
+Zusammengesetztes Wort|👅💥|Zungenbrecher|Fischers Fritz kennt sich damit aus.
+Zusammengesetztes Wort|🦶🍄|Fusspilz|Lauert gern in der Garderobe vom Hallenbad.
+Zusammengesetztes Wort|🐔👁️|Hühnerauge|Es drückt am Zeh.
+Zusammengesetztes Wort|👃🐻|Nasenbär|Ein Tier aus Südamerika mit langem Rüssel.
+Zusammengesetztes Wort|👁️🍎|Augapfel|Man hütet ihn sprichwörtlich besonders gut.
+Zusammengesetztes Wort|🦉🎓🦷|Weisheitszahn|Er kommt spät und macht oft Ärger.
+Zusammengesetztes Wort|🥛🦷|Milchzahn|Kinder tauschen ihn gegen Münzen.
+Zusammengesetztes Wort|👂💍|Ohrring|Schmuck, für den es oft ein Loch braucht.
+Zusammengesetztes Wort|🦷🎡|Zahnrad|Steckt in jeder mechanischen Uhr.
+Zusammengesetztes Wort|🧝🦵|Elfenbein|Klaviertasten waren früher damit belegt.
+Zusammengesetztes Wort|🧠🧼|Gehirnwäsche|Böse Manipulation, ganz ohne Schaum.
+Zusammengesetztes Wort|👄🖍️|Lippenstift|Er hinterlässt Spuren an Gläsern und Hemdkragen.
+Zusammengesetztes Wort|🤰💃|Bauchtanz|Eine Kunst mit orientalischen Wurzeln und viel Hüfte.
+Zusammengesetztes Wort|🦵🧦|Kniestrumpf|Er gehört zum Schotten im Kilt.
+`);
+fragen('finale','koerper',`
+Welches deutsche Wort geht auf das lateinische «Mäuschen» zurück?|Muskel|«Musculus» heisst kleine Maus. Vermutlich erinnerte das Zucken unter der Haut an ein Tierchen.
+Von welcher Frau stammen die berühmten HeLa-Zellen, die Labore weltweit nutzen?|Henrietta Lacks|Die Zellen wurden 1951 ohne ihr Wissen entnommen und vermehren sich bis heute.
+Welches Bakterium trank Barry Marshall, um die Ursache von Magengeschwüren zu beweisen?|Helicobacter pylori|Er bekam prompt eine Magenentzündung und 2005 den Nobelpreis.
+Welcher Nerv heisst auf Lateinisch «der Umherschweifende»?|Vagus|Er zieht vom Hirnstamm bis in den Bauch und bremst unter anderem den Herzschlag.
+In welcher Drüse hinter dem Brustbein reifen die T-Zellen der Abwehr?|Thymus|Sie ist bei Kindern am aktivsten und wird später nach und nach zu Fettgewebe.
+In welcher deutschen Stadt entdeckte Röntgen 1895 seine Strahlen?|Würzburg|Sein Labor von damals ist heute eine Gedenkstätte. Er selbst sprach von X-Strahlen.
+In welchem Schweizer Klosterdorf kam der Arzt Paracelsus zur Welt?|Einsiedeln|Er hiess eigentlich Theophrastus von Hohenheim und wuchs später in Kärnten auf.
+Aus welcher Giftpflanze stammt das Atropin, das Pupillen weit macht?|Tollkirsche|Ihr Name «Belladonna» heisst schöne Frau, denn grosse Pupillen galten als reizvoll.
+Welches Organ heisst auf Englisch «spleen»?|Milz|Der «Spleen», also eine schrullige Marotte, kommt daher. Früher gab man diesem Organ die Schuld an seltsamen Launen.
+Welche Forscherin bekam 1983 als erste Frau den Medizin-Nobelpreis ganz allein?|Barbara McClintock|Sie fand im Mais springende Gene, die ihren Platz im Erbgut wechseln.
+Wie lautet der Fachbegriff für Schluckauf?|Singultus|Der Amerikaner Charles Osborne hatte ihn rund 68 Jahre lang.
+In welchem Organ liegen die Langerhans-Inseln?|Bauchspeicheldrüse|Nach den Inseln ist das Hormon Insulin benannt: «Insula» ist lateinisch für Insel.
+Welcher Wirkstoff steckte im Schlafmittel Contergan?|Thalidomid|Es verursachte um 1960 schwere Fehlbildungen bei Neugeborenen. Heute hilft es streng kontrolliert gegen Knochenmarkkrebs.
+Wie heisst der kleinste Skelettmuskel des Menschen, der im Ohr sitzt?|Stapedius|Er ist nur rund 6 Millimeter lang, zieht am Steigbügel und dämpft so laute Geräusche.
+Welcher Arzt operierte sich 1961 in der Antarktis selbst den Wurmfortsatz heraus?|Leonid Rogosow|Er war der einzige Arzt der sowjetischen Station. Zwei Wochen später arbeitete er wieder.
+Welcher Deutsche schob sich 1929 selbst einen Katheter bis ins Herz?|Werner Forssmann|Mit dem Schlauch im Arm ging er zum Röntgen. 1956 bekam er dafür den Nobelpreis.
+Welches Spurenelement fehlte früher vielen Schweizern, was zu Kröpfen führte?|Jod|1922 begann die Schweiz als eines der ersten Länder, es dem Kochsalz beizumischen.
+Wie hiess das erste Baby, das nach einer künstlichen Befruchtung zur Welt kam?|Louise Brown|Sie wurde 1978 in England geboren und bekam später selbst Kinder, ganz ohne Labor.
 `);

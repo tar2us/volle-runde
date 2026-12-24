@@ -460,6 +460,45 @@ fragen('blitz','kunst',`
 2|Wie heisst Sherlock Holmes’ Erzfeind mit Professorentitel?|Moriarty
 2|Wie heisst das fliegende Pferd der griechischen Sage?|Pegasus
 2|Wie heisst die Vertiefung vor der Opernbühne, in der die Musiker sitzen?|Orchestergraben
+1|Wie viele Räuber hat Ali Baba gegen sich?|Vierzig
+1|Wie heisst der Holzschnitzer, der Pinocchio macht?|Geppetto
+1|Womit entfernt man einen Bleistiftstrich vom Papier?|Radiergummi
+2|Welches Tier tickt in «Peter Pan», weil es eine Uhr verschluckt hat?|Ein Krokodil
+2|Wie heisst das Mädchen, das mit Peter Pan nach Nimmerland fliegt?|Wendy
+2|Welche Abkürzung hat die weltweit eindeutige Nummer eines Buches?|ISBN
+2|Welches Londoner Museum zeigt Prominente aus Wachs?|Madame Tussauds
+2|Wie nennt man das Buch, in dem jemand sein eigenes Leben erzählt?|Autobiografie
+2|Wie heisst ein Laden für alte und gebrauchte Bücher?|Antiquariat
+2|Wie heisst der Fuchs in der Fabel mit Namen?|Reineke
+2|Mit welchem Fremdwort bezeichnet man die Rechtschreibung?|Orthografie
+3|Wie nennt man Wörter, die gleich klingen, wie «Lerche» und «Lärche»?|Homophone
+3|Wie nennt man eine Reihe aus vier zusammengehörigen Romanen?|Tetralogie
+3|In welcher Stadt hängt Botticellis «Geburt der Venus»?|Florenz
+3|Wie heisst der eifersüchtig machende Bösewicht in Shakespeares «Othello»?|Jago
+2|Welcher Vogel wird das hässliche Entlein am Ende?|Ein Schwan
+1|Wie heisst der Bösewicht mit Haken bei «Peter Pan»?|Captain Hook
+1|Wie heisst die kleine Fee bei «Peter Pan»?|Tinker Bell
+1|Mit welchem Wort öffnet Ali Baba die Höhle?|Sesam
+1|Wie nennt man ein Bild, das direkt auf die Haut gestochen wird?|Tattoo
+1|Wie heisst der letzte Buchstabe im deutschen Alphabet?|Z
+1|Wie nennt man ein Buch, in das man täglich seine Erlebnisse schreibt?|Tagebuch
+2|Wie heisst die Vorsilbe in «unglücklich»?|Un
+2|Wie heisst die höchste Steigerungsform eines Adjektivs?|Superlativ
+2|Wie nennt man ein Wort mit zwei Bedeutungen wie «Bank» im Kinderspiel?|Teekesselchen
+2|Wie heisst die Blindenschrift nach ihrem Erfinder?|Braille
+2|Wie nennt man eine Kopie, die als Original verkauft wird?|Fälschung
+2|Wie nennt man ein Bild aus aufgeklebten Schnipseln?|Collage
+2|Wie heisst der Roman über einen gefrässigen Hai von Peter Benchley auf Deutsch?|Der weisse Hai
+2|Wie nennt man einen Roman, der aus lauter Briefen besteht?|Briefroman
+2|Wie heisst eine kurze Tiergeschichte mit Moral?|Fabel
+2|Welcher antike Grieche ist für seine Tierfabeln bekannt?|Äsop
+3|Wie heisst der Hund des Odysseus?|Argos
+3|Wie nennt man die Hell-Dunkel-Malerei mit italienischem Fachwort?|Chiaroscuro
+3|Wie heisst die Kunst des Gartenschnitts in Figurenform?|Topiari
+3|Wie heisst Leonardos Technik der weichen, rauchigen Übergänge?|Sfumato
+3|Welcher Stil um 1900 heisst auf Französisch «Art nouveau»?|Jugendstil
+3|Wie heisst das Fachwort für die Wiederholung am Satzanfang?|Anapher
+3|Wie heisst der Zauberer in Shakespeares «Der Sturm»?|Prospero
 `);
 fragen('echt','kunst',`
 j|Van Gogh verkaufte zu Lebzeiten nur sehr wenige Bilder.|Sicher belegt ist vor allem «Der rote Weingarten».
@@ -487,6 +526,26 @@ n|Goethes letzte Worte «Mehr Licht!» sind zweifelsfrei belegt.|Überliefert ha
 n|«Nichtsdestotrotz» ist ein uraltes Wort aus dem Mittelalter.|Es entstand als scherzhafte Mischung aus «nichtsdestoweniger» und «trotzdem», vermutlich im 19. Jahrhundert.
 n|Der Friedhof der Kuscheltiere heisst im englischen Original «Cemetery of Cuddly Toys».|Stephen Kings Buch heisst «Pet Sematary», mit Absicht falsch geschrieben wie auf einem Kinderschild.
 j|Mark Twain schrieb einen Aufsatz über die schreckliche deutsche Sprache.|Er ärgerte sich darin über endlose Sätze und darüber, dass das Mädchen sächlich ist, die Rübe aber weiblich.
+n|Cervantes und Shakespeare starben am genau gleichen Tag.|Beide Male gilt zwar der 23. April 1616. England rechnete aber noch mit dem alten Kalender und lag zehn Tage zurück.
+n|Hänsel und Gretel finden im Märchen dank ihrer Brotkrumen wieder nach Hause.|Die Vögel haben alles aufgepickt. Nur beim ersten Mal klappte es, da streute Hänsel Kieselsteine.
+j|Franz Kafka wollte, dass seine Manuskripte nach seinem Tod verbrannt werden.|Sein Freund Max Brod hielt sich nicht daran. Sonst gäbe es den «Prozess» heute nicht zu lesen.
+j|Karl May war noch nie in Amerika, als er seine berühmten Winnetou-Romane schrieb.|Er reiste erst 1908 hin, als alter Mann. Den Wilden Westen sah er auch dann nicht.
+j|Michelangelo hat nur ein einziges seiner Werke signiert.|Es ist die Pietà im Petersdom. Sein Name steht quer über dem Brustband der Maria.
+j|Im Märchen der Brüder Grimm schneiden sich Aschenputtels Stiefschwestern Stücke vom Fuss ab.|Die eine opfert eine Zehe, die andere ein Stück Ferse. Tauben verraten den Schwindel: «Blut ist im Schuh.»
+j|In der ersten Fassung der Geschichte wurde Pinocchio am Ende erhängt.|Die jungen Leser protestierten, also schrieb Carlo Collodi weiter.
+j|Das Finnische hat für «er» und «sie» nur ein einziges Wort.|Es heisst «hän» und gilt für alle Menschen. Einen Artikel gibt es auch nicht.
+j|Pablo Picasso lebte jahrzehntelang in Frankreich, wurde aber nie Franzose.|Sein Gesuch von 1940 wurde abgelehnt. Er stand bei der Polizei unter Verdacht.
+j|Im Buch «Der Zauberer von Oz» sind Dorothys Zauberschuhe silbern.|Rot wurden sie erst im Film von 1939, weil das in Farbe besser leuchtete.
+j|Ein Londoner Kinderspital verdient an Peter Pan mit.|Der Autor J. M. Barrie schenkte ihm 1929 die Rechte an der Geschichte.
+j|Edvard Munch hat «Der Schrei» gleich mehrmals gemacht.|Es gibt zwei gemalte Fassungen, zwei in Pastell und dazu eine Lithografie.
+n|Michelangelo malte die Decke der Sixtinischen Kapelle im Liegen.|Er stand auf einem Gerüst und legte den Kopf in den Nacken. Über die Schmerzen schrieb er sogar ein Gedicht.
+n|Schneewittchens Stiefmutter stürzt bei den Brüdern Grimm von einem Felsen in den Tod.|Das ist Disney. Bei Grimm muss sie in glühenden Eisenschuhen tanzen, bis sie tot umfällt.
+n|Im Roman von Bram Stoker zerfällt Dracula, sobald ihn Sonnenlicht trifft.|Er spaziert am Tag durch London. Tödlich wurde die Sonne für Vampire erst im Film.
+n|William Shakespeares Geburtstag ist in einer Urkunde festgehalten.|Belegt ist nur die Taufe vom 26. April 1564. Gefeiert wird trotzdem am 23. April.
+n|Rembrandts «Nachtwache» zeigt eine Szene mitten in der Nacht.|Der Name entstand später, weil Firnis und Schmutz das Bild verdunkelt hatten.
+n|Robinson Crusoe sitzt im Roman fünf Jahre auf seiner Insel fest.|Es sind über 28 Jahre. Die meiste Zeit davon ist er ganz allein.
+n|Der Titel «Die drei Musketiere» zählt den Helden d’Artagnan mit.|Die drei heissen Athos, Porthos und Aramis. D’Artagnan wird erst im Lauf des Romans Musketier.
+n|Der Name «Rapunzel» ist von den Brüdern Grimm frei erfunden.|Er bezeichnet eine Pflanze, mancherorts den Nüsslisalat. Danach gelüstet es die schwangere Mutter.
 `);
 fragen('bluff','kunst',`
 Was klebte Maurizio Cattelan 2019 als Kunst an die Wand?|Eine Banane|Einen Fisch;Eine Banknote;Ein Schnitzel;Eine Zahnbürste|2024 wurde eine Ausgabe für 6,2 Millionen Dollar versteigert.
@@ -542,6 +601,12 @@ n|Die 5 Kinder mit goldener Eintrittskarte in «Charlie und die Schokoladenfabri
 n|Die 9 Musen der griechischen Sage|Kalliope=Calliope;Klio=Clio=Kleio;Erato;Euterpe;Melpomene;Polyhymnia=Polymnia;Terpsichore;Thalia=Thaleia;Urania|Von den Musen haben wir die Wörter Musik und Museum.
 n|Die 5 Früchte, die die Raupe Nimmersatt von Montag bis Freitag frisst|Apfel=Äpfel;Birne=Birnen;Pflaume=Pflaumen;Erdbeere=Erdbeeren;Orange=Orangen|Am Samstag folgt ein wildes Durcheinander von Kuchen bis Wurst. Danach hat sie Bauchweh.
 n|Die 4 Helden aus «Die drei Musketiere», inklusive des Neulings|Athos;Porthos;Aramis;d’Artagnan=Dartagnan|Trotz des Titels sind es am Ende vier. Der Neue wird erst im Lauf des Romans Musketier.
+n|Die 5 Flüsse der griechischen Unterwelt|Styx;Acheron;Lethe;Kokytos;Phlegethon|Wer aus der Lethe trinkt, vergisst sein ganzes Leben.
+n|Die 7 freien Künste des Mittelalters|Grammatik;Rhetorik;Dialektik=Logik;Arithmetik;Geometrie;Musik;Astronomie|Malerei gehörte nicht dazu, sie galt als Handwerk.
+n|Die 6 Zeitformen des Deutschen|Präsens=Gegenwart;Präteritum=Imperfekt;Perfekt;Plusquamperfekt;Futur I=Zukunft;Futur II|Das Schweizerdeutsche kommt ohne Präteritum aus.
+n|Die 5 Dinge und Tiere, die «Hans im Glück» nach seinem Goldklumpen bekommt|Pferd;Kuh;Schwein;Gans;Schleifstein=Wetzstein|Am Ende fällt ihm der Stein in den Brunnen, und er ist glücklich.
+n|Die 5 Mitglieder der «Fünf Freunde» von Enid Blyton|Julian;Dick=Richard;Anne;George=Georgina;Timmy=Tim|Der Fünfte im Bund ist ein Hund.
+n|Die 5 Bücher Mose mit ihren lateinischen Namen|Genesis;Exodus;Levitikus;Numeri;Deuteronomium|Zusammen bilden sie im Judentum die Tora.
 `);
 fragen('werbinich','kunst',`
 Ding|Duden|Mein erster Band erschien 1880 und hatte rund 27’000 Stichwörter.|Ein Gymnasialdirektor hat mich geschaffen und mir seinen Namen vererbt.|Eine Zeit lang gab es mich doppelt, in Leipzig und in Mannheim.|Alle paar Jahre nimmt man mir Wörter weg und schenkt mir neue.|Man erkennt mich an meinem gelben Einband.|Wer wissen will, wie man «Rhythmus» schreibt, schlägt bei mir nach.
@@ -549,4 +614,174 @@ Figur|Medusa|Bei Versace schaut mein Kopf aus dem Logo.|Aus meinem Hals sprang e
 Figur|Don Quijote|Mein Buch erschien 1605, zehn Jahre später folgte der zweite Teil.|Ich bin ein verarmter Landadliger und lese zu viel.|Ich verehre eine Dame namens Dulcinea.|Mein Helm ist in Wahrheit eine Barbierschüssel.|Mein dicker Begleiter reitet auf einem Esel, ich auf einem klapprigen Gaul.|Ich greife Windmühlen an, weil ich sie für Riesen halte.
 Bauwerk|Opernhaus von Sydney|Mein Architekt war Däne und hat mich nie fertig gesehen.|Ich wurde zehn Jahre zu spät fertig und kostete rund vierzehnmal so viel wie geplant.|Die Queen weihte mich 1973 ein.|Mein Dach ist mit über einer Million Keramikplättchen bedeckt.|Ich stehe am Wasser gleich neben einer berühmten Bogenbrücke.|Meine weissen Schalen sehen aus wie Segel, und in mir wird in Australien gesungen.
 Figur|Struwwelpeter|Mein Schöpfer war Arzt und leitete später eine Anstalt für psychisch Kranke.|Ich entstand als Weihnachtsgeschenk in Frankfurt.|Mark Twain hat meine Geschichte ins Englische übersetzt.|In meinem Buch wohnen auch ein Suppenkasper und ein Zappelphilipp.|Meine Fingernägel wurden fast ein Jahr lang nicht geschnitten.|Kämmen lasse ich mich auch nicht.
+Person|Andy Warhol|Er bewahrte seinen Alltagskram in über 600 Kartonschachteln auf, den «Zeitkapseln».|Meine Eltern kamen aus der heutigen Slowakei nach Pittsburgh.|1968 überlebte ich knapp ein Attentat.|Mein Atelier hiess «Factory» und war mit Silberfolie ausgekleidet.|Ich druckte Marilyn Monroe in knalligen Farben.|Ich trug eine silberne Perücke und machte Suppendosen berühmt.
+Person|Salvador Dalí|Für die Marke Chupa Chups gestaltete er 1969 das Logo.|Ich bekam denselben Vornamen wie mein früh verstorbener Bruder.|Meine Frau und Muse nannte sich Gala.|Mein Museum in Figueres trägt riesige Eier auf dem Dach.|Ich malte Elefanten auf Spinnenbeinen und eine brennende Giraffe.|Mein Schnauz stand spitz nach oben, meine Uhren schmolzen.
+Figur|Peter Pan|Zum ersten Mal kam er 1902 in einem Roman für Erwachsene vor.|Auf der Bühne wurde ich lange von Frauen gespielt.|Einmal habe ich meinen Schatten verloren.|Ich fliege mit Wendy und ihren Brüdern davon.|Mein Erzfeind hat statt einer Hand einen Haken.|Ich will nie erwachsen werden.
+Figur|Rapunzel|Die Brüder Grimm machten ihre Geschichte nach der ersten Ausgabe jugendfreier.|Ich heisse wie eine Pflanze, die man als Salat isst.|Meine Mutter hatte in der Schwangerschaft unbändige Gelüste.|Eine Zauberin nahm mich als Kind mit.|Meine Tränen machen einen blinden Königssohn wieder sehend.|Ich lasse mein Haar aus dem Turm hinunter.
+Figur|Momo|Der Untertitel ihres Buches erwähnt Zeit-Diebe und ein Kind.|Michael Ende hat mich in Italien erfunden.|Ich wohne in der Ruine eines Amphitheaters.|Meine besten Freunde sind ein Strassenkehrer und ein Fremdenführer.|Eine Schildkröte führt mich zu Meister Hora.|Ich kann wunderbar zuhören und besiege die grauen Herren.
+Figur|Rotkäppchen|In der Fassung von Charles Perrault werde ich am Schluss nicht gerettet.|Man kennt mich nur unter dem Namen eines Kleidungsstücks.|Bei den Brüdern Grimm habe ich Kuchen und Wein dabei.|Ich pflücke Blumen, statt auf dem Weg zu bleiben.|Ein Jäger schneidet mich aus einem Bauch.|Ich frage die Grossmutter, warum sie so grosse Ohren hat.
+Figur|Rumpelstilzchen|Am Schluss reisst sich die Figur bei den Brüdern Grimm selbst entzwei.|Ich helfe einer Müllerstochter aus der Klemme.|Ein Halsband und ein Ring sind mein erster Lohn.|Lebendiges ist mir lieber als alle Schätze der Welt.|Nachts hüpfe ich um ein Feuer und verrate mich dabei.|Ach, wie gut, dass niemand weiss, wie ich heisse.
+Person|Vincent van Gogh|Er malte über 30 Selbstporträts, auch weil er kein Geld für Modelle hatte.|Ich wollte zuerst Prediger werden.|Mein Bruder verkaufte Kunst und schickte mir Geld.|In Arles wohnte ich im Gelben Haus.|Ich malte Sonnenblumen und eine wirbelnde Sternennacht.|Mir fehlte ein Ohr oder zumindest ein Stück davon.
+Figur|Dracula|Im Roman von Bram Stoker läuft er auch am helllichten Tag durch London.|Ein junger Anwalt besucht mich wegen eines Hauskaufs.|Ich reise in einer Kiste voller Heimaterde.|Professor Van Helsing ist hinter mir her.|Mein Schloss steht in Transsilvanien.|Ich bin Graf und trinke am liebsten Blut.
+Person|Agatha Christie|Im Ersten Weltkrieg arbeitete sie in einer Apotheke. Daher kannte sie sich mit Giften aus.|1926 suchte mich halb England elf Tage lang.|Ich begleitete meinen zweiten Mann zu Ausgrabungen im Orient.|Mein Theaterstück «Die Mausefalle» läuft in London seit 1952.|Ich liess im Orient-Express und auf dem Nil morden.|Ich erfand Hercule Poirot und Miss Marple.
+Figur|Robin Hood|Ob es ihn wirklich gab, ist bis heute ungeklärt.|Mich gibt es seit dem Mittelalter in englischen Balladen.|Mein bester Freund heisst Little John, obwohl er riesig ist.|Der Sheriff von Nottingham kann mich nicht ausstehen.|Ich wohne im Sherwood Forest und schiesse mit Pfeil und Bogen.|Ich nehme es den Reichen und gebe es den Armen.
+Figur|Frau Holle|In Hessen sagt man, sie wohne am Hohen Meissner.|Zu mir gelangt man durch einen Brunnen.|Vor meinem Haus reden Brote und Äpfel.|Ich habe grosse Zähne, bin aber nett.|Bei mir wird man mit Gold oder mit Pech überschüttet.|Wenn man meine Betten schüttelt, schneit es auf der Welt.
+Figur|Aschenputtel|Bei den Brüdern Grimm hilft keine Fee, sondern ein Vogel auf einem Haselbaum.|Ich schlafe neben dem Herd.|Tauben helfen mir beim Sortieren von Linsen.|Zwei Stiefschwestern machen mir das Leben schwer.|Ich tanze auf einem Ball mit dem Prinzen.|Auf der Treppe verliere ich einen Schuh.
+Person|Banksy|Seine wahre Identität hat er nie offiziell bestätigt.|Ich stamme aus der Gegend von Bristol.|Ich eröffnete 2015 einen trostlosen Freizeitpark namens «Dismaland».|Ich arbeite gern mit Schablonen und oft im Schutz der Nacht.|Ratten sind eines meiner liebsten Motive.|Von mir stammt das Mädchen mit dem roten Herzballon.
+Figur|Quasimodo|Im Roman heisst er nach dem Sonntag, an dem er gefunden wurde.|Victor Hugo hat mich erfunden.|Als Kind wurde ich vor einer Kirche ausgesetzt.|Von meiner Arbeit bin ich taub geworden.|Ich bin verliebt in Esmeralda.|Ich läute die Glocken von Notre-Dame.
+Ding|Mona Lisa|Das Bild ist nicht auf Leinwand gemalt, sondern auf Pappelholz.|Ich hing auch schon in Napoleons Schlafzimmer.|1911 wurde ich gestohlen und blieb zwei Jahre verschwunden.|Ich bin kleiner, als die meisten denken.|Vor mir drängen sich im Louvre täglich Tausende.|Alle rätseln über mein Lächeln.
+`);
+fragen('wand','kunst',`
+Es war einmal|Märchen der Brüder Grimm|Welchem Tier begegnet Rotkäppchen im Wald?|Dem Wolf|Wer wohnt mit extralangem Haar in einem Turm ohne Tür?|Rapunzel|Wer lässt es schneien, wenn die Betten ausgeschüttelt werden?|Frau Holle|Welches Tier überlistet den Hasen beim Wettlauf mithilfe seiner Frau?|Der Igel|Wie heisst das Pferd in «Die Gänsemagd», dessen Kopf noch sprechen kann?|Falada
+Tierisch gut gesagt|Tiere in Redewendungen|Welches Tier soll man nicht im Sack kaufen?|Die Katze|Welcher Vogel sitzt auf dem Dach, wenn man den Spatz in der Hand hat?|Die Taube|Welches Tier bindet man jemandem auf, den man anschwindelt?|Einen Bären|Welches Tier wird vor lauter Staunen in der Pfanne verrückt?|Der Hund|Welche Vögel trägt nach Athen, wer etwas Überflüssiges tut?|Eulen
+Farbe bekennen|Farben und Malerei|Welche Farbe entsteht aus Rot und Weiss?|Rosa|Nach welcher Farbe ist Picassos schwermütige Periode ab 1901 benannt?|Blau|Welche Farbe bekommt Kupfer, wenn es auf Dächern lange der Witterung ausgesetzt ist?|Grün|Aus welchen Tierchen gewinnt man den roten Farbstoff Karmin?|Schildläuse|Welcher blaue Stein wurde für echtes Ultramarin zermahlen?|Lapislazuli
+Globi lässt grüssen|Schweizer Kinderbücher|Welche Farbe hat Globis Gefieder?|Blau|Wie nennen die Leute im Dorf Heidis Grossvater?|Alpöhi|Welcher Fisch verschenkt bei Marcus Pfister seine Glitzerschuppen?|Der Regenbogenfisch|Was für ein Tier ist «Pitschi» von Hans Fischer?|Eine Katze|Welcher Künstler zeichnete die Bilder zum «Schellen-Ursli»?|Alois Carigiet
+Pinsel und Promille|Berühmte Maler|Wer malte Sonnenblumen und verletzte sich am Ohr?|Vincent van Gogh|Welcher Spanier trug den spitz gezwirbelten Schnauz?|Salvador Dalí|Wer machte Suppendosen zur Kunst?|Andy Warhol|Wer malte immer wieder die Seerosen in seinem Garten?|Claude Monet|Wer malte 1915 ein schwarzes Quadrat?|Kasimir Malewitsch
+Punkt, Punkt, Komma|Rund um Satzzeichen|Welches Satzzeichen beendet eine Frage?|Fragezeichen|Welches Zeichen steht in «Heidi’s Imbiss» eigentlich zu viel?|Apostroph|Welches Satzzeichen heisst mit Fachwort Kolon, genau wie ein Stück Darm?|Doppelpunkt|Wie heissen die spitzen Anführungszeichen mit französischem Namen?|Guillemets|Wie heisst die Mischung aus Frage- und Ausrufezeichen auf Englisch?|Interrobang
+Mord im Bücherregal|Ermittler aus Romanen|In welcher Londoner Strasse wohnt Sherlock Holmes?|Baker Street|Welche alte Dame löst in St. Mary Mead Mordfälle?|Miss Marple|Welcher Belgier lobt ständig seine kleinen grauen Zellen?|Hercule Poirot|Welcher Pariser Kommissar stammt von Georges Simenon?|Maigret|Wie heisst der kranke Kommissär in Dürrenmatts «Der Richter und sein Henker»?|Bärlach
+Zoff im Olymp|Griechische Götter|Wer schleudert als Göttervater die Blitze?|Zeus|Wer regiert die Unterwelt?|Hades|Wer ist für Wein und Rausch zuständig?|Dionysos|Welche Göttin entsprang in voller Rüstung dem Kopf ihres Vaters?|Athene|Welche Göttin warf den goldenen Zankapfel unter die Gäste?|Eris
+Vorhang auf|Rund ums Theater|Wie heisst die erste Vorstellung eines Stücks?|Premiere|Wer flüstert den Schauspielern vergessenen Text zu?|Souffleuse|Wie heissen Gegenstände, die auf der Bühne gebraucht werden?|Requisiten|Wie heisst die letzte Vorstellung einer Spielzeit?|Dernière|Wie hiess das Londoner Theater, das Shakespeares Truppe 1599 eröffnete?|Globe
+Zack, Bumm, Peng|Comics|Wie heisst Charlie Browns Hund?|Snoopy|Wie nennt man Comics aus Japan?|Manga|Was liefert Obelix von Beruf aus?|Hinkelsteine|Wie heisst der Bub, dessen Stofftiger Hobbes lebendig wird?|Calvin|Wer erzählt im Comic «Maus» die Geschichte seines Vaters im Holocaust?|Art Spiegelman
+Reif für die Insel|Inseln in Büchern|Welcher Schiffbrüchige trifft auf seiner Insel Freitag?|Robinson Crusoe|Auf welcher Insel wohnt Peter Pan?|Nimmerland|Auf welcher Insel begegnet Gulliver winzigen Menschen?|Liliput|Wie heisst der einbeinige Schiffskoch in «Die Schatzinsel»?|Long John Silver|Wer hilft den Gestrandeten in Jules Vernes «Die geheimnisvolle Insel» heimlich?|Kapitän Nemo
+Falsche Freunde|Englische Wörter mit Tücken|Was heisst das englische Wort «gift»?|Geschenk|Was heisst «become» auf Deutsch?|Werden|Was heisst «sensible» auf Deutsch?|Vernünftig|Wie viel ist eine amerikanische «billion» auf Deutsch?|Eine Milliarde|Was heisst «fabric» auf Deutsch?|Stoff
+Kauderwelsch|Erfundene Sprachen|Welche Sprache sprechen die Krieger mit der zerfurchten Stirn in «Star Trek»?|Klingonisch|Welche erfundene Weltsprache bedeutet übersetzt «Hoffender»?|Esperanto|Wie heisst die Sprache der blauen Wesen in «Avatar»?|Na’vi|Welche Sprache lernt Daenerys in «Game of Thrones» vom Reitervolk?|Dothraki|Welche Elbensprache Tolkiens ist vom Finnischen beeinflusst?|Quenya
+Steife Gesellen|Statuen und Skulpturen|Wer pinkelt in Brüssel seit Jahrhunderten in einen Brunnen?|Manneken Pis|Welche Figur von Rodin stützt das Kinn auf die Hand?|Der Denker|Welcher Göttin fehlen im Louvre beide Arme?|Venus von Milo|Welcher Bergeller schuf spindeldürre Figuren?|Alberto Giacometti|Welcher Amerikaner machte das Mobile zur Kunstform?|Alexander Calder
+Dichter dran|Deutsche Klassiker|Wer schrieb «Faust»?|Goethe|Welchen Schweizer Helden brachte Schiller 1804 auf die Bühne?|Wilhelm Tell|Was wird in Schillers langem Gedicht gegossen, das früher alle auswendig lernten?|Eine Glocke|Welcher junge Goethe-Held leidet unglücklich an der Liebe zu Lotte?|Werther|Wer schrieb «Nathan der Weise»?|Lessing
+Schnurre wie d Grosi|Schweizerdeutsche Wörter|Was sind «Herdöpfel»?|Kartoffeln|Was für ein Tier ist ein «Güggel»?|Ein Hahn|Was bekommt man, wenn man in Bern ein «Müntschi» bekommt?|Einen Kuss|Was ist im Berndeutschen der «Gring»?|Der Kopf|Was krabbelt in Bern als «Ambeissi» herum?|Eine Ameise
+Buchstabensalat|Das Alphabet und seine Tücken|In welcher Sprache heisst das W «doppeltes U»?|Englisch|Welcher Buchstabe kommt in deutschen Texten am häufigsten vor?|E|Welchen deutschen Buchstaben braucht man in der Schweiz nicht?|Eszett|Welchen Buchstaben nennen die Franzosen «griechisches I»?|Y|Welches Zeichen heisst auf Englisch auch «octothorpe»?|Raute
+Navi findet nichts|Erfundene Orte in Büchern|Wie heisst Pippi Langstrumpfs Haus?|Villa Kunterbunt|Welches Land erreicht man durch einen Kleiderschrank?|Narnia|Wie heisst die Heimat der Hobbits auf Deutsch?|Auenland|Wie heisst das Reich der Kindlichen Kaiserin bei Michael Ende?|Phantásien|Welche ideale Insel beschrieb Thomas Morus 1516?|Utopia
+Dicke Schinken|Weltliteratur|Welche Farbe hat der Wal Moby Dick?|Weiss|Wer schrieb «Krieg und Frieden»?|Leo Tolstoi|In welcher Stadt spielt «Ulysses» von James Joyce?|Dublin|Welches Gebäck weckt bei Marcel Proust Erinnerungen?|Madeleine|Wie heisst der Mörder in Dostojewskis «Schuld und Sühne»?|Raskolnikow
+`);
+fragen('reihe','kunst',`
+Sortiere die Romane nach Erscheinungsjahr|am ältesten|am neusten|Don Quijote=1605;Robinson Crusoe=1719;Frankenstein=1818;Der Zauberberg=1924;Der Name der Rose=1980
+Sortiere die Kinderbücher nach Erscheinungsjahr|am ältesten|am neusten|Struwwelpeter=1845;Max und Moritz=1865;Heidi=1880;Pippi Langstrumpf=1945;Eine Woche voller Samstage=1973
+Sortiere die Gemälde nach Entstehung|am ältesten|am neusten|Geburt der Venus=rund 1485;Die Nachtwache=1642;Sternennacht=1889;Guernica=1937;Marilyn Diptych=1962
+Sortiere die Comicfiguren nach erstem Auftritt|am ältesten|am neusten|Tim und Struppi=1929;Superman=1938;Lucky Luke=1946;Asterix=1959;Garfield=1978
+Sortiere die Dichter nach Geburtsjahr|am ältesten|am neusten|Dante=1265;William Shakespeare=1564;Goethe=1749;Edgar Allan Poe=1809;Astrid Lindgren=1907
+Sortiere die Künstler nach Geburtsjahr|am ältesten|am neusten|Botticelli=rund 1445;Rembrandt=1606;Claude Monet=1840;Frida Kahlo=1907;Keith Haring=1958
+Sortiere die Figuren nach Höhe ohne Sockel|am kleinsten|am grössten|Manneken Pis=rund 60 cm;Kleine Meerjungfrau=125 cm;Michelangelos David=rund 5.2 m;Christus in Rio=30 m;Freiheitsstatue=46 m
+Sortiere die Sprachen nach Zahl der Muttersprachler|am wenigsten|am meisten|Rätoromanisch=rund 40’000;Isländisch=rund 350’000;Norwegisch=rund 5 Millionen;Niederländisch=rund 25 Millionen;Japanisch=rund 120 Millionen
+Sortiere die Buchstaben nach ihrem Wert im deutschen Scrabble|am wenigsten|am meisten|E=1 Punkt;H=2 Punkte;F=4 Punkte;J=6 Punkte;Y=10 Punkte
+Sortiere die Alphabete nach Anzahl Buchstaben|am wenigsten|am meisten|Hawaiisch=13;Italienisch=21;Spanisch=27;Russisch=33;Khmer=74
+Sortiere nach der Anzahl im Märchen|am wenigsten|am meisten|Die kleinen Schweinchen=3;Die Bremer Stadtmusikanten=4;Zwerge bei Schneewittchen=7;Weise Frauen bei Dornröschen=13;Räuber bei Ali Baba=40
+Sortiere die Museen nach Eröffnung|am ältesten|am neusten|British Museum=1759;Louvre=1793;Metropolitan Museum=1872;Museum of Modern Art=1929;Guggenheim Bilbao=1997
+Sortiere die Kunststile nach ihrem Beginn|am ältesten|am neusten|Gotik=rund 1140;Renaissance=rund 1400;Barock=rund 1600;Impressionismus=rund 1870;Pop-Art=rund 1955
+Sortiere die Theaterstücke nach Entstehung|am ältesten|am neusten|Antigone von Sophokles=rund 442 v. Chr.;Hamlet=rund 1600;Faust I=1808;Nora oder Ein Puppenheim=1879;Der Besuch der alten Dame=1956
+Sortiere nach dem Beginn der Schreibgeschichte|am ältesten|am neusten|Keilschrift=rund 3300 v. Chr.;Gutenbergs Buchdruck=rund 1450;Blindenschrift Braille=1825;Bírós Kugelschreiber=1938;Erste SMS=1992
+Sortiere die Fantasygeschichten nach Erscheinen|am ältesten|am neusten|Alice im Wunderland=1865;Peter Pan auf der Bühne=1904;Der Hobbit=1937;Die unendliche Geschichte=1979;Biss zum Morgengrauen=2005
+Sortiere die Romanhelden nach erstem Auftritt|am ältesten|am neusten|Auguste Dupin=1841;Sherlock Holmes=1887;Hercule Poirot=1920;James Bond=1953;Robert Langdon=2000
+Sortiere die Gemälde nach ihrer Höhe|am kleinsten|am grössten|Mädchen mit dem Perlenohrring=44.5 cm;Mona Lisa=77 cm;Der Kuss von Klimt=180 cm;Guernica=rund 3.5 m;Leonardos Abendmahl=4.6 m
+Sortiere nach dem Alter, das sie erreichten|am jüngsten|am ältesten|Egon Schiele=28 Jahre;Vincent van Gogh=37 Jahre;Frida Kahlo=47 Jahre;Andy Warhol=58 Jahre;Pablo Picasso=91 Jahre
+Sortiere die Schweizer Bücher nach Erscheinen|am ältesten|am neusten|Die schwarze Spinne=1842;Heidi=1880;Schellen-Ursli=1945;Homo faber=1957;Der Regenbogenfisch=1992
+Sortiere die deutschen Wörter des Jahres|am ältesten|am neusten|Multimedia=1995;Teuro=2002;Fanmeile=2006;Wutbürger=2010;postfaktisch=2016
+Sortiere die Figuren aus Entenhausen nach erstem Auftritt|am ältesten|am neusten|Micky Maus=1928;Donald Duck=1934;Dagobert Duck=1947;Daniel Düsentrieb=1952;Phantomias=1969
+`);
+fragen('raus','kunst',`
+Claude Monet;Auguste Renoir;Edgar Degas|Salvador Dalí|Die drei waren Impressionisten, Dalí war Surrealist.
+Nominativ;Dativ;Genitiv|Imperativ|Drei sind Fälle, der Imperativ ist die Befehlsform.
+Leonardo;Raphael;Donatello|Rembrandt|Drei Künstler der italienischen Renaissance, und so heissen auch die Ninja Turtles.
+Aschenputtel;Dornröschen;Rapunzel|Däumelinchen|Drei stehen bei den Brüdern Grimm, Däumelinchen ist von Andersen.
+Substantiv;Verb;Adjektiv|Silbe|Drei sind Wortarten, die Silbe ist nur ein Stück Wort.
+Hamlet;Macbeth;Othello|Faust|Drei Titelhelden von Shakespeare, Faust ist von Goethe.
+Sonett;Haiku;Limerick|Novelle|Drei Gedichtformen, die Novelle ist eine Erzählung.
+Rentner;Reliefpfeiler;Lagerregal|Regenwetter|Drei Wörter lesen sich vorwärts und rückwärts gleich.
+singen;trinken;finden|lachen|Drei wechseln den Vokal wie «sang, gesungen», lachen bleibt mit «lachte» regelmässig.
+Zeus;Ares;Poseidon|Jupiter|Drei griechische Götter, Jupiter ist die römische Ausgabe von Zeus.
+Idefix;Struppi;Snoopy|Garfield|Drei Hunde und ein fauler Kater.
+Miraculix;Majestix;Troubadix|Gargamel|Drei Gallier aus Asterix, Gargamel jagt Schlümpfe.
+Russisch;Griechisch;Arabisch|Esperanto|Drei Sprachen mit eigenen Schriftzeichen, Esperanto braucht lateinische Buchstaben.
+Finnisch;Estnisch;Ungarisch|Rumänisch|Die drei sind miteinander verwandt, Rumänisch ist eine romanische Sprache.
+Arial;Helvetica;Verdana|Times New Roman|Drei Schriften ohne Serifen, die Times hat Füsschen.
+Max Frisch;Friedrich Dürrenmatt;Gottfried Keller|Franz Kafka|Drei Schweizer Schriftsteller, Kafka kam aus Prag.
+Quasimodo;Frollo;Phoebus|Javert|Drei Figuren aus dem «Glöckner von Notre-Dame», Javert jagt in «Les Misérables».
+Feiger Löwe;Vogelscheuche;Blechmann|Verrückter Hutmacher|Drei begleiten Dorothy nach Oz, der Hutmacher sitzt im Wunderland.
+Sam Hawkens;Old Shatterhand;Old Surehand|Lederstrumpf|Drei Westmänner von Karl May, Lederstrumpf ist von James Fenimore Cooper.
+Kuckuck;Uhu;Zilpzalp|Amsel|Drei Vögel heissen nach ihrem eigenen Ruf.
+Brunch;Motel;Smog|Hotdog|Drei Wörter sind aus zwei anderen verschmolzen, etwa Rauch und Nebel auf Englisch.
+Louvre;Prado;Uffizien|Scala|Drei Kunstmuseen und ein Opernhaus.
+Linolschnitt;Lithografie;Radierung|Fresko|Drei Drucktechniken, ein Fresko wird auf Putz gemalt.
+Der Prozess;Das Schloss;Die Verwandlung|Der Zauberberg|Drei Werke von Franz Kafka, der «Zauberberg» ist von Thomas Mann.
+Sherlock Holmes;Hercule Poirot;Jules Maigret|Professor Moriarty|Drei klären Verbrechen auf, Moriarty plant sie.
+Kalliope;Klio;Erato|Kassandra|Drei Musen, Kassandra war die Seherin, der niemand glaubte.
+Komma;Semikolon;Doppelpunkt|Apostroph|Drei gliedern Sätze, der Apostroph steht im Wort für etwas Weggelassenes.
+`);
+fragen('emoji','kunst',`
+Redewendung|🐘🏺🛍️|Elefant im Porzellanladen|So jemand trampelt sehr ungeschickt herum.
+Redewendung|🐱🚪🐭💃|Wenn die Katze aus dem Haus ist, tanzen die Mäuse auf dem Tisch|Passt, wenn der Chef in den Ferien ist.
+Redewendung|🐺🐑🧥|Der Wolf im Schafspelz|Er tut nur harmlos.
+Redewendung|🤫💧⬇️|Stille Wasser sind tief|Gilt für Leute, die wenig sagen.
+Redewendung|🦋🦋🤰😍|Schmetterlinge im Bauch|So fühlt sich Verliebtsein an.
+Redewendung|🏠🪟🪨🚫|Wer im Glashaus sitzt, soll nicht mit Steinen werfen|Kritik fällt auf einen selbst zurück.
+Redewendung|🐕🔊🚫🦷|Hunde, die bellen, beissen nicht|Laute Drohungen sind oft harmlos.
+Redewendung|🔨📍👤|Den Nagel auf den Kopf treffen|Genau richtig gesagt.
+Redewendung|🔴🧵|Der rote Faden|Er zieht sich durch eine gute Geschichte.
+Redewendung|⚫🐑👨‍👩‍👧‍👦|Das schwarze Schaf der Familie|Einer tanzt aus der Reihe.
+Redewendung|🥄🤲💀|Den Löffel abgeben|Danach isst man nie wieder.
+Redewendung|🧂🩹😖|Salz in die Wunde streuen|Man macht etwas Schmerzhaftes noch schlimmer.
+Redewendung|💵👃🚫🤢|Geld stinkt nicht|Der Satz wird einem römischen Kaiser zugeschrieben.
+Redewendung|❤️➡️🙈|Liebe macht blind|Fehler sieht man dann keine mehr.
+Redewendung|⏳😌🍵|Abwarten und Tee trinken|Bloss keine Eile.
+Redewendung|🏺💥🍀|Scherben bringen Glück|Tröstet, wenn ein Teller am Boden liegt.
+Redewendung|🦊🐰👋🌙|Wo sich Fuchs und Hase gute Nacht sagen|Sehr weit weg vom nächsten Tram.
+Redewendung|🆕🧹✨|Neue Besen kehren gut|Der neue Chef räumt auf.
+Redewendung|🦪⚪➡️🐷|Perlen vor die Säue werfen|Der Empfänger weiss es nicht zu schätzen.
+Redewendung|👔👗➡️👥|Kleider machen Leute|So heisst auch eine Novelle von Gottfried Keller.
+Redewendung|🛣️🛣️➡️🏛️🇮🇹|Alle Wege führen nach Rom|Man kommt auf viele Arten ans Ziel.
+Märchen|👦👧🍞🏠🧙‍♀️|Hänsel und Gretel|Am Schluss ist der Ofen heiss.
+Märchen|🐺🐐7️⃣|Der Wolf und die sieben Geisslein|Einer versteckt sich im Uhrenkasten.
+Märchen|👸🧵💤💯|Dornröschen|Ein ganzes Schloss hält ein langes Nickerchen.
+Märchen|🧹👗👠🕛|Aschenputtel|Die Schuhgrösse entscheidet über die Ehe.
+Märchen|🫏🐶🐱🐓|Die Bremer Stadtmusikanten|Vier Rentner gründen eine Band.
+Märchen|👸🛏️🛏️🟢|Die Prinzessin auf der Erbse|Sie schläft extrem schlecht.
+Märchen|🗼👱‍♀️💇‍♀️🤴|Rapunzel|Statt einer Treppe gibt es einen Zopf.
+Märchen|🐈👢🎩|Der gestiefelte Kater|Ein schlaues Tier macht einen Müllerssohn reich.
+Märchen|👵🛏️🪶❄️|Frau Holle|Zwei Mädchen, einmal Gold und einmal Pech.
+Märchen|🧜‍♀️❤️🤴🌊|Die kleine Meerjungfrau|In Kopenhagen sitzt sie auf einem Stein.
+Märchen|🐥😢➡️🦢|Das hässliche Entlein|Am Schluss ist es das schönste Tier am Teich.
+Märchen|👑👕🚫👀|Des Kaisers neue Kleider|Nur ein Kind sagt die Wahrheit.
+Märchen|👧📦🔥❄️|Das kleine Mädchen mit den Schwefelhölzern|Eine traurige Geschichte in der Silvesternacht.
+Märchen|👧🌟⬇️🪙|Die Sterntaler|Wer alles verschenkt, wird vom Himmel belohnt.
+Märchen|🐇🏃🦔🦔|Der Hase und der Igel|Ick bün all hier!
+Buch|🐛🍎🍐🦋|Die kleine Raupe Nimmersatt|Sie hat nach einer Woche Bauchweh.
+Buch|👴🎣🐟🌊|Der alte Mann und das Meer|Hemingway schickt einen Kubaner aufs Wasser.
+Buch|⚪🐋🚢😡|Moby-Dick|Ein Kapitän mit Holzbein sucht Rache.
+Buch|👧🐇🕳️🎩|Alice im Wunderland|Hier gibt es eine verrückte Teegesellschaft.
+Buch|🌍🎩⏱️8️⃣0️⃣|In 80 Tagen um die Welt|Es begann mit einer Wette in London.
+Buch|🐷🐴🐑✊|Farm der Tiere|Alle sind gleich, aber manche sind gleicher.
+Buch|🏴‍☠️🗺️🏝️💰|Die Schatzinsel|Der Schiffskoch hat nur ein Bein.
+Buch|🧛🏰🩸|Dracula|Knoblauch hilft.
+Buch|👧💪🐒🐴|Pippi Langstrumpf|Ihr Vater ist auf See, sie wohnt allein.
+Buch|✨🐟🌈|Der Regenbogenfisch|Wer teilt, findet Freunde.
+Buch|👃🌹🧴🔪|Das Parfum|Ein Mörder mit unheimlich feiner Nase.
+Buch|⚔️🕊️🇷🇺|Krieg und Frieden|Über tausend Seiten von Tolstoi.
+Buch|👦🐺🐻🐅|Das Dschungelbuch|Ein Findelkind wächst bei Wölfen auf.
+Zusammengesetztes Wort|🫏👂|Eselsohr|Bücherfreunde hassen es.
+Zusammengesetztes Wort|🫏🌉|Eselsbrücke|Sie hilft beim Merken.
+Zusammengesetztes Wort|📖🐀|Leseratte|Sie wohnt praktisch in der Bibliothek.
+Zusammengesetztes Wort|💨🏰|Luftschloss|Ein Traum ohne Baubewilligung.
+Zusammengesetztes Wort|🧠🎬|Kopfkino|Läuft ganz ohne Leinwand.
+Zusammengesetztes Wort|😱🐰|Angsthase|Er traut sich gar nichts.
+Zusammengesetztes Wort|🌈📰|Regenbogenpresse|Sie weiss alles über Königshäuser.
+`);
+fragen('finale','kunst',`
+Welcher flämische Maler signierte ein berühmtes Doppelporträt von 1434 mitten auf der gemalten Zimmerwand?|Jan van Eyck|Auf der «Arnolfini-Hochzeit» steht auf Lateinisch: «Jan van Eyck war hier.»
+Aus welcher Sprache stammt das Wort «Ombudsmann»?|Schwedisch|Schweden führte das Amt schon 1809 ein. Gemeint war ein Beauftragter des Parlaments.
+Wie lautet der Künstlername des Schriftstellers Eric Arthur Blair?|George Orwell|Den Nachnamen lieh er sich von einem Fluss im Osten Englands.
+Wie heisst die japanische Kunst, zerbrochenes Geschirr mit Gold zu flicken?|Kintsugi|Die Risse werden nicht versteckt, sondern als Teil der Geschichte gezeigt.
+Welches Tier zeigte Albrecht Dürer 1515 auf einem berühmten Holzschnitt, ohne es je gesehen zu haben?|Nashorn|Er kannte es nur aus einer Beschreibung und einer Skizze und verpasste ihm ein zweites kleines Horn im Nacken.
+Welches heute alltägliche Wort stammt aus Karel Čapeks Theaterstück «R.U.R.» von 1920?|Roboter|Es kommt vom tschechischen «robota» für Fronarbeit. Die Idee hatte Čapeks Bruder Josef.
+In welcher Sprache ist das älteste erhaltene gedruckte Buch mit genauem Datum verfasst?|Chinesisch|Das Diamant-Sutra stammt von 868, fast 600 Jahre vor Gutenbergs Bibel.
+Welche Künstlerin war ab 1995 auf der Schweizer 50er-Note abgebildet?|Sophie Taeuber-Arp|Sie trat auch als Tänzerin bei den Zürcher Dadaisten auf.
+Welches Werkzeug hält der Farmer auf dem Bild «American Gothic» in der Hand?|Heugabel|Für den Farmer stand der Zahnarzt des Malers Modell.
+Welches Tier hält die junge Frau auf einem berühmten Porträt Leonardos in Krakau im Arm?|Hermelin|Die Dame war Cecilia Gallerani, die Geliebte des Herzogs von Mailand.
+In welchem Shakespeare-Stück fordert Shylock ein Pfund Fleisch?|Der Kaufmann von Venedig|Der Kaufmann im Titel ist nicht Shylock, sondern sein Schuldner Antonio.
+Welche deutsche Stadt geht in Kurt Vonneguts Roman «Schlachthof 5» in Flammen auf?|Dresden|Vonnegut überlebte den Angriff 1945 selbst als Kriegsgefangener in einem Schlachthof.
+Welcher Genfer gilt als Begründer der modernen Sprachwissenschaft?|Ferdinand de Saussure|Sein Hauptwerk erschien erst nach seinem Tod, zusammengestellt aus Notizen seiner Studenten.
+Wie hiess der Bruder, der Vincent van Gogh jahrelang Geld schickte?|Theo|Er starb nur ein halbes Jahr nach Vincent. Heute liegen die beiden nebeneinander.
+Welcher französische Dichter sass 1911 wegen des Mona-Lisa-Diebstahls unschuldig in Haft?|Guillaume Apollinaire|Auch sein Freund Pablo Picasso wurde befragt.
+Wie heisst die Maltechnik, bei der ein Bild aus lauter Farbpunkten entsteht?|Pointillismus|Georges Seurat malte rund zwei Jahre an seinem berühmtesten Punktebild.
+Wie heisst die Plansprache, die der Priester Johann Martin Schleyer 1879 erfand?|Volapük|Auf Dänisch steht ihr Name bis heute für Kauderwelsch.
+Welcher Schweizer erhielt den Literaturnobelpreis für das Jahr 1919?|Carl Spitteler|Er ist der bisher einzige in der Schweiz geborene Preisträger für Literatur. (Stand 2025)
+Welcher Philosoph lehnte 1964 den Literaturnobelpreis ab?|Jean-Paul Sartre|Er nahm grundsätzlich keine offiziellen Ehrungen an.
+Wie heisst der reimlose Vers mit fünf Hebungen, den Shakespeare liebte?|Blankvers|Auch Schillers «Wilhelm Tell» ist grösstenteils so geschrieben.
 `);

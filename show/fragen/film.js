@@ -396,6 +396,46 @@ fragen('blitz','film',`
 3|Welche Filmtechnik fotografiert Puppen Bild für Bild?|Stop-Motion
 3|Wie heisst Bibi Blocksbergs Hexenbesen?|Kartoffelbrei
 2|Wie heisst der Kapitän mit blauem Fell, der Seemannsgarn spinnt?|Käpt’n Blaubär
+1|Wie heisst Freds bester Freund bei der Familie Feuerstein?|Barney Geröllheimer
+1|Wie heisst der Astronaut aus «Toy Story»?|Buzz Lightyear
+2|Wie heisst Popeyes Freundin?|Olivia
+2|Welche Zeitung beschäftigt Clark Kent?|Daily Planet
+2|Welcher grüne Stein macht Superman schwach?|Kryptonit
+2|Wer spricht im englischen Original den Schurken Gru?|Steve Carell
+2|Wer tanzte 1987 mit Jennifer Grey in «Dirty Dancing»?|Patrick Swayze
+2|In welcher Stadt spielt «Ein Herz und eine Krone»?|Rom
+2|Wer spielt die Titelrolle in «Edward mit den Scherenhänden»?|Johnny Depp
+2|Wer spielt den Zauberer Gandalf?|Ian McKellen
+2|Wie heisst die erfundene Insel in «Mamma Mia!»?|Kalokairi
+2|Wie heisst der Papagei im Film «Aladdin»?|Jago
+2|Wie heisst die Prinzessin mit dem Haarschnecken-Look in «Star Wars»?|Leia
+2|Wer führte bei «Barbie» Regie?|Greta Gerwig
+2|Welches Tier begleitet Ross als Haustier in «Friends»?|Ein Affe
+3|Wer spielte Winnetou in den Karl-May-Filmen der Sechziger?|Pierre Brice
+3|Wie heisst die Droge in «Dune»?|Spice
+3|Welcher Regisseur drehte «Parasite»?|Bong Joon-ho
+3|Wie heisst das Hotel in «Psycho» nach seinem Besitzer?|Bates Motel
+3|Wer spielte Sissi an der Seite von Karlheinz Böhm?|Romy Schneider
+3|Wie heisst das Schiff im Film «Alien»?|Nostromo
+3|Mit welchem Tarnnamen kocht Walter White Drogen?|Heisenberg
+3|Wie heisst der Boxer, den Robert De Niro in «Wie ein wilder Stier» spielt?|Jake LaMotta
+3|Welcher Schauspieler sprach im Original den Flaschengeist in Disneys «Aladdin»?|Robin Williams
+3|In welchem Bundesstaat spielt «Fargo» trotz seines Namens hauptsächlich?|Minnesota
+3|Wie heisst der Killer mit dem Bolzenschussgerät in «No Country for Old Men»?|Anton Chigurh
+3|Wer spielt den Taxifahrer Travis in «Taxi Driver»?|Robert De Niro
+1|Welches Tier ist Paulchen, der mit dem rosaroten Fell?|Panther
+1|Wie heisst der gelbe Hund von Micky Maus?|Pluto
+1|Welcher Elefant ruft «Törööö»?|Benjamin Blümchen
+2|Wie heisst Sheldon aus «The Big Bang Theory» mit Nachnamen?|Cooper
+2|Wer spielte als Bub den Kevin, der allein zu Haus ist?|Macaulay Culkin
+2|Welcher Horrorclown terrorisiert das Städtchen Derry?|Pennywise
+2|Wer spielte die Umweltkämpferin Erin Brockovich?|Julia Roberts
+2|Welche Schwedin spielte in «Casablanca» die Ilsa?|Ingrid Bergman
+3|Wer drehte «Lola rennt»?|Tom Tykwer
+3|Wer spielt die Braut in «Kill Bill»?|Uma Thurman
+2|Wer spielt in «Kindergarten Cop» den überforderten Polizisten?|Arnold Schwarzenegger
+2|Wer spielte Wolverine in den «X-Men»-Filmen?|Hugh Jackman
+3|In welchem Film treibt Loriot als Frührentner seine Frau in den Wahnsinn?|Pappa ante Portas
 `);
 fragen('echt','film',`
 n|Im Film «Casablanca» sagt jemand «Play it again, Sam».|So wörtlich fällt der Satz nie.
@@ -424,6 +464,26 @@ n|Der Gangsterfilm, den Kevin allein zu Haus schaut, ist ein echter Krimi aus de
 n|Wickie von den starken Männern ist ein Mädchen.|Trotz langer Haare und Rock ist Wickie ein Bub. Schon im schwedischen Kinderbuch von Runer Jonsson.
 n|Alfred Hitchcock gewann zweimal den Oscar für die beste Regie.|Fünfmal war er nominiert, gewonnen hat er nie. 1968 gab es einen Ehrenpreis, und seine Dankesrede war extrem kurz.
 n|Im Vorspann von MGM brüllt seit den 1920ern immer derselbe Löwe.|Es waren mehrere Löwen. Einer der ersten hiess Slats, und weil er im Stummfilm auftrat, hörte man ihn gar nicht.
+j|Viggo Mortensen brach sich beim Kicken eines Helms in «Der Herr der Ringe» zwei Zehen.|Sein Schmerzensschrei ist echt, und die Aufnahme ist im Film.
+n|In «Casablanca» sagt Humphrey Bogart: «Spiel es noch einmal, Sam.»|Diesen Satz sagt im Film niemand. So ähnlich heisst aber ein Stück von Woody Allen.
+n|Der erste Filmhund Lassie war eine Hündin.|Er hiess Pal und war ein Rüde. Auch die Nachkommen, die ihm folgten, waren männlich.
+n|Stephen King war von Stanley Kubricks «Shining» begeistert.|Er mochte die Verfilmung gar nicht und verglich sie mit einem schönen Auto ohne Motor.
+j|Nicolas Cage ist der Neffe von «Der Pate»-Regisseur Francis Ford Coppola.|Er änderte seinen Namen, damit niemand an Vetternwirtschaft denkt.
+n|Der Oscar besteht aus massivem Gold.|Er ist aus Bronze und nur vergoldet.
+j|Für «Schneewittchen» bekam Walt Disney einen grossen und sieben kleine Oscars.|Überreicht hat sie der Kinderstar Shirley Temple.
+j|Harrison Ford arbeitete als Schreiner, bevor er Han Solo wurde.|Er war beim Vorsprechen eigentlich nur da, um anderen die Stichworte zu geben.
+n|«Dinner for One» ist in Grossbritannien ein Silvesterklassiker.|Die bekannte Fassung drehte das deutsche Fernsehen 1963. Den meisten Briten war sie lange völlig unbekannt.
+j|Samuel L. Jackson wünschte sich für «Star Wars» ein violettes Lichtschwert und bekam es.|Er wollte sich in der grossen Schlachtszene selbst wiederfinden.
+j|In «Jurassic Park» von 1993 sieht man nur rund eine Viertelstunde lang Dinosaurier.|Der Film dauert gut zwei Stunden. Den Rest erledigen Wasserglas und Fantasie.
+n|Der Löwe aus dem MGM-Vorspann tötete am Tag nach der Aufnahme seinen Trainer.|Das ist eine erfundene Geschichte. Der Trainer überlebte den Löwen um Jahre.
+n|Die berühmte Trickserie «Heidi» aus den Siebzigern wurde in Zürich gezeichnet.|Sie kommt aus Japan. Das Team reiste für Skizzen extra in die Schweiz.
+j|Der erste «Toy Story»-Film war der erste ganz am Computer entstandene Kinofilm in Spielfilmlänge.|Woody und Buzz kamen 1995 ins Kino und machten Pixar schlagartig bekannt.
+n|Tom Hanks bekam für «Cast Away» einen Oscar.|Er war nur nominiert. Gewonnen hat Russell Crowe für «Gladiator».
+j|Die Stimmen von Micky und Minnie Maus waren im echten Leben verheiratet.|Wayne Allwine und Russi Taylor heirateten 1991.
+n|Für «Der weisse Hai» schwamm Spielberg mit einem dressierten Hai.|Der Star war eine mechanische Attrappe, die ständig kaputtging. Darum sieht man sie so spät.
+j|Sean Connery trug früher in Edinburgh Milch aus.|Danach polierte er unter anderem Särge. Der Rest ist Geheimdienst.
+j|Shrek sollte zuerst mit der Stimme von Chris Farley sprechen.|Der Komiker hatte schon den grössten Teil aufgenommen, als er 1997 starb. Mike Myers übernahm.
+n|Charlie Chaplin bekam in seinem ganzen Leben nie einen Oscar.|Er bekam zwei Ehrenpreise und 1973 noch einen für die Musik zu «Rampenlicht», gut zwanzig Jahre nach dem Dreh.
 `);
 fragen('bluff','film',`
 Woraus bestand das Blut in der Duschszene von «Psycho»?|Aus Schokoladensirup|Aus Randensaft;Aus Tinte;Aus Rotwein;Aus Ketchup|In Schwarz-Weiss sah das am besten aus.
@@ -482,6 +542,16 @@ n|Die 5 Gefühle im ersten «Alles steht Kopf»|Freude;Kummer=Trauer;Wut;Angst;E
 n|Die 4 Mitglieder des «A-Team»|Hannibal=John Smith;Face=Faceman;Murdock;B.A. Baracus=B.A.=Baracus|Sie verschossen Unmengen Munition und trafen fast nie jemanden.
 n|Die 4 Teletubbies|Tinky-Winky=Tinky Winky;Dipsy;Laa-Laa=Laa Laa;Po|Ihre Namen kennt man noch, Gespräche mit ihnen waren eher einsilbig.
 j|Die 6 Filme mit den höchsten Einnahmen weltweit, Stand Ende 2024|Avatar;Avengers: Endgame=Endgame;Avatar: The Way of Water=Avatar 2;Titanic;Star Wars: Das Erwachen der Macht=Star Wars 7;Avengers: Infinity War=Infinity War|Drei der ersten vier drehte James Cameron. Teuerung ist nicht eingerechnet, sonst läge «Vom Winde verweht» vorne.
+n|Nenne alle 6 Hauptdarsteller der offiziellen James-Bond-Filme bis 2021|Sean Connery=Connery;George Lazenby=Lazenby;Roger Moore=Moore;Timothy Dalton=Dalton;Pierce Brosnan=Brosnan;Daniel Craig=Craig|George Lazenby war Model und hatte vor seinem einzigen Bond noch nie eine Filmrolle gespielt.
+n|Nenne die 9 Gefährten aus «Der Herr der Ringe»|Frodo;Sam=Samweis;Merry;Pippin;Gandalf;Aragorn=Streicher;Legolas;Gimli;Boromir|Mehrere der Darsteller liessen sich zum Andenken eine elbische Neun tätowieren.
+n|Nenne die 4 Frauen aus den «Golden Girls»|Dorothy;Rose;Blanche;Sophia|Estelle Getty spielte Dorothys Mutter, war aber jünger als ihre Filmtochter Bea Arthur.
+n|Nenne die 4 Daltons aus «Lucky Luke»|Joe;William;Jack;Averell|Die echten Dalton-Brüder waren zuerst Gesetzeshüter und dann Räuber.
+n|Nenne die 5 Mitglieder der Familie Simpson, die in Springfield unter einem Dach wohnen, ohne Tiere|Homer;Marge;Bart;Lisa;Maggie|Ausser Bart tragen alle Namen aus der Familie des Erfinders Matt Groening.
+n|Nenne die 6 Männer mit Farbnamen aus «Reservoir Dogs»|Mr. White=White=Weiss;Mr. Orange=Orange;Mr. Pink=Pink;Mr. Blonde=Blonde=Blond;Mr. Brown=Brown=Braun;Mr. Blue=Blue=Blau|Mr. Brown spielt Regisseur Quentin Tarantino gleich selbst.
+n|Nenne die 4 Geisterjäger aus dem ersten «Ghostbusters» (Nachnamen)|Venkman;Stantz;Spengler;Zeddemore|Gegen Schluss walzt ein haushoher Marshmallow-Mann durch New York.
+n|Nenne die 5 Indiana-Jones-Kinofilme bis 2023|Jäger des verlorenen Schatzes;Der Tempel des Todes=Tempel des Todes;Der letzte Kreuzzug=Letzter Kreuzzug;Das Königreich des Kristallschädels=Kristallschädel;Das Rad des Schicksals=Rad des Schicksals|«Der Tempel des Todes» spielt ein Jahr vor dem ersten Film.
+n|Nenne die 5 Mitglieder der Familie aus «Die Unglaublichen» (Vornamen)|Bob=Mr. Incredible;Helen=Elastigirl;Violetta=Violet;Flash=Dash;Jack-Jack=Jack Jack|Die Kostümdesignerin Edna Mode spricht im Original der Regisseur Brad Bird.
+n|Nenne die 4 Freundinnen aus «Sex and the City»|Carrie;Samantha;Charlotte;Miranda|Das Tutu aus dem Vorspann stammte aus einer Wühlkiste und kostete angeblich fünf Dollar.
 `);
 fragen('werbinich','film',`
 Person|Audrey Hepburn|Begraben ist sie in Tolochenaz am Genfersee, wo sie jahrzehntelang lebte.|Geboren wurde ich in Brüssel, den Krieg erlebte ich in den Niederlanden.|Eigentlich wollte ich Balletttänzerin werden.|Später reiste ich als Botschafterin für Unicef um die Welt.|Meinen Oscar bekam ich als Prinzessin auf einer Vespa in Rom.|Im kleinen Schwarzen frühstückte ich vor dem Schaufenster von Tiffany.
@@ -489,4 +559,178 @@ Figur|Columbo|Gespielt hat ihn Peter Falk, der in Wirklichkeit ein Glasauge hatt
 Figur|Bernd das Brot|Seine Statue in Erfurt wurde 2009 sogar einmal entführt.|2004 bekam ich einen Grimme-Preis.|Ich starre am liebsten eine Raufasertapete an.|Meine Freunde sind ein Schaf und ein Busch.|Nachts lief ich im Kinderkanal in Dauerschleife.|Ich habe sehr kurze Arme, bin schlecht gelaunt und komme aus der Bäckerei.
 Ding|Volleyball Wilson|2021 wurde einer der Bälle vom Dreh für über 300’000 Dollar versteigert.|Mein Name ist eigentlich eine Sportartikelmarke.|Ich habe in meinem Film kein Wort gesprochen und wurde trotzdem berühmt.|Mein Gesicht entstand durch eine blutige Hand.|Ich trieb auf dem Meer davon, und das halbe Kino weinte.|Tom Hanks redete auf einer einsamen Insel mit mir.
 Ding|DeLorean|Gebaut wurden nur rund 9’000 Stück, bis die Firma 1982 pleiteging.|Gebaut wurde ich in Nordirland.|Meine Karosserie ist aus rostfreiem Stahl.|Mein Hersteller ging schon nach kurzer Zeit in Konkurs.|Meine Türen klappen nach oben wie Flügel.|Mit 88 Meilen pro Stunde bringe ich Marty McFly in ein anderes Jahr.
+Figur|Indiana Jones|Seinen Übernamen hat er vom Hund der Familie, und auch George Lucas hatte einen Hund, der Indiana hiess.|Eigentlich heisse ich Henry, wie mein Vater.|Ich unterrichte an einer Universität, bin aber selten im Hörsaal.|Meinen Rufnamen habe ich vom Hund der Familie.|Ich hasse Schlangen.|Ohne Peitsche und Filzhut gehe ich nicht auf Schatzsuche.
+Figur|Jack Sparrow|Johnny Depp nahm sich für die Rolle unter anderem den Rolling-Stones-Gitarristen Keith Richards zum Vorbild.|Mein Kompass zeigt nicht nach Norden.|Man hat mich auf einer Insel mit viel Rum ausgesetzt.|Meinen Vater spielt ein Gitarrist der Rolling Stones.|Mein Schiff ist die Black Pearl.|Ich bin Pirat, und bitte: Captain, so viel Zeit muss sein!
+Figur|Forrest Gump|Den kleinen Forrest spielte Michael Conner Humphreys, und Tom Hanks übernahm dessen Akzent.|Ich spielte in China erfolgreich Tischtennis.|Ich habe Geld in eine Obstfirma gesteckt, es war Apple.|Als Kind trug ich Beinschienen.|Ich habe ein Vermögen mit Krevetten gemacht.|Für mich ist das Leben wie eine Schachtel Pralinen.
+Figur|Homer Simpson|Matt Groening taufte ihn nach seinem eigenen Vater.|Ich war einmal mit der NASA im Weltall.|Meine Mutter war eine Hippie-Aktivistin auf der Flucht.|Ich arbeite im Kernkraftwerk, meistens schlafend.|Mein Lieblingsbier heisst Duff.|Meine Kinder heissen Bart, Lisa und Maggie.
+Figur|Chewbacca|Die Stimme mischte der Tondesigner aus Tierlauten, vor allem von Bären.|George Lucas liess sich für mich von seinem Hund inspirieren.|Mein erster Darsteller arbeitete vorher in einem Spital.|Beim Brettspiel verliere ich ungern.|Ich bin Co-Pilot des Millennium Falken.|Ich bin gross, zottelig und der beste Freund von Han Solo.
+Figur|Gollum|Andy Serkis liess sich für den Husten in der Stimme von seiner Katze mit Haarballen anregen.|Früher hiess ich Sméagol.|Ich habe ein paar Jahrhunderte in einer Höhle verbracht.|Mit einem gewissen Beutlin habe ich um die Wette gerätselt.|Fisch mag ich roh und zappelnd.|Ich will meinen Schatz zurück!
+Person|Arnold Schwarzenegger|Am Anfang riet man ihm in Hollywood, Namen und Akzent abzulegen.|Mein Vater war Gendarm in der Steiermark.|Mit 20 war ich Mr. Universum.|In einer Komödie war ich der Zwilling von Danny DeVito.|Ich habe einmal Kalifornien regiert.|Als Terminator versprach ich, dass ich wiederkomme.
+Person|Bruno Ganz|Den Iffland-Ring, eine der höchsten Ehren der deutschsprachigen Bühne, vererbte er Jens Harzer.|Ich wurde 1941 in Zürich-Seebach geboren.|Ich trug den Iffland-Ring.|Ich war ein Engel über Berlin.|Bei «Heidi» war ich 2015 der Alpöhi.|In «Der Untergang» spielte ich Hitler.
+Person|Alfred Hitchcock|Für «Psycho» diente Schokoladensirup als Blut.|Ich bin der Sohn eines Gemüsehändlers aus London.|Einen Oscar für die beste Regie habe ich nie gewonnen.|In meinen Filmen laufe ich gern selbst kurz durchs Bild.|Bei mir greifen Möwen und Krähen ein ganzes Dorf an.|Seit meinem «Psycho» duschen viele Leute mit Herzklopfen.
+Person|Leonardo DiCaprio|Die Skizze in «Titanic» zeichnete nicht er, sondern Regisseur James Cameron: Man sieht dessen Hände.|Eine meiner Grossmütter lebte in Deutschland.|Meinen Vornamen soll ich wegen eines Bildes in Florenz haben.|Für einen Film kämpfte ich mit einem Bären.|Meinen ersten Oscar gewann ich erst 2016.|Ich war der König der Welt, vorne am Bug der Titanic.
+Figur|Mary Poppins|Julie Andrews gewann für die Rolle den Oscar, es war ihr erster Kinofilm.|Erfunden hat mich eine Autorin, die in Australien aufwuchs.|Ich arbeite bei Familie Banks in London.|In meiner Tasche hat sogar ein Kleiderständer Platz.|Medizin gibt es bei mir mit einem Löffel Zucker.|Ich bin Kindermädchen und reise mit dem Regenschirm an.
+Figur|Obelix|Im Kino spielte ihn mehrmals Gérard Depardieu.|Ich bin Lieferant, aber meine Ware will eigentlich niemand.|Mein Hund weint, wenn ein Baum gefällt wird.|Ich bin nicht dick!|Als Kind bin ich in einen Kessel gefallen.|Ich trage Hinkelsteine und esse am liebsten Wildschwein.
+Figur|Pumuckl|Seine Stimme gehörte jahrzehntelang dem Schauspieler Hans Clarin.|Ich stamme von den Klabautermännern ab.|Zuerst gab es mich nur im Radio.|Ich reime gern und schlafe in einer Schiffsschaukel.|Sichtbar wurde ich, weil ich am Leimtopf kleben blieb.|Ich bin der Kobold mit den roten Haaren beim Schreiner Eder.
+Figur|Pinocchio|Im Original-Buch erschlägt er die sprechende Grille mit einem Hammer.|Meine Geschichte erschien zuerst in einer italienischen Kinderzeitung.|Auf einer Insel wuchsen mir Eselsohren.|Ich fand meinen Vater im Bauch eines Meerestiers.|Geschnitzt hat mich Geppetto.|Wenn ich lüge, wird meine Nase länger.
+Person|Marilyn Monroe|Ihr weisses Kleid aus «Das verflixte 7. Jahr» wurde 2011 für 4,6 Millionen Dollar versteigert.|Im Krieg arbeitete ich in einer Fabrik für Militärdrohnen.|Einer meiner Ehemänner war Baseballstar, ein anderer Dramatiker.|Ich spielte in «Manche mögen’s heiss» Ukulele.|Für einen Präsidenten sang ich ein berühmtes «Happy Birthday».|Mein weisses Kleid flatterte über einem Lüftungsschacht der U-Bahn.
+Figur|Rocky Balboa|Sylvester Stallone schrieb das Drehbuch zum ersten Film in wenigen Tagen.|Meine Schildkröten heissen Cuff und Link.|Ich habe Geld für einen Kredithai eingetrieben.|Ich trainiere in einem Kühlhaus an Rinderhälften.|Meine grosse Liebe heisst Adrian.|Ich bin der Boxer, der in Philadelphia die Treppe hochrennt.
+Person|Louis de Funès|Privat war er ein ruhiger Mensch und leidenschaftlicher Rosenzüchter.|Meine Eltern kamen aus Spanien.|Bevor ich berühmt wurde, spielte ich Klavier in Pariser Bars.|Privat züchtete ich Rosen.|Ich war im Kino ein Restaurantkritiker, der Fabrikessen hasst.|Als Gendarm von Saint-Tropez bekam ich einen Wutanfall nach dem anderen.
+Figur|Donald Duck|Er hat seit 1934 fast nie Hosen getragen, ausser beim Baden.|Mein zweiter Vorname lautet Fauntleroy.|Mein Auto hat die Nummer 313.|Einen Job behalte ich selten länger als eine Geschichte.|Mein Onkel badet in Geld, ich bin immer pleite.|Ich trage einen Matrosenanzug und habe drei Neffen: Tick, Trick und Track.
+`);
+fragen('emoji','film',`
+Film|👽📞🏠|E.T.|Er möchte dringend heimtelefonieren.
+Film|❄️👸⛄|Die Eiskönigin|Zwei Schwestern und ein Sommerfan aus Schnee.
+Film|🧸🤠🚀|Toy Story|Wenn der Bub das Zimmer verlässt, geht es los.
+Film|⚡👓🧙|Harry Potter|Der Schüler hat eine Narbe auf der Stirn.
+Film|🦢🩰🖤|Black Swan|Natalie Portman tanzt sich um den Verstand.
+Film|🐺💃💵|Der mit dem Wolf tanzt|Kevin Costner freundet sich mit den Sioux an.
+Film|🐺💰📈|The Wolf of Wall Street|Leonardo DiCaprio verkauft wertlose Aktien.
+Film|🥊🇺🇸🥩|Rocky|Er trainiert auf einer berühmten Treppe in Philadelphia.
+Film|🍫🏭🎩|Charlie und die Schokoladenfabrik|Fünf goldene Tickets öffnen das Tor.
+Film|🤡🎈🌧️|Es|Im Gully lauert jemand.
+Film|😈👶🍌|Ich – Einfach unverbesserlich|Kleine gelbe Helfer und drei Waisenmädchen.
+Film|🟡👓🍌|Minions|Sie suchen seit Urzeiten einen fiesen Chef.
+Film|🐝🎬🍯|Bee Movie|Hier verklagt ein Insekt die Menschheit.
+Film|🏁🚗😃⚡|Cars|Lightning McQueen strandet in Radiator Springs.
+Film|🦍🏙️✈️|King Kong|Ganz oben auf dem Empire State Building wird es eng.
+Film|🧜‍♀️🦀🎶|Arielle, die Meerjungfrau|Sie tauscht ihre Stimme gegen Beine.
+Film|🧞‍♂️🪔🐒|Aladdin|Drei Wünsche sind frei.
+Film|👧🐷👻🐉|Chihiros Reise ins Zauberland|Die Eltern essen zu viel und verwandeln sich.
+Film|🎹🌃💃🕺|La La Land|Jazzpianist trifft Schauspielerin in Los Angeles.
+Film|🧔🛁🎳|The Big Lebowski|Der Teppich machte das Zimmer erst richtig gemütlich.
+Film|👨🚀🥔🔴|Der Marsianer|Matt Damon pflanzt fern der Heimat Gemüse an.
+Film|💤🌀🏙️|Inception|Am Schluss dreht sich ein Kreisel.
+Film|🐶🐶🖤🤍|101 Dalmatiner|Eine Pelzliebhaberin hat Böses vor.
+Film|🐘👂🎪|Dumbo|Seine Ohren sind für etwas Besonderes gut.
+Film|🐻🍯🎈🐷|Winnie Puuh|Er bleibt gern im Eingang seines Freundes stecken.
+Film|🧳🐻☔|Paddington|Er kam aus Peru und liebt Orangenkonfitüre.
+Film|💀🎸🇲🇽|Coco|Ein Bub sucht am Totentag nach seinen Ahnen.
+Serie|💥🤓🔬🛋️|The Big Bang Theory|Auf seinem Platz darf niemand sitzen.
+Serie|🏥💊🦯😠|Dr. House|Der Arzt ist genial, aber unausstehlich.
+Serie|🏖️🏃‍♀️🛟|Baywatch|In Zeitlupe zum Einsatz.
+Serie|⚡🐭🔴⚪|Pokémon|Ash möchte alle fangen.
+Serie|🐝🌼👦|Die Biene Maja|Ihr Freund Willi ist etwas bequem.
+Serie|⛰️👧🐐👴|Heidi|In Frankfurt bekommt sie Heimweh.
+Serie|🐷👢💦|Peppa Wutz|Nichts geht über eine schlammige Pfütze.
+Serie|🎩🎯🇬🇧🔫|Peaky Blinders|Eine Familienbande in Birmingham, stets mit Schiebermütze.
+Serie|🏴‍☠️👒🍖|One Piece|Der Kapitän ist aus Gummi.
+Film|🍝🍽️🐶🐶|Susi und Strolch|Bei einem Nudelgericht kommen sich zwei näher.
+Film|🌹👧🐻🕯️|Die Schöne und das Biest|Im Schloss reden Kerzenständer und Teekannen.
+Film|🦌👶🌲|Bambi|Klopfer ist sein bester Freund.
+Film|🐯🚣🌊|Life of Pi|Ein Schiffbrüchiger teilt sein Rettungsboot.
+Film|🦁🦓🦒🦛🏝️|Madagascar|Vier New Yorker Zootiere landen in der Wildnis.
+Film|👨‍🚀🌽🕳️|Interstellar|Ein Farmer sucht im All eine neue Heimat für alle.
+Film|🐊🔪👒|Crocodile Dundee|Ein Australier besucht New York: Das ist ein Messer!
+Film|🐧👣🎶|Happy Feet|Alle anderen singen, dieser Frackträger steppt lieber.
+Film|👸🐸💋|Küss den Frosch|Tiana träumt in New Orleans vom eigenen Restaurant.
+Film|☢️💣🎩|Oppenheimer|Ein Physiker bereut, was er gebaut hat.
+Film|🏜️🪱👁️|Dune|Auf Arrakis geht man besser ohne Rhythmus.
+Film|🏐🏝️🧔|Cast Away|Sein einziger Gesprächspartner heisst Wilson.
+Film|🔁⏰🐿️|Und täglich grüsst das Murmeltier|Bill Murray erlebt denselben Morgen immer wieder.
+Film|🇬🇷👰👨👨👨🎶|Mamma Mia!|Drei mögliche Väter, viel ABBA.
+Film|🧚‍♂️👦🐊🪝|Peter Pan|Er weigert sich, erwachsen zu werden.
+Film|🔵👽🌳|Avatar|Auf Pandora sind alle etwas grösser und haben Schwänze.
+Film|💀🎃🎅|Nightmare Before Christmas|Jack Skellington stiehlt einen Feiertag.
+Serie|🚢❤️🌴🍹|Das Traumschiff|An Bord gibt es Liebe, Fernweh und eine Eistorte.
+Serie|⚰️👮🇨🇭|Der Bestatter|Mike Müller ermittelt im Aargau, eigentlich ohne Dienstausweis.
+`);
+fragen('reihe','film',`
+Sortiere Disney-Trickfilme nach Kinostart|am ältesten|am neusten|Schneewittchen=1937;Cinderella=1950;Das Dschungelbuch=1967;Arielle, die Meerjungfrau=1989;Die Eiskönigin=2013
+Sortiere Bond-Filme nach Kinostart|am ältesten|am neusten|Goldfinger=1964;Moonraker=1979;GoldenEye=1995;Casino Royale mit Daniel Craig=2006;Keine Zeit zu sterben=2021
+Sortiere Filme von Steven Spielberg nach Kinostart in den USA|am ältesten|am neusten|Der weisse Hai=1975;E.T.=1982;Schindlers Liste=1993;Catch Me If You Can=2002;Lincoln=2012
+Sortiere Filme von Quentin Tarantino nach Erscheinen|am ältesten|am neusten|Pulp Fiction=1994;Kill Bill – Volume 1=2003;Inglourious Basterds=2009;Django Unchained=2012;Once Upon a Time in Hollywood=2019
+Sortiere US-Sitcoms nach Sendestart|am ältesten|am neusten|M*A*S*H=1972;Golden Girls=1985;Friends=1994;How I Met Your Mother=2005;Modern Family=2009
+Sortiere Trickserien nach Sendestart in den USA|am ältesten|am neusten|Familie Feuerstein=1960;Scooby-Doo=1969;Die Simpsons=1989;SpongeBob Schwammkopf=1999;Rick and Morty=2013
+Sortiere Trickfiguren nach ihrem ersten Auftritt|am ältesten|am neusten|Micky Maus=1928;Donald Duck=1934;Tom und Jerry=1940;Der rosarote Panther=1963;Garfield=1978
+Sortiere Filme nach ihrer Laufzeit|am kürzesten|am längsten|Dumbo von 1941=64 Minuten;Toy Story=81 Minuten;Jurassic Park=127 Minuten;Titanic von 1997=194 Minuten;Vom Winde verweht=rund 230 Minuten
+Sortiere Schauspieler nach Geburtsjahr|am ältesten|am jüngsten|Sean Connery=1930;Harrison Ford=1942;Tom Hanks=1956;Leonardo DiCaprio=1974;Daniel Radcliffe=1989
+Sortiere Schauspielerinnen nach Geburtsjahr|am ältesten|am jüngsten|Audrey Hepburn=1929;Meryl Streep=1949;Julia Roberts=1967;Scarlett Johansson=1984;Zendaya=1996
+Sortiere Schauspieler nach Körpergrösse|am kleinsten|am grössten|Danny DeVito=rund 147 cm;Tom Cruise=rund 170 cm;Brad Pitt=rund 180 cm;Liam Neeson=rund 193 cm;Chewbacca-Darsteller Peter Mayhew=rund 221 cm
+Sortiere Filme nach der Zahl ihrer Oscars|am wenigsten|am meisten|Pulp Fiction=1 Oscar;Matrix=4 Oscars;Forrest Gump=6 Oscars;Slumdog Millionär=8 Oscars;Titanic=11 Oscars
+Sortiere Serien nach der Zahl ihrer Folgen|am wenigsten|am meisten|Chernobyl=5 Folgen;Breaking Bad=62 Folgen;How I Met Your Mother=208 Folgen;The Big Bang Theory=279 Folgen;Die Simpsons=über 800 Folgen
+Sortiere Star-Wars-Filme nach dem Ablauf der Handlung|am frühsten|am spätsten|Die dunkle Bedrohung=Episode 1;Die Rache der Sith=Episode 3;Eine neue Hoffnung=Episode 4;Die Rückkehr der Jedi-Ritter=Episode 6;Das Erwachen der Macht=Episode 7
+Sortiere Harry-Potter-Geschichten nach Harrys Schuljahr|am frühsten|am spätsten|… und der Stein der Weisen=1. Schuljahr;… und die Kammer des Schreckens=2. Schuljahr;… und der Feuerkelch=4. Schuljahr;… und der Orden des Phönix=5. Schuljahr;… und der Halbblutprinz=6. Schuljahr
+Sortiere Filme nach der Zeit, in der sie spielen|am frühsten|am spätsten|Gladiator=um 180 n. Chr.;Braveheart=um 1300;Titanic=1912;Apollo 13=1970;Blade Runner von 1982=2019
+Sortiere Schweizer Filme nach Kinostart|am ältesten|am neusten|Füsilier Wipf=1938;Uli der Knecht=1954;Die Schweizermacher=1978;Grounding=2006;Wolkenbruch=2018
+Sortiere Meilensteine des Bildschirms nach Jahr|am ältesten|am neusten|Filmschau der Brüder Lumière=1895;Tonfilm «The Jazz Singer»=1927;Premiere des Festivals von Cannes=1946;Sendestart von MTV=1981;Gründung von Netflix=1997
+Sortiere Filmroboter nach ihrem ersten Kinofilm|am ältesten|am neusten|Maria aus «Metropolis»=1927;R2-D2=1977;Terminator=1984;WALL·E=2008;Baymax=2014
+Sortiere Weltraumfilme nach Kinostart|am ältesten|am neusten|2001: Odyssee im Weltraum=1968;Alien=1979;Das fünfte Element=1997;Avatar=2009;Interstellar=2014
+Sortiere deutsche Serien nach Sendestart|am ältesten|am neusten|Derrick=1974;Lindenstrasse=1985;Alarm für Cobra 11=1996;Stromberg=2004;Dark=2017
+Sortiere Horrorfilme nach Erscheinen|am ältesten|am neusten|Nosferatu mit Max Schreck=1922;Psycho=1960;Der Exorzist=1973;Scream=1996;Get Out=2017
+Sortiere Superheldenfilme nach Kinostart|am ältesten|am neusten|Superman mit Christopher Reeve=1978;Batman mit Michael Keaton=1989;X-Men=2000;The Dark Knight=2008;Black Panther=2018
+Sortiere Musik- und Tanzfilme nach Kinostart|am ältesten|am neusten|Singin’ in the Rain=1952;Grease=1978;Dirty Dancing=1987;Moulin Rouge mit Nicole Kidman=2001;La La Land=2016
+`);
+fragen('raus','film',`
+Findet Nemo;Cars;Ratatouille|Shrek|Die drei anderen stammen von Pixar, Shrek kommt von DreamWorks.
+Skyfall;Spectre;Casino Royale (2006)|GoldenEye|In den drei anderen spielt Daniel Craig den Bond, in «GoldenEye» ist es Pierce Brosnan.
+Gryffindor;Slytherin;Hufflepuff|Durmstrang|Die drei anderen sind Häuser von Hogwarts, Durmstrang ist eine eigene Schule.
+Mace Windu;Obi-Wan Kenobi;Luke Skywalker|Mr. Spock|Die drei anderen sind Jedi aus «Star Wars», Spock gehört zu «Star Trek».
+Frodo;Sam;Pippin|Gimli|Die drei anderen sind Hobbits, Gimli ist ein Zwerg.
+Moe;Barney;Ned Flanders|Peter Griffin|Die drei anderen leben bei den Simpsons in Springfield, Peter Griffin ist der Vater aus «Family Guy».
+Patrick;Thaddäus;Mr. Krabs|Nemo|Die drei anderen sind Figuren aus «SpongeBob Schwammkopf».
+Psycho;Die Vögel;Vertigo|Shining|Die drei anderen drehte Alfred Hitchcock, «Shining» ist von Stanley Kubrick.
+Mamma Mia!;Der Teufel trägt Prada;Die Eiserne Lady|Pretty Woman|In den drei anderen spielt Meryl Streep mit, in «Pretty Woman» Julia Roberts.
+Cast Away;Forrest Gump;Philadelphia|Rain Man|In den drei anderen spielt Tom Hanks die Hauptrolle, in «Rain Man» sind es Dustin Hoffman und Tom Cruise.
+Titanic;Inception;The Revenant|Fight Club|In den drei anderen spielt Leonardo DiCaprio, in «Fight Club» Brad Pitt und Edward Norton.
+Joker;Pinguin;Riddler|Thanos|Die drei anderen sind Gegner von Batman, Thanos kämpft gegen die Avengers.
+E.T.;Jurassic Park;Der weisse Hai|Avatar|Die drei anderen sind von Steven Spielberg, «Avatar» ist von James Cameron.
+Die Schweizermacher;Wolkenbruch;Grounding|Das Boot|Die drei anderen sind Schweizer Filme, «Das Boot» kommt aus Deutschland.
+Simba;Mufasa;Scar|Shir Khan|Die drei anderen sind Löwen aus «Der König der Löwen», Shir Khan ist der Tiger aus dem «Dschungelbuch».
+Friends;Seinfeld;How I Met Your Mother|The Big Bang Theory|Die drei anderen Sitcoms spielen in New York, «The Big Bang Theory» in Kalifornien.
+Kirk;Picard;Sisko|Han Solo|Die drei anderen sind Captains bei «Star Trek», Han Solo fliegt durch «Star Wars».
+Prinzessin Mononoke;Chihiros Reise ins Zauberland;Das wandelnde Schloss|Akira|Die drei anderen sind Filme von Hayao Miyazaki, «Akira» ist von Katsuhiro Otomo.
+Interstellar;Inception;Gladiator|Titanic|Bei den drei anderen schrieb Hans Zimmer an der Musik, bei «Titanic» James Horner.
+Lassie;Beethoven;Rantanplan|Garfield|Die drei anderen sind Hunde, Garfield ist ein Kater.
+Enterprise;Millennium Falke;Nostromo|Black Pearl|Die drei anderen sind Raumschiffe, die Black Pearl segelt auf dem Wasser.
+Barbie;Lost in Translation;Wonder Woman|Oppenheimer|Bei den drei anderen führte eine Frau Regie, bei «Oppenheimer» Christopher Nolan.
+Rose;Blanche;Dorothy|Samantha|Die drei anderen sind Golden Girls, Samantha gehört zu «Sex and the City».
+Mordor;Gondor;Rohan|Narnia|Die drei anderen liegen in Mittelerde, Narnia liegt hinter einem Kleiderschrank.
+Stark;Lannister;Targaryen|Corleone|Die drei anderen sind Familien aus «Game of Thrones», die Corleones regieren in «Der Pate».
+Thor;Hulk;Iron Man|Superman|Die drei anderen sind Helden von Marvel, Superman gehört zu DC.
+Pulp Fiction;Kill Bill;Django Unchained|Fargo|Die drei anderen sind von Quentin Tarantino, «Fargo» ist von den Brüdern Coen.
+`);
+fragen('wand','film',`
+Post aus Hogwarts|Rund um Harry Potter|In welches Haus steckt der Sprechende Hut Harry?|Gryffindor|Wie heisst Harrys verwöhnter Cousin?|Dudley|Welcher Hauself bekommt dank Harry eine Socke und die Freiheit?|Dobby|Wie heisst Hagrids dreiköpfiger Hund?|Fluffy|Welches Tier ist Hermines Patronus?|Ein Otter
+Sternenkrieg für Anfänger|Rund um Star Wars|Welche leuchtende Waffe führt ein Jedi?|Lichtschwert|Wie heisst der goldene Roboter, der sich ständig Sorgen macht?|C-3PO|Auf welchem Planeten wächst Luke Skywalker auf?|Tatooine|Wie heissen die kleinen Pelzwesen vom Waldmond Endor?|Ewoks|Welcher Kopfgeldjäger liefert Han Solo bei Jabba ab?|Boba Fett
+Im Dienst Ihrer Majestät|Rund um James Bond|Welche britische Automarke gehört zu Bond wie der Smoking?|Aston Martin|Wie heisst die Sekretärin im Vorzimmer von M?|Moneypenny|Welche Schweizerin stieg 1962 im weissen Bikini aus dem Meer?|Ursula Andress|Auf welchem Berner Gipfel hauste Blofeld 1969?|Schilthorn|Welcher Australier spielte Bond nur ein einziges Mal?|George Lazenby
+Gelbe Gefahr|Rund um die Simpsons|Wie heisst der fromme Nachbar der Simpsons?|Ned Flanders|Wem gehört das Kernkraftwerk?|Mr. Burns|Wie heisst der Clown mit eigener Fernsehshow?|Krusty|Wie heissen Katz und Maus in Barts Lieblingstrickfilm?|Itchy und Scratchy|Wie hiess Marge vor der Heirat mit Nachnamen?|Bouvier
+Warm anziehen|Rund um Game of Thrones|Aus welchem Material ist der begehrte Thron?|Eisen|Welche Familie wohnt in Winterfell?|Stark|Wie viele Drachen schlüpfen bei Daenerys?|Drei|Wie heisst Aryas kleines Schwert?|Nadel|Wie heisst der weisse Schattenwolf von Jon Schnee?|Geist
+Und Action!|So entsteht ein Film|Wer gibt auf dem Set die künstlerischen Anweisungen?|Regisseur|Welche Farbe hat die Wand für Filmtricks meistens?|Grün|Wie heisst die lange Namensliste am Ende eines Films?|Abspann|Wie heisst der Trick, bei dem Puppen Bild für Bild bewegt werden?|Stop-Motion|Wie nannte Hitchcock den Gegenstand, dem alle nachjagen und der eigentlich egal ist?|MacGuffin
+Kein Empfang im All|Filme im Weltraum|Wie heisst der Mond mit den blauen Wesen aus «Avatar»?|Pandora|Welcher Film schickt Bruce Willis als Bohrarbeiter auf einen Asteroiden?|Armageddon|In welchem Film treibt Sandra Bullock hilflos um die Erde?|Gravity|Wie heisst der Bordcomputer in «2001: Odyssee im Weltraum»?|HAL 9000|Wie heisst die Katze an Bord des Raumschiffs in «Alien»?|Jones
+Der Gärtner wars|Ermittler am Bildschirm|Welcher Doktor hilft Sherlock Holmes?|Watson|Welcher Inspektor im Trenchcoat hat immer noch eine letzte Frage?|Columbo|Welcher Ermittler aus San Francisco hat Angst vor Keimen und Milch?|Monk|Welche Krimiautorin löst Fälle in «Mord ist ihr Hobby»?|Jessica Fletcher|Wie heisst Oberinspektor Derrick mit Vornamen?|Stephan
+Probiers mal mit Lianen|Disneys Dschungelbuch|Welches Tier ist Balu?|Ein Bär|Wie heisst die Schlange mit dem hypnotischen Blick?|Kaa|Wie heisst der schwarze Panther?|Baghira|Was möchte King Louie von Mogli unbedingt lernen?|Feuer machen|Welchen militärischen Rang hat der Elefant Hathi?|Oberst
+Keine Sorgen in der Savanne|Disneys König der Löwen|Welches Tier ist Pumbaa?|Warzenschwein|Wie heisst das Erdmännchen, das am liebsten Larven isst?|Timon|Wie heisst Simbas böser Onkel?|Scar|Wie heisst der Vogel, der dem König die Neuigkeiten bringt?|Zazu|Welchem Stück von Shakespeare gleicht die Geschichte?|Hamlet
+Alles bleibt in der Familie|Mafia auf dem Bildschirm|Wie heisst die Familie in «Der Pate»?|Corleone|Wessen Kopf liegt in «Der Pate» im Bett?|Der eines Pferdes|Wer spielte 1972 den alten Paten?|Marlon Brando|Welcher Mafiaboss geht im Fernsehen zur Psychiaterin?|Tony Soprano|Wer führte bei «Good Fellas» Regie?|Martin Scorsese
+Zwei Fäuste, viele Beulen|Bud Spencer und Terence Hill|Aus welchem Land kamen die beiden?|Italien|Welche Hülsenfrüchte löffeln sie am liebsten aus der Pfanne?|Bohnen|In welcher Sportart war Bud Spencer bei Olympia?|Schwimmen|Um welches Fahrzeug geht es in «Zwei wie Pech und Schwefel»?|Einen Buggy|Welchen velofahrenden Priester spielte Terence Hill im Fernsehen?|Don Matteo
+Film ab, Helvetia|Kino und TV aus der Schweiz|Welches Raubtier gibt es am Filmfestival Locarno als Preis?|Leopard|Welcher Kabarettist sucht in «Die Schweizermacher» brave Schweizer?|Emil Steinberger|Mit wem moderierte Kurt Felix «Verstehen Sie Spass?»?|Paola|Welchen Beruf hatte Luc Conrad früher, bevor er Bestatter wurde?|Polizist|Welcher Westschweizer drehte «Ausser Atem»?|Jean-Luc Godard
+Es war einmal in Burbank|Disney-Heldinnen|Was verliert Cinderella auf der Treppe?|Einen Schuh|In welchem Land spielt «Mulan»?|China|Welches Tier ist Rapunzels Freund Pascal?|Ein Chamäleon|Wie heisst der tätowierte Halbgott aus «Vaiana»?|Maui|Wie heisst die Meerhexe bei Arielle?|Ursula
+Bissig und schlaflos|Vampire und Monster im Film|Aus welcher Region Rumäniens stammt Graf Dracula?|Transsilvanien|Welchen Vampir liebt Bella in «Twilight»?|Edward|Wie heisst die blonde Vampirjägerin aus Sunnydale?|Buffy|Welcher deutsche Stummfilmvampir heisst Graf Orlok?|Nosferatu|Wer spielte 1931 Frankensteins Monster?|Boris Karloff
+Gold für alle Fälle|Pannen und Ruhm beim Oscar|In welcher Stadt findet die Oscarverleihung statt?|Los Angeles|Wer bekam 2022 auf der Bühne eine Ohrfeige von Will Smith?|Chris Rock|Welcher Film wurde 2017 irrtümlich als Sieger verkündet?|La La Land|Welcher Film gewann 2017 nach einer Verwechslung doch noch?|Moonlight|Worauf steht die goldene Figur?|Auf einer Filmrolle
+Pfoten auf dem roten Teppich|Tierische Stars|Welches Tier ist Flipper?|Ein Delfin|Welcher Hunderasse gehört Lassie an?|Collie|In welcher Stadt ermittelte Kommissar Rex zuerst?|Wien|Zu welcher Walart gehört Willy in «Free Willy»?|Orca|Welchen Beruf eines Hundes übernimmt das Schweinchen Babe?|Schafe hüten
+Ein Ring, sie zu knechten|Rund um Mittelerde|In welchem Land drehte Peter Jackson seine Trilogie?|Neuseeland|Welches kleine Volk hat haarige Füsse?|Hobbits|Welche Waffe benutzt Legolas am liebsten?|Pfeil und Bogen|Wie heisst Gandalfs weisses Pferd?|Schattenfell|Wie heisst Frodos Schwert, das bei Orks blau leuchtet?|Stich
+Vier Räder für den Oscar|Kultautos aus Film und TV|Welche Automarke fährt Mr. Bean?|Mini|Welches VW-Modell ist Herbie?|Käfer|Wie heisst das sprechende Auto aus «Knight Rider»?|K.I.T.T.|Aus welchem Automodell baute Doc Brown seine Zeitmaschine?|DeLorean|Wie heisst der Wagen der Ghostbusters?|Ecto-1
+Lacher vom Band|Kultige Sitcoms|Welche Tiere würde ALF am liebsten essen?|Katzen|Was verkauft Al Bundy?|Schuhe|Wie heisst Sheldons Nachbarin von gegenüber?|Penny|Wie heisst der Heimatplanet von ALF?|Melmac|Wie heisst die Stammbar in «How I Met Your Mother»?|MacLaren’s
+`);
+fragen('finale','film',`
+Wie heisst der berühmteste Schrei der Filmgeschichte mit Vornamen?|Wilhelm|Der Schrei wurde 1951 aufgenommen und ist seither in Hunderten Filmen zu hören, auch in «Star Wars».
+Wie heisst der wertvolle Rohstoff in «Avatar»?|Unobtanium|Ingenieure nannten schon lange vor dem Film so ein Material, das man leider nicht bekommt.
+Aus welchem Metall besteht der Schild von Captain America?|Vibranium|In den Marvel-Filmen stammt das Metall aus Wakanda.
+In welcher alten Sprache redet Jesus in «Die Passion Christi» hauptsächlich?|Aramäisch|Mel Gibson wollte den Film zuerst sogar ohne Untertitel zeigen.
+Welche Hollywood-Schönheit hängt in «Die Verurteilten» als erstes Poster an der Zellenwand?|Rita Hayworth|Stephen Kings Vorlage trägt ihren Namen im Titel.
+Welcher Komponist schrieb die kreischenden Geigen für «Psycho»?|Bernard Herrmann|Hitchcock wollte die Duschszene zuerst ganz ohne Musik.
+Welche Oper sieht Julia Roberts in «Pretty Woman»?|La Traviata|Auch in der Oper verliebt sich ein reicher Mann in eine Kurtisane.
+Wie heisst Truman aus «Die Truman Show» mit Nachnamen?|Burbank|In der Stadt Burbank bei Los Angeles stehen mehrere grosse Filmstudios.
+Wie heisst das Kind, das alle «Baby Yoda» nennen, wirklich?|Grogu|Seinen Namen erfuhr man erst in der zweiten Staffel von «The Mandalorian».
+Hinter welchem erfundenen Namen versteckten sich Hollywood-Regisseure, wenn ihr Film misslungen war?|Alan Smithee|Der Name wurde 1968 erfunden und tauchte danach jahrzehntelang im Abspann auf.
+Für welches Volk aus «Star Trek» entwickelte ein Linguist eine richtige Sprache?|Klingonen|Sogar «Hamlet» gibt es in dieser Sprache zu lesen.
+Wie heisst die Heldin aus «Alien» mit Nachnamen?|Ripley|Gespielt hat sie Sigourney Weaver, das Monster entwarf der Churer HR Giger.
+Welche Zigarettenmarke erfand Quentin Tarantino für seine Filme?|Red Apple|Das Päckli taucht zum Beispiel in «Pulp Fiction» auf.
+Wie heisst die Stadt der Monster in «Die Monster AG»?|Monstropolis|Der Strom dort stammt aus Kinderschreien.
+Wie heisst die Computerfirma im Film «Terminator», die Skynet entwickelt?|Cyberdyne|Eine echte japanische Firma mit diesem Namen baut Roboteranzüge.
+Welche Frucht taucht in «Der Pate» auffällig oft auf, kurz bevor es gefährlich wird?|Orange|Laut dem Ausstatter war es Zufall: Sie sollte bloss Farbe in die dunklen Bilder bringen.
+Welcher Brite spielte in Stanley Kubricks «Dr. Seltsam» gleich drei Rollen?|Peter Sellers|Geplant waren sogar vier, doch den Bomberpiloten übernahm dann Slim Pickens.
+In welchem Land liegt die Stadt, die dem Wüstenplaneten von Luke Skywalker den Namen gab?|Tunesien|Die Stadt heisst Tataouine. In diesem Land wurde auch gedreht.
+Nach welcher Blume ist der Filmtitel «American Beauty» auch benannt?|Rose|American Beauty ist eine Sorte, und im Film regnet es rote Blütenblätter.
+Welche Hauptstadt spielt in «Der dritte Mann» mit ihrer Kanalisation eine Hauptrolle?|Wien|Noch heute gibt es dort Führungen durch die Kanäle zum Film.
 `);

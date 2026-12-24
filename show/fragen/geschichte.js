@@ -382,6 +382,46 @@ fragen('blitz','geschichte',`
 3|Welcher Kaiser Äthiopiens wurde von den Rastafari verehrt?|Haile Selassie
 3|Welche Halbinsel eroberten die Mauren ab 711 grösstenteils?|Iberische Halbinsel
 3|Wie hiess das Volk, das um 1200 vor Christus die Purpurstädte Tyros und Sidon bewohnte?|Phönizier
+1|Welches Reich regierte Montezuma?|Aztekenreich
+1|Wie nennt man die Schriftzeichen der alten Ägypter?|Hieroglyphen
+1|Wie nennt man die dunkel gewandeten Schattenkrieger aus Japan?|Ninja
+2|Welche Zwillinge sollen Rom gegründet haben?|Romulus und Remus
+2|Welches Volk baute die Tempel von Chichén Itzá?|Maya
+2|Welcher spanische Eroberer besiegte die Azteken?|(Hernán) Cortés
+2|Auf welcher Gefängnisinsel in Südafrika sass Nelson Mandela?|Robben Island
+2|Welcher Hafen auf Hawaii wurde 1941 von Japan angegriffen?|Pearl Harbor
+2|Wer führte die Revolution auf Kuba an und regierte danach jahrzehntelang?|(Fidel) Castro
+3|Welche Epoche folgte in Europa auf das Mittelalter und bedeutet Wiedergeburt?|Renaissance
+3|Welcher Seefahrer umsegelte 1488 als erster Europäer das Kap der Guten Hoffnung?|(Bartolomeu) Dias
+3|Welcher König der Franken liess sich um 500 taufen?|Chlodwig (I.)
+3|Welche Seeschlacht gewannen die Griechen 480 vor Christus gegen die Perser?|Salamis
+3|Welches Volk lebte vor den Römern in der heutigen Toskana?|Etrusker
+3|Wie hiess der erste Kaiser des Deutschen Reichs von 1871?|Wilhelm I.
+3|Wie hiess der Anführer der Roten Khmer in Kambodscha?|Pol Pot
+1|Wie hiess der Mann, der nachts mit Laterne durch die Gassen ging und die Stunden ausrief?|Nachtwächter
+1|Welcher Beruf vollstreckte früher Todesurteile mit dem Beil?|Henker (Scharfrichter)
+1|Wie heisst der verzierte Stab in der Hand eines Königs?|Zepter
+1|In welche Stadt führen laut Sprichwort alle Wege?|Rom
+1|Wie nannte man die Reisewagen, die von Pferden gezogen wurden?|Kutsche
+2|In welchem Tal bei Luxor wurden viele Pharaonen begraben?|Tal der Könige
+2|Welcher Geheimbund wurde 1776 in Bayern gegründet?|Illuminaten
+2|Unter welchem Spitznamen kennt man den Jagdflieger Manfred von Richthofen?|Roter Baron
+2|Wie hiess das Hilfsprogramm der USA für das zerstörte Europa nach 1945?|Marshallplan
+2|Auf welche Stadt fiel am 6. August 1945 die erste Atombombe?|Hiroshima
+3|Wer stoppte 732 bei Tours und Poitiers das muslimische Heer?|Karl Martell
+3|In welcher Stadt musste sich Luther 1521 vor dem Reichstag verantworten?|Worms
+3|Welcher ägyptische Präsident verstaatlichte 1956 den Suezkanal?|(Gamal Abdel) Nasser
+3|Welcher General führte im Amerikanischen Bürgerkrieg die wichtigste Armee der Südstaaten?|(Robert E.) Lee
+3|Welcher jüdische Hauptmann wurde 1894 in Frankreich zu Unrecht wegen Spionage verurteilt?|(Alfred) Dreyfus
+1|Welche Schusswaffe mit Bogen und Abzug war im Mittelalter gefürchtet?|Armbrust
+1|Wie nannte man den Wettkampf, bei dem Ritter um Ruhm und Ehre kämpften?|Turnier
+2|Welcher babylonische König liess seine Gesetze in eine Steinsäule meisseln?|Hammurabi
+2|Welcher Arzt aus Argentinien wurde auf Kuba zur Ikone der Revolution?|(Ernesto) Che Guevara
+2|Welches asiatische Gebiet gab Grossbritannien 1997 an China zurück?|Hongkong
+3|Wie heisst die Stadt Stalingrad heute?|Wolgograd
+3|Wie hiess das Flaggschiff von Admiral Nelson bei Trafalgar?|(HMS) Victory
+3|Welche Insel verteidigten die Johanniter 1565 gegen die Osmanen?|Malta
+3|Wie hiess Sankt Petersburg zur Zeit der Sowjetunion?|Leningrad
 `);
 fragen('echt','geschichte',`
 n|Marie Antoinette sagte nachweislich: «Dann sollen sie doch Kuchen essen.»|Der Satz steht schon bei Rousseau, als sie noch ein Kind war.
@@ -411,6 +451,26 @@ n|Berliner lachten 1963 über Kennedy, weil sie ihn für ein Gebäck hielten.|De
 j|König Georg V., Kaiser Wilhelm II. und die Frau von Zar Nikolaus II. hatten dieselbe Grossmutter.|Alle drei waren Enkel von Königin Victoria. Im Ersten Weltkrieg standen sie sich trotzdem gegenüber.
 j|In England war das Weihnachtsfest im 17. Jahrhundert einige Jahre lang verboten.|Dem puritanischen Parlament war es zu ausgelassen. Ab 1660 durfte wieder offiziell gefeiert werden.
 n|Gelehrte im Mittelalter hielten die Erde meistens für eine Scheibe.|Dass sie eine Kugel ist, wusste man seit der Antike. Das Märchen verbreitete sich vor allem im 19. Jahrhundert.
+j|Ein Papst wurde nach seinem Tod ausgegraben und vor Gericht gestellt.|897 setzte man die Leiche von Papst Formosus auf einen Thron. Sie wurde schuldig gesprochen.
+j|Für einen sowjetischen Marschall gab es farblose Cola.|Georgi Schukow mochte Coca-Cola, wollte aber laut Überlieferung nicht mit dem Symbol der USA gesehen werden. Sie sah aus wie Wodka.
+j|1914 fuhren Pariser Taxis Soldaten in Richtung Front.|Rund 600 Taxis brachten Tausende Männer zur Schlacht an der Marne. Die Taxameter liefen mit.
+j|1952 starben in London Tausende Menschen an den Folgen von Smog.|Der Nebel aus Kohlerauch hing fünf Tage über der Stadt. Sogar eine Opernaufführung wurde abgebrochen.
+j|Ein japanischer Soldat ergab sich erst 1974.|Hiroo Onoda harrte fast 30 Jahre im philippinischen Dschungel aus. Sein früherer Vorgesetzter musste ihm den Befehl persönlich aufheben.
+j|Abraham Lincoln war in jungen Jahren ein starker Ringer.|Die Ruhmeshalle der Ringer in den USA hat ihn deshalb aufgenommen.
+j|Der letzte deutsche Kaiser erlebte noch den Zweiten Weltkrieg.|Wilhelm II. starb im Juni 1941 im Exil in den Niederlanden.
+j|In Russland mussten Männer einst für ihren Bart Steuern zahlen.|Zar Peter der Grosse wollte das Land westlicher machen. Wer zahlte, bekam eine Marke als Beweis.
+n|Julius Caesar war der erste römische Kaiser.|Er war Diktator, aber nie Kaiser. Als erster Kaiser gilt sein Grossneffe und Adoptivsohn Augustus.
+n|Die Römer streuten auf das zerstörte Karthago nachweislich Salz.|Keine antike Quelle erwähnt das. Die Geschichte tauchte erst in der Neuzeit auf.
+n|Magellan kehrte von der ersten Weltumsegelung als Held zurück.|Er starb 1521 unterwegs auf den Philippinen. Das Kommando der Heimkehrer hatte Juan Sebastián Elcano.
+n|Wilhelm Tell ist durch Urkunden aus seiner Zeit belegt.|Die Geschichte taucht erst um 1470 im Weissen Buch von Sarnen auf. Einen ganz ähnlichen Schützen kannte schon eine dänische Sage.
+n|Die Berliner Mauer verlief nur zwischen Ost- und Westberlin.|Sie umschloss Westberlin ganz. Der grössere Teil trennte die Stadthälfte vom Umland in der DDR.
+n|Kolumbus wollte beweisen, dass die Erde rund ist.|Das wussten die Gelehrten längst. Gestritten wurde über die Grösse der Erde, und da lag er falsch.
+n|Der Dreissigjährige Krieg dauerte in Wahrheit fast 50 Jahre.|Der Name stimmt genau: Er begann 1618 und endete 1648. Der Hundertjährige Krieg dagegen dauerte 116 Jahre.
+n|Die Unabhängigkeitserklärung der USA wurde am 4. Juli 1776 von allen unterschrieben.|Am 4. Juli wurde der Text angenommen. Die meisten unterschrieben erst am 2. August.
+j|Ein Mann in San Francisco erklärte sich 1859 zum Kaiser der USA.|Joshua Norton druckte sogar eigenes Geld. Manche Lokale nahmen es an, und viele Leute grüssten ihn höflich.
+j|Im Ersten Weltkrieg erhielt eine Brieftaube einen Orden.|Cher Ami bekam das französische Croix de Guerre. Ausgestopft steht der Vogel heute in einem Museum in Washington.
+n|Gladiatorenkämpfe endeten immer mit dem Tod eines Kämpfers.|Gladiatoren waren teuer ausgebildet. Viele Verlierer wurden begnadigt und kämpften später wieder.
+n|Ritter mussten in ihrer Rüstung mit einem Kran aufs Pferd gehoben werden.|Eine Feldrüstung wog etwa 20 bis 25 Kilo, gut verteilt. Damit konnte man selbst aufsteigen und sogar rennen.
 `);
 fragen('bluff','geschichte',`
 Gegen wen schickte Australien 1932 erfolglos Soldaten mit Maschinengewehren los?|Gegen Emus|Gegen Kängurus;Gegen Kaninchen;Gegen Kakadus;Gegen Termiten|Im sogenannten Emu-Krieg waren die Laufvögel zu schnell und zu schlau. Die Armee zog wieder ab.
@@ -470,6 +530,14 @@ n|Die 8 Alten Orte der Eidgenossenschaft|Uri;Schwyz;Unterwalden;Luzern;Zürich;G
 n|Die 9 US-Präsidenten von 1946 bis 1991|(Harry) Truman;(Dwight) Eisenhower;(John F.) Kennedy;(Lyndon B.) Johnson;(Richard) Nixon;(Gerald) Ford;(Jimmy) Carter;(Ronald) Reagan;(George) Bush|Gerald Ford wurde nie gewählt, weder als Präsident noch als Vizepräsident.
 n|Die 6 Gründerstaaten der Europäischen Wirtschaftsgemeinschaft|Deutschland=BRD;Frankreich;Italien;Belgien;Niederlande=Holland;Luxemburg|Die Verträge wurden 1957 in Rom unterschrieben.
 n|Die 5 ständigen Mitglieder des UNO-Sicherheitsrats|USA=Vereinigte Staaten;Russland;China;Frankreich;Grossbritannien=Vereinigtes Königreich|Jedes von ihnen kann eine Resolution mit einem Veto stoppen.
+n|Die 6 Ehefrauen von Heinrich VIII.|Katharina von Aragon;Anne Boleyn=Anna Boleyn;Jane Seymour;Anna von Kleve=Anne of Cleves;Catherine Howard;Catherine Parr|Zwei wurden geköpft, zwei Ehen annulliert, eine Frau starb im Kindbett und eine überlebte ihn.
+n|Die 6 Teilrepubliken Jugoslawiens|Slowenien;Kroatien;Bosnien (und Herzegowina);Serbien;Montenegro;(Nord-)Mazedonien|Kosovo und Vojvodina waren autonome Provinzen innerhalb Serbiens.
+n|Die 8 Gründungsmitglieder des Warschauer Pakts von 1955|Sowjetunion=UdSSR;Polen;DDR;Tschechoslowakei;Ungarn;Rumänien;Bulgarien;Albanien|Albanien trat 1968 wieder aus, aus Protest gegen den Einmarsch in Prag.
+n|Die 5 Landestrände am D-Day mit ihren Decknamen|Utah;Omaha;Gold;Juno;Sword|An Utah und Omaha landeten die Amerikaner, bei Juno vor allem Kanadier.
+j|Die 5 Monarchen, die am längsten über England oder Grossbritannien herrschten|Elisabeth II.;(Königin) Victoria;Georg III.=George III.;Heinrich III.=Henry III.;Eduard III.=Edward III.|Elisabeth II. schaffte 70 Jahre. Heinrich III. wurde schon mit neun König und kam auf 56 Jahre.
+n|Die 11 Länder, die 1999 mit dem Euro starteten|Belgien;Deutschland;Finnland;Frankreich;Irland;Italien;Luxemburg;Niederlande=Holland;Österreich;Portugal;Spanien|Griechenland kam 2001 dazu, gerade noch vor dem Bargeld von 2002.
+n|Die 4 Präsidenten am Mount Rushmore|(George) Washington;(Thomas) Jefferson;(Theodore) Roosevelt;(Abraham) Lincoln|Geplant waren Figuren bis zur Taille. Das Geld ging aus, also blieb es bei den Köpfen.
+n|Die 4 Siegermächte, die Deutschland nach 1945 in Zonen aufteilten|USA=Vereinigte Staaten;Grossbritannien=Vereinigtes Königreich=England;Frankreich;Sowjetunion=UdSSR=Russland|Frankreich bekam seine Zone erst nachträglich, aus Teilen der amerikanischen und der britischen.
 `);
 fragen('werbinich','geschichte',`
 Person|Mata Hari|Ihr richtiger Name war Margaretha Zelle.|Ich kam 1876 in Leeuwarden zur Welt.|Ich lebte einige Jahre auf Java und nahm mir einen malaiischen Künstlernamen.|In Paris feierte man mich als exotische Tänzerin.|1917 wurde ich von einem französischen Kommando erschossen.|Ich gelte als berühmteste Spionin des Ersten Weltkriegs.
@@ -478,4 +546,146 @@ Bauwerk|Tower of London|Er ist eine Festung, obwohl der Name nach einem einzelne
 Tier|Laika|Ihr Name bedeutet etwa Kläffer.|Ich lebte als Streunerin in Moskau.|Man trainierte mich in immer engeren Käfigen.|Meine Reise begann im November 1957 und war ohne Rückkehr geplant.|Mein Fahrzeug hiess Sputnik 2.|Ich war die erste Hündin in der Erdumlaufbahn.
 Ding|Stein von Rosette|Er steht seit 1802 im British Museum.|Mein Text lobt den jungen König Ptolemaios V.|Französische Soldaten fanden mich 1799 im Nildelta.|Ich bin dunkel, schwer und oben abgebrochen.|Auf mir steht dreimal derselbe Text in verschiedenen Schriften.|Dank mir konnte Champollion die Hieroglyphen entziffern.
 Person|Rosa Parks|Sie erhielt später die Goldmedaille des US-Kongresses.|Ich arbeitete als Näherin in einem Warenhaus.|Ich lebte in Montgomery in Alabama.|Am 1. Dezember 1955 wurde ich verhaftet.|Meinetwegen boykottierten viele über ein Jahr lang die Busse.|Ich blieb sitzen, als ein Weisser meinen Platz wollte.
+Person|Napoleon Bonaparte|Er starb 1821 im Exil auf St. Helena.|Als Schüler an der Militärschule hänselte man mich wegen meines Akzents.|Ich wurde auf Korsika geboren.|Ich verkaufte den USA ein riesiges Stück Land.|Meine Armee erfror und verhungerte auf dem Rückzug aus Moskau.|Ich war Kaiser der Franzosen und verlor bei Waterloo.
+Person|Jeanne d’Arc|1920 wurde sie heiliggesprochen.|Ich stammte aus dem Dorf Domrémy.|Ich trug Männerkleider, und das wurde mir zum Verhängnis.|Ich half, die Belagerung einer Stadt an der Loire zu beenden.|1431 verbrannte man mich in Rouen.|Man nennt mich die Jungfrau von Orléans.
+Person|Marie Antoinette|Den berühmten Satz über den Kuchen hat sie wohl nie gesagt.|Ich kam 1755 in Wien zur Welt.|Mit 14 Jahren wurde ich verheiratet.|In Versailles hatte ich ein eigenes kleines Bauerndorf.|Man nannte mich spöttisch Madame Déficit.|Ich war die Frau von Ludwig XVI. und starb unter der Guillotine.
+Person|Christoph Kolumbus|Bis zu seinem Tod glaubte er wohl, er sei in Asien gewesen.|Ich starb 1506 in Valladolid.|Ich kam vermutlich in Genua zur Welt.|Ich fuhr insgesamt viermal über den Ozean.|Isabella von Kastilien finanzierte meine Reise.|1492 suchte ich Indien und fand die Karibik.
+Person|Tutanchamun|Sein Grab wurde 1922 von Howard Carter entdeckt.|Mein Vater war vermutlich Echnaton.|Ich kam schon als Kind auf den Thron.|Ich starb mit etwa 19 Jahren.|Meine goldene Totenmaske wiegt rund zehn Kilo.|Mein Grab im Tal der Könige war fast unversehrt.
+Person|Grigori Rasputin|Er wurde 1916 in Petrograd ermordet.|Ich war ein Bauernsohn aus Sibirien.|Ich hatte einen langen Bart und einen stechenden Blick.|Eine Kaiserin vertraute mir wegen ihres kranken Sohnes.|Verschwörer lockten mich in den Palast von Fürst Jussupow.|Boney M. machten aus mir einen Discohit.
+Bauwerk|Berliner Mauer|Sie stand gut 28 Jahre.|An mir patrouillierten Wachen mit Hunden.|Der Künstler Keith Haring hat mich bemalt.|Mein bekanntestes erhaltenes Stück heisst East Side Gallery.|Man baute mich im August 1961.|1989 tanzten die Leute auf mir.
+Ding|Guillotine|In Frankreich wurde sie 1977 zum letzten Mal eingesetzt.|Beim Bau meines Prototyps half ein Klavierbauer.|Man testete mich zuerst an Schafen und Leichen.|Ich galt als menschlicher Fortschritt.|Ein Arzt gab mir den Namen, erfunden hat er mich nicht.|Mein Fallbeil köpfte Ludwig XVI.
+Bauwerk|Kolosseum|Es fasste vermutlich rund 50’000 Menschen.|Ich wurde unter Kaiser Vespasian begonnen.|Bezahlt wurde ich wohl mit Beute aus Jerusalem.|Unter meinem Boden warteten Tiere in Gängen und Aufzügen.|Eine Seite von mir ist wegen Erdbeben niedriger.|In mir kämpften in Rom Gladiatoren.
+Person|Winston Churchill|1953 erhielt er den Nobelpreis für Literatur.|Als junger Mann floh ich in Südafrika aus der Gefangenschaft.|Zur Entspannung malte ich und mauerte Ziegelwände.|1946 hielt ich in Zürich eine Rede über Europa.|Mein Markenzeichen waren Zigarre und V-Zeichen.|Ich war britischer Premierminister im Zweiten Weltkrieg.
+Person|Johannes Gutenberg|Von seiner Bibel sind heute rund 49 Exemplare bekannt.|Ich hiess eigentlich Gensfleisch.|In Strassburg stellte ich Spiegel für Pilger her.|Mein Geldgeber Johannes Fust brachte mich vor Gericht.|Ich kam aus Mainz und arbeitete mit Blei.|Ich machte den Buchdruck in Europa gross.
+Person|Ferdinand Magellan|Von seinen fünf Schiffen kam nur eines wieder nach Hause.|Ich war Portugiese, segelte aber für Spanien.|Ich gab dem Pazifik seinen friedlichen Namen.|1521 starb ich im Kampf auf den Philippinen.|Eine Meerenge im Süden von Chile trägt meinen Namen.|Meine Flotte umsegelte als erste die Welt.
+Person|Dschingis Khan|Wo er begraben liegt, weiss bis heute niemand.|Als Bub hiess ich Temüdschin.|Meine Armee konnte tagelang fast nur im Sattel leben.|Mein Enkel Kublai wurde Kaiser von China.|Eine deutsche Band sang 1979 beim Eurovision über mich.|Ich gründete das Reich der Mongolen.
+Tier|Trojanisches Pferd|Es ist wohl eine Sage, Beweise gibt es keine.|Vergil erzählt meine Geschichte in der «Aeneis».|Ein Priester namens Laokoon warnte vor mir.|Ich habe Räume im Bauch, fresse aber nichts.|Heute ist ein Computerschädling nach mir benannt.|In mir aus Holz versteckten sich griechische Krieger.
+Person|Galileo Galilei|Erst 1992 gab ihm der Papst offiziell recht.|Mein Vater war Musiker und spielte Laute.|Ich kam 1564 in Pisa zur Welt.|Ich entdeckte vier Monde des Jupiter.|Die Inquisition stellte mich unter Hausarrest.|Mir schreibt man den Satz «Und sie bewegt sich doch» zu.
+Person|Marco Polo|Sein Buch entstand im Gefängnis, er erzählte es einem Mithäftling.|Ich starb 1324 in meiner Heimatstadt.|Mit 17 Jahren brach ich mit Vater und Onkel auf.|Ich staunte über Geld aus Papier.|Viele Jahre lang stand ich im Dienst von Kublai Khan.|Ich war der Venezianer, der über die Seidenstrasse nach China reiste.
+`);
+fragen('wand','geschichte',`
+Mumien, Nil und Co.|Das alte Ägypten|Auf welches Material aus Sumpfpflanzen schrieben die Ägypter?|Papyrus|Welcher Käfer galt den Ägyptern als heiliger Glücksbringer?|Skarabäus|Für welchen Pharao wurde die grösste Pyramide von Gizeh gebaut?|Cheops (Chufu)|Wie heisst das Henkelkreuz, das für das Leben steht?|Anch|Wie nennt man die Krüge, in denen die Organe der Toten bestattet wurden?|Kanopen
+Die spinnen, die Römer|Das alte Rom|Welcher Monat ist nach Julius Caesar benannt?|Juli|Wie nannte man die Kämpfer, die in der Arena gegeneinander antraten?|Gladiatoren|Wie nennt man die grossen Wasserleitungen der Römer, oft auf Bögen gebaut?|Aquädukte|Welchen Fluss überschritt Caesar 49 vor Christus mit seinen Truppen?|Rubikon|Welcher Kaiser teilte die Herrschaft über das Reich auf vier Männer auf?|Diokletian
+In Sandalen zum Sieg|Das alte Griechenland|Welche Stadt war für ihre knallharten Krieger berühmt?|Sparta|Wie heisst der Burgberg von Athen mit seinen Tempeln?|Akropolis|In welchem Ort gab eine Priesterin rätselhafte Orakelsprüche von sich?|Delphi|Welcher athenische Staatsmann liess den Parthenon bauen?|Perikles|Wie hiess das Scherbengericht, mit dem Athen Bürger verbannen konnte?|Ostrakismos
+Rübe ab!|Französische Revolution|Mit welchem Gerät wurden damals massenhaft Köpfe abgeschlagen?|Guillotine|Aus welchem Land stammte Königin Marie Antoinette?|Österreich|Welches Schlagwort steht neben Freiheit und Gleichheit?|Brüderlichkeit|Welcher Jakobiner prägte die Schreckensherrschaft und wurde 1794 selbst geköpft?|(Maximilien de) Robespierre|Welche Frau erstach den Revolutionär Marat in der Badewanne?|Charlotte Corday
+Kaiser mit Hut|Napoleon Bonaparte|Bei welchem belgischen Ort verlor Napoleon 1815 seine letzte Schlacht?|Waterloo|Auf welcher Mittelmeerinsel kam er zur Welt?|Korsika|Auf welche Insel verbannte man ihn 1814 zuerst?|Elba|Wie hiess seine erste Ehefrau?|Joséphine (de Beauharnais)|Bei welchem Ort gewann er 1805 die Dreikaiserschlacht?|Austerlitz
+Bitte warm anziehen|Der Kalte Krieg|Welche deutsche Stadt war ab 1961 durch eine Mauer geteilt?|Berlin|Auf welcher Karibikinsel stationierte Moskau 1962 Atomraketen?|Kuba|Welches Militärbündnis war das Gegenstück des Ostens zur NATO?|Warschauer Pakt|Welcher sowjetische Staatschef setzte auf Glasnost und Perestroika?|(Michail) Gorbatschow|Welcher US-Pilot wurde 1960 mit seiner U-2 über der Sowjetunion abgeschossen?|(Francis Gary) Powers
+Kopf und Krone|Königshäuser in England|Wie viele Ehefrauen hatte Heinrich VIII.?|Sechs|Welche Königin gab einem ganzen Zeitalter mit Plüsch und Prüderie den Namen?|Victoria|Wie heisst die Urkunde, die König Johann 1215 besiegeln musste?|Magna Carta|In welcher Schlacht siegte Wilhelm der Eroberer 1066?|Hastings|Welcher englische König wurde 1649 öffentlich enthauptet?|Karl I. (Charles I.)
+Land in Sicht!|Entdecker und Seefahrer|In welchem Jahr landete Kolumbus in der Karibik?|1492|Welcher Kontinent trägt den Vornamen von Herrn Vespucci?|Amerika|Welcher Portugiese fand den Seeweg um Afrika nach Indien?|Vasco da Gama|Welcher Kapitän wurde 1779 auf Hawaii getötet?|(James) Cook|Nach welchem Niederländer ist Tasmanien benannt?|(Abel) Tasman
+Arrr!|Piraten der Geschichte|Welches Motiv zierte die typische Piratenflagge?|Totenkopf|Wie wird diese Flagge auf Englisch genannt?|Jolly Roger|Wie hiess der Pirat Edward Teach wegen seiner Gesichtsbehaarung?|Blackbeard|Wie hiess die staatliche Erlaubnis, fremde Schiffe zu überfallen?|Kaperbrief|Welche Piratenhochburg auf Jamaika versank 1692 bei einem Erdbeben?|Port Royal
+Alles Blech|Ritter und Burgen|Womit war der Burggraben idealerweise gefüllt?|Wasser|Wie heisst der klappbare Gesichtsschutz am Helm?|Visier|Wie hiess ein junger Mann in der letzten Stufe vor dem Ritterschlag?|Knappe|Wie heisst der Hauptturm einer mittelalterlichen Burg?|Bergfried|Wie heisst das grosse Katapult, das mit einem Gegengewicht schleudert?|Tribok (Blide)
+Oben ohne Luft|Der Wettlauf ins All|Wer betrat 1969 als Erster den Mond?|(Neil) Armstrong|Wer umkreiste 1961 als erster Mensch die Erde?|(Juri) Gagarin|Wie hiess die Landefähre von Apollo 11, benannt nach einem Vogel?|Eagle (Adler)|Welche Frau flog 1963 als Erste ins All?|(Walentina) Tereschkowa|Wer schwebte 1965 als Erster frei im Weltraum?|(Alexei) Leonow
+Drache auf dem Thron|Das chinesische Kaiserreich|Welches Bauwerk sollte Reiter aus dem Norden aufhalten?|Chinesische Mauer|Wie heisst der riesige Kaiserpalast in Peking?|Verbotene Stadt|Woraus bestehen die Soldaten im Grab des ersten Kaisers?|Terrakotta|Wie hiess der letzte Kaiser von China?|Puyi|Welche Dynastie regierte China bis 1912?|Qing
+Hände hoch!|Der Wilde Westen|Welches englische Wort stand gross auf den Steckbriefen?|Wanted|Unter welchem Namen wurde der junge Revolverheld William Bonney bekannt?|Billy the Kid|Welcher Reiterkurier brachte ab 1860 Briefe quer durch den Westen?|Pony-Express|Wie hiess die berühmte Kunstschützin in der Show von Buffalo Bill?|Annie Oakley|In welcher Stadt fand 1881 die Schiesserei am O.K. Corral statt?|Tombstone
+Geistesblitze|Erfinder und ihre Ideen|Welcher Mainzer druckte Bibeln mit beweglichen Lettern?|(Johannes) Gutenberg|Welcher Deutsche baute 1885 einen dreirädrigen Motorwagen?|(Carl) Benz|Welcher Amerikaner erfand den Blitzableiter?|(Benjamin) Franklin|Welcher Italiener baute um 1800 die erste Batterie?|(Alessandro) Volta|Welcher Franzose liess Webstühle ab 1805 mit Lochkarten steuern?|(Joseph-Marie) Jacquard
+Zar und zimperlich|Russland unter den Zaren|Welche Stadt gründete Peter der Grosse an der Newa?|Sankt Petersburg|Wer kaufte Russland 1867 Alaska ab?|USA|Welcher Juwelier fertigte kostbare Ostereier für die Zarenfamilie?|Fabergé|Wie hiess die Dynastie, die 1917 gestürzt wurde?|Romanow|Welcher Fürst besass das Palais, in dem Rasputin 1916 ermordet wurde?|(Felix) Jussupow
+Flower-Power|Die wilden 1960er|Welches Festival feierten Hunderttausende im August 1969?|Woodstock|In welcher Stadt wurde John F. Kennedy erschossen?|Dallas|Welche Stadt war 1967 das Zentrum des «Summer of Love»?|San Francisco|Wie nennt man die 1968 niedergewalzte Reformzeit in der Tschechoslowakei?|Prager Frühling|Welcher Chirurg verpflanzte 1967 als Erster ein menschliches Herz?|(Christiaan) Barnard
+Hopp Helvetia!|Schweizer Geschichte|Was schoss Wilhelm Tell seinem Sohn vom Kopf?|Apfel|Auf welcher Wiese am Urnersee sollen die Eidgenossen geschworen haben?|Rütli|Welcher General führte die Schweizer Armee im Zweiten Weltkrieg?|(Henri) Guisan|Welcher Held soll sich bei Sempach in die Spiesse geworfen haben?|(Arnold) Winkelried|Wie hiess der Schweizer Einheitsstaat von 1798 bis 1803?|Helvetische Republik
+Frauen mit Krone|Kaiserinnen und Königinnen|Unter welchem Kosenamen kennt man Kaiserin Elisabeth von Österreich?|Sisi (Sissi)|Welche ägyptische Königin liebte Caesar und Marcus Antonius?|Kleopatra|Welche Zarin stammte aus Deutschland und trägt den Beinamen «die Grosse»?|Katharina (II.)|Welche Habsburgerin war die Mutter von Marie Antoinette?|Maria Theresia|Welche schwedische Königin dankte 1654 ab und wurde katholisch?|Christina
+`);
+fragen('reihe','geschichte',`
+Sortiere diese Bauwerke nach ihrem Baubeginn|am ältesten|am neusten|Cheops-Pyramide=um 2600 v. Chr.;Parthenon in Athen=447 v. Chr.;Kolosseum in Rom=um 72;Notre-Dame in Paris=1163;Schloss Neuschwanstein=1869
+Sortiere diese Wahrzeichen nach ihrer Einweihung|am ältesten|am neusten|Brandenburger Tor=1791;Freiheitsstatue=1886;Empire State Building=1931;Opernhaus von Sydney=1973;Burj Khalifa=2010
+Sortiere diese Erfindungen und Entdeckungen nach dem Jahr|am ältesten|am neusten|Buchdruck von Gutenberg=um 1450;Dampfmaschine von Newcomen=1712;Heissluftballon=1783;Telefonpatent von Bell=1876;Penicillin=1928
+Sortiere diese Kriege nach ihrem Beginn|am ältesten|am neusten|Hundertjähriger Krieg=1337;Dreissigjähriger Krieg=1618;Siebenjähriger Krieg=1756;Amerikanischer Bürgerkrieg=1861;Koreakrieg=1950
+Sortiere diese Katastrophen nach dem Jahr|am ältesten|am neusten|Untergang von Pompeji=79;Grosser Brand von London=1666;Erdbeben von Lissabon=1755;Ausbruch des Krakatau=1883;Absturz der «Hindenburg»=1937
+Sortiere diese Momente der Raumfahrt nach dem Jahr|am ältesten|am neusten|Start von Sputnik 1=1957;Erster Mensch im All=1961;Erste Mondlandung=1969;Challenger-Unglück=1986;Erste Crew zieht in die ISS ein=2000
+Sortiere diese Herrscher nach der Länge ihrer Regierungszeit|am kürzesten|am längsten|Edward VIII.=rund 11 Monate;Zar Nikolaus II.=rund 22 Jahre;Friedrich der Grosse=46 Jahre;Königin Victoria=63 Jahre;Ludwig XIV.=72 Jahre
+Sortiere diese Berühmtheiten nach ihrem Alter beim Tod|am jüngsten|am ältesten|Jeanne d’Arc=rund 19 Jahre;Alexander der Grosse=32 Jahre;Kleopatra=39 Jahre;Napoleon=51 Jahre;Königin Victoria=81 Jahre
+Sortiere diese Berühmtheiten nach ihrer Geburt|am frühsten|am spätesten|Kleopatra=69 v. Chr.;Karl der Grosse=um 747;Dschingis Khan=um 1160;Leonardo da Vinci=1452;Mozart=1756
+Sortiere diese historischen Fahrzeuge nach ihrer Länge|am kürzesten|am längsten|Wright Flyer=rund 6 Meter;Gokstad-Wikingerschiff=rund 23 Meter;Kriegsschiff «Vasa»=rund 69 Meter;Schlachtschiff «Dreadnought»=rund 160 Meter;Titanic=rund 269 Meter
+Sortiere die Länder nach Einführung des nationalen Frauenstimmrechts|am frühsten|am spätesten|Neuseeland=1893;Finnland=1906;Deutschland=1918;Frankreich=1944;Schweiz=1971
+Sortiere diese Hochschulen nach ihrer Gründung|am ältesten|am neusten|Universität Bologna=1088;Universität Heidelberg=1386;Universität Basel=1460;Harvard=1636;ETH Zürich=1855
+Sortiere diese Länder nach ihrer Unabhängigkeit|am frühsten|am spätesten|USA=1776;Haiti=1804;Norwegen=1905;Indien=1947;Südsudan=2011
+Sortiere diese Attentate nach dem Jahr|am ältesten|am neusten|Julius Caesar=44 v. Chr.;Abraham Lincoln=1865;Franz Ferdinand=1914;Mahatma Gandhi=1948;John F. Kennedy=1963
+Sortiere diese Mauern und Grenzwälle nach ihrer Länge|am kürzesten|am längsten|Stadtmauer von Dubrovnik=rund 2 km;Hadrianswall=rund 117 km;Berliner Mauer=rund 155 km;Obergermanisch-Raetischer Limes=rund 550 km;Chinesische Mauer=rund 21’000 km
+Sortiere diese Bauwerke nach ihrer heutigen Höhe|am niedrigsten|am höchsten|Grosse Sphinx von Gizeh=rund 20 Meter;Kolosseum=rund 48 Meter;Big Ben=rund 96 Meter;Cheops-Pyramide=rund 139 Meter;Eiffelturm=rund 330 Meter
+Wann standen dort die ersten Menschen? Sortiere nach dem Jahr|am frühsten|am spätesten|Gipfel des Mont Blanc=1786;Gipfel des Matterhorns=1865;Südpol=1911;Gipfel des Mount Everest=1953;Mond=1969
+Sortiere diese Produkte nach ihrem Start|am ältesten|am neusten|Briefmarke «One Penny Black»=1840;Benz Patent-Motorwagen=1886;Monopoly von Parker Brothers=1935;Sony Walkman=1979;iPhone=2007
+Sortiere diese Ereignisse nach ihrer Dauer|am kürzesten|am längsten|Erster Motorflug der Wrights=12 Sekunden;Britisch-Sansibarischer Krieg=rund 38 Minuten;Sinken der Titanic=2 h 40 min;Regentschaft von Jane Grey=9 Tage;Blockade Westberlins=rund 11 Monate
+Sortiere diese Reiche nach ihrem Ende|am frühsten|am spätesten|Weströmisches Reich=476;Byzantinisches Reich=1453;Aztekenreich=1521;Osmanisches Reich=1922;Sowjetunion=1991
+Sortiere diese Schlachten nach dem Jahr|am ältesten|am neusten|Marathon=490 v. Chr.;Varusschlacht=9 n. Chr.;Hastings=1066;Morgarten=1315;Waterloo=1815
+Sortiere diese US-Präsidenten nach ihrem Amtsantritt|am frühsten|am spätesten|George Washington=1789;Abraham Lincoln=1861;Franklin D. Roosevelt=1933;Richard Nixon=1969;Barack Obama=2009
+Sortiere diese Meilensteine der Medizin nach dem Jahr|am ältesten|am neusten|Pockenimpfung von Jenner=1796;Öffentliche Operation mit Äther=1846;Entdeckung der Röntgenstrahlen=1895;Erste Herztransplantation=1967;Geburt von Klonschaf Dolly=1996
+Sortiere diese Premieren der Kommunikation nach dem Jahr|am ältesten|am neusten|Morses Telegramm nach Baltimore=1844;Funksignal über den Atlantik=1901;Erste E-Mail=1971;Erste SMS=1992;Erster Tweet=2006
+Sortiere diese Momente Frankreichs nach dem Jahr|am ältesten|am neusten|Sturm auf die Bastille=1789;Kaiserkrönung Napoleons=1804;Julirevolution=1830;D-Day in der Normandie=1944;Mai-Unruhen der Studenten=1968
+Sortiere diese Momente Deutschlands nach dem Jahr|am ältesten|am neusten|Luthers 95 Thesen=1517;Gründung des Kaiserreichs=1871;Abdankung Wilhelms II.=1918;Bau der Berliner Mauer=1961;Wiedervereinigung=1990
+Sortiere diese Premieren nach dem Jahr|am ältesten|am neusten|Olympia der Neuzeit in Athen=1896;Winterspiele in Chamonix=1924;Fussball-WM der Männer=1930;Eurovision Song Contest=1956;Super Bowl=1967
+Sortiere diese Entdecker danach, wann sie dort ankamen|am frühsten|am spätesten|Leif Eriksson in Nordamerika=um 1000;Marco Polo in China=um 1275;Kolumbus in der Karibik=1492;Cook an Australiens Ostküste=1770;Amundsen am Südpol=1911
+`);
+fragen('raus','geschichte',`
+Cheops;Chephren;Mykerinos|Ramses II.|Nach den anderen drei sind die grossen Pyramiden von Gizeh benannt.
+Catherine Parr;Jane Seymour;Anna von Kleve|Maria Stuart|Die anderen drei waren Ehefrauen von Heinrich VIII.
+Niña;Pinta;Santa Maria|Mayflower|Die anderen drei Schiffe gehörten 1492 zur Flotte von Kolumbus.
+Abraham Lincoln;James Garfield;William McKinley|Franklin D. Roosevelt|Die anderen drei US-Präsidenten wurden im Amt ermordet.
+Augustus;Nero;Caligula|Cicero|Die anderen drei waren römische Kaiser.
+Hellebarde;Lanze;Spiess|Armbrust|Die anderen drei sind Stangenwaffen.
+Windsor;Tudor;Stuart|Bourbon|Die anderen drei sind englische oder britische Königshäuser.
+Iwan der Schreckliche;Peter der Grosse;Nikolaus II.|Rasputin|Die anderen drei waren Zaren.
+Azteken;Maya;Tolteken|Inka|Die anderen drei Kulturen lebten in Mittelamerika und Mexiko.
+Koloss von Rhodos;Hängende Gärten der Semiramis;Leuchtturm von Alexandria|Kolosseum in Rom|Die anderen drei gehören zu den sieben Weltwundern der Antike.
+Sparta;Athen;Korinth|Karthago|Die anderen drei waren griechische Stadtstaaten.
+Apollo 11;Apollo 12;Apollo 14|Apollo 13|Die anderen drei Missionen landeten auf dem Mond.
+Winston Churchill;Clement Attlee;Neville Chamberlain|Bernard Montgomery|Die anderen drei waren britische Premierminister.
+Österreichischer Schilling;Spanische Peseta;Griechische Drachme|Polnischer Złoty|Die anderen drei Währungen wurden durch den Euro ersetzt.
+Lübeck;Hamburg;Bremen|München|Die anderen drei waren Hansestädte.
+Toga;Tunika;Stola|Kimono|Die anderen drei Kleidungsstücke trug man im alten Rom.
+Samuel Morse;Alexander Graham Bell;Guglielmo Marconi|Louis Pasteur|Die anderen drei prägten die Nachrichtentechnik.
+Omaha;Juno;Sword|Nevada|Die anderen drei waren Decknamen für Landestrände am D-Day.
+Henri Guisan;Ulrich Wille;Guillaume-Henri Dufour|Alexander Suworow|Die anderen drei waren Generäle der Schweizer Armee.
+Robespierre;Danton;Saint-Just|Richelieu|Die anderen drei waren Anführer der Französischen Revolution.
+Vandalen;Goten;Alemannen|Etrusker|Die anderen drei waren germanische Völker.
+Juri Gagarin;Alexei Leonow;German Titow|Alan Shepard|Die anderen drei waren sowjetische Kosmonauten.
+Trabant;Wartburg;Barkas|Borgward|Die anderen drei Fahrzeugmarken stammen aus der DDR.
+KGB;Stasi;Securitate|CIA|Die anderen drei waren Geheimdienste im Ostblock.
+Keilschrift;Hieroglyphen;Linear B|Morsezeichen|Die anderen drei sind Schriften aus dem Altertum.
+Titanic;Lusitania;Britannic|Queen Mary|Die anderen drei Schiffe liegen auf dem Meeresgrund.
+Waterloo;Austerlitz;Leipzig|Verdun|Bei den anderen drei Orten kämpfte Napoleon.
+Nofretete;Kleopatra;Hatschepsut|Boudicca|Die anderen drei waren Königinnen in Ägypten.
+`);
+fragen('emoji','geschichte',`
+Begriff|🚢🧊🌊😱|Untergang der Titanic|Das passierte 1912 im Nordatlantik.
+Begriff|👨‍🚀🚀🌕🚩|Mondlandung|1969 sassen dafür Hunderte Millionen vor dem Fernseher.
+Begriff|🧱🔨🎉🇩🇪|Mauerfall|Das passierte im November 1989.
+Begriff|🥶⚔️🇺🇸🇷🇺|Kalter Krieg|Ost und West rüsteten auf und drohten einander.
+Zusammengesetztes Wort|🪨⏰|Steinzeit|Damals machte man Feuer noch von Hand.
+Zusammengesetztes Wort|🥉⏰|Bronzezeit|Die Epoche dauerte, bis Eisen in Mode kam.
+Begriff|🌹⚔️🌹👑|Rosenkriege|Zwei englische Adelshäuser stritten um den Thron.
+Begriff|🐍👸🇪🇬|Kleopatra|Sie war die letzte Königin am Nil.
+Ort|🌋🏛️😱|Pompeji|Heute spazieren Touristen durch die Ruinen bei Neapel.
+Begriff|🧙‍♀️👉🔥|Hexenverbrennung|Ein düsteres Kapitel der frühen Neuzeit.
+Begriff|🫖🎉🚢🇺🇸|Boston Tea Party|1773 landete die Ladung im Hafenbecken.
+Begriff|🐫🧣🛣️🇨🇳|Seidenstrasse|Auf diesem Weg reisten Händler durch Asien.
+Zusammengesetztes Wort|💨⚙️|Dampfmaschine|James Watt machte sie viel sparsamer.
+Begriff|☀️👑🇫🇷|Sonnenkönig|Er baute Versailles zum Prunkschloss aus.
+Begriff|🤠🌵🐎🔫|Wilder Westen|Hier duellierte man sich angeblich um zwölf Uhr mittags.
+Begriff|⛵👀🌎🇺🇸|Entdeckung Amerikas|Eigentlich wollte der Kapitän nach Indien.
+Begriff|✝️⚔️🐎🏰|Kreuzzug|Ritter zogen damit Richtung Jerusalem.
+Begriff|👑🔪🇫🇷🧺|Guillotine|Ein Arzt gab diesem Gerät seinen Namen, gebaut hat er es nicht.
+Begriff|🍎🏹👦🇨🇭|Wilhelm Tell|Ein Schütze aus Uri mit ruhiger Hand.
+Zusammengesetztes Wort|🧳👨‍👩‍👧‍👦🚶🗺️|Völkerwanderung|In der Spätantike zogen Goten und Vandalen quer durch Europa.
+`);
+fragen('finale','geschichte',`
+Welche Insel überliessen die Niederländer 1667 den Engländern und behielten dafür die Muskatinsel Run?|Manhattan|Muskatnuss war damals so wertvoll, dass der Handel vernünftig wirkte.
+Welches Kriegsschiff sank 1628 vor Stockholm auf seiner Jungfernfahrt?|Vasa|Es kam nur gut einen Kilometer weit. Heute steht es fast vollständig in einem Museum.
+Welches Tier schenkte Kalif Harun al-Raschid Karl dem Grossen?|Elefant|Er hiess Abul Abbas und kam 802 in Aachen an.
+Welcher Himmelskörper ist auf dem Teppich von Bayeux zu sehen?|Halleyscher Komet|Er erschien 1066 und galt als böses Omen für den englischen König Harold.
+Unter welchem Codenamen zündeten die USA 1945 den ersten Atombombentest?|Trinity|Beim Test in New Mexico schmolz der Wüstensand zu grünlichem Glas. Man nennt es Trinitit.
+Wie hiess das Flugzeug, mit dem Charles Lindbergh 1927 den Atlantik überquerte?|Spirit of St. Louis|Er flog über 33 Stunden allein. Nach vorne sah er nur mit einem Periskop, weil ein Tank im Weg war.
+Welcher englische König wurde 2012 unter einem Parkplatz gefunden?|Richard III.|Seine Identität bestätigte unter anderem die DNA eines Möbelschreiners aus Kanada.
+In welcher Stadt wurden 1618 zwei Statthalter und ein Sekretär aus dem Fenster geworfen?|Prag|Alle drei überlebten den Sturz. Kurz danach begann der Dreissigjährige Krieg.
+Welcher Politiker öffnete 1971 mit einer geheimen China-Reise Nixon die Tür nach Peking?|(Henry) Kissinger|In Pakistan täuschte er Bauchweh vor und flog heimlich weiter.
+Welche Nutzpflanze befiel die Fäule, die ab 1845 in Irland zur Hungersnot führte?|Kartoffel|Rund eine Million Menschen starben, mindestens eine weitere Million wanderte aus.
+Welcher Gesetzgeber im alten Athen war für brutale Strafen berüchtigt?|Drakon|Von ihm kommt das Wort drakonisch. Schon kleine Diebstähle soll er mit dem Tod bestraft haben.
+Welcher König von Epirus gewann gegen die Römer mit riesigen Verlusten?|Pyrrhus|Nach ihm heisst ein viel zu teuer erkaufter Erfolg Pyrrhussieg.
+Welcher Gelehrte wurde bei der Eroberung von Syrakus durch die Römer getötet?|Archimedes|Der Legende nach rief er dem Soldaten noch zu, er solle seine Kreise nicht stören.
+Auf welchem Flughafen im Süden Berlins landeten Flugzeuge der Luftbrücke?|Tempelhof|Heute ist das Flugfeld ein riesiger Park. Man kann auf den alten Pisten Velo fahren.
+In welcher deutschen Stadt herrschten 1534 und 1535 die Täufer?|Münster|Die Käfige, in denen man die Leichen der Anführer ausstellte, hängen noch heute am Kirchturm.
+In welchem Ort bei Berlin besetzte 1906 ein falscher Hauptmann das Rathaus?|Köpenick|Der Schuhmacher Wilhelm Voigt trug eine gebrauchte Uniform. Echte Soldaten gehorchten ihm ohne Rückfrage.
+Wer fälschte die Hitler-Tagebücher, auf die 1983 der «Stern» hereinfiel?|(Konrad) Kujau|Die Zeitschrift bezahlte rund 9 Millionen Mark dafür. Nach der Haft verkaufte er offiziell Fälschungen.
+Welches europäische Land durfte als einziges mit dem abgeschotteten Japan handeln?|Niederlande|Die Händler sassen ab 1641 auf Dejima fest, einer winzigen künstlichen Insel vor Nagasaki.
+Welcher schottische Freiheitskämpfer wurde 1305 in London hingerichtet?|(William) Wallace|Mel Gibson spielte ihn in «Braveheart». Kilts trug man in Schottland damals noch nicht.
+Um welche Missionsstation im texanischen San Antonio wurde 1836 erbittert gekämpft?|Alamo|Unter den Toten war der Trapper und Politiker Davy Crockett.
+Welcher Inkaherrscher liess als Lösegeld einen Raum mit Gold füllen?|Atahualpa|Es nützte nichts: Pizarro nahm die Schätze und liess ihn 1533 trotzdem hinrichten.
+Welcher Gutsverwalter in Irland wurde 1880 so gründlich gemieden, dass daraus ein Wort entstand?|(Charles) Boycott|Niemand wollte mehr für ihn arbeiten, ihn bedienen oder ihm die Post bringen. So kam der Boykott zu seinem Namen.
 `);

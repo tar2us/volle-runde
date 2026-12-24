@@ -405,6 +405,46 @@ fragen('blitz','alltag',`
 3|Wie heisst der böse Doktor bei Sonic?|Dr. Eggman (Robotnik)
 3|Welche Firma brachte das Tamagotchi heraus?|Bandai
 3|Welches Glücksspielgerät nennt man auch «einarmiger Bandit»?|Spielautomat
+2|Was füllt man mit heissem Wasser und nimmt man als Fussheizung mit ins Bett?|Eine Bettflasche
+3|Wie heisst das Fachwort für jemanden, der Bierdeckel sammelt?|Tegestologe
+2|Welches Tier spielt man, wenn man mit verbundenen Augen die anderen fangen muss?|Die blinde Kuh
+2|Wie heisst der dänische Ausdruck für Gemütlichkeit mit Kerzen und Wollsocken?|Hygge
+1|Welches Gerät weckt einen und kassiert dafür jeden Morgen Schläge?|Der Wecker
+1|Was spannt man im Garten auf, um nasse Kleider daran aufzuhängen?|Eine Wäscheleine
+1|Welches Möbel im Garten hängt zwischen zwei Bäumen?|Die Hängematte
+1|Wie heisst der Boden, auf dem man bei einem Kinderspiel nicht stehen darf, weil er heiss ist?|Lava
+1|Was legt man sich über die Augen, um im Flugzeug zu schlafen?|Eine Schlafmaske
+1|Was hängt im Bad und zeigt dir jeden Morgen dasselbe Gesicht?|Der Spiegel
+2|Welcher Knoten hält die Schuhbändel zusammen?|Die Schleife
+2|Was stellt man in der Schweiz gebührenpflichtig an den Strassenrand, damit es abgeholt wird?|Den Abfallsack
+2|Was legt man in der blauen Zone hinter die Windschutzscheibe?|Die Parkscheibe
+2|Bei welchem Spiel verrenkt man sich auf einer Matte mit farbigen Punkten?|Twister
+2|Bei welchem Spiel zieht man einem Patienten mit der Pinzette die Knochen heraus?|Doktor Bibber
+2|Auf welchem Netzwerk konnte man als Beziehungsstatus «Es ist kompliziert» angeben?|Facebook
+3|Welcher Spieleklassiker lässt dich Gesichter mit «Hat sie eine Brille?» erraten?|Wer ist es?
+3|Wie heisst die japanische Aufräum-Expertin, die nur behält, was Freude macht?|Marie Kondo
+3|Welches Muster aus Schottland zeigt für jeden Clan andere Karos?|Tartan
+3|Wie heisst die Lehre vom Einrichten nach dem Fluss des Chi?|Feng Shui
+3|Wie nennt man Leute, die Briefmarken sammeln?|Philatelisten
+1|Was dreht man im Schloss und sucht man in der Tasche?|Den Schlüssel
+1|Welches Haushaltsgerät verschluckt angeblich immer nur eine Socke?|Die Waschmaschine
+1|Welches Möbel hat Beine, eine Lehne und kann trotzdem nicht laufen?|Der Stuhl
+1|Womit misst man im Badezimmer das schlechte Gewissen nach den Festtagen?|Mit der Waage
+1|Was trägt man auf der Nase, damit man an der Tafel etwas lesen kann?|Eine Brille
+1|Was zündet man auf der Geburtstagstorte an?|Kerzen
+1|Welches Werkzeug trifft mal den Nagel und mal den Daumen?|Der Hammer
+1|Auf welchem Gerät sucht man beim Fernsehen ständig den Batteriedeckel?|Auf der Fernbedienung
+2|Welcher Tag im Schaltjahr ist zusätzlich?|Der 29. Februar
+2|Welcher Jeanshersteller nummerierte sein berühmtestes Modell mit 501?|Levi’s
+2|Welche Schuhmarke aus Zürich hat ein Logo, das an einen Einschaltknopf erinnert?|On
+2|Welcher Messenger zeigt gelesene Nachrichten mit zwei blauen Häkchen an?|WhatsApp
+2|Welche Sprachlern-App nervt mit einer grünen Eule?|Duolingo
+2|Welcher Musikdienst zeigt dir im Dezember dein Jahr als «Wrapped»?|Spotify
+2|Welches Videospiel schickte 2016 Millionen Leute auf Monsterjagd in den Stadtpark?|Pokémon Go
+2|Welches Fest feiern die Amerikaner am vierten Donnerstag im November?|Thanksgiving
+3|Welche Taste liegt auf der Schweizer Tastatur zwischen T und U?|Z
+3|Welche Farbe hat die Acht beim Poolbillard?|Schwarz
+3|Wie heisst das chinesische Spiel mit 144 Ziegeln?|Mahjong
 `);
 fragen('echt','alltag',`
 n|Die Tastatur QWERTZ ist nach dem Alphabet geordnet.|Die Anordnung stammt von frühen Schreibmaschinen.
@@ -432,6 +472,26 @@ n|Wer auf der endenden Spur bis ganz nach vorne fährt, macht es falsch.|Genau s
 n|Der Valentinstag ist eine Erfindung der Blumenläden.|Als Tag der Liebenden taucht er schon im 14. Jahrhundert beim Dichter Geoffrey Chaucer auf.
 n|Das Telefon ist älter als das Faxgerät.|Alexander Bain liess schon 1843 einen Vorläufer des Fax patentieren. Das Telefon folgte 1876.
 n|Moderne Handyakkus sollte man vor dem Laden immer ganz leeren.|Das galt für alte Nickel-Cadmium-Akkus. Lithium-Akkus mögen es lieber halb voll.
+j|Der Bildschirmhintergrund mit dem grünen Hügel von Windows XP ist ein echtes Foto.|Charles O’Rear fotografierte ihn in den 90ern in Kalifornien am Strassenrand.
+j|Die Metallspirale Slinky entstand, weil einem Schiffsingenieur eine Feder vom Regal fiel.|Richard James sah 1943, wie sie weiterspazierte. Seine Frau Betty fand den Namen im Wörterbuch.
+j|Twitter lehnte die Idee des Hashtags zuerst als zu nerdig ab.|Chris Messina schlug ihn 2007 vor. Die Nutzer verwendeten ihn dann einfach trotzdem.
+n|Hello Kitty wurde für ein Videospiel erfunden.|Ihr erstes Produkt war in den 70er-Jahren ein kleines Portemonnaie aus Vinyl.
+n|Das Wort «Selfie» wurde von Kim Kardashian erfunden.|Der älteste bekannte Beleg steht in einem australischen Internetforum von 2002.
+n|Bubble Tea wurde in Japan erfunden.|Er kommt aus Taiwan und entstand in den 80er-Jahren.
+j|«Tetris» wurde schon im Weltall gespielt.|Der Kosmonaut Alexander Serebrow nahm 1993 seinen Game Boy mit auf die Raumstation Mir.
+j|Bevor es Radiergummis gab, radierte man mit Brot.|Weiche Brotkrume nimmt Graphit auf. Erst um 1770 setzte sich Kautschuk durch.
+j|Die Barbie ist nach der Tochter ihrer Erfinderin benannt.|Ruth Handlers Tochter hiess Barbara, und der Sohn hiess Kenneth. Auch er bekam seine Puppe.
+j|Die Zahl im Namen WD-40 steht für den vierzigsten Versuch.|Das «WD» bedeutet «Water Displacement», also Wasserverdrängung.
+j|Samsung handelte am Anfang mit Lebensmitteln.|1938 verkaufte die Firma unter anderem getrockneten Fisch und Nudeln.
+j|Atari liess unverkaufte Videospiele in der Wüste vergraben.|2014 grub man in New Mexico tatsächlich Module von «E.T.» wieder aus.
+j|Für die erste Version von Mr. Potato Head brauchte man eine echte Kartoffel.|1952 gab es nur Augen, Nasen und Münder zum Hineinstecken. Der Plastikkörper kam 1964.
+n|Laut den offiziellen Monopoly-Regeln bekommt man auf «Frei Parken» das Geld aus der Mitte.|Das ist eine Hausregel. Offiziell passiert auf dem Feld gar nichts.
+n|Bei Uno darf man laut Hersteller eine «+4» mit einer weiteren «+4» weitergeben.|Im klassischen Uno wird nicht gestapelt. Mattel stellte das 2019 auf Twitter klar und erntete Protest.
+n|Die beiden M auf M&M’s stehen für «Milk» und «Magic».|Sie stehen für die Nachnamen Mars und Murrie, die beiden Männer hinter dem Geschäft.
+n|Nutella besteht zum grössten Teil aus Haselnüssen.|Haselnüsse machen nur 13 Prozent aus. Zuvorderst stehen Zucker und Palmöl.
+n|Das Nike-Logo kostete die Firma beim Entwurf eine Million Dollar.|Die Studentin Carolyn Davidson stellte 1971 nur 35 Dollar in Rechnung.
+n|In Japan ist der 25. Dezember ein gesetzlicher Feiertag.|Die meisten arbeiten ganz normal. Beliebt ist an Weihnachten dafür Poulet von KFC.
+n|Die Michelin-Sterne haben mit dem Reifenhersteller Michelin nichts zu tun.|Der Restaurantführer entstand 1900 bei der Reifenfirma, damit die Leute mehr Auto fahren.
 `);
 fragen('bluff','alltag',`
 Wofür wurde der hohe Absatz ursprünglich getragen?|Zum Reiten|Zum Tanzen;Gegen Ratten;Zum Traubenstampfen;Gegen Hochwasser|Persische Reiter hielten sich damit besser im Steigbügel.
@@ -486,6 +546,14 @@ n|Die 6 Verdächtigen im klassischen deutschen Cluedo|Fräulein Gloria=Fräulein
 n|Die 8 Figuren in «Mario Kart 64»|Mario;Luigi;Peach=Prinzessin Peach;Toad;Yoshi;Donkey Kong=DK;Wario;Bowser|Das Spiel erschien 1996 in Japan für das Nintendo 64.
 n|Die 4 Symbole auf den Aktionstasten der PlayStation|Dreieck;Kreis;Kreuz=X;Quadrat=Viereck|In Japan stand der Kreis lange für Ja und das Kreuz für Nein.
 n|Die 6 deutschen Jugendwörter von 2020 bis 2025|Lost;Cringe;Smash;Goofy;Aura;Das crazy=Crazy|2019 fiel die Wahl aus.
+n|Die 6 Kategorien im klassischen Trivial Pursuit|Geografie=Erdkunde;Unterhaltung;Geschichte;Kunst und Literatur=Literatur=Kunst;Wissenschaft und Technik=Wissenschaft und Natur=Wissenschaft=Natur;Sport und Vergnügen=Sport=Freizeit|Das Spiel erfanden zwei kanadische Journalisten, weil bei ihrem Scrabble Steine fehlten.
+n|Die 4 Ninja Turtles|Leonardo;Raphael=Raffael;Donatello;Michelangelo|Ihr Lehrer ist eine Ratte und heisst Splinter.
+n|Die 7 Tetris-Steine als Buchstaben|I;O;T;S;Z;J;L|Jeder Stein besteht aus genau vier Quadraten.
+n|Die 8 Rentiere vor dem Schlitten im Originalgedicht|Dasher;Dancer;Prancer;Vixen;Comet;Cupid;Donner=Donder=Dunder;Blitzen=Blixem|Rudolph kam erst 1939 dazu, als Werbefigur eines Warenhauses.
+n|Die 6 Farben des klassischen Zauberwürfels|Weiss;Gelb;Rot;Orange;Blau;Grün|Meistens liegt Weiss gegenüber von Gelb, Rot gegenüber von Orange und Blau gegenüber von Grün.
+n|Die 4 Bahnhöfe im deutschen Monopoly|Südbahnhof;Westbahnhof;Nordbahnhof;Hauptbahnhof|Einen Ostbahnhof gibt es auf dem Brett nicht.
+n|Die 4 Farben bei Uno|Rot;Gelb;Grün;Blau|Der Name Uno ist Italienisch und Spanisch für «eins».
+n|Die 4 Häuser von Hogwarts|Gryffindor;Hufflepuff;Ravenclaw;Slytherin|Der Sprechende Hut wollte Harry zuerst nach Slytherin schicken.
 `);
 fragen('werbinich','alltag',`
 Ding|Tamagotchi|1996 kam es in Japan auf den Markt und wurde weltweit zum Hit.|Mein Name mischt das japanische Wort für Ei mit dem englischen für Uhr.|Viele Schulen haben mich verboten.|Ich habe drei Knöpfe und einen winzigen Bildschirm.|Vergisst du mich, werde ich krank oder sterbe.|Ich bin das piepsende Haustier am Schlüsselanhänger.
@@ -493,4 +561,236 @@ Ding|Autobahnvignette|Seit August 2023 gibt es sie auch elektronisch.|Mich gibt 
 Tier|Grumpy Cat|Sie starb 2019 mit sieben Jahren.|Ich kam 2012 in Arizona zur Welt.|Der Bruder meiner Besitzerin stellte mit einem Foto das Netz auf den Kopf.|Es gab mich als Buch, als Plüschtier und sogar in einem Weihnachtsfilm.|Ich war klein gewachsen und hatte einen Unterbiss.|Ich bin die mürrischste Katze des Internets.
 Figur|Pac-Man|Entworfen hat ihn der Japaner Toru Iwatani.|In Japan schrieb man mich zuerst mit «Puck».|Ich kam 1980 in die Spielhallen.|Grosse Punkte machen mich kurz unbesiegbar.|Vier bunte Geister jagen mich durchs Labyrinth.|Ich bin gelb, rund und fresse alles.
 Ding|Furby|Er kam 1998 in den USA in die Läden und war bald ausverkauft.|Der US-Geheimdienst NSA verbannte mich einst aus seinen Büros.|Anfangs rede ich nur meine eigene Sprache, später auch deine.|Ich habe grosse Ohren, einen Schnabel und klappernde Augen.|Ausschalten kann man mich nicht so einfach, zum Leid vieler Eltern.|Ich bin das plappernde Pelzwesen der späten 90er.
+Ding|Rollkoffer|Ein Patent von 1972 auf mich gehört Bernard Sadow.|Viele fanden mich zuerst unmännlich.|Ein Pilot machte mich mit ausziehbarem Griff berühmt.|Auf Pflastersteinen bin ich eine Lärmbelästigung.|Ich drehe Runden auf dem Band und sehe aus wie alle anderen.|In mir reisen deine Kleider, und du ziehst mich hinter dir her.
+Ding|Luftballon|Michael Faraday baute mich 1824 für Versuche mit Gasen.|Nena sang von 99 Verwandten von mir.|An den Haaren gerieben, klebe ich an der Wand.|Clowns machen aus mir Hunde.|Mit Helium haue ich ab.|Eine Nadel, und es macht «Päng».
+Ding|Büroklammer|Ich wurde in Norwegen im Zweiten Weltkrieg zum Zeichen des Widerstands.|Ein Kanadier tauschte mich 2005 und 2006 Schritt für Schritt in ein Haus um.|In alten Word-Versionen hatte ich Augen und nervte.|Ich bin aus einem einzigen Stück Draht.|Gelangweilte Leute biegen mich gerade.|Ich halte Papier zusammen, ganz ohne Löcher.
+Ding|Rolltreppe|1896 war ich in Coney Island eine Attraktion für Vergnügungssüchtige.|Mein englischer Name war einmal eine geschützte Marke.|Am Rand habe ich Bürsten.|Rechts stehen, links gehen, so mag man es bei mir.|Man findet mich im Warenhaus und am Bahnhof.|Ich habe Stufen, aber laufen musst du nicht.
+Ding|Gartenzwerg|Meine Wiege steht in Thüringen.|Eine französische Gruppe wollte mich und meine Kollegen «befreien».|Ich reise in «Die fabelhafte Welt der Amélie» um die Welt.|Für manche bin ich der Gipfel des Spiessertums.|Ich habe einen Bart und oft eine Schaufel.|Mit roter Zipfelmütze stehe ich zwischen den Blumen.
+Figur|Garfield|Mein Zeichner Jim Davis wuchs auf einer Farm auf.|1978 erschien ich zum ersten Mal in der Zeitung.|Montage hasse ich.|Mein Mitbewohner heisst Jon und sein Hund Odie.|Ich liebe Lasagne.|Ich bin ein fauler, dicker, orangefarbener Kater.
+Figur|Pingu|Mein Vater hinter der Kamera war der Schweizer Otmar Gutmann.|Meine Sprache klingt wie Unsinn und wird überall verstanden.|Ich bestehe aus Knete.|Meine kleine Schwester heisst Pinga.|Mein Lieblingsgeräusch ist «Nuut nuut».|Ich bin der frechste Vogel in der Antarktis.
+Ding|Seifenblase|Physiker mögen mich, weil ich immer die kleinste Oberfläche suche.|In alten Gemälden stehe ich für die Vergänglichkeit.|Ich schimmere in allen Farben, obwohl ich fast nur aus Wasser bin.|Mein Leben dauert meist nur Sekunden.|Kinder pusten mich durch einen Ring.|Wer mich fangen will, hat danach nur nasse Finger.
+Ding|Spielwürfel|Meine Vorfahren waren Knöchelchen von Schafen.|Cäsar soll von mir gesprochen haben, als er den Rubikon überschritt.|Gegenüberliegende Seiten von mir ergeben zusammen sieben.|Ich habe 21 Augen und sehe trotzdem nichts.|Im Casino gibt es mich oft durchsichtig und rot.|Bei «Eile mit Weile» entscheide ich, wie weit du darfst.
+Ding|Wäscheklammer|In Philadelphia steht vor einem Hochhaus ein riesiges Denkmal von mir.|Claes Oldenburg hat dieses Kunstwerk geschaffen.|Eine Feder gibt mir Kraft.|Manche setzen mich bei Gestank auf die Nase.|Es gibt mich aus Holz und Plastik.|Ich halte deine Socken an der Leine fest.
+Ding|Monopoly|Mein Vorläufer sollte vor gierigen Grundbesitzern warnen.|Eine Frau liess diesen Vorläufer 1904 patentieren.|Zu mir gehört ein Herr mit Zylinder und Schnauz.|Bei mir landet man im Gefängnis, ohne etwas getan zu haben.|Wer bei mir über Los geht, bekommt Geld.|Am Ende gehören einem alle Strassen, und alle anderen sind beleidigt.
+Ding|Einkaufswagen|Ich kam 1937 in Oklahoma auf die Welt, und zuerst wollte mich niemand.|Mein Erfinder engagierte Leute, die so taten, als würden sie mich benutzen.|Ich schlafe ineinandergeschoben mit meinen Geschwistern.|Eines meiner Räder will immer in eine andere Richtung.|Kinder dürfen in mir sitzen.|Für einen Franken komme ich mit dir durch den Supermarkt.
+Ding|Teddybär|Meinen Namen verdanke ich einem Präsidenten, der nicht schiessen wollte.|1902 wurde ich fast gleichzeitig in zwei Ländern erfunden.|Einer meiner Hersteller steckt mir einen Knopf ins Ohr.|Mister Bean hat auch einen von mir.|Ich schlafe bei Kindern im Bett.|Ich bin das flauschigste Raubtier im Kinderzimmer.
+Ding|Lego-Stein|Meine heutige Form wurde im Januar 1958 zum Patent angemeldet.|Ich passe noch heute auf meine Verwandten von damals.|Mein Name bedeutet «spiel gut».|Ich habe oben Noppen und unten Röhren.|Ich komme aus Dänemark.|Nachts im Kinderzimmer bin ich der Feind jedes nackten Fusses.
+Ding|WC-Papier|In China benutzte man mich schon im Mittelalter.|Auf der Rolle gibt es mich seit dem 19. Jahrhundert.|Ob ich vorne oder hinten hängen soll, spaltet ganze Familien.|2020 wurde ich plötzlich gehamstert.|Es gibt mich dreilagig und mit Kamillenduft.|Wenn ich fehle, merkst du es immer zu spät.
+Ding|Schneekugel|Ein Wiener namens Erwin Perzy machte mich um 1900 bekannt.|Seine Familie stellt mich bis heute her.|In einem Filmklassiker von Orson Welles falle ich gleich am Anfang zu Boden.|Ich bin ein beliebtes und kitschiges Souvenir.|In mir ist Wasser und oft ein kleines Haus.|Schüttle mich, und es wird Winter.
+Ding|Toaster|Als es mich elektrisch gab, war mein wichtigstes Futter noch nicht geschnitten.|In frühen Versionen musste man bei mir von Hand wenden.|Eine Reihe fliegender Exemplare von mir war in den 90ern ein Bildschirmschoner.|Ich habe Schlitze und glühe im Innern.|In meiner Schublade sammeln sich Krümel.|Aus mir springt am Morgen das Brot.
+Figur|Micky Maus|Fast hätte ich Mortimer geheissen.|Seit 1978 habe ich einen Stern in Hollywood.|1928 stand ich am Steuer eines Dampfschiffs.|Ich trage weisse Handschuhe und rote Hosen.|Mein Hund heisst Pluto.|Meine runden Ohren kennt die ganze Welt.
+`);
+fragen('emoji','alltag',`
+Zusammengesetztes Wort|📚🐛|Bücherwurm|Jemand, der am liebsten zwischen Seiten lebt.
+Zusammengesetztes Wort|🐦😱🌾|Vogelscheuche|Steht den ganzen Tag auf dem Feld und tut nichts.
+Game|🍄👨🔧🏰👸|Super Mario|Ein Klempner auf Rettungsmission.
+Game|🍬💥|Candy Crush|Drei gleiche in eine Reihe, dann knallt es.
+Game|🐍📱🍎|Snake|Lief auf jedem alten Nokia.
+Game|🌱🆚🧟|Pflanzen gegen Zombies|Im Garten wird scharf geschossen, und zwar mit Erbsen.
+Game|🚗⚽🚀|Rocket League|Fussball ohne einen einzigen Fuss.
+Game|🦔💨💍|Sonic|Blau, stachlig und immer in Eile.
+Game|🍉🥷⚔️|Fruit Ninja|Obstsalat per Fingerwisch.
+Game|🎸🦸|Guitar Hero|Fünf farbige Knöpfe statt sechs Saiten.
+Game|🐸🛣️🚗|Frogger|Ein Klassiker über das Überqueren der Strasse.
+Game|🦍🛢️🪜|Donkey Kong|Fässer rollen, Leitern helfen.
+Begriff|🍏💻|Apple|Gesucht ist eine Marke aus Kalifornien.
+Begriff|🔴🐂🥤|Red Bull|Gesucht ist eine Marke aus Österreich.
+Begriff|🐆👟|Puma|Gesucht ist eine Marke, deren Gründer einen berühmten Bruder hatte.
+Begriff|🍔👑|Burger King|Gesucht ist eine Kette, bei der es Kronen aus Karton gibt.
+Begriff|🐊👕|Lacoste|Gesucht ist eine Marke, die auf einen Tennisspieler zurückgeht.
+Begriff|🟡🧱🖐️🇩🇰|Lego|Gesucht ist eine Marke, auf die man ungern barfuss tritt.
+Begriff|🧜‍♀️☕|Starbucks|Gesucht ist eine Kette, die deinen Namen falsch schreibt.
+Begriff|🇸🇪🛋️🔩|Ikea|Gesucht ist ein Geschäft, aus dem niemand nur mit einer Sache kommt.
+Begriff|🎃👻🍬|Halloween|Ein Fest im Herbst.
+Begriff|🐰🥚🌷|Ostern|Ein Fest, bei dem man im Garten sucht.
+Begriff|🎅👞🥜🍊|Samichlaustag|Ein Datum Anfang Dezember.
+Begriff|👰🤵💍⛪|Hochzeit|Ein Fest, das selten billig wird.
+Begriff|🎂🎈🎁|Geburtstag|Gibt es für jeden einmal im Jahr.
+Begriff|🕛🎆🥂|Silvester|Ein Fest, bei dem alle rückwärts zählen.
+Begriff|🇨🇭🔥🎆🥐|Erster August|Ein Feiertag mit Höhenfeuer.
+Zusammengesetztes Wort|🚿🧢|Duschhaube|Hält die Frisur trocken.
+Zusammengesetztes Wort|🦷🪥🥤|Zahnputzbecher|Steht im Badezimmer.
+Zusammengesetztes Wort|🌧️🌂|Regenschirm|Bleibt gern im Zug liegen.
+Zusammengesetztes Wort|🧊📦❄️|Kühlschrank|Dort schaut man hinein, auch wenn man keinen Hunger hat.
+Zusammengesetztes Wort|🔥🚒👨|Feuerwehrmann|Traumberuf vieler Kinder.
+Zusammengesetztes Wort|🌙👕🛏️|Nachthemd|Kleidung, in der man selten einkaufen geht.
+Zusammengesetztes Wort|🛁🦆|Badeente|Gelb, quietscht und hat Humor.
+Zusammengesetztes Wort|⏰☕🥐|Morgenessen|So sagt man in der Schweiz dazu.
+Zusammengesetztes Wort|🗑️🚛|Kehrichtwagen|Kommt gern dann, wenn man noch schläft.
+Zusammengesetztes Wort|🐷🏦💰|Sparschwein|Wird gefüttert und am Ende geschlachtet.
+Zusammengesetztes Wort|🎒🏫|Schulsack|In der Schweiz sagt man so, in Deutschland Ranzen.
+Zusammengesetztes Wort|🚗🔑|Autoschlüssel|Immer in der anderen Jacke.
+Begriff|💨💇‍♀️🔌|Föhn|Ein Gerät, das heisst wie ein warmer Wind.
+Zusammengesetztes Wort|🐌📬|Schneckenpost|So nennt man Briefe, wenn man E-Mails gewohnt ist.
+Zusammengesetztes Wort|🌳🏠|Baumhaus|Traumwohnung aller Zehnjährigen.
+Zusammengesetztes Wort|☀️👓|Sonnenbrille|Macht jeden etwas cooler.
+Game|🧝🗡️🛡️👸|Zelda|Der Held heisst anders als das Spiel.
+Game|🎩🏘️🎲💰|Monopoly|Ein Brettspiel, bei dem Familien sich über Mieten streiten.
+Zusammengesetztes Wort|🔑🦵|Schlüsselbein|Ein Knochen, aber nicht dort, wo man ihn dem Namen nach sucht.
+Zusammengesetztes Wort|🍀🍄|Glückspilz|Jemand, der bei der Tombola immer abräumt.
+Zusammengesetztes Wort|🌊🦁|Seelöwe|Balanciert im Zoo gern Bälle auf der Nase.
+Zusammengesetztes Wort|🌊⭐|Seestern|Hat meistens fünf Arme und kein Gehirn.
+Zusammengesetztes Wort|🪰🍄|Fliegenpilz|Rot mit weissen Punkten, bitte nicht probieren.
+Zusammengesetztes Wort|🐱👁️|Katzenauge|Leuchtet am Velo, wenn Licht darauf fällt.
+Zusammengesetztes Wort|🪿🌼|Gänseblümchen|Muss für «sie liebt mich, sie liebt mich nicht» herhalten.
+Zusammengesetztes Wort|👤🥗|Kopfsalat|Liegt grün und rund im Gemüseregal.
+Zusammengesetztes Wort|🧊⛰️|Eisberg|Das meiste davon sieht man nicht.
+Zusammengesetztes Wort|👓🐍|Brillenschlange|Volksname der Kobra, wegen der Zeichnung am Nacken.
+Zusammengesetztes Wort|⏳🐍|Warteschlange|An der Kasse nebenan ist sie immer kürzer.
+Zusammengesetztes Wort|❄️🔔|Schneeglöckchen|Kündigt im Garten den Frühling an.
+Zusammengesetztes Wort|🐌🏠|Schneckenhaus|Eigenheim, das man immer dabeihat.
+Zusammengesetztes Wort|🃏🏠|Kartenhaus|Ein Windstoss, und alles war umsonst.
+Zusammengesetztes Wort|⛓️✉️|Kettenbrief|Wer ihn nicht weiterschickt, hat angeblich sieben Jahre Pech.
+Zusammengesetztes Wort|🌍🥜|Erdnuss|Wächst unter dem Boden und landet im Apéroschälchen.
+Zusammengesetztes Wort|🐴💪|Pferdestärke|Damit gibt man beim Auto an.
+Zusammengesetztes Wort|🐓🦶|Hahnenfuss|Gelbe Wiesenblume, für Kühe frisch giftig.
+Zusammengesetztes Wort|🐰🦶|Hasenfuss|Traut sich nicht aufs Zehnmeterbrett.
+Zusammengesetztes Wort|😂🐦|Spassvogel|Hat immer einen Witz auf Lager.
+Zusammengesetztes Wort|🌙🦉|Nachteule|Wird erst munter, wenn andere ins Bett gehen.
+Zusammengesetztes Wort|🎉🦁|Partylöwe|Geht als Letzter von der Tanzfläche.
+Zusammengesetztes Wort|📄🐯|Papiertiger|Wirkt gefährlich, tut aber niemandem etwas.
+Zusammengesetztes Wort|💧🐀|Wasserratte|Ist aus der Badi nicht mehr herauszubringen.
+Zusammengesetztes Wort|🐱🧼|Katzenwäsche|Kurz das Gesicht benetzen, das muss reichen.
+Zusammengesetztes Wort|🐱🦘|Katzensprung|So nah, dass man zu Fuss gehen kann.
+Zusammengesetztes Wort|🐮🤝|Kuhhandel|Ein fauler Tausch, gern in der Politik.
+Zusammengesetztes Wort|🐒🎭|Affentheater|Viel Getue um nichts.
+Zusammengesetztes Wort|🐒🥵|Affenhitze|Im Hochsommer stöhnen alle darüber.
+Zusammengesetztes Wort|🐊😭|Krokodilstränen|Fliessen, ohne dass jemand wirklich traurig ist.
+Zusammengesetztes Wort|🐻😋|Bärenhunger|Dagegen hilft nur eine sehr grosse Portion.
+Zusammengesetztes Wort|🐳🥜|Walnuss|Ihr Inneres sieht aus wie ein kleines Gehirn.
+Zusammengesetztes Wort|🌹🥬|Rosenkohl|Kleine grüne Kugeln, die Kinder gern liegen lassen.
+Zusammengesetztes Wort|🌹⚔️|Rosenkrieg|Scheidung mit allen Mitteln, oder Englands Adel im Mittelalter.
+Zusammengesetztes Wort|🥩🐺|Fleischwolf|Steht beim Metzger und macht Gehacktes.
+Zusammengesetztes Wort|🥿🦸|Pantoffelheld|Hat zu Hause nichts zu melden.
+Zusammengesetztes Wort|💨🎸|Luftgitarre|Dieses Instrument spielt jeder ohne Unterricht.
+Zusammengesetztes Wort|💨🐍|Luftschlange|Bunt, aus Papier und an der Fasnacht überall.
+Zusammengesetztes Wort|🐝👸|Bienenkönigin|Sie allein legt im Stock den Nachwuchs für alle.
+Zusammengesetztes Wort|🐜🐻|Ameisenbär|Lange Schnauze, lange Zunge, kein einziger Zahn.
+Zusammengesetztes Wort|🍾🦒|Flaschenhals|Engpass, bei dem sich alles staut.
+Zusammengesetztes Wort|👻🚗|Geisterfahrer|Der Verkehrsfunk warnt vor ihm.
+Zusammengesetztes Wort|👻🚂|Geisterbahn|Gruselfahrt an der Chilbi.
+Zusammengesetztes Wort|☁️🛏️|Himmelbett|Möbel mit Dach und Vorhängen.
+Zusammengesetztes Wort|⛰️⛓️|Bergkette|Die Alpen sind eine.
+Zusammengesetztes Wort|🥇🐟|Goldfisch|Dreht im runden Glas seine Runden.
+Zusammengesetztes Wort|🥈🐟|Silberfischchen|Huscht im Badezimmer weg, sobald das Licht angeht.
+Zusammengesetztes Wort|🗡️🐟|Schwertfisch|Schneller Jäger im Meer mit langem spitzem Oberkiefer.
+Zusammengesetztes Wort|🔨🦈|Hammerhai|Hat die Augen weit aussen am Kopf.
+Zusammengesetztes Wort|🍋🦋|Zitronenfalter|Flattert gelb durch den frühen Frühling.
+Zusammengesetztes Wort|🦶🎵|Fussnote|Steht klein gedruckt unten auf der Seite.
+Zusammengesetztes Wort|🌳🏫|Baumschule|Hier wächst der Nachwuchs in Reih und Glied.
+Zusammengesetztes Wort|🥛🛣️|Milchstrasse|In dieser Galaxie wohnen wir.
+Zusammengesetztes Wort|😈🐐|Sündenbock|Er ist immer schuld, auch wenn er nichts dafür kann.
+Zusammengesetztes Wort|🐦💐|Vogelstrauss|Kann nicht fliegen, aber sehr schnell rennen.
+Zusammengesetztes Wort|🏖️🏦|Sandbank|Hier läuft höchstens ein Schiff ein, und zwar auf Grund.
+Zusammengesetztes Wort|🧊🕰️|Eiszeit|Damals lag das Schweizer Mittelland unter Gletschern.
+Zusammengesetztes Wort|🦁👄|Löwenmäulchen|Gartenblume, die aufklappt, wenn man sie seitlich drückt.
+Zusammengesetztes Wort|🌦️🐸|Wetterfrosch|Erklärt nach der Tagesschau, ob es regnet.
+Zusammengesetztes Wort|💥🐸|Knallfrosch|Hüpft an Silvester laut über den Boden.
+Zusammengesetztes Wort|🌵🐷|Stachelschwein|Nagetier, das man besser nicht umarmt.
+Zusammengesetztes Wort|💪💡|Armleuchter|Trägt Kerzen, taugt aber auch als Beleidigung.
+Zusammengesetztes Wort|🤡🐟|Clownfisch|Orange, weiss gestreift und in der Anemone zu Hause.
+Zusammengesetztes Wort|🎲🏦|Spielbank|Hier rollt die Kugel, und das Haus gewinnt.
+Zusammengesetztes Wort|👍🔩|Daumenschraube|Wer Druck macht, zieht sie jemandem an.
+Zusammengesetztes Wort|✋🧳|Handgepäck|Darf mit in die Kabine, wenn es klein genug ist.
+Zusammengesetztes Wort|🌳🧶|Baumwolle|Daraus sind die meisten T-Shirts, und kein Schaf war beteiligt.
+`);
+fragen('raus','alltag',`
+Twix;Snickers;Bounty|Toblerone|Die anderen sind Riegel aus dem Hause Mars.
+Dame;Mühle;Schach|Yatzy|Die anderen kommen ohne Würfel aus, hier entscheidet nur das Können.
+Tennis;Squash;Padel|Volleyball|Die anderen spielt man mit einem Schläger.
+Adidas;Puma;Jako|Nike|Die anderen sind deutsche Sportmarken, Nike kommt aus den USA.
+Facebook;Instagram;WhatsApp|TikTok|Die anderen gehören zum Konzern Meta.
+Swatch;Omega;Tissot|Rolex|Die anderen gehören zur Swatch Group.
+Donald;Dagobert;Gustav|Goofy|Die anderen sind Enten beziehungsweise Erpel, Goofy ist ein Hund.
+Mario;Luigi;Yoshi|Sonic|Die anderen stammen aus der Welt von Nintendos Super Mario.
+Inky;Blinky;Pinky|Stinky|Die anderen sind Gespenster aus Pac-Man.
+Turm;Läufer;Springer|Joker|Die anderen sind Schachfiguren.
+Schellen;Schilten;Rosen|Herz|Die anderen sind Farben im Deutschschweizer Jassblatt.
+Tinky-Winky;Dipsy;Laa-Laa|Pingu|Die anderen sind Teletubbies.
+Weihnachten;Silvester;Valentinstag|Ostern|Die anderen fallen jedes Jahr auf dasselbe Datum.
+Pfingsten;Auffahrt;Karfreitag|Weihnachten|Die anderen richten sich nach dem Osterdatum.
+Reissverschluss;Klettverschluss;Druckknopf|Etikette|Die anderen halten Kleider zusammen.
+Firefox;Safari;Chrome|Photoshop|Die anderen sind Browser.
+Chandler;Joey;Ross|Sheldon|Die anderen gehören zur Clique aus «Friends».
+Harry;Ron;Hermine|Frodo|Die anderen gehen in Hogwarts zur Schule.
+Velo;Trottinett;Skateboard|Schlitten|Die anderen fahren auf Rollen oder Rädern.
+Bohrer;Mixer;Föhn|Zange|Die anderen haben einen Motor.
+Krawatte;Fliege;Schal|Gürtel|Die anderen trägt man um den Hals.
+Sneaker;Stiefel;Sandale|Beanie|Die anderen trägt man an den Füssen.
+Pikachu;Glumanda;Schiggy|Agumon|Die anderen sind Pokémon.
+Playstation;Xbox;Switch|Walkman|Die anderen sind Spielkonsolen.
+Tetris;Pong;Pac-Man|Monopoly|Die anderen kamen als Videospiel zur Welt.
+Bart;Lisa;Maggie|Stewie|Die anderen sind Kinder der Simpsons.
+Zahnseide;Zahnbürste;Mundspülung|Haargel|Die anderen dienen der Pflege im Mund.
+Bube;Dame;König|Zehn|Die anderen sind Bildkarten.
+Lavabo;Badewanne;Bidet|Backofen|Die anderen sind Sanitäranlagen mit Abfluss.
+Schere;Pinzette;Zange|Hammer|Die anderen haben zwei Schenkel, die man zusammendrückt.
+`);
+fragen('reihe','alltag',`
+Sortiere diese Spielbretter nach Anzahl Felder|am wenigsten|am meisten|Tic-Tac-Toe=9 Felder;Vier gewinnt=42 Felder;Schach=64 Felder;Sudoku=81 Felder;Scrabble=225 Felder
+Sortiere nach Länge der langen Seite|am kürzesten|am längsten|Kreditkarte=8.6 cm;Heft im Format A5=21 cm;Blatt im Format A4=29.7 cm;Zeichnung im Format A3=42 cm;Plakat im Schweizer Weltformat=128 cm
+Sortiere diese Kultautos nach Produktionsstart|am ältesten|am neusten|Ford Modell T=1908;VW Käfer=1938;Mini=1959;VW Golf=1974;Smart=1998
+Sortiere diese Naschereien nach Verkaufsstart|am ältesten|am neusten|Toblerone=1908;Haribo-Tanzbär=1922;Nutella=1964;Kinder-Überraschungsei=1974;Magnum-Glace=Ende der 80er
+Sortiere diese Konsolen nach Markteinführung|am ältesten|am neusten|Atari 2600=1977;Game Boy=1989;Playstation=1994;Wii=2006;Nintendo Switch=2017
+Sortiere diese Marken nach Gründung|am ältesten|am neusten|Levi Strauss=1853;Nestlé=1866;Coca-Cola=1886;Lego=1932;Microsoft=1975
+Sortiere diese Spielsachen nach Verkaufsstart|am ältesten|am neusten|Teddybär=1902;Monopoly=1935;Barbie=1959;Playmobil=1974;Tamagotchi=1996
+Sortiere diese Gesellschaftsspiele nach Erscheinungsjahr|am ältesten|am neusten|Scrabble=1948;Uno=1971;Trivial Pursuit=1981;Die Siedler von Catan=1995;Codenames=2015
+Sortiere nach Anzahl Karten in der klassischen Ausgabe|am wenigsten|am meisten|Skat=32 Karten;Jass=36 Karten;Poker=52 Karten;Tarot=78 Karten;Uno=108 Karten
+Sortiere nach Anzahl Spielsteine im klassischen Set|am wenigsten|am meisten|Mühle=18 Steine;Domino mit Doppelsechs=28 Steine;Internationale Dame=40 Steine;Scrabble auf Deutsch=102 Steine;Mahjong=144 Steine
+Sortiere diese Tage nach ihrem Platz im Kalenderjahr|am frühsten|am spätesten|Valentinstag=14. Februar;Weltfrauentag=8. März;Schweizer Nationalfeiertag=1. August;Halloween=31. Oktober;Heiligabend=24. Dezember
+Sortiere diese Bälle nach Durchmesser|am kleinsten|am grössten|Tischtennisball=4 cm;Tennisball=rund 6.7 cm;Bocciakugel=rund 10.7 cm;Handball der Männer=rund 19 cm;Basketball der Männer=rund 24 cm
+Sortiere nach üblicher Temperatur|am kältesten|am heissesten|Tiefkühler=rund -18 Grad;Kühlschrank=rund 5 Grad;Badewanne=rund 37 Grad;Finnische Sauna=rund 85 Grad;Backofen für Pizza=rund 230 Grad
+Sortiere nach üblichem Tempo|am langsamsten|am schnellsten|Fussgängerin=rund 5 km/h;Gemütliche Velofahrt=rund 18 km/h;Auto auf Schweizer Autobahn=rund 120 km/h;TGV auf Schnellstrecke=rund 300 km/h;Passagierflugzeug=rund 900 km/h
+Sortiere nach Lautstärke|am leisesten|am lautesten|Flüstern=rund 30 dB;Normales Gespräch=rund 60 dB;Rasenmäher=rund 90 dB;Kettensäge=rund 110 dB;Startender Düsenjet=rund 140 dB
+Sortiere diese Erfindungen nach Patent oder Verkaufsstart|am ältesten|am neusten|Sicherheitsnadel=1849;Büroklebeband von Scotch=1930;Klettverschluss=1955;Haftnotiz Post-it=1980;iPhone=2007
+Sortiere diese Alltagsklassiker nach Markteinführung|am ältesten|am neusten|Bialetti-Kaffeekocher=1933;Tupperware=1946;Swatch=1983;iPod=2001;iPad=2010
+Sortiere diese Weihnachtslieder nach Erstveröffentlichung|am ältesten|am neusten|Stille Nacht=1818;Jingle Bells=1857;White Christmas=1942;Last Christmas=1984;All I Want for Christmas Is You=1994
+Sortiere diese Game-Figuren nach ihrem ersten Spiel|am ältesten|am neusten|Donkey Kong=1981;Link aus «Zelda»=1986;Sonic=1991;Lara Croft=1996;Die Angry Birds=2009
+Sortiere diese Handy-Momente nach Jahr|am ältesten|am neusten|Erste SMS=1992;«Snake» auf dem Nokia=1997;Nokia 3310=2000;Erstes iPhone=2007;Start von Snapchat=2011
+Sortiere diese Kindersendungen nach ihrem Start|am ältesten|am neusten|Sesamstrasse in den USA=1969;Pingu=1990;Teletubbies=1997;Peppa Wutz=2004;Paw Patrol=2013
+Sortiere diese Figuren nach ihrem ersten Auftritt|am ältesten|am neusten|Micky Maus=1928;Superman=1938;Spider-Man=1962;Garfield=1978;Die Minions=2010
+Sortiere diese Figuren nach Grösse|am kleinsten|am grössten|Lego-Figur=rund 4 cm;Playmobil-Figur=7.5 cm;Barbie=rund 29 cm;Schaufensterpuppe=rund 180 cm;Freiheitsstatue ohne Sockel=rund 46 m
+Sortiere diese Spielabschnitte nach reiner Dauer|am kürzesten|am längsten|Boxrunde bei Profi-Männern=3 Minuten;Basketballviertel in Europa=10 Minuten;Eishockey-Drittel=20 Minuten;Handball-Halbzeit=30 Minuten;Fussball-Halbzeit=45 Minuten
+`);
+fragen('finale','alltag',`
+Wie hiess die deutsche Puppe, die als Vorbild für die Barbie diente?|Lilli|Sie stammte aus einem Comic in der «Bild» und war eigentlich für Erwachsene gedacht.
+Welche Firma kürt jedes Jahr die «Farbe des Jahres»?|Pantone|Mit ihren nummerierten Farbtönen stimmen Drucker auf der ganzen Welt ihre Farben ab.
+In welcher fränkischen Stadt sitzt der Hersteller von Playmobil?|Zirndorf|Die Figuren kamen 1974 auf den Markt, auch weil Kunststoff in der Ölkrise teuer wurde.
+Welcher König im üblichen Pokerblatt trägt keinen Schnauz?|Herzkönig|Vermutlich ging er beim ständigen Kopieren der Druckvorlagen verloren.
+In welchem dänischen Ort steht der Hauptsitz von Lego?|Billund|Der kleine Ort hat dank der Steine den zweitgrössten Flughafen Dänemarks.
+Welcher Zürcher Platz ist das teuerste Feld im klassischen Schweizer Monopoly?|Paradeplatz|Dort sitzen auch in echt die Banken.
+Wie nannte Rudolf Dassler seine Schuhfirma, bevor sie Puma hiess?|Ruda|Aus Rudolf Dassler wurde Ruda, so wie aus Adi Dassler Adidas.
+Welche Schachfigur geht auf einen Elefanten zurück?|Läufer|Auf Arabisch hiess sie al-fil, der Elefant. Im Spanischen heisst sie noch heute alfil.
+Wie heisst Hello Kitty mit Nachnamen?|White|Laut Hersteller wohnt sie mit Zwillingsschwester Mimmy bei London.
+In welchem Land erschien 1979 das erste moderne Sudoku in einem Rätselheft?|USA|Es hiess «Number Place». Den Namen Sudoku bekam es erst später in Japan.
+Welcher Sternhaufen steckt im Namen und im Logo von Subaru?|Plejaden|Subaru ist der japanische Name des Siebengestirns.
+Von welchem deutschen Nachnamen ist «Audi» die lateinische Übersetzung?|Horch|August Horch durfte seinen Namen nach einem Streit nicht mehr verwenden.
+Welchen Beruf hatte Merle Robbins, der Erfinder von Uno?|Coiffeur|Er erfand das Spiel 1971 in Ohio und verkaufte es anfangs in seinem Salon.
+Aus welcher Stadt stammen die Strassennamen im amerikanischen Original-Monopoly?|Atlantic City|Den Boardwalk, das teuerste Feld, gibt es dort wirklich.
+Welcher Surrealist gestaltete das Logo von Chupa Chups?|Salvador Dalí|Seine Idee war, das Logo oben auf die Verpackung zu setzen, damit man es immer ganz sieht.
+Wie hiess der blaue Vogel im Logo von Twitter?|Larry|Er wurde nach dem Basketballstar Larry Bird benannt.
+Welches Tier steckt im niederländischen Wort für das @-Zeichen?|Affe|Es heisst dort apenstaartje, also Affenschwänzchen.
+Wie nennt man das geschwungene Logo von Nike?|Swoosh|Die Studentin Carolyn Davidson bekam 1971 dafür 35 Dollar, später auch Aktien.
+`);
+fragen('wand','alltag',`
+Klötzchenliebe|Klassiker im Kinderzimmer|Welches Auto zum Draufsitzen schiebt man mit den Füssen an?|Bobby-Car|Welche Figuren aus Plastik haben Greifhände und kommen aus Franken?|Playmobil|Wie heisst Barbies Freund?|Ken|Welche schwedische Firma ist für ihre Holzeisenbahn bekannt?|Brio|Welche Firma stellte 1902 in Deutschland den ersten Bären mit beweglichen Gliedern her?|Steiff
+Game Over|Videospiele|Wie heisst der Klempner mit der roten Mütze?|Mario|In welchem Spiel baut man aus Würfeln und flieht vor Creepern?|Minecraft|Wie heisst die Archäologin aus «Tomb Raider»?|Lara Croft|Welche Firma entwickelte «Fortnite»?|Epic Games|In welcher fiktiven Stadt spielt «GTA V»?|Los Santos
+Pixel mit Schnauz|Rund um Super Mario|Wie heisst Marios Bruder?|Luigi|Auf wem reitet Mario gern?|Yoshi|Wie heisst sein Erzfeind mit dem Stachelpanzer?|Bowser|Wie heissen die braunen Pilzwesen, auf die man springt?|Gumbas|Wer hat Mario erfunden?|Shigeru Miyamoto
+Schnapp sie dir|Pokémon|Wie heisst das gelbe Pokémon mit den roten Backen?|Pikachu|Womit fängt man Pokémon?|Pokéball|Wie heisst der Trainer in der ersten Zeichentrickserie?|Ash|Wie heisst das Feuer-Starterpokémon der ersten Generation?|Glumanda|Wie heisst die Region der allerersten Spiele?|Kanto
+Schraube übrig|Möbelhaus Ikea|In welchen zwei Farben ist das Logo gehalten?|Blau und Gelb|Wie heisst das berühmteste Bücherregal?|Billy|Mit welchem sechseckigen Werkzeug baut man fast alles zusammen?|Inbusschlüssel|Wie heisst der Plüschhai, der im Netz zum Star wurde?|Blåhaj|In welchem schwedischen Ort öffnete das erste Einrichtungshaus?|Älmhult
+Schach und matt|Das Spiel der Könige|Wie viele Felder hat das Brett?|64|Welche Farbe beginnt?|Weiss|Welche Figur zieht im Winkel, wie ein L?|Springer|Wie heisst das Unentschieden, bei dem man nicht ziehen kann und nicht im Schach steht?|Patt|Wie heisst der Bauernschlag «im Vorbeigehen»?|En passant
+Stich, Bock, Trumpf|Schweizer Jass|Wie viele Karten hat jeder Spieler beim Schieber am Anfang?|Neun|Wie heisst die Neun, wenn sie Trumpf ist?|Nell|Wie heissen Ober und König vom Trumpf in einer Hand?|Stöck|Wie viele Punkte gibt der letzte Stich?|Fünf|Wie viele Punkte zählt das Trumpf-Ass?|Elf
+Kleider machen Beute|Mode und Schuhe|Was bindet man sich zum Anzug um den Hals?|Krawatte|Welche Marke hat ein kleines grünes Krokodil?|Lacoste|Welcher Schuhmacher ist für rote Sohlen berühmt?|Christian Louboutin|Welcher deutsche Modeschöpfer trug Zopf, Sonnenbrille und hohen Kragen?|Karl Lagerfeld|Welche Designerin gilt als Mutter des Minirocks?|Mary Quant
+Logo erkannt|Marken und ihre Zeichen|Welche Kette hat ein goldenes M?|McDonald’s|Welche Automarke hat einen dreizackigen Stern?|Mercedes|Welche Sportmarke zeigt eine springende Raubkatze?|Puma|Welche Automarke hat drei Rauten im Logo?|Mitsubishi|Welche italienische Automarke führt einen Dreizack?|Maserati
+Oh du Fröhliche|Weihnachtsbräuche|Wie viele Kerzen hat ein Adventskranz normalerweise?|Vier|Wie heisst der Begleiter des Samichlaus?|Schmutzli|Unter welchem Zweig darf man sich küssen?|Mistel|Aus welcher Region Deutschlands kommen Nussknacker und Räuchermännchen?|Erzgebirge|In welchem Land bringt die Hexe Befana Geschenke?|Italien
+Prost Neujahr|Silvester und Jahreswechsel|Welches Getränk knallt um Mitternacht?|Champagner|Welcher Sketch mit Butler James läuft jedes Jahr?|Dinner for One|Wie viele Trauben isst man in Spanien um Mitternacht?|Zwölf|Auf welchem Platz in New York senkt sich der leuchtende Ball?|Times Square|Wie heisst das schottische Silvesterfest?|Hogmanay
+Eiertanz|Ostern und seine Bräuche|Wer bringt in der Schweiz die Eier?|Osterhase|Wie heisst das Spiel, bei dem man Eier gegeneinander schlägt?|Eiertütschen|Mit den Schalen welches Gemüses färbt man Eier braun?|Zwiebel|Wie viele Tage dauert die Fastenzeit ohne Sonntage?|40|Welches Tier bringt in Australien als Alternative die Eier?|Bilby
+Konfettiregen|Fasnacht in der Schweiz|Wie heissen Konfetti in Basel?|Räppli|Wie heisst die Eröffnung der Basler Fasnacht um vier Uhr früh?|Morgestraich|Wie heisst die laute, schräge Blasmusik?|Guggenmusik|Wie heisst die bekannteste Figur der Luzerner Fasnacht?|Fritschi|Wie heisst die Basler Figur mit grosser Nase und Bauernkittel?|Waggis
+Ab in die Trommel|Waschen und putzen|Welches Gerät saugt den Teppich sauber?|Staubsauger|Bei wie viel Grad wäscht man Kochwäsche höchstens?|95|Was hilft im Haushalt gegen Kalk und gehört in den Salat?|Essig|Welches Tier steckt im Namen des WC-Reinigers mit dem gebogenen Hals?|Ente|Wie heisst das Bleichmittel, das nach einem Ort bei Paris benannt ist?|Javelwasser
+Alles getippt|Tastatur und Computer|Wie heisst die längste Taste?|Leertaste|Welches Tier gab dem Zeigegerät den Namen?|Maus|Mit welcher Taste schreibt man dauerhaft gross?|Caps Lock|Welche zwei Buchstabentasten haben kleine Erhebungen zum Ertasten?|F und J|Wie heisst die Tastaturbelegung in Frankreich nach ihren ersten sechs Buchstaben?|Azerty
+Bitte recht freundlich|Fotos und Selfies|Was ruft man auf Englisch, damit alle lächeln?|Cheese|Wie heisst ein Foto, das man von sich selbst macht?|Selfie|Welche Firma machte Sofortbilder berühmt?|Polaroid|Welche Firma prägte den Slogan «Sie drücken den Knopf, wir machen den Rest»?|Kodak|Aus welcher deutschen Stadt kommt die Leica?|Wetzlar
+Hallo, wer da?|Telefon und Handy|Welche Nummer wählt man in der Schweiz für die Polizei?|117|Wie heisst der Sprachassistent von Apple?|Siri|Welches Spiel mit einem Kriechtier war auf alten Nokias?|Snake|Aus welchem Land kommt Nokia?|Finnland|Mit welchem Wort wollte Alexander Graham Bell das Telefon beantworten?|Ahoy
+Würfelglück|Brettspiele|Wie heisst der deutsche Verwandte von «Eile mit Weile»?|Mensch ärgere dich nicht|In welchem Spiel legt man Wörter aus Buchstaben?|Scrabble|In welchem Spiel erobert man die Welt mit Armeen?|Risiko|In welchem Spiel jagen Detektive einen Mister quer durch London?|Scotland Yard|Welches Spiel mit französischem Städtenamen machte die Holzfigur «Meeple» bekannt?|Carcassonne
+Vier Räder, ein Name|Kultautos|Welches deutsche Auto heisst wie ein Insekt?|Käfer|Welches Auto fährt im Film «Zurück in die Zukunft» durch die Zeit?|DeLorean|Welcher kleine Italiener von 1957 trägt eine runde Zahl im Namen?|Fiat 500|Welches DDR-Auto hat eine Karosserie aus Duroplast?|Trabant|Welcher Citroën trägt den Übernamen «Döschwo»?|2CV
+Benimm dich|Knigge und Tischsitten|Was wünscht man vor dem Essen?|En Guete|Auf welcher Seite des Tellers liegt das Messer?|Rechts|Welches Besteck benutzt man in Japan?|Stäbchen|Wie hiess Knigge mit Vornamen?|Adolph|In welchem Jahrhundert schrieb er sein berühmtes Buch?|Im 18. Jahrhundert
 `);

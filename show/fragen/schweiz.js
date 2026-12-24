@@ -395,6 +395,46 @@ fragen('blitz','schweiz',`
 2|Welches Gemüse heisst im Dialekt «Bölle»?|Zwiebel
 3|Welche Schweizer Stadt heisst auf Italienisch «Coira»?|Chur
 2|Welches Wort brauchen Schweizer für den Autoreifen?|Pneu
+3|Welche Aargauer Stadt ist für ihre Thermalbäder an der Limmat bekannt?|Baden
+3|Welche Berner Stadt liegt mit ihrem Schloss dort, wo die Aare aus einem See fliesst?|Thun
+3|Welcher Zürcher Fluss mündet beim Platzspitz in die Limmat?|Sihl
+3|Welcher Pass verbindet das Wallis mit Domodossola?|Simplon
+3|In welchem Bündner Tal liegt das Dorf Soglio?|Bergell
+1|Welches Männchen aus Hefeteig isst man am 6. Dezember?|Grittibänz
+3|Wie heisst der Hauptort des Kantons Basel-Landschaft?|Liestal
+2|Welches Möbel ist ein «Fauteuil»?|Sessel
+1|Welchen Beruf hat ein «Coiffeur»?|Friseur
+1|Welche Mahlzeit ist der «Znacht»?|Abendessen
+3|Was verteilt ein Bauer, wenn er «Bschütti» ausbringt?|Gülle
+3|Welcher kleine See im Kandertal ist für seine Farbe und seine Forellen berühmt?|Blausee
+3|In welcher Schweizer Stadt steht die runde Festung Munot?|Schaffhausen
+3|Welche Schweizer Stadt hat eine besondere Vorliebe für die Zahl 11?|Solothurn
+2|Welcher Berg am Vierwaldstättersee heisst «Königin der Berge»?|Rigi
+2|Welches kleine Akkordeon gehört zur Ländlermusik?|Schwyzerörgeli
+3|Welche Schuhmarke wurde in Schönenwerd gegründet?|Bally
+3|Welches Schweizer Solarflugzeug umrundete 2016 die Erde?|Solar Impulse 2
+3|Welcher Unternehmer mit mehreren Uhren am Arm machte die Swatch gross?|Nicolas Hayek
+2|Wie heisst der Park in Melide mit den Schweizer Sehenswürdigkeiten im Massstab 1 zu 25?|Swissminiatur
+3|In welchem Freilichtmuseum bei Brienz stehen über 100 alte Häuser aus der ganzen Schweiz?|Ballenberg
+2|In welcher Stadt steht das Verkehrshaus der Schweiz?|Luzern
+1|Welches Gericht aus geraffelten Kartoffeln wird in der Pfanne zum Fladen gebraten?|Rösti
+2|Welches Gefährt ist ein «Trottinett»?|Tretroller
+2|Welche Nuss heisst in der Schweiz «Baumnuss»?|Walnuss
+2|Was ist ein «Lavabo»?|Waschbecken
+2|Was macht man, wenn man «zügelt»?|Umziehen
+2|Welches Tier ist ein «Muni»?|Stier
+2|Welches Küchenkraut heisst in der Schweiz «Peterli»?|Petersilie
+3|Was transportiert man in einem «Harass»?|Getränke
+3|Wie heisst der Hauptort des Kantons Jura?|Delsberg
+3|Wie heisst der Hauptort des Kantons Obwalden?|Sarnen
+3|Welcher Fluss fliesst durchs Engadin?|Inn
+3|Auf welcher Insel im Zürichsee starb Ulrich von Hutten?|Ufenau
+3|Welcher Maler schuf «Der Holzfäller» und viele Bilder vom Thunersee?|Ferdinand Hodler
+3|Welcher Pädagoge wollte Kopf, Herz und Hand bilden?|Johann Heinrich Pestalozzi
+2|Welcher Reformator predigte ab 1519 im Grossmünster?|Ulrich Zwingli
+3|Welcher Held soll sich bei Sempach in die Spiesse der Habsburger geworfen haben?|Arnold Winkelried
+2|Was röstet man im Herbst an Ständen und verkauft es heiss im Papiersack?|Marroni
+2|Welches Tier ist eine «Geiss»?|Ziege
 `);
 fragen('echt','schweiz',`
 n|Bern steht als Hauptstadt in der Bundesverfassung.|Dort steht keine Hauptstadt. Bern ist Bundesstadt und Sitz der Behörden.
@@ -424,6 +464,25 @@ n|Doktor Bircher erfand sein Müesli als Frühstück.|Er servierte es im Sanator
 n|Der Jet d’Eau in Genf wurde von Anfang an als Touristenattraktion gebaut.|Er begann 1886 als eine Art Überdruckventil für das Wassernetz der Werkstätten. Erst 1891 kam er ans Seeufer.
 n|Die Kapellbrücke in Luzern hat alle ihre Balken aus dem Mittelalter behalten.|1993 brannte ein grosser Teil der Brücke ab. Acht Monate später war sie wieder aufgebaut.
 j|In Graubünden wurde das Auto erst nach rund zehn Volksabstimmungen erlaubt.|Von 1900 bis 1925 galt im ganzen Kanton ein Autoverbot. Erst dann gab es eine knappe Mehrheit fürs Auto.
+j|In der Stadt Zürich gibt es über 1’000 öffentliche Brunnen.|Es sind rund 1’200. Fast überall kann man das Wasser direkt trinken.
+j|Auf dem Säntis treffen drei Kantone aufeinander.|Appenzell Innerrhoden, Appenzell Ausserrhoden und St. Gallen teilen sich den Berg. Um das Gipfelgebiet wurde lange gestritten.
+j|Die Schweiz trat der UNO erst im 21. Jahrhundert bei.|2002 sagte das Stimmvolk Ja. Der europäische UNO-Sitz stand da schon seit Jahrzehnten in Genf.
+j|Am Lunghinpass im Bündnerland fliesst das Wasser in drei verschiedene Meere.|Je nachdem, wo ein Tropfen fällt, landet er in der Nordsee, im Mittelmeer oder im Schwarzen Meer.
+j|In Basel gibt es einen grossen Bahnhof der Deutschen Bahn.|Der Badische Bahnhof steht auf Schweizer Boden, gehört aber zum deutschen Bahnnetz.
+j|Wer im Kanton Schaffhausen nicht abstimmen geht, muss eine Busse zahlen.|Stimmen ist dort Pflicht. Wer ohne Entschuldigung fehlt, zahlt sechs Franken.
+j|Der Gründer der Migros verschenkte seine Firma an die Kundschaft.|Gottlieb Duttweiler machte aus ihr 1941 Genossenschaften und verteilte Anteilscheine.
+j|Heu spielt bei den Löchern im Schweizer Käse eine Rolle.|Forscher zeigten 2015, dass winzige Heuteilchen in der Milch die Löcher auslösen. In zu sauberer Milch gibt es weniger.
+j|In Appenzell Innerrhoden durften Frauen kantonal erst ab 1990 mitbestimmen.|Die Männer hatten nochmals Nein gesagt. Dann entschied das Bundesgericht für die Frauen.
+j|Vor 1850 prägten viele Schweizer Kantone ihr eigenes Geld.|Erst die Verfassung von 1848 machte den Weg frei für einen einheitlichen Franken.
+n|Die Donau entspringt in der Schweiz.|Ihre Quellflüsse kommen aus dem Schwarzwald. Der Inn aus dem Engadin fliesst ihr aber zu.
+n|Die Fluggesellschaft Swiss gehört mehrheitlich dem Bund.|Sie gehört zur deutschen Lufthansa. Der Verkauf wurde 2005 beschlossen.
+n|Der Bundesbrief von 1291 erzählt vom Schwur auf dem Rütli.|Weder das Rütli noch Wilhelm Tell kommen darin vor. Die Geschichten tauchen erst im 15. Jahrhundert auf.
+n|Der höchste Punkt der Schweiz liegt im Berner Oberland.|Die Dufourspitze steht im Wallis an der Grenze zu Italien und ist 4’634 Meter hoch.
+n|Das Zifferblatt von Big Ben ist grösser als jedes Zürcher Zifferblatt.|Die Uhr der Kirche St. Peter hat 8.7 Meter Durchmesser. Big Ben kommt nur auf rund 7 Meter.
+n|Die Autorin von «Heidi» war eine Bündnerin.|Johanna Spyri wuchs in Hirzel im Kanton Zürich auf. Heidis Heimat kannte sie von Besuchen.
+n|Im Zweiten Weltkrieg fielen keine Bomben auf die Schweiz.|1944 bombardierten die Amerikaner irrtümlich Schaffhausen. 40 Menschen starben.
+n|Die Bahnstation auf dem Jungfraujoch liegt über 4’000 Meter hoch.|Es sind 3’454 Meter. Höher hinauf fährt in Europa trotzdem keine andere Eisenbahn.
+n|Der Kanton Jura war schon bei der Gründung des Bundesstaats 1848 dabei.|Er ist der jüngste Kanton und trennte sich erst 1979 von Bern.
 `);
 fragen('bluff','schweiz',`
 Womit ist der Kopf des Zürcher Bööggs gefüllt?|Mit Knallkörpern|Mit Konfetti;Mit Mehl;Mit Popcorn;Mit alten Steuerrechnungen|Je schneller er explodiert, desto schöner soll der Sommer werden.
@@ -478,10 +537,144 @@ n|Die 4 Farben der Deutschschweizer Jasskarten|Eicheln=Eichel;Schellen=Schelle;S
 n|Die 5 Kantone am Vierwaldstättersee|Luzern;Uri;Schwyz;Obwalden;Nidwalden|Obwalden hat nur beim Alpnachersee einen Zipfel davon.
 n|Die 6 Kantone mit nur einer Ständeratsperson|Obwalden;Nidwalden;Basel-Stadt;Basel-Landschaft=Baselland;Appenzell Ausserrhoden=Ausserrhoden;Appenzell Innerrhoden=Innerrhoden|Früher nannte man sie Halbkantone. Beim Ständemehr zählt ihre Stimme halb.
 n|Die 7 Kantone, in denen Französisch Amtssprache ist|Genf;Waadt;Neuenburg;Jura;Freiburg;Wallis;Bern|Bern, Freiburg und Wallis sind zweisprachig.
+n|Die 4 Kantone mit mehr als einer Amtssprache|Bern;Freiburg;Wallis;Graubünden|Graubünden ist als einziger Kanton dreisprachig: Deutsch, Rätoromanisch und Italienisch.
+j|Die 5 längsten Flüsse innerhalb der Schweiz|Rhein;Aare;Rhone;Reuss;Linth=Limmat=Linth-Limmat|Die Aare ist mit 288 Kilometern der längste Fluss, der ganz in der Schweiz verläuft.
+n|Die 6 Nachbarkantone des Kantons Luzern|Aargau;Zug;Schwyz;Obwalden;Nidwalden;Bern|Den Kanton Zürich berührt Luzern nirgends, obwohl es auf der Karte nahe aussieht.
+n|Die 4 Nachbarkantone des Kantons Graubünden|St. Gallen=Sankt Gallen;Glarus;Uri;Tessin|Der grösste Kanton grenzt dafür auch an drei Länder.
+n|Die 4 Kantone mit dem Anfangsbuchstaben S|Schaffhausen;Schwyz;Solothurn;St. Gallen=Sankt Gallen|Schwyz gab dem ganzen Land den Namen.
+n|Die 8 Kantone, die an Frankreich grenzen|Basel-Stadt;Basel-Landschaft=Baselland;Solothurn;Jura;Neuenburg;Waadt;Genf;Wallis|Solothurn überrascht die meisten: Zwei kleine Stücke des Kantons liegen direkt an der Grenze.
+n|Die 7 Departemente des Bundesrats, Stichwort genügt|Auswärtiges=EDA;Inneres=EDI;Justiz und Polizei=EJPD;Verteidigung, Bevölkerungsschutz und Sport=VBS;Finanzen=EFD;Wirtschaft, Bildung und Forschung=WBF;Umwelt, Verkehr, Energie und Kommunikation=UVEK|Jedes Mitglied des Bundesrats leitet genau eines davon.
+n|Die 6 Kantone, die 1803 zur Schweiz kamen|St. Gallen=Sankt Gallen;Graubünden;Aargau;Thurgau;Tessin;Waadt|Napoleon legte das mit der Mediationsakte fest.
 `);
 fragen('werbinich','schweiz',`
 Tier|Barry|Er lebte von 1800 bis 1814 und steht als Präparat im Naturhistorischen Museum in Bern.|Ich ging 1814 in Bern von dieser Welt, und man kann mich noch heute besuchen.|Napoleon zog um 1800 über den Pass, auf dem ich arbeitete.|Der Legende nach habe ich etwa 40 Menschen gerettet.|Auf Bildern trage ich gern ein Fässchen am Hals, das ich wohl nie hatte.|Ich bin der berühmteste Bernhardiner der Welt.
 Bauwerk|Kapellbrücke|Sie gilt als eine der ältesten erhaltenen Holzbrücken Europas.|Bei mir hängen dreieckige Bilder unter dem Dach.|Ich stamme aus dem 14. Jahrhundert und war einst Teil einer Stadtbefestigung.|Im August 1993 stand ich in Flammen.|Neben mir steht ein achteckiger Wasserturm.|Ich bin aus Holz und führe in Luzern über die Reuss.
 Figur|Globi|Er war zuerst Reklame für das Warenhaus Globus und bekam dann eigene Bücher.|Zur Welt kam ich 1932 als Werbefigur für ein Warenhaus.|Mein Zeichner hiess Robert Lips.|Meine Abenteuer stehen in Versen neben den Bildern.|Ich trage eine karierte Hose und ein Béret.|Ich bin blau, habe einen gelben Schnabel und Schweizer Kinder lieben mich.
 Ort|Rheinfall|Er ist rund 150 Meter breit und 23 Meter hoch.|Ohne die letzte Eiszeit gäbe es mich so nicht.|William Turner hat mich gemalt.|In meiner Mitte steht ein Felsen, auf den man steigen kann.|Oberhalb von mir steht das Schloss Laufen.|Ich tose bei Schaffhausen und bin ein riesiger Wasserfall.
+Bauwerk|Zytglogge|Der Name bedeutet auf Berndeutsch einfach Zeitglocke.|Ich war einmal ein Stadttor und später ein Gefängnis.|1405 brannte ich bei einem grossen Stadtbrand aus.|Vor jeder vollen Stunde kräht bei mir ein Hahn.|Bären ziehen bei mir im Kreis vorbei.|Ich bin der berühmte Uhrturm in der Berner Altstadt.
+Figur|Böögg|Wie schnell sein Kopf explodiert, soll das Sommerwetter vorhersagen.|Mein Name ist mit dem Wort für einen vermummten Schreck verwandt.|2006 wurde ich vor meinem Auftritt entführt.|Zu meinen Füssen reiten die Zünfte im Kreis.|In meinem Kopf stecken Knallkörper.|Ich bin der Schneemann, den Zürich jeden Frühling verbrennt.
+Tier|Alpensteinbock|Alle heutigen Tiere der Alpen stammen von einer kleinen Gruppe im Gran Paradiso ab.|In der Schweiz war ich im 19. Jahrhundert ausgerottet.|Meine Vorfahren schmuggelte man 1906 aus Italien nach St. Gallen.|Meine Hufe halten auch an steilsten Felsen.|Ich ziere das Wappen von Graubünden.|Meine Hörner sind lang, gebogen und voller Wülste.
+Person|Jean Tinguely|Er war mit der Künstlerin Niki de Saint Phalle verheiratet.|Ich kam 1925 in Freiburg zur Welt.|1960 zerstörte sich in New York eines meiner Werke selbst.|Mit meiner zweiten Frau schuf ich in Paris einen bunten Brunnen.|Am liebsten arbeitete ich mit Schrott und Motoren.|In Basel gibt es ein Museum nur für meine ratternden Maschinen.
+Ort|Vierwaldstättersee|Er ist über 200 Meter tief und hat viele Arme.|Meine Form erinnert an ein schiefes Kreuz.|Auf mir fahren noch fünf alte Raddampfer.|Mein südlichster Teil heisst Urnersee.|Rütli und Tellskapelle liegen an meinem Ufer.|Die Stadt Luzern liegt an meinem westlichen Ende.
+Bauwerk|Schloss Chillon|Über 300’000 Leute besuchen es in guten Jahren.|Ich stehe auf einem Felsen im Wasser.|Die Grafen von Savoyen kassierten bei mir Zoll.|In meinem Keller war François Bonivard angekettet.|Lord Byron schrieb über mich ein Gedicht.|Ich bin die berühmte Wasserburg bei Montreux.
+Ort|Aletschgletscher|Er ist rund 20 Kilometer lang, wird aber jedes Jahr kürzer.|Mein Wasser landet im Mittelmeer.|Drei grosse Ströme treffen sich bei mir am Konkordiaplatz.|2007 legten sich für ein Kunstfoto Hunderte nackt auf mich.|Ich liege im Wallis und bin Teil eines Welterbes.|Ich bin der grösste Eisstrom der Alpen.
+Bauwerk|Gotthard-Basistunnel|Er wurde am 1. Juni 2016 eröffnet.|An meiner Baustelle wurden Millionen Tonnen Gestein ausgebrochen.|Mein Nordportal liegt bei Erstfeld.|In mir ist es im Fels bis über 40 Grad warm.|Durch mich fahren Züge ins Tessin.|Ich bin der längste Eisenbahntunnel der Welt.
+Person|Henry Dunant|Er bekam 1901 den ersten Friedensnobelpreis, zusammen mit Frédéric Passy.|Ich kam 1828 in Genf zur Welt.|Als Geschäftsmann ging ich bankrott.|Meine letzten Jahre verbrachte ich in Heiden im Appenzellerland.|Nach der Schlacht von Solferino schrieb ich ein Buch.|Ohne mich gäbe es das Rote Kreuz nicht.
+Essen|Rivella|Das Getränk kam 1952 auf den Markt.|Mein Name erinnert an einen Tessiner Ort.|Neben der Schweiz mag man mich besonders in Holland.|Es gibt mich in Rot, Blau und Grün.|In mir steckt Milchserum.|Ich bin das Süssgetränk, das jede Skihütte im Land kennt.
+Essen|Raclette|Der Name kommt vom französischen Wort für schaben.|Mein Name kommt von einem Verb aus der Romandie.|Früher machte man mich am offenen Feuer.|Meine Heimat ist das Wallis.|Zu mir gehören Essiggurken und Silberzwiebeln.|Mein Käse schmilzt heute oft im Pfännli auf dem Tisch.
+Bauwerk|Bundeshaus|Der Bau wurde 1902 eingeweiht.|Ein Architekt namens Auer hat mich entworfen.|In meiner Halle stehen drei steinerne Eidgenossen.|Vor mir spritzen 26 Fontänen aus dem Boden.|Meine Kuppel ist grün.|In mir tagen National- und Ständerat.
+Tier|Bernhardiner|Die Rasse heisst nach dem Pass, auf dem sie gezüchtet wurde.|Mönche haben mich gezüchtet.|Früher war ich kleiner und leichter als heute.|Im Film «Ein Hund namens Beethoven» spiele ich die Hauptrolle.|Ich gelte als Schweizer Nationalhund.|Auf Bildern trage ich oft ein Fässchen am Hals.
+`);
+fragen('wand','schweiz',`
+Alles einsteigen!|Züge, Strecken und Tunnel|Mit welchem Abo zahlt man für Billette nur die Hälfte?|Halbtax|Welcher Zug wirbt als «langsamster Schnellzug der Welt»?|Glacier Express|Welche rote Bahn fährt von Chur nach St. Moritz?|Rhätische Bahn|Wie heisst der Bahntunnel zwischen Kandersteg und Goppenstein?|Lötschberg|Welcher Genfer Unternehmer baute den ersten Gotthardtunnel und starb darin?|Louis Favre
+Redsch Schwiizerdütsch?|Mundart für Fortgeschrittene|Was ist ein «Rüebli»?|Karotte|Was trägt man, wenn man «Finken» trägt?|Hausschuhe|Welches Spielplatzgerät ist eine «Gigampfi»?|Wippe|Was löffelt man, wenn man «Nidle» schleckt?|Rahm|Was trägt man in einer «Zaine» in die Waschküche?|Wäsche
+Gipfeltreffen|Schweizer Berge|Welcher Berg ist das Wahrzeichen von Zermatt?|Matterhorn|Welcher Berg steht neben Mönch und Jungfrau?|Eiger|Welcher Luzerner Hausberg soll laut Sage Drachen beherbergt haben?|Pilatus|Wie heisst der einzige Viertausender der Ostalpen?|Piz Bernina|Wie heisst der höchste Berg, der ganz in der Schweiz steht?|Dom
+Seegang|Schweizer Seen|An welchem See liegt die Stadt Luzern?|Vierwaldstättersee|Welchen See teilt sich die Schweiz mit Deutschland und Österreich?|Bodensee|An welchem See liegt Rapperswil mit seinem langen Holzsteg?|Zürichsee|An welchem See liegt der tiefste Punkt der Schweizer Landschaft?|Lago Maggiore|In welchem See liegt die St. Petersinsel, auf der Rousseau 1765 lebte?|Bielersee
+Süsse Versuchung|Schweizer Gebäck|Aus welchem Gemüse backt der Aargau seine berühmte Torte?|Rüebli|Welches Guetzli hat Zacken und eine weisse Glasur aus Eiweiss?|Zimtstern|Aus welcher Stadt kommt die berühmte Kirschtorte?|Zug|Für welche Bündner Region ist die Nusstorte typisch?|Engadin|Welches harte Zürcher Honigguetzli wird in Holzmodeln geprägt?|Tirggel
+Am Rheinknie|Die Stadt Basel|In welchem Fluss baden die Baslerinnen und Basler im Sommer?|Rhein|Welcher Tennisstar war in Basel einst Balljunge?|Roger Federer|Um welche Uhrzeit beginnt der Morgestraich?|4 Uhr|Wer schuf den Basler Fasnachtsbrunnen mit den spritzenden Maschinen?|Jean Tinguely|Wie heisst der wasserdichte Schwimmsack für die Kleider?|Wickelfisch
+Downtown Switzerland|Die Stadt Zürich|Wie heisst der Zürcher Hausberg mit dem Aussichtsturm?|Uetliberg|An welchem Fest wird der Böögg verbrannt?|Sechseläuten|Welcher Fluss fliesst in Zürich aus dem See?|Limmat|Wer schuf die fünf bunten Chorfenster im Fraumünster?|Marc Chagall|Welche Kunstbewegung entstand 1916 im Cabaret Voltaire?|Dada
+Nume nid gsprängt|Die Stadt Bern|Welches Gemüse steht am Zibelemärit im Mittelpunkt?|Zwiebel|Welcher Berner Fussballclub spielt in Gelb und Schwarz?|Young Boys|Wie nennen die Einheimischen die gedeckten Gänge der Altstadt?|Lauben|Wie heisst der Berner Turm mit der astronomischen Uhr?|Zytglogge|Welchem Maler ist das wellenförmige Museum von Renzo Piano gewidmet?|Paul Klee
+Dolce far niente|Der Kanton Tessin|Welche Landessprache spricht man im Tessin?|Italienisch|In welcher Tessiner Stadt zeigt ein Festival Filme auf der Piazza Grande?|Locarno|Wie heisst der Tessiner Hauptort mit den drei Burgen?|Bellinzona|Welches Tier gibt es beim Tessiner Filmfestival in Gold zu gewinnen?|Leopard|Auf welchem Hügel in Ascona lebten um 1900 Aussteiger und Künstler?|Monte Verità
+Jenseits vom Röstigraben|Die Romandie|In welcher Schweizer Stadt hat die UNO ihren europäischen Hauptsitz?|Genf|In welcher Stadt am Genfersee findet seit 1967 ein Jazzfestival statt?|Montreux|Welche Stadt nennt sich «Olympische Hauptstadt»?|Lausanne|Wie heissen die Weinterrassen am Genfersee, die zum Welterbe gehören?|Lavaux|In welcher Uhrenstadt wurde Le Corbusier geboren?|La Chaux-de-Fonds
+Hosenlupf|Schwingen und Hornussen|Worin landet man beim Schwingen, wenn man verliert?|Sägemehl|Welches Tier bekommt der Sieger am Eidgenössischen traditionell?|Muni|Aus welchem groben Stoff sind Schwingerhosen gemacht?|Zwilch|Womit stoppt man beim Hornussen das fliegende Geschoss?|Schindel|Wie nennt man Schwinger, die am Eidgenössischen einen Kranz geholt haben?|Eidgenossen
+Stutz und Stützli|Schweizer Geld|Wie heisst die Fünffrankenmünze im Volksmund?|Fünfliber|Was ist der Wert der kleinsten Schweizer Münze?|5 Rappen|Was ist der Wert der grössten Schweizer Banknote?|1’000 Franken|Welche Frauenfigur steht auf dem Zweifränkler?|Helvetia|Welcher Bildhauer war auf der alten blauen Hunderternote von 1998?|Alberto Giacometti
+Flimmerkiste|Schweizer Film und Fernsehen|Welche Knetfigur sagt «Noot noot»?|Pingu|Welche Figur spielte Bruno Ganz 2015 im Kinofilm «Heidi»?|Alpöhi|In welcher Komödie von 1978 prüfen zwei Beamte, wer eingebürgert wird?|Die Schweizermacher|Welchen Preis gewann «Reise der Hoffnung» 1991 in Hollywood?|Oscar|Was für einen Laden eröffnet die Witwe in «Die Herbstzeitlosen»?|Dessousladen
+Medaillensegen|Schweizer Sportgrössen|In welcher Sportart wurden Pirmin Zurbriggen und Lara Gut-Behrami berühmt?|Ski alpin|Womit umrundete Bertrand Piccard 1999 die Erde ohne Halt?|Ballon|In welcher Disziplin wurde Werner Günthör dreimal Weltmeister?|Kugelstossen|Welches Schweizer Segelteam gewann 2003 den America’s Cup?|Alinghi|Welchen Gladiatoren-Spitznamen trägt Radprofi Fabian Cancellara?|Spartacus
+Unter der Kuppel|Politik in der Schweiz|In welcher Stadt steht das Bundeshaus?|Bern|Wie viele Mitglieder hat der Bundesrat?|7|Wie viele Sitze hat der Nationalrat?|200|Wer war die erste Bundesrätin?|Elisabeth Kopp|Wie heisst der Schlüssel, nach dem die Bundesratssitze seit 1959 verteilt werden?|Zauberformel
+Kantönligeist|Wappen der Kantone|Welches Tier zeigt das Berner Wappen?|Bär|Welches Tier trägt im Urner Wappen einen Nasenring?|Stier|Welches Tier springt im Schaffhauser Wappen?|Widder|Wie viele Sterne hat das Walliser Wappen?|13|Welcher Kanton hat einen wandernden Mönch im Wappen?|Glarus
+`);
+fragen('reihe','schweiz',`
+Sortiere diese Schweizer Sendungen nach Start|am ältesten|am neusten|Tagesschau=1953;Kassensturz=1974;10 vor 10=1990;Lüthi und Blanc=1999;Der Bestatter=2013
+Sortiere diese Kantone nach Fläche|am kleinsten|am grössten|Basel-Stadt=37 km²;Genf=282 km²;Zürich=1’729 km²;Wallis=5’225 km²;Graubünden=7’105 km²
+Sortiere nach dem Beitritt zur Eidgenossenschaft|am frühsten|am spätesten|Luzern=1332;Basel=1501;Appenzell=1513;Tessin=1803;Jura=1979
+Sortiere diese Seen nach Fläche|am kleinsten|am grössten|Zugersee=38 km²;Zürichsee=88 km²;Vierwaldstättersee=114 km²;Neuenburgersee=218 km²;Genfersee=580 km²
+Sortiere diese Bahntunnel nach Länge|am kürzesten|am längsten|Rickentunnel=8.6 km;Alter Gotthardtunnel=15 km;Simplontunnel=19.8 km;Lötschberg-Basistunnel=34.6 km;Gotthard-Basistunnel=57.1 km
+Sortiere diese Pässe nach Höhe|am tiefsten|am höchsten|Brünig=1’008 m;Jaunpass=1’509 m;Oberalp=2’044 m;Julier=2’284 m;Umbrail=2’501 m
+Sortiere diese Schweizer Produkte nach Alter|am ältesten|am neusten|Toblerone=1908;Nescafé=1938;Rivella=1952;Swatch=1983;Freitag-Tasche=1993
+Sortiere diese Ereignisse nach Jahr|am frühsten|am spätesten|Erste Bundesverfassung=1848;Gründung des Roten Kreuzes=1863;Expo in Lausanne=1964;Frauenstimmrecht beim Bund=1971;Beitritt der Schweiz zur UNO=2002
+Sortiere diese Bergbahnen nach Eröffnung|am ältesten|am neusten|Rigibahn ab Vitznau=1871;Pilatusbahn=1889;Gornergratbahn=1898;Jungfraubahn bis zum Joch=1912;Drehgondel auf den Titlis=1992
+Sortiere diese Staumauern nach Höhe|am niedrigsten|am höchsten|Zervreila=151 m;Emosson=180 m;Verzasca=220 m;Mauvoisin=250 m;Grande Dixence=285 m
+Sortiere diese Leute nach Geburtsjahr|am frühsten|am spätesten|Jean-Jacques Rousseau=1712;General Dufour=1787;Henry Dunant=1828;Le Corbusier=1887;Roger Federer=1981
+Sortiere diese Flüsse nach Länge in der Schweiz|am kürzesten|am längsten|Linth und Limmat zusammen=140 km;Reuss=164 km;Rhone=264 km;Aare=288 km;Rhein=375 km
+Sortiere diese Orte nach Höhe über Meer|am tiefsten|am höchsten|Locarno=rund 200 m;Zürich=rund 410 m;St. Gallen=rund 670 m;Davos=rund 1’560 m;Juf=rund 2’120 m
+Sortiere diese Türme nach Höhe|am niedrigsten|am höchsten|Zytglogge in Bern=54.5 m;Berner Münster=101 m;Prime Tower in Zürich=126 m;Roche-Turm Bau 1 in Basel=178 m;Fernsehturm St. Chrischona=250 m
+Sortiere diese Kantone nach Einwohnern|am wenigsten|am meisten|Appenzell Innerrhoden=rund 16’000;Uri=rund 37’000;Zug=rund 130’000;Tessin=rund 355’000;Bern=rund 1 Million
+Sortiere nach Sitzen im Nationalrat (Wahl 2023)|am wenigsten|am meisten|Uri=1 Sitz;Basel-Stadt=4 Sitze;Tessin=8 Sitze;Waadt=19 Sitze;Zürich=36 Sitze
+Sortiere diese Schweizer Filme nach Kinostart|am ältesten|am neusten|Füsilier Wipf=1938;Die Schweizermacher=1978;Höhenfeuer=1985;Die Herbstzeitlosen=2006;Die göttliche Ordnung=2017
+Sortiere nach Gewicht|am leichtesten|am schwersten|Fünfliber=13.2 g;Cervelat=rund 100 g;Laib Greyerzer=rund 35 kg;Unspunnenstein=83.5 kg;Lokomotive Re 460=84 t
+Sortiere diese Schweizer Münzen nach Gewicht|am leichtesten|am schwersten|Halber Franken=2.2 g;Zehnräppler=3 g;Zwanzigräppler=4 g;Zweifränkler=8.8 g;Fünfliber=13.2 g
+Sortiere diese Anlässe nach der ersten Ausgabe|am ältesten|am neusten|Lucerne Festival=1938;Filmfestival Locarno=1946;Jazzfestival Montreux=1967;Street Parade=1992;Zurich Film Festival=2005
+Sortiere diese Hochschulen nach Gründung|am ältesten|am neusten|Universität Basel=1460;Universität Genf=1559;Universität Zürich=1833;ETH Zürich=1855;Tessiner Universität USI=1996
+Sortiere diese Bücher nach Erscheinungsjahr|am ältesten|am neusten|Die schwarze Spinne=1842;Heidi (Band 1)=1880;Schellen-Ursli=1945;Homo faber=1957;Nachtzug nach Lissabon=2004
+`);
+fragen('raus','schweiz',`
+Heidi;Globi;Betty Bossi|Johanna Spyri|Die drei sind erfundene Figuren, Johanna Spyri lebte wirklich.
+Eiger;Mönch;Jungfrau|Säntis|Die drei stehen nebeneinander im Berner Oberland, der Säntis steht im Alpstein.
+Uri;Schwyz;Unterwalden|Zürich|Die drei gelten als Urkantone, Zürich kam erst 1351 dazu.
+Cervelat;Landjäger;Salsiz|Schabziger|Die drei sind Würste, Schabziger ist ein Kräuterkäse.
+Rivella;Elmer Citro;Vivi Kola|Orangina|Die drei sind Schweizer Getränke, Orangina stammt nicht aus der Schweiz.
+Helsana;CSS;Swica|Denner|Die drei sind Krankenversicherer, Denner ist ein Discounter.
+Genf;Lausanne;Montreux|Neuenburg|Die drei liegen am Genfersee, Neuenburg hat einen eigenen See.
+Weggis;Vitznau;Brunnen|Arth|Die drei liegen am Vierwaldstättersee, Arth liegt am Zugersee.
+Rüebli;Härdöpfel;Bölle|Chriesi|Die drei sind Gemüse, Chriesi sind Kirschen.
+Güggel;Büsi;Heugümper|Nuggi|Die drei sind Tiere, der Nuggi ist ein Schnuller.
+Didier Cuche;Beat Feuz;Marco Odermatt|Simon Ammann|Die drei fuhren Skirennen, Ammann ist Skispringer.
+Aarau;Frauenfeld;Liestal|Winterthur|Die drei sind Kantonshauptorte, Winterthur ist keiner.
+Zermatt;Saas-Fee;Wengen|Davos|Die drei Ferienorte sind autofrei, durch Davos fahren Autos.
+Locarno;Lugano;Bellinzona|Poschiavo|Die drei liegen im Tessin, Poschiavo gehört zu Graubünden.
+Luxemburgerli;Magenbrot;Willisauer Ringli|Älplermagronen|Die drei sind Süssigkeiten, Älplermagronen sind ein Hauptgericht.
+Ulrich Zwingli;Johannes Calvin;Heinrich Bullinger|Niklaus von Flüe|Die drei waren Reformatoren, Bruder Klaus war ein katholischer Einsiedler.
+Omega;Tissot;Longines|Seiko|Die drei sind Schweizer Uhrenmarken, Seiko kommt aus Japan.
+Engadin;Surselva;Prättigau|Emmental|Die drei liegen in Graubünden, das Emmental liegt im Kanton Bern.
+Genf;Waadt;Jura|Freiburg|In den drei Kantonen ist nur Französisch Amtssprache, Freiburg ist zweisprachig.
+Morgestraich;Räppli;Waggis|Böögg|Die drei gehören zur Basler Fasnacht, der Böögg zum Zürcher Sechseläuten.
+Peter Zumthor;Mario Botta;Le Corbusier|Ferdinand Hodler|Die drei sind als Architekten berühmt, Hodler war Maler.
+Klettverschluss;WC-Ente;Cellophan|Kugelschreiber|Die drei sind Schweizer Erfindungen, den modernen Kugelschreiber entwickelte der Ungar László Bíró.
+`);
+fragen('emoji','schweiz',`
+Ort|👼⛰️|Engelberg|Klosterdorf am Fuss des Titlis.
+Ort|🧱🌉|Ziegelbrücke|Hier steigt um, wer mit dem Zug ins Glarnerland will.
+Ort|🐑🏠🏠|Schaffhausen|Stadt im Norden mit dem Munot.
+Ort|⚰️🪿|Sargans|Bahnknoten im St. Galler Oberland, einfach laut aussprechen.
+Ort|❄️🚪|Winterthur|Grosse Stadt im Kanton Zürich, die Tür klingt etwas anders.
+Ort|👩👩🌾|Frauenfeld|Hauptort eines Kantons am Bodensee.
+Ort|🌧️🏘️|Regensdorf|Zürcher Gemeinde, bei der man den Schirm mitnimmt.
+Ort|😈🌉🐐|Teufelsbrücke|In der Schöllenenschlucht, samt geprelltem Baumeister.
+Ort|🔴➕🚉|Rotkreuz|Bahnhof im Kanton Zug, klingt nach Samaritern.
+Begriff|🚆🍒🎂|Zuger Kirschtorte|Süsses mit Schnaps aus der Zentralschweiz.
+Zusammengesetztes Wort|🎒🔪🇨🇭|Sackmesser|Die Armee hat eins, die Pfadi auch.
+Begriff|☕⛰️🥐|Gipfeli|Zum Znüni aus der Bäckerei.
+Zusammengesetztes Wort|🍳🗄️🤏|Chuchichäschtli|Der Zungenbrecher für alle Zugezogenen.
+Zusammengesetztes Wort|🛏️🍪😴|Bettmümpfeli|Der letzte Happen des Tages.
+Begriff|5️⃣🪙🇨🇭|Fünfliber|Der schwerste im Portemonnaie.
+Zusammengesetztes Wort|🐄🔔|Kuhglocke|Macht auf der Weide den Lärm.
+Begriff|🏔️🧀🥔🍝|Älplermagronen|Dazu gehört Apfelmus.
+Begriff|🧀🍞🔥🍷|Fondue|Wer das Brot verliert, muss eine Strafe zahlen.
+Begriff|🏔️🐄💐⬇️|Alpabzug|Festlicher Umzug im Herbst.
+Zusammengesetztes Wort|🥕🎂|Rüeblitorte|Eine Aargauer Spezialität mit Marzipan obendrauf.
+Zusammengesetztes Wort|📯🟡🚌|Postauto|Fährt bis ins hinterste Bergdorf.
+Begriff|⛄🔥💥|Böögg|Er verliert im April den Kopf.
+Begriff|🎅🥜🍊🫏|Samichlaus|Kommt am 6. Dezember mit dem Schmutzli.
+Begriff|🏹🍎👦|Apfelschuss|Die heikelste Szene in der Geschichte von Tell.
+`);
+fragen('finale','schweiz',`
+Welcher Basler Forscher machte 1812 die Felsenstadt Petra in Europa bekannt?|Burckhardt|Johann Ludwig Burckhardt reiste als «Scheich Ibrahim» verkleidet. 1813 stiess er auch auf die Tempel von Abu Simbel.
+Am Hof welches afrikanischen Landes wurde der Thurgauer Alfred Ilg Staatsminister?|Äthiopien|Der Ingenieur trieb für Kaiser Menelik II. auch den Bau der Eisenbahn nach Dschibuti voran.
+In welcher Schweizer Stadt wohnte Lenin, bevor er 1917 nach Russland zurückfuhr?|Zürich|Er wohnte an der Spiegelgasse, wenige Schritte vom Cabaret Voltaire, wo der Dadaismus entstand.
+Welche US-Automarke trägt den Namen eines Rennfahrers aus La Chaux-de-Fonds?|Chevrolet|Louis Chevrolet verliess die Firma schon nach wenigen Jahren im Streit. Seinen Namen durfte sie behalten.
+Welcher Schweizer Ingenieur baute die George-Washington-Brücke in New York?|Ammann|Othmar Ammann prägte auch die Verrazzano-Brücke, die 1964 die längste Hängebrücke der Welt war.
+Auf dem Land welches Schweizers begann 1848 der kalifornische Goldrausch?|Sutter|Johann August Sutter wurde nicht reich davon. Die Goldsucher überrannten sein Land und ruinierten ihn.
+Wer wurde 1782 in Glarus als eine der letzten Frauen Europas wegen Hexerei hingerichtet?|Anna Göldi|Erst 2008 sprach das Glarner Kantonsparlament die Magd offiziell frei.
+In welchem Engadiner Dorf verbrachte Friedrich Nietzsche sieben Sommer?|Sils Maria|Sein Zimmer kann man noch heute besichtigen. Das Haus ist ein Museum, in dem man auch übernachten kann.
+Welche Hafenstadt am Bodensee heisst gleich wie ein Psychotest mit Tintenklecksen?|Rorschach|Der Test heisst nach dem Psychiater Hermann Rorschach. Seine Schulkameraden nannten ihn schon früh «Klex».
+Welcher russische General zog 1799 mit seiner Armee über die Schweizer Alpen?|Suworow|In der Schöllenenschlucht erinnert ein riesiges Kreuz im Fels an ihn. Das Grundstück gehört Russland.
+Welche Genfer Abenteurerin ritt um 1900 in Männerkleidern durch die Sahara?|Isabelle Eberhardt|Sie starb 1904 mit 27 Jahren ausgerechnet durch eine Überschwemmung in der Wüste.
+Unter welchem Namen wurde der Architekt Charles-Édouard Jeanneret weltberühmt?|Le Corbusier|Er war auch lange auf der Zehnernote abgebildet, natürlich mit seiner runden Brille.
+Wie heisst die Walliser Rinderrasse, deren Kühe um die Rangordnung kämpfen?|Eringer|Die Siegerin wird «Königin» genannt und kann ihrem Besitzer viel Prestige bringen.
+Welche Familie stellte Rekorde in der Stratosphäre und in der Tiefsee auf?|Piccard|Grossvater Auguste war das Vorbild für Professor Bienlein aus «Tim und Struppi».
+In welcher Tessiner Stadt schlossen europäische Mächte 1925 berühmte Verträge?|Locarno|Die Aussenminister Briand und Stresemann bekamen danach den Friedensnobelpreis.
+Welcher Schweizer Kanton war bis 1848 zugleich ein preussisches Fürstentum?|Neuenburg|Preussens König verzichtete erst 1857 endgültig. Zuvor hätte es fast Krieg gegeben.
+Von welchem Bündner Künstler stammt die Bronzefigur «L’Homme qui marche»?|Giacometti|Ein Exemplar kostete 2010 an einer Auktion über 100 Millionen Dollar.
+Welcher Basler Mathematiker machte den Buchstaben e für die Zahl 2.718… bekannt?|Euler|Leonhard Euler war am Ende fast blind und schrieb trotzdem weiter Hunderte Arbeiten.
+Welches Gefühl galt einst als «Schweizer Krankheit»?|Heimweh|Der Arzt Johannes Hofer erfand dafür 1688 in Basel das Wort «Nostalgia».
 `);

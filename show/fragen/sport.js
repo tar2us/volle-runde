@@ -394,6 +394,46 @@ fragen('blitz','sport',`
 2|Wie heisst der Lauf, bei dem man Hürden und einen Wassergraben überwindet?|Steeple (Hindernislauf)
 2|Welches Gerät schleudert man aus einem Käfig: eine Kugel an einem Draht?|Hammer
 2|Wie nennt man Skifahren auf der Kante mit schnittigen Kurven?|Carven (Carving)
+1|Wie heisst der Unterbruch in der Mitte eines Fussballspiels?|Halbzeit (Pause)
+1|Welches Spiel spielt man mit Queue, Kugeln und Kreide?|Billard
+1|Wie nennt man die Person auf dem Rücken eines Rennpferds?|Jockey
+1|Was schwingen Cheerleader puschelig in beiden Händen?|Pompons
+1|Wie heissen Schuhe mit vier Rollen in einer Linie?|Inlineskates (Rollerblades)
+1|Womit bewegt man ein Kajak vorwärts?|Paddel
+1|Bei welchem Schulspiel wirft man die Gegner mit dem Ball ab?|Völkerball
+1|Wie heisst es, wenn jemand vor dem Startschuss losrennt?|Fehlstart
+1|Wie heisst der Sprung in die Tiefe an einem Gummiseil?|Bungee-Jumping
+1|Aus welchem gummiartigen Material sind Surfanzüge?|Neopren
+2|Wie heisst es, wenn beim Bowling erst der zweite Wurf alle Pins abräumt?|Spare
+1|Wie nennt man die treuen Anhänger eines Klubs?|Fans
+2|Wie heisst die Fitnessübung, bei der man steif auf Unterarmen und Zehen bleibt?|Plank (Unterarmstütz)
+2|Wie heisst das thailändische Boxen, bei dem auch Knie und Ellbogen zählen?|Muay Thai (Thaiboxen)
+2|Wie heisst der Fehler, wenn man im Basketball ohne Prellen läuft?|Schrittfehler (Travelling)
+2|In welchem Golfturnier spielt Europa gegen die USA?|Ryder Cup
+2|Welchen Teamwettbewerb im Tennis gewannen die Schweizer 2014?|Davis Cup
+3|Auf welchem Hügel in Barcelona steht das Olympiastadion von 1992?|Montjuïc
+2|Welcher Tessiner Eishockeyklub singt nach Siegen «La Montanara»?|Ambrì-Piotta
+2|Welcher Skisprung-Wettbewerb läuft über Neujahr in Deutschland und Österreich?|Vierschanzentournee
+1|Was löst sich beim Sturz, damit der Ski vom Schuh geht?|Bindung
+2|Wie heisst ein Wettkampf für Segel- oder Ruderboote?|Regatta
+2|Wie heisst eine Radrennbahn mit steilen Kurven?|Velodrom
+2|In welcher Gemeinde am Genfersee hat die UEFA ihren Sitz?|Nyon
+2|Welcher Norweger gewann an den Winterspielen 2026 sechsmal Gold im Langlauf?|Johannes Høsflot Klæbo
+2|Wie heisst der Fussballtrick, bei dem man rücklings in der Luft über den Kopf schiesst?|Fallrückzieher
+2|Wie heisst der Spieler, der im Volleyball ein andersfarbiges Trikot trägt?|Libero
+2|Wie heisst der Balanceakt auf den Händen mit den Füssen nach oben?|Handstand
+2|Wie nennt man im Tennis zwei misslungene Aufschläge hintereinander?|Doppelfehler
+2|Wie heisst der Sprint auf dem Velo, bei dem anfangs ein Töff das Tempo macht?|Keirin
+3|Was ruft man auf dem Golfplatz, wenn ein Ball auf Leute zufliegt?|Fore
+3|Wie heisst das mexikanische Wrestling mit bunten Masken?|Lucha Libre
+3|Wie heisst das bauchige Vorsegel für Kurse vor dem Wind?|Spinnaker
+3|In welcher Stadt liegt die Formel-1-Strecke Interlagos?|São Paulo
+3|Wer lief 1954 als Erster die Meile unter vier Minuten?|Roger Bannister
+3|Welcher Schweizer Ruderer gewann 1996 in Atlanta Gold im Einer?|Xeno Müller
+3|Wie nennt man beim Curling den Zielkreis?|Haus
+3|Wie heisst die kleine Zielkugel beim Pétanque?|Cochonnet (Schweinchen, Sau)
+3|Welcher Basketballer schoss 1962 in einem NBA-Spiel 100 Punkte?|Wilt Chamberlain
+3|Welcher Tennisspieler machte sein Krokodil zur Kleidermarke?|René Lacoste
 `);
 fragen('echt','sport',`
 j|Beim olympischen Marathon 1904 fuhr ein Läufer einen Teil der Strecke im Auto.|Fred Lorz wurde zuerst als Sieger gefeiert und dann disqualifiziert.
@@ -421,6 +461,26 @@ n|Als Binnenland hat die Schweiz den America’s Cup im Segeln nie gewonnen.|Doc
 n|Im Schach darf man höchstens eine Dame gleichzeitig auf dem Brett haben.|Jeder Bauer, der die letzte Reihe erreicht, darf zur Dame werden. Theoretisch sind neun Damen pro Seite möglich.
 n|Bei den Boxkämpfen im antiken Olympia trug man gepolsterte Handschuhe.|Die Griechen wickelten sich harte Lederriemen um die Hände. Die schützten vor allem die eigene Faust.
 n|In Wimbledon spielte man von Anfang an mit gelben Bällen.|Bis 1985 waren sie weiss. Zum Wechsel beigetragen hat auch der Naturfilmer David Attenborough, weil man Gelb am Fernseher besser sah.
+j|Der Physiker Niels Bohr spielte Fussball in einem dänischen Spitzenklub.|Er war Goalie. Noch besser war Bruder Harald, ein Mathematiker: Er gewann 1908 Olympiasilber.
+j|In Wimbledon arbeitet ein Greifvogel als Taubenschreck.|Der Wüstenbussard Rufus dreht seine Runden, bevor die Zuschauer kommen. 2012 wurde er sogar kurz gestohlen.
+j|Eine Astronautin lief den Boston-Marathon im Weltall mit.|Sunita Williams rannte 2007 auf der Raumstation, mit Gurten ans Laufband geschnallt.
+j|Ein 72-Jähriger gewann eine olympische Medaille.|Der Schwede Oscar Swahn holte 1920 Silber im Schiessen auf den laufenden Hirsch, eine Attrappe.
+j|Londoner Polizisten wurden 1908 Olympiasieger im Tauziehen.|Auch Silber und Bronze gingen an britische Polizeiteams.
+j|Der erste Fussball-WM-Final wurde mit zwei verschiedenen Bällen gespielt.|Argentinien und Uruguay stritten 1930 um den Ball. Also spielte man jede Halbzeit mit einem anderen.
+j|Ein Fussballer flog einmal nach rund zwei Sekunden vom Platz.|Lee Todd fluchte im Jahr 2000, weil ihm der Anpfiff zu laut war. Der Schiedsrichter zeigte Rot.
+j|Ein Jockey gewann ein Pferderennen, obwohl er unterwegs gestorben war.|Frank Hayes erlitt 1923 in New York im Sattel einen Herzinfarkt. Sein Pferd lief als Erstes ins Ziel.
+j|Rafael Nadal ist im Alltag Rechtshänder.|Er schreibt mit rechts, spielte aber mit links Tennis und gewann so 22 Grand-Slam-Titel.
+j|Das Frisbee verdankt seinen Namen einer Bäckerei.|Studenten warfen in den USA die leeren Kuchenformen der Frisbie Pie Company herum.
+n|Der olympische Fackellauf stammt aus dem alten Griechenland.|Den Lauf von Olympia in die Gastgeberstadt gibt es erst seit den Spielen von Berlin 1936.
+n|«Golf» ist die Abkürzung für «Gentlemen only, ladies forbidden».|Das ist ein alter Witz. Das Wort ist schottisch und hängt wohl mit einem Wort für Schläger zusammen.
+n|An der Fussball-WM 1930 sah ein Spieler die erste Rote Karte.|Karten gibt es an der WM erst seit 1970. Die erste Rote sah der Chilene Carlos Caszely 1974.
+n|Im japanischen Profi-Sumo gibt es Gewichtsklassen.|Alle kämpfen gegen alle. Ein Ringer kann also gegen einen doppelt so schweren Gegner antreten.
+n|Der allererste moderne Bungee-Sprung fand in Neuseeland statt.|Es war 1979 in England, an der Hängebrücke von Clifton in Bristol. Danach wurden die Springer verhaftet.
+n|Beim Hochsprung darf man mit beiden Füssen gleichzeitig abspringen.|Erlaubt ist nur der Absprung mit einem Fuss. Die Technik über der Latte ist dagegen frei.
+n|Beim Curling wischt man, um den Stein zu bremsen.|Im Gegenteil: Das Wischen senkt die Reibung, der Stein gleitet weiter und dreht weniger ab.
+n|Tischtennis wurde in China erfunden.|Es entstand im 19. Jahrhundert in England als Zeitvertreib für die bessere Gesellschaft.
+n|Frauen haben im Profitennis noch nie auf drei Gewinnsätze gespielt.|Doch, in den 1980er und 1990er Jahren im Final des Saisonschlussturniers. 1996 schlug Steffi Graf dort Martina Hingis in fünf Sätzen.
+n|Herodot erzählt, wie ein Bote den Sieg von Marathon nach Athen meldete.|Bei ihm rennt der Bote nach Sparta und bittet um Hilfe. Den Lauf nach Athen schildern erst viel spätere Autoren.
 `);
 fragen('bluff','sport',`
 Womit wurden Läufer beim Marathon 1904 «gestärkt»?|Mit Rattengift und Brandy|Mit rohen Zwiebeln;Mit Tabakblättern;Mit Schweineschmalz;Mit Tinte und Zucker|Thomas Hicks bekam Strychnin, damals ein Aufputschmittel, und gewann.
@@ -476,6 +536,14 @@ n|Die 7 Disziplinen im Siebenkampf der Frauen|100 Meter Hürden=Hürdenlauf=Hür
 n|Die 5 klassischen Positionen im Basketball|Point Guard=Aufbauspieler=Playmaker=Aufbau;Shooting Guard;Small Forward;Power Forward;Center=Centre|Sie werden oft von 1 bis 5 durchnummeriert.
 n|Die 4 Schwimmstile im Lagenschwimmen|Delfin=Schmetterling=Butterfly;Rücken=Rückenschwimmen;Brust=Brustschwimmen;Freistil=Crawl=Kraul=Kraulen|Im Einzel beginnt man mit Delfin, in der Staffel mit Rücken, weil man dort im Wasser startet.
 n|Die 5 Sportarten im modernen Fünfkampf bis zu den Spielen 2024|Fechten;Schwimmen;Reiten=Springreiten;Schiessen=Pistolenschiessen;Laufen=Geländelauf|Nach den Spielen von Paris ersetzte ein Hindernisparcours das Reiten.
+n|Die 4 Turngeräte der Frauen im Kunstturnen|Sprung;Stufenbarren;Schwebebalken=Balken;Boden|Nur Sprung und Boden turnen auch die Männer, mit anderen Übungen und am Boden ohne Musik.
+n|Die 8 Kugelfarben im Snooker|Weiss;Rot;Gelb;Grün;Braun;Blau;Pink=Rosa;Schwarz|Rote Kugeln gibt es 15, jede andere Farbe nur einmal.
+n|Die 6 klassischen Sprünge im Eiskunstlauf|Toeloop;Salchow;Rittberger=Loop;Flip;Lutz;Axel|Salchow, Rittberger, Lutz und Axel sind nach Eiskunstläufern benannt.
+n|Die 5 Monumente des Radsports|Mailand–Sanremo;Flandern-Rundfahrt;Paris–Roubaix;Lüttich–Bastogne–Lüttich;Lombardei-Rundfahrt=Il Lombardia|So heissen die fünf ältesten und wichtigsten Eintagesrennen. Alle fünf gewannen bisher nur drei Belgier.
+j|Die 5 höchsten Berge der Welt|Mount Everest=Everest;K2;Kangchendzönga;Lhotse;Makalu|Alle fünf sind über 8’400 Meter hoch. Der Lhotse ist direkt mit dem Everest verbunden.
+n|Die 8 Schweizer Spielorte der Fussball-EM der Frauen 2025|Basel;Bern;Genf;Zürich;St. Gallen;Luzern;Thun;Sitten=Sion|Der Final in Basel ging im Penaltyschiessen an England.
+n|Die 5 Städte, die bis 2024 mehr als einmal Olympische Sommerspiele hatten|London;Paris;Los Angeles;Athen;Tokio|London und Paris kommen sogar auf je drei Ausgaben.
+n|Die 4 Major-Turniere im Golf der Männer|Masters;PGA Championship;US Open;The Open Championship=British Open|Das älteste ist das britische Turnier: Es wurde 1860 zum ersten Mal gespielt.
 `);
 fragen('werbinich','sport',`
 Person|Muhammad Ali|Weil ich den Kriegsdienst in Vietnam verweigerte, verlor ich 1967 meinen Titel.|Mir wurde als Bub das Velo gestohlen, das brachte mich zum Sport.|1960 holte ich in Rom Olympiagold, da hiess ich noch anders.|1996 entzündete ich in Atlanta das olympische Feuer.|1974 besiegte ich George Foreman in Zaire.|Ich schwebte im Ring wie ein Schmetterling und stach wie eine Biene.
@@ -483,4 +551,133 @@ Ding|Curlingstein|Der Granit für Olympia stammt von der schottischen Insel Ails
 Ding|Golfball|Die Dellen verringern den Luftwiderstand, darum fliegt er viel weiter als eine glatte Kugel.|Früher stopfte man mich mit Federn.|1971 blieben zwei von mir auf dem Mond liegen.|Ich habe Hunderte kleiner Dellen.|Ich lande oft im Teich oder im Sandbunker.|Am Ende soll ich auf dem Green in ein Loch rollen.
 Person|Eddie the Eagle|2016 kam sein Leben mit Taron Egerton und Hugh Jackman ins Kino.|Von Beruf war ich Gipser, und Geld hatte ich kaum.|Ich sah schlecht und trug eine dicke Brille.|Ich war an Olympia der einzige Skispringer Grossbritanniens.|1988 wurde ich in Calgary zweimal Letzter und trotzdem zum Star.|Mein Spitzname ist ein grosser Greifvogel.
 Ding|Schachbrett|Die Weizenkorn-Legende führt zu einer Zahl mit 20 Stellen.|Der Sage nach verlangte ein Weiser auf mir Weizenkörner, immer doppelt so viele.|Mich gibt es aus Holz, Marmor oder nur auf dem Bildschirm.|Ich habe acht Reihen und acht Linien.|Auf mir stehen sich zwei Armeen gegenüber.|Auf mir wird am Ende ein König mattgesetzt.
+Person|Usain Bolt|Seine 9,58 Sekunden über 100 Meter lief er 2009 in Berlin.|Als Kind spielte ich vor allem Cricket.|Vor meinen Rennen in Peking ass ich fast nur Chicken Nuggets.|Nach der Karriere versuchte ich mich in Australien als Fussballer.|Meine Siegerpose sieht aus wie ein Pfeilbogen.|Ich komme aus Jamaika und lief die 100 Meter in 9,58 Sekunden.
+Person|Lionel Messi|Er gewann achtmal den Ballon d’Or, zuletzt 2023.|Mein erster Vertrag soll auf einer Papierserviette gestanden haben.|Als Kind bekam ich Wachstumshormone.|Ich kam in Rosario zur Welt und zog mit 13 nach Barcelona.|2023 wechselte ich nach Miami.|Ich führte Argentinien 2022 als Captain zum WM-Titel.
+Person|Michael Schumacher|Seinen ersten Titel holte er 1994 mit Benetton.|Mein Vater betreute eine Kartbahn in Kerpen.|Mein erstes Formel-1-Rennen fuhr ich 1991 für Jordan.|Mein Bruder Ralf fuhr ebenfalls in der Königsklasse.|Ich zog mit meiner Familie an den Genfersee.|Ich wurde siebenmal Weltmeister, fünfmal davon in einem roten Auto.
+Person|Martina Hingis|Ihr Vorname ist eine Verbeugung vor Martina Navratilova.|Ich kam in Košice zur Welt.|Meine Mutter war lange meine Trainerin.|2016 holte ich in Rio Olympiasilber im Doppel.|Mit 16 war ich die Nummer 1 der Welt.|Ich bin die Schweizerin, die 1997 Wimbledon im Einzel gewann.
+Person|Simone Biles|Allein am Boden heissen zwei Elemente nach ihr.|Meine Grosseltern haben mich adoptiert.|Ich bin nur etwa 1,42 Meter gross.|In Tokio stieg ich aus dem Teamfinal aus und sprach offen über meine Psyche.|Mehrere Turnelemente tragen meinen Namen.|Ich bin Amerikanerin und die erfolgreichste Kunstturnerin der WM-Geschichte.
+Person|Lindsey Vonn|Ihren ersten Weltcupsieg feierte sie 2004 in Lake Louise.|Ich wuchs in Minnesota auf und trainierte auf einem winzigen Hügel.|In Val-d’Isère bekam ich einmal als Preis eine Kuh und behielt sie.|2010 gewann ich in Vancouver Olympiagold.|Mit einem teils künstlichen Knie gab ich 2024 mein Comeback.|Ich bin die Amerikanerin mit den meisten Weltcupsiegen in der Abfahrt.
+Person|Pelé|Er gewann den Titel 1958, 1962 und 1970.|Ich war einmal Sportminister meines Landes.|Im Film «Flucht oder Sieg» spielte ich neben Sylvester Stallone.|Fast meine ganze Karriere spielte ich für den FC Santos.|Mit 17 wurde ich zum ersten Mal Weltmeister.|Ich bin der einzige Spieler mit drei WM-Titeln und kam aus Brasilien.
+Ding|Puck|Am Anfang spielte man Eishockey teils noch mit einem Ball.|Vor dem Einsatz friert man mich ein, damit ich weniger hüpfe.|Ich wiege etwa 160 Gramm.|Ich bestehe aus vulkanisiertem Gummi.|Harte Schüsse machen mich über 160 Kilometer pro Stunde schnell.|Ich bin die schwarze Scheibe im Eishockey.
+Ding|Trillerpfeife|Früher sollen Schiedsrichter mit einem Taschentuch gewinkt haben.|Eine berühmte Fabrik für mich steht in Birmingham.|In mir hüpft oft eine kleine Kugel.|Polizisten und Bademeister kennen mich auch.|Wenn man in mich bläst, bleiben auf dem Platz alle stehen.|Der Schiedsrichter trägt mich um den Hals oder am Handgelenk.
+Ding|Olympische Flamme|Beim Scherz von 1956 brannte eine Unterhose in einer Büchse, und der Bürgermeister nahm sie entgegen.|1956 machten Studenten in Sydney einen Scherz mit einer falschen Version von mir.|Im Jahr 2000 war ich sogar unter Wasser am Great Barrier Reef.|Ich werde mit einem Hohlspiegel zum Leben erweckt.|Ich reise von Griechenland in die Gastgeberstadt.|Ich brenne während der ganzen Spiele in einer grossen Schale.
+Ort|Wimbledon|Frauen durften ab 1884 mitspielen.|1877 ging es mit mir los, damals nur für Männer.|Mein Klub hat bis heute auch Krocket im Namen.|Mein wichtigster Platz hat seit 2009 ein bewegliches Dach.|Bei mir isst man Erdbeeren mit Rahm.|Ich bin das Rasenturnier in London, an dem alle Weiss tragen.
+Ding|Basketball|Bei den Profis der Männer hat er einen Umfang von rund 75 Zentimetern.|Auf einem Tennisplatz oder im Schwimmbad bin ich fehl am Platz.|Früher war ich braun, heute sieht man mich besser.|Meine Haut ist voller kleiner Noppen.|Beim Laufen muss man mich dauernd auf den Boden prellen.|Ich bin orange und lande am liebsten im Korb.
+Ding|Gelbes Trikot|Die Zeitung L’Auto, die das Rennen gründete, erschien auf gelbem Papier.|Der Farbe nach passe ich zum Papier einer alten Sportzeitung.|Man feierte mich 2019 zum hundertsten Geburtstag.|Auf Französisch heisse ich «maillot jaune».|Fabian Cancellara trug mich 29 Tage lang.|Mich trägt der Führende an der Tour de France.
+Ding|Skateboard|In Norwegen galt es als zu gefährlich, Fans fuhren darum heimlich im Wald.|Mich gibt es, weil Surfer auch ohne Wellen fahren wollten.|Norwegen hat mich bis 1989 über zehn Jahre lang verboten.|Seit den Spielen von Tokio bin ich olympisch.|Mit mir macht man einen Ollie.|Ich bin ein Brett mit vier Rollen.
+`);
+fragen('wand','sport',`
+Eine runde Sache|Bälle und Kugeln im Sport|In welcher Sportart wirft man einen orangen Ball in einen Korb?|Basketball|Welche Kugel hat Löcher für drei Finger?|Bowlingkugel|Bei welchem Ballsport dauert ein Match auch mal fünf Tage?|Cricket|Wie heisst das baskische Ballspiel, bei dem man auch mit einem langen Schlagkorb fängt?|Pelota (Jai Alai)|Wie hiess der flatterige Ball der Fussball-WM 2010?|Jabulani
+Auf dünnem Eis|Sport auf Kufen und Eis|Wie heisst die schwarze Hartgummischeibe im Eishockey?|Puck|Womit wischt man beim Curling vor dem Stein?|Besen|In welchem Sport rast man bäuchlings und Kopf voran durch den Eiskanal?|Skeleton|Wie heisst die Paarlauf-Figur, bei der sie fast liegend um ihn kreist?|Todesspirale|Welcher Sprung im Eiskunstlauf ist nach einem Schweden benannt?|Salchow
+Brettlifieber|Alpine Skirennen|Welche Farbe wechselt sich bei den Slalomtoren mit Rot ab?|Blau|Wie heisst die geduckte Haltung für möglichst wenig Luftwiderstand?|Hocke|Welche Disziplin liegt zwischen Riesenslalom und Abfahrt?|Super-G|Welcher Felssprung am Lauberhorn klingt nach einer Hundefrisur?|Hundschopf|Welche Steilpassage kurz nach dem Start der Streif klingt nach einem Nagerproblem?|Mausefalle
+Waden aus Stahl|Velorennen auf der Strasse|Wie heisst die Zone hinter einem Fahrer, in der man Kraft spart?|Windschatten|Auf welcher Pariser Prachtstrasse endet die Tour de France traditionell?|Champs-Élysées|Welche französische Alpenstation erreicht man über 21 nummerierte Kehren?|Alpe d’Huez|Welcher kahle Berg in der Provence ist bei Profis gefürchtet?|Mont Ventoux|Welcher Belgier trug den Spitznamen «der Kannibale»?|Eddy Merckx
+Handicap inklusive|Golf|Wie heisst der kleine Stift, auf den man den Ball legt?|Tee|Wie nennt man die Sandgrube auf dem Platz?|Bunker|Wie heisst ein Treffer mit dem ersten Schlag?|Hole-in-one (Ass)|Welche Farbe hat das Jackett für den Sieger des Masters in Augusta?|Grün|Welcher Amerikaner gewann 18 Major-Turniere?|Jack Nicklaus
+Voll auf die Zwölf|Boxen|Welche Form hat ein Boxring?|Quadrat (Viereck)|Wofür steht die Abkürzung K. o.?|Knock-out|Wie heisst der Schlag von unten ans Kinn?|Aufwärtshaken (Uppercut)|In welcher Stadt stieg 1974 der «Rumble in the Jungle»?|Kinshasa|Welcher Schwergewichts-Weltmeister trat nach 49 Siegen in 49 Kämpfen ab?|Rocky Marciano
+Mattenrichter|Kampfsport aus Asien|Welcher japanische Ringsport ist für seine schweren Kämpfer berühmt?|Sumo|Wie heisst der Übungsraum für japanische Kampfkünste?|Dojo|Welcher koreanische Kampfsport ist seit 2000 olympisch?|Taekwondo|Wie heisst der volle Punkt, der einen Judokampf sofort beendet?|Ippon|Welche eigene Kampfkunst entwickelte Bruce Lee?|Jeet Kune Do
+Dabei sein ist alles|Olympische Spiele|Aus welchem Metall ist die Medaille für Rang drei?|Bronze|Welche Stadt war 1908, 1948 und 2012 Gastgeberin?|London|Welche Stadt hatte als erste Sommer- und Winterspiele?|Peking|Welches lateinische Wort folgt auf «Citius, altius»?|Fortius|Welche japanische Stadt richtete 1972 die Winterspiele aus?|Sapporo
+Das Runde ins Eckige|Fussball-Weltmeisterschaften|Welches Land wurde als erstes fünfmal Weltmeister?|Brasilien|Wer wurde 2006 in Berlin Weltmeister?|Italien|Welches afrikanische Land kam 2022 als erstes in einen Halbfinal?|Marokko|In welchem Stadion in Rio fand der Final von 2014 statt?|Maracanã|Welcher Russe schoss 1994 fünf Tore in einem einzigen Spiel?|Oleg Salenko
+Netzbekanntschaften|Tennis|Wie heisst ein Aufschlag, den der Gegner nicht berührt?|Ass|Wie heisst ein Schlag, bevor der Ball aufspringt?|Volley|Wie heisst der Spielstand 40 zu 40?|Einstand (Deuce)|In welcher Stadt findet das Australian Open statt?|Melbourne|Wer schrie 1981 in Wimbledon «You cannot be serious!»?|John McEnroe
+Bleifuss|Motorsport|Womit bespritzen sich Sieger auf dem Podest?|Champagner|Welches Formel-1-Team kommt aus Maranello?|Ferrari|In welcher US-Stadt fährt man das berühmte 500-Meilen-Rennen?|Indianapolis|In welchem Land liegt die Strecke Spa-Francorchamps?|Belgien|Wer wurde 1970 als einziger Formel-1-Fahrer nach seinem Tod Weltmeister?|Jochen Rindt
+Hoch hinaus|Klettern und Bergsteigen|Wie heisst der Metallring mit Schnapper, in den man das Seil hängt?|Karabiner|Wie heisst eine Route mit fixem Stahlseil und Eisentritten?|Klettersteig (Via Ferrata)|Wer stand 1953 mit Tenzing Norgay auf dem Everest?|Edmund Hillary|Welches Tier gab einem Eisfeld in der Eigernordwand den Namen?|Spinne|Welcher Freiburger bestieg als dritter Mensch alle 14 Achttausender?|Erhard Loretan
+Go, Team, go|Sport in den USA|In welcher Sportart schlägt man einen Home Run?|Baseball|Welche Aktion bringt im American Football sechs Punkte?|Touchdown|Mit welchem Team wurde Michael Jordan sechsmal Meister?|Chicago Bulls|Welches Baseballteam aus Boston ist nach Socken benannt?|Red Sox|Welcher Eishockeyspieler heisst «The Great One»?|Wayne Gretzky
+Leicht gesagt|Leichtathletik|Welches lange, spitze Gerät wirft man nach einem Anlauf?|Speer|Welche flache Scheibe schleudert man aus der Drehung?|Diskus|Welcher Mehrkampf der Männer dauert zwei Tage?|Zehnkampf|Welcher Amerikaner holte 1984 in Los Angeles viermal Gold?|Carl Lewis|Welcher Brite sprang 1995 im Dreisprung 18,29 Meter weit?|Jonathan Edwards
+Ein PS genügt|Pferdesport|Worauf sitzt man beim Reiten normalerweise?|Sattel|Welcher Jurassier holte 2012 Olympiagold im Springreiten?|Steve Guerdat|Für welche bequeme Gangart sind Islandpferde bekannt?|Tölt|Wie heisst das Pferderennen mitten in Siena?|Palio|Welches englische Hindernisrennen findet in Aintree bei Liverpool statt?|Grand National
+Staub auf dem Rücken|Schwingen|Auf welchem Belag wird geschwungen?|Sägemehl|Welchen Titel trägt der Sieger des Eidgenössischen?|Schwingerkönig|Welcher Schwung heisst wie das Gegenteil von lang?|Kurz|Wie nennt man die Schwinger, die ganz in Weiss antreten?|Turnerschwinger|Welcher Toggenburger wurde 1998, 2004 und 2007 König?|Jörg Abderhalden
+`);
+fragen('reihe','sport',`
+Sortiere die Sportgeräte nach Gewicht|am leichtesten|am schwersten|Tischtennisball=2,7 g;Golfball=rund 46 g;Volleyball=rund 270 g;Basketball der Männer=rund 600 g;Kugel der Männer=7,26 kg
+Sortiere die Spielflächen nach Länge|am kürzesten|am längsten|Tischtennistisch=2,74 m;Badmintonfeld=13,4 m;Tennisplatz=23,77 m;Handballfeld=40 m;Fussballfeld an der WM=105 m
+Sortiere die Sommerspiele nach Jahr|am ältesten|am neusten|Rom=1960;München=1972;Barcelona=1992;Sydney=2000;Peking=2008
+Sortiere die Winterspiele nach Jahr|am ältesten|am neusten|Sarajevo=1984;Albertville=1992;Nagano=1998;Turin=2006;Sotschi=2014
+Sortiere die Länder nach ihrem ersten Fussball-WM-Titel|am frühsten|am spätesten|Uruguay=1930;Deutschland=1954;England=1966;Argentinien=1978;Spanien=2010
+Sortiere die Gastgeberländer der Fussball-WM nach Jahr|am ältesten|am neusten|Schweiz=1954;Chile=1962;Spanien=1982;Südkorea und Japan=2002;Südafrika=2010
+Sortiere die Rennen nach Distanz|am kürzesten|am längsten|Lauberhornabfahrt=rund 4,5 km;Murtenlauf=rund 17 km;Engadin Skimarathon=rund 42 km;Ironman Hawaii=rund 226 km;Mailand–Sanremo=rund 290 km
+Sortiere nach gemessenem Spitzentempo|am langsamsten|am schnellsten|Usain Bolt im Sprint=rund 45 km/h;Rennpferd=rund 70 km/h;Abfahrer am Lauberhorn=rund 160 km/h;Tennisaufschlag=rund 260 km/h;Badminton-Smash=rund 565 km/h
+Sortiere nach Punkten pro Treffer|am wenigsten|am meisten|Tor im Eishockey=1 Punkt;Korb aus der Nähe im Basketball=2 Punkte;Versuch im Rugby Union=5 Punkte;Schwarze Kugel im Snooker=7 Punkte;Bullseye im Darts=50 Punkte
+Sortiere die Sportgrössen nach Körpergrösse|am kleinsten|am grössten|Simone Biles=rund 1,42 m;Lionel Messi=rund 1,70 m;Roger Federer=rund 1,85 m;Usain Bolt=rund 1,95 m;Yao Ming=rund 2,29 m
+Sortiere die Sportanlässe nach ihrer Premiere|am ältesten|am neusten|Olympische Spiele der Neuzeit=1896;Tour de France=1903;Olympische Winterspiele=1924;Fussball-WM der Männer=1930;Ironman auf Hawaii=1978
+Sortiere nach der Premiere als olympischer Wettkampf|am ältesten|am neusten|Fechten=1896;Basketball=1936;Judo=1964;Snowboard=1998;Breaking=2024
+Sortiere die Fussballstars nach Geburtsjahr|am ältesten|am jüngsten|Pelé=1940;Diego Maradona=1960;Zinédine Zidane=1972;Lionel Messi=1987;Kylian Mbappé=1998
+Sortiere die Schweizer Sportgrössen nach Geburtsjahr|am ältesten|am jüngsten|Bernhard Russi=1948;Denise Biellmann=1962;Simon Ammann=1981;Xherdan Shaqiri=1991;Marco Odermatt=1997
+Sortiere die Berge nach ihrer Erstbesteigung|am frühsten|am spätesten|Mont Blanc=1786;Jungfrau=1811;Matterhorn=1865;Kilimandscharo=1889;Mount Everest=1953
+Sortiere die Schweizer Fussballklubs nach Gründung|am ältesten|am jüngsten|FC St. Gallen=1879;Grasshoppers=1886;FC Basel=1893;Young Boys=1898;FC Lugano=1908
+Sortiere nach regulärer Spielzeit|am kürzesten|am längsten|Siebner-Rugby=14 Minuten;Wasserball=32 Minuten;Basketball in der NBA=48 Minuten;Eishockey=60 Minuten;Fussball=90 Minuten
+Sortiere die Sportgrössen nach Anzahl Olympiagold|am wenigsten|am meisten|Roger Federer=1;Vreni Schneider=3;Simone Biles=7;Mark Spitz=9;Michael Phelps=23
+Sortiere die Tennisstars nach Grand-Slam-Titeln im Einzel|am wenigsten|am meisten|Stan Wawrinka=3;Boris Becker=6;Björn Borg=11;Pete Sampras=14;Steffi Graf=22
+Sortiere nach Höhe|am niedrigsten|am höchsten|Netz im Tischtennis=15,25 cm;Tennisnetz in der Mitte=91,4 cm;Handballtor=2 m;Basketballkorb=3,05 m;Oberste Plattform im Turmspringen=10 m
+Sortiere nach Anzahl|am wenigsten|am meisten|Disziplinen im Triathlon=3;Kegel beim Kegeln=9;Löcher einer Golfrunde=18;Schachfiguren zu Beginn=32;Felder auf dem Schachbrett=64
+`);
+fragen('raus','sport',`
+Birdie;Eagle;Albatros|Bogey|Die drei stehen beim Golf für Ergebnisse unter Par, ein Bogey liegt einen Schlag darüber.
+Florett;Degen;Säbel|Lanze|Die drei sind die Waffen im Sportfechten.
+Salchow;Axel;Lutz|Telemark|Die drei sind Sprünge im Eiskunstlauf, der Telemark gehört zum Skisport.
+Pauschenpferd;Reck;Ringe|Schwebebalken|An den drei Geräten turnen an Olympia die Männer, am Balken nur die Frauen.
+Streif;Lauberhorn;Stelvio|Cresta Run|Auf den drei Pisten fährt man Skiabfahrten, der Cresta Run ist eine Schlittenbahn aus Natureis.
+Scrum;Try;Lineout|Touchdown|Die drei Begriffe gehören zum Rugby, der Touchdown zum American Football.
+Wimbledon;Roland Garros;Flushing Meadows|Wembley|An den drei Orten spielt man Grand-Slam-Turniere im Tennis, Wembley ist für Fussball berühmt.
+Roger Federer;Stan Wawrinka;Marc Rosset|Fabian Cancellara|Alle vier holten Olympiagold, aber nur die drei im Tennis. Cancellara gewann auf dem Velo.
+Young Boys;Borussia Dortmund;AEK Athen|FC Basel|Die drei Klubs spielen in Gelb und Schwarz, Basel in Rot und Blau.
+Tatami;Ippon;Judogi|Dohyo|Die drei Begriffe gehören zum Judo, der Dohyo ist der Ring im Sumo.
+Pitcher;Catcher;Shortstop|Quarterback|Die drei sind Positionen im Baseball, der Quarterback gehört zum American Football.
+Sarajevo;Grenoble;Lillehammer|Helsinki|Die drei Städte hatten Olympische Winterspiele, Helsinki 1952 die Sommerspiele.
+100 Meter;Weitsprung;Speerwerfen|Dreisprung|Die drei gehören zum Zehnkampf, der Dreisprung nicht.
+Tennis;Badminton;Tischtennis|Squash|Bei den dreien spielt man über ein Netz, beim Squash gegen eine Wand.
+Rugby;American Football;Australian Football|Baseball|Bei den dreien ist der Ball eiförmig, beim Baseball rund.
+Handball;Unihockey;Landhockey|Volleyball|Bei den dreien steht ein Goalie im Tor, beim Volleyball gibt es gar kein Tor.
+Martina Hingis;Belinda Bencic;Patty Schnyder|Lara Gut-Behrami|Die drei wurden im Tennis bekannt, Lara Gut-Behrami auf Ski.
+Eddy Merckx;Bernard Hinault;Miguel Indurain|Jan Ullrich|Die drei gewannen die Tour de France je fünfmal, Ullrich nur einmal.
+Giro d’Italia;Vuelta;Tour de Suisse|Mailand–Sanremo|Die drei sind Etappenrennen, Mailand–Sanremo ist an einem Tag vorbei.
+K2;Lhotse;Nanga Parbat|Aconcagua|Die drei sind Achttausender in Asien, der Aconcagua steht in Südamerika und ist keine 7’000 Meter hoch.
+Halfpipe;Slopestyle;Big Air|Keirin|Die drei sind Freestyle-Disziplinen im Schnee, Keirin ist ein Rennen auf der Velobahn.
+Boccia;Pétanque;Bowls|Bowling|Bei den dreien rollt oder wirft man möglichst nah an eine Zielkugel, beim Bowling fallen Pins.
+Brasilien;Argentinien;Uruguay|Chile|Die drei südamerikanischen Länder waren schon Fussballweltmeister, Chile noch nie.
+Schlungg;Brienzer;Hüfter|Nouss|Die drei sind Schwünge im Schwingen, der Nouss fliegt beim Hornussen.
+Valentino Rossi;Marc Márquez;Giacomo Agostini|Ayrton Senna|Die drei wurden auf dem Töff Weltmeister, Senna in der Formel 1.
+`);
+fragen('emoji','sport',`
+Zusammengesetztes Wort|✋⚽|Handball|Sieben gegen sieben in der Halle.
+Zusammengesetztes Wort|🏖️🏐|Beachvolleyball|Barfuss und zu zweit.
+Zusammengesetztes Wort|🐕🛷🏁|Hundeschlittenrennen|In Alaska dauert das berühmteste über eine Woche.
+Zusammengesetztes Wort|🔥🏃|Fackellauf|Findet vor Olympia statt.
+Begriff|⛳1️⃣🏌️|Hole-in-one|Danach zahlt man im Klubhaus gern eine Runde.
+Begriff|🌊🙌🏟️|La-Ola-Welle|Das Publikum macht mit.
+Begriff|🎩3️⃣⚽|Hattrick|Einer trifft und trifft und trifft.
+Begriff|🏊🚴🏃|Triathlon|Drei Dinge hintereinander, ohne Pause.
+Begriff|⛷️🎯🔫|Biathlon|Mit hohem Puls ruhig bleiben.
+Zusammengesetztes Wort|📦🛑🏎️|Boxenstopp|Dauert in der Formel 1 nur zwei bis drei Sekunden.
+Ort|🐓🪮⛷️|Hahnenkamm|Hier schaut im Januar die halbe Skiwelt zu.
+Zusammengesetztes Wort|🥚🥄🏃|Eierlauf|Ein Klassiker am Kindergeburtstag.
+Zusammengesetztes Wort|🏹🎯|Bogenschiessen|Tell nahm lieber die Armbrust.
+Zusammengesetztes Wort|6️⃣📅🚴|Sechstagerennen|Runde um Runde in der Halle, fast eine Woche lang.
+Zusammengesetztes Wort|🪨💪↗️|Steinstossen|Gehört zum Unspunnenfest.
+Begriff|🚴🇫🇷💛|Tour de France|Drei Wochen im Juli.
+Ort|🍓🎾🇬🇧|Wimbledon|Hier trägt man Weiss.
+Redewendung|♟️👑☠️|Jemanden schachmatt setzen|Danach geht für den Gegner nichts mehr.
+Redewendung|🐴💺💪|Fest im Sattel sitzen|So jemand verliert sein Amt nicht so schnell.
+Redewendung|🎯⚫✅|Ins Schwarze treffen|Genau richtig geraten.
+Redewendung|👇🥋📏|Unter die Gürtellinie gehen|Das ist unfair, nicht nur beim Boxen.
+Redewendung|🪨🩹🥊|Mit harten Bandagen kämpfen|Hier wird niemand geschont.
+Redewendung|⚽⬇️🤲|Den Ball flach halten|Ruhig bleiben und nicht übertreiben.
+Film|🇯🇲🛷❄️|Cool Runnings|Vier Männer aus der Karibik und ein Traum von Olympia.
+Film|🐰🏀👽|Space Jam|Ein Basketballstar hilft den Looney Tunes.
+`);
+fragen('finale','sport',`
+Welcher Turnlehrer erfand 1891 in den USA den Basketball?|James Naismith|Er wurde später selber Coach in Kansas und verlor dort mehr Spiele, als er gewann.
+In welchem Schweizer Dorf fand 1931 die erste alpine Ski-WM statt?|Mürren|Gefahren wurden nur Abfahrt und Slalom, angeschoben hatte das Ganze der Brite Arnold Lunn.
+Welches Land war von 1924 bis 2016 amtierender Olympiasieger im Rugby?|USA|Nach 1924 flog Rugby aus dem Programm und kam erst 2016 mit Siebnerteams zurück.
+Welches Getränk trinkt der Sieger der 500 Meilen von Indianapolis?|Milch|Louis Meyer trank 1936 Buttermilch im Ziel, die Milchbranche machte daraus eine Tradition.
+Welches Land verlor 2001 ein Fussball-Länderspiel gegen Australien mit 0 zu 31?|Amerikanisch-Samoa|Wegen Passproblemen fehlte fast die ganze Stammelf. Der erste Sieg kam 2011 und wurde später verfilmt.
+Welcher Literaturnobelpreisträger stand als junger Mann in Algier im Fussballtor?|Albert Camus|Eine Tuberkulose beendete seine Zeit als Goalie, die Liebe zum Fussball blieb.
+Welche britische Prinzessin ritt 1976 an den Olympischen Spielen?|Anne|Sie startete in Montreal in der Military. Ihre Tochter Zara gewann 2012 olympisches Silber.
+Welcher heutige Fürst startete fünfmal an Olympia im Bob?|Albert II. von Monaco|Er fuhr von 1988 bis 2002. Schon sein Grossvater Jack Kelly war Olympiasieger, allerdings im Rudern.
+Für welches Gebirge steht das K im Namen des Bergs K2?|Karakorum|Ein britischer Vermesser nummerierte 1856 die Gipfel einfach durch. K1 heisst heute Masherbrum.
+Nach welchem Vogel heissen auf Englisch drei Strikes in Folge beim Bowling?|Truthahn (Turkey)|Um 1900 soll es den Vogel bei Turnieren als Preis gegeben haben.
+Aus dem Holz welches Baums macht man traditionell Cricketschläger?|Weide|Das Holz ist leicht und zäh. Meist nimmt man eine Sorte der Silberweide.
+Welche Karibikinsel qualifizierte sich als bisher kleinstes Land für die Fussball-WM 2026?|Curaçao|Die Insel hat nur etwa 156’000 Einwohner.
+Wie hiess Pelé mit richtigem Vornamen?|Edson|Seine Eltern benannten ihn nach Thomas Edison, dem Pionier der Glühbirne.
+Bei welchem Schloss startete der olympische Marathon von 1908?|Windsor|Von dort bis zur königlichen Loge im Stadion waren es 42,195 Kilometer. Das wurde später die feste Distanz.
+Welcher Erstbegeher der Eigernordwand wurde später Lehrer des Dalai Lama?|Heinrich Harrer|Sein Buch «Sieben Jahre in Tibet» wurde mit Brad Pitt verfilmt.
+Welche Sportart trainierte der junge Nelson Mandela in Johannesburg?|Boxen|Er mochte vor allem Technik und Taktik. Im Ring zähle weder Rang noch Hautfarbe, schrieb er.
+Welche Sprache spricht der Schiedsrichter an internationalen Fechtturnieren?|Französisch|Darum heisst es überall auf der Welt «En garde», «Prêts» und «Allez».
+Welcher spätere US-General wurde 1912 Olympia-Fünfter im modernen Fünfkampf?|George S. Patton|Ausgerechnet beim Schiessen verlor er am meisten Boden.
 `);

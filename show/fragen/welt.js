@@ -445,6 +445,45 @@ fragen('blitz','welt',`
 1|Wie nennt man die Müdigkeit nach einem Flug über viele Zeitzonen?|Jetlag
 2|Welche Farbe hat der Halbmond auf der Flagge Tunesiens?|Rot
 2|Wie heisst die Währung der Türkei?|Lira
+1|Wie heisst das Reisen mit dem Rucksack auf Englisch?|Backpacking
+1|Wie nennt man Ferien auf einem riesigen Schiff mit Pool und Buffet?|Kreuzfahrt
+1|Welches rote Fahrzeug mit zwei Stockwerken gehört zu London?|Doppeldeckerbus
+1|Wie heissen die zollfreien Läden am Flughafen auf Englisch?|Duty-free
+1|Wie heisst der grosse Park mitten in Manhattan?|Central Park
+1|Wie heissen die ineinandergesteckten Holzpuppen aus Russland?|Matrjoschka
+1|Wie heisst die Währung von Russland?|Rubel
+2|Wie heisst das Marktviertel in arabischen Städten, mit vier Buchstaben?|Souk
+2|Welcher Wallfahrtsort in Südfrankreich ist für seine Heilquelle bekannt?|Lourdes
+2|In welche Stadt führt die grosse Pilgerreise der Muslime?|Mekka
+1|Welches Land hat die Internet-Endung .at?|Österreich
+2|Wie nennt man den Stierkämpfer auf Spanisch?|Torero
+2|Welches Land hat die längste Küste der Welt?|Kanada
+2|Auf welcher griechischen Insel liegt Heraklion?|Kreta
+2|Welche Millionenstadt hat das Flughafenkürzel LAX?|Los Angeles
+2|Welche US-Stadt trägt den Spitznamen «Windy City»?|Chicago
+2|Welche indische Millionenstadt hiess früher Bombay?|Mumbai
+2|Welches Land hat das Autokennzeichen FL?|Liechtenstein
+2|Welcher Klosterberg in der Normandie wird bei Flut zur Insel?|Mont-Saint-Michel
+2|Welche Stadt hat den grössten Hafen Europas?|Rotterdam
+2|Welches Meer liegt zwischen Griechenland und der Türkei?|Ägäis
+2|Wie heisst das Hochgebirge in Marokko?|Atlas
+2|Auf welcher Insel liegt der Ferienort Ubud?|Bali
+2|Wie heisst die gedachte Linie im Pazifik, an der ein neuer Tag beginnt?|Datumsgrenze
+2|Mit welchem Pass reisen Junge im Zug quer durch Europa?|Interrail
+2|Welche Casinostadt in China war bis 1999 portugiesisch?|Macau
+2|Welcher Fluss fliesst durch den Grand Canyon?|Colorado
+3|Welcher Palast in Lhasa war der Sitz des Dalai Lama?|Potala
+3|Welche argentinische Stadt auf Feuerland nennt sich «Ende der Welt»?|Ushuaia
+3|Wie heisst die Währung von Marokko?|Dirham
+3|Welches Land hat das Autokennzeichen LV?|Lettland
+3|Wie heisst die grösste Stadt Marokkos?|Casablanca
+3|Auf welcher Halbinsel liegt Cancún?|Yucatán
+3|In welchem schottischen Dorf heirateten junge Paare aus England heimlich?|Gretna Green
+3|Welcher Staat ist der am dünnsten besiedelte der Welt?|Mongolei
+3|Welche kroatische Stadt nennt man «Perle der Adria»?|Dubrovnik
+3|Wie heissen die riesigen Wasserfälle zwischen Brasilien und Argentinien?|Iguazú
+3|Welche süditalienische Stadt ist für ihre Höhlenwohnungen berühmt?|Matera
+3|Welcher riesige See zwischen Kasachstan und Usbekistan ist fast ausgetrocknet?|Aralsee
 `);
 fragen('echt','welt',`
 j|Frankreichs längste Landgrenze ist die mit Brasilien.|Über Französisch-Guayana sind es rund 730 Kilometer.
@@ -477,6 +516,26 @@ n|In Japan gehören zehn Prozent Trinkgeld zum guten Ton.|Trinkgeld ist dort un�
 j|Wer durch den Panamakanal vom Atlantik zum Pazifik fährt, kommt weiter östlich heraus.|Die Landenge liegt quer, darum führt der Weg nach Südosten.
 n|Auf allen Flaggen der Welt kommt mindestens eine der Farben Rot, Weiss oder Blau vor.|Jamaika tanzt aus der Reihe: Schwarz, Grün und Gold.
 n|New York liegt nördlicher als Rom.|Rom liegt auf knapp 42 Grad Nord, New York auf knapp 41. Nur das Wetter täuscht.
+j|Alaska ist der westlichste und zugleich der östlichste Bundesstaat der USA.|Seine Inselkette der Aleuten reicht über den 180. Längengrad hinaus.
+j|In Norwegen gibt es ein Dorf namens Hell.|Der Bahnhof ist ein beliebtes Fotomotiv. Im Winter friert die «Hölle» natürlich zu.
+j|In ganz Saudi-Arabien gibt es keinen Fluss, der das ganze Jahr Wasser führt.|Das Land ist über 50-mal so gross wie die Schweiz.
+j|Monaco ist kleiner als der Central Park in New York.|Der Zwergstaat misst rund 2 Quadratkilometer, der Park etwa 3,4.
+j|Wer von der Innenstadt von Detroit direkt nach Kanada fährt, fährt nach Süden.|Die kanadische Stadt Windsor liegt dort südlich des Grenzflusses.
+j|Zwischen Norwegen und Nordkorea liegt nur ein einziges Land.|Russland grenzt an beide. An Nordkorea sind es allerdings nur rund 17 Kilometer.
+j|Istanbul liegt südlicher als Rom.|Istanbul liegt auf rund 41 Grad Nord, Rom auf knapp 42. Schnee gibt es am Bosporus trotzdem regelmässig.
+j|In Lesotho in Afrika gibt es ein Skigebiet.|Es liegt auf über 3’000 Metern. Saison ist von Juni bis August.
+j|Der rot-weisse Tokyo Tower ist höher als sein Vorbild, der Eiffelturm.|Er misst 333 Meter, der Eiffelturm 330.
+j|Auf den Färöern leben mehr Schafe als Menschen.|Rund 70’000 Schafe stehen gut 50’000 Menschen gegenüber.
+n|Die Kanarischen Inseln sind nach den Kanarienvögeln benannt.|Umgekehrt! Der Name der Inseln kommt wohl vom lateinischen Wort für Hund.
+n|In Finnland leben Eisbären in freier Wildbahn.|Dafür Braunbären. Wilde Eisbären gibt es in Europa auf Spitzbergen.
+n|Südafrika hat genau eine Hauptstadt.|Es sind drei: Pretoria, Kapstadt und Bloemfontein teilen sich Regierung, Parlament und Justiz.
+n|Der Nil fliesst von Norden nach Süden.|Er fliesst nach Norden ins Mittelmeer. Oberägypten liegt darum im Süden.
+n|Spanien und Marokko sind überall durch Meer getrennt.|Die spanischen Städte Ceuta und Melilla liegen in Afrika und grenzen direkt an Marokko.
+n|Die Golden Gate Bridge ist nach ihrer Farbe benannt.|Golden Gate heisst die Meerenge darunter. Der Name ist rund 90 Jahre älter als die Brücke.
+n|In Südamerika ist überall Spanisch oder Portugiesisch Amtssprache.|In Suriname ist es Niederländisch, in Guyana Englisch.
+n|Holland ist der amtliche Name des Königreichs der Niederlande.|Holland ist nur ein Teil davon, heute aufgeteilt in zwei von zwölf Provinzen.
+n|Der Rote Platz in Moskau bekam seinen Namen von den Kommunisten.|So heisst er seit dem 17. Jahrhundert. Das russische Wort für «rot» bedeutete früher auch «schön».
+n|Big Ben ist der offizielle Name des Londoner Uhrturms.|Big Ben ist der Spitzname der grossen Glocke. Der Turm heisst seit 2012 Elizabeth Tower.
 `);
 fragen('bluff','welt',`
 Was bewerfen die Leute im italienischen Ivrea an der Fasnacht?|Einander mit Orangen|Den Bürgermeister mit Mehl;Die Kirche mit Nudeln;Pferde mit Konfetti;Ein Boot mit Fischen|Die Orangenschlacht erinnert an einen Aufstand gegen einen Tyrannen.
@@ -539,6 +598,14 @@ n|Die 6 Länder am Mekong|China;Myanmar=Burma=Birma;Laos;Thailand;Kambodscha;Vie
 j|Die 6 grössten Inseln der Welt nach Fläche|Grönland;Neuguinea;Borneo;Madagaskar;Baffininsel=Baffin Island=Baffinland;Sumatra|Australien zählt als Kontinent und fehlt darum.
 n|Die 5 unabhängigen Staaten mit nordischem Kreuz auf der Flagge|Dänemark;Schweden;Norwegen;Finnland;Island|Die dänische Flagge gilt als die älteste noch benutzte Nationalflagge.
 n|Die 7 Länder Zentralamerikas|Belize;Guatemala;Honduras;El Salvador;Nicaragua;Costa Rica;Panama|Nur in Belize ist Englisch Amtssprache.
+n|Die 8 Nachbarländer von Österreich|Deutschland;Tschechien;Slowakei;Ungarn;Slowenien;Italien;Schweiz;Liechtenstein|Damit hat Österreich drei Nachbarn mehr als die Schweiz.
+n|Die 5 Stadtbezirke von New York|Manhattan;Brooklyn;Queens;Bronx=The Bronx;Staten Island|Am meisten Leute wohnen in Brooklyn, nicht in Manhattan.
+n|Die 5 US-Bundesstaaten am Pazifik|Kalifornien=California;Oregon;Washington;Alaska;Hawaii|Alaska hat mehr Küste als alle anderen Bundesstaaten zusammen.
+n|Die 10 Länder und Gebiete, die an Brasilien grenzen|Argentinien;Bolivien;Französisch-Guayana=Frankreich;Guyana;Kolumbien;Paraguay;Peru;Suriname=Surinam;Uruguay;Venezuela|In Südamerika grenzen nur Chile und Ecuador nicht an Brasilien.
+n|Die 7 grossen Kanarischen Inseln|Teneriffa;Gran Canaria;Lanzarote;Fuerteventura;La Palma;La Gomera=Gomera;El Hierro=Hierro|Das kleine La Graciosa gilt seit 2018 offiziell als achte bewohnte Insel.
+n|Die 5 afrikanischen Staaten am Mittelmeer|Marokko;Algerien;Tunesien;Libyen;Ägypten|Der nördlichste Punkt des afrikanischen Festlands liegt in Tunesien.
+n|Die 6 Bundesstaaten von Australien|New South Wales=Neusüdwales;Queensland;Victoria;Tasmanien=Tasmania;South Australia=Südaustralien;Western Australia=Westaustralien|Das Northern Territory und die Hauptstadt Canberra gehören zu keinem Bundesstaat.
+n|Die 4 Landesteile des Vereinigten Königreichs|England;Schottland;Wales;Nordirland|Auf dem Union Jack fehlt Wales. Es galt damals als Teil von England.
 `);
 fragen('werbinich','welt',`
 Ort|Osterinsel|Zum nächsten bewohnten Ort, Pitcairn, sind es rund 2’000 Kilometer.|Ich bin dreieckig und aus Vulkanen entstanden.|Ich gehöre zu einem Land, das über 3’500 Kilometer entfernt ist.|Ein Holländer entdeckte mich 1722 für Europa, an einem Feiertag.|Meine Bewohner nennen mich Rapa Nui.|Ich bin berühmt für riesige Steinköpfe.
@@ -546,4 +613,137 @@ Ding|Äquator|Am Äquator misst der Erdumfang rund 40’075 Kilometer.|Ich bin s
 Bauwerk|Suezkanal|Er verbindet das Mittelmeer mit dem Roten Meer.|Ich habe keine einzige Schleuse.|Ich wurde 1869 mit grossem Prunk eröffnet.|Ein Franzose namens Ferdinand de Lesseps trieb meinen Bau voran.|2021 verstopfte mich ein einziges Schiff sechs Tage lang.|Ich spare Schiffen den Weg um ganz Afrika.
 Ort|Istanbul|Der Name ist seit 1930 auch international amtlich.|Ich liege auf sieben Hügeln, bin aber nicht Rom.|In mir streifen Tausende Katzen frei herum.|Ich hatte schon mehrere Namen, einer davon war Byzanz.|In meinem Grossen Basar kann man sich herrlich verlaufen.|Ich bin die grösste Stadt der Türkei und liege auf zwei Kontinenten.
 Ding|Tuk-Tuk|Als Vorbild vieler Tuk-Tuks gilt ein japanisches Dreirad, der Daihatsu Midget.|Meine Vorfahren wurden von Menschen gezogen oder getreten.|Ich habe ein Dach, aber oft keine Türen.|Über meinen Preis verhandelt man besser vor der Fahrt.|Ich heisse nach dem Geräusch meines Motors.|Ich fahre auf drei Rädern Touristen durch Bangkok.
+Ort|Grand Canyon|An manchen Stellen ist er fast 30 Kilometer breit.|Auf meinem Grund liegt Gestein, das fast zwei Milliarden Jahre alt ist.|In mir wohnt das Volk der Havasupai.|Ein Fluss hat mich über Millionen Jahre ausgegraben.|Ich liege in Arizona und bin gut 1’800 Meter tief.|Ich bin die berühmteste Schlucht der USA.
+Ort|Sahara|Nur etwa ein Viertel davon ist Sand, der Rest vor allem Fels und Geröll.|Vor rund 8’000 Jahren war ich grün, und in mir badeten Flusspferde.|Mein Staub düngt den Regenwald am Amazonas.|Mein Name kommt vom arabischen Wort für Wüste.|Ich bin fast so gross wie die USA.|Ich bin die riesige Sandkiste in Nordafrika.
+Ort|Grönland|Dort leben nur rund 56’000 Menschen, etwa so viele wie in Biel.|Mein Nationalpark ist mehr als doppelt so gross wie Deutschland, aber fast niemand wohnt darin.|Zwischen meinen Städten gibt es keine Strassen.|Ein Wikinger soll mir einen schönfärberischen Namen gegeben haben.|Vier Fünftel von mir liegen unter Eis.|Ich bin die grösste Insel der Welt.
+Ort|Mount Everest|George Everest selbst war gegen die Benennung nach ihm.|Meinen heutigen Namen habe ich von einem Landvermesser, der mich nie bestiegen hat.|Auf Tibetisch heisse ich Chomolungma.|Ganz oben auf mir findet man Reste von Meerestieren im Kalkstein.|1953 standen Edmund Hillary und Tenzing Norgay auf mir.|Ich bin der höchste Berg über Meer.
+Bauwerk|Chinesische Mauer|Die bekanntesten Abschnitte stammen aus der Ming-Zeit.|Mancherorts hält mich Mörtel mit Klebreis zusammen.|Ich bestehe aus vielen Teilstücken aus verschiedenen Jahrhunderten.|Mit allen Abschnitten bin ich über 21’000 Kilometer lang.|Dass man mich vom Mond aus sieht, ist ein Märchen.|Ich sollte Reitervölker aus dem Norden abhalten.
+Bauwerk|Sagrada Família|Der Bau begann 1882.|Meine Baubewilligung bekam ich erst 2019, nach über 130 Jahren.|Mein Architekt starb 1926, nachdem ihn ein Tram angefahren hatte.|Bezahlt wurde ich von Anfang an mit Spenden und später mit Eintritten.|Innen sehen meine Säulen aus wie ein Wald.|Ich bin Gaudís berühmte Kirche in Barcelona.
+Bauwerk|Taj Mahal|Es ist das Grabmal für Mumtaz Mahal, die Frau des Grossmoguls Shah Jahan.|Über 20 Jahre dauerte es, bis ich mit allem Drum und Dran fertig war.|Meine vier Türme neigen sich leicht nach aussen.|Mein Marmor schimmert je nach Tageslicht rosa, weiss oder golden.|Ein trauernder Herrscher liess mich für seine Frau bauen.|Ich stehe im indischen Agra.
+Bauwerk|Panamakanal|Er wurde 1914 eröffnet und gehört seit Ende 1999 ganz Panama.|1928 durfte mich ein Schwimmer für 36 Cent benutzen.|Bevor mich die Amerikaner vollendeten, scheiterten die Franzosen an mir.|In mir geht es über Schleusen 26 Meter hinauf und wieder hinunter.|Dank mir sparen sich Schiffe den Weg um Kap Hoorn.|Ich verbinde Atlantik und Pazifik.
+Ort|Vatikanstadt|Sie ist seit 1929 ein eigener Staat.|In meinem Supermarkt darf nicht jeder einkaufen.|Bei mir wird niemand automatisch durch Geburt Bürger.|Meine Grenze ist nur gut drei Kilometer lang.|Mich bewachen junge Schweizer in bunten Uniformen.|Ich bin der kleinste Staat der Welt, und mein Chef ist der Papst.
+Ort|Totes Meer|Es ist fast zehnmal so salzig wie der Ozean.|Mein Spiegel sinkt jedes Jahr um rund einen Meter.|Mein wichtigster Zufluss ist der Jordan.|Mein Ufer liegt über 400 Meter unter dem Meeresspiegel.|Fische suchst du in mir vergeblich.|In mir kann man auf dem Rücken liegen und Zeitung lesen.
+Ding|Reisepass|Der Schweizer Pass ist seit 1959 rot.|In Neuseeland gibt es mich in Schwarz.|Ohne mich endet die Reise manchmal schon vor dem Abflug.|In mir steckt heute meist ein kleiner Chip.|Mein Foto zeigt dich ohne Lachen.|Ich bin ein Büchlein, in das Zöllner gerne Stempel drücken.
+Bauwerk|Golden Gate Bridge|Bei der Eröffnung 1937 war sie die längste Hängebrücke der Welt.|Meine Farbe heisst offiziell «International Orange».|Während meines Baus rettete ein Netz 19 Männern das Leben.|Am Eröffnungstag gehörte ich ganz den Fussgängern.|Oft schauen nur meine Turmspitzen aus dem Nebel.|Ich bin die berühmte Hängebrücke von San Francisco.
+Ding|Hollywood-Schriftzug|1923 stand dort noch «Hollywoodland».|Ursprünglich war ich Werbung für ein Wohnquartier.|Anfangs hatte ich vier Buchstaben mehr.|1978 bezahlte Alice Cooper rund 28’000 Dollar, um einen Teil von mir zu erneuern.|Ich bin weiss und stehe an einem Hang in Los Angeles.|Neun riesige Buchstaben stehen für die Welt des Films.
+`);
+fragen('wand','welt',`
+Kap der guten Fragen|Südliches Afrika|Welche Stadt liegt direkt am Fuss des Tafelbergs?|Kapstadt|Welche gestreiften Tiere leben im Etosha-Nationalpark?|Zebras|Auf welcher Insel sass Nelson Mandela 18 Jahre in Haft?|Robben Island|Wie heisst die Hauptstadt von Namibia?|Windhoek|In welchem Land versickert der Okavango in einem riesigen Binnendelta?|Botswana
+Brückentage|Berühmte Brücken|Welche orangerote Hängebrücke ist das Wahrzeichen von San Francisco?|Golden Gate Bridge|Wie heisst die Londoner Klappbrücke mit den zwei Türmen?|Tower Bridge|In welcher Stadt führt die Karlsbrücke über die Moldau?|Prag|In welcher Stadt in Bosnien springen Mutige von der Alten Brücke?|Mostar|Welchen Fluss überquert das Viadukt von Millau?|Tarn
+Inselbegabung|Inseln im Mittelmeer|Auf welcher spanischen Insel liegt der Ballermann?|Mallorca|Welcher Inselstaat liegt gleich südlich von Sizilien?|Malta|Auf welcher Insel hauste der Sage nach der Minotaurus?|Kreta|Welche grosse Insel liegt gleich südlich von Korsika?|Sardinien|Zu welchem Land gehört die Ferieninsel Djerba?|Tunesien
+Mind the Gap|London|Wie nennen die Londoner ihre U-Bahn?|Tube|Wie heisst das Riesenrad an der Themse?|London Eye|Auf welchem Platz steht die Nelsonsäule?|Trafalgar Square|Welche Vögel müssen laut Legende im Tower bleiben, damit das Reich nicht fällt?|Raben|Welcher Architekt baute die St Paul’s Cathedral nach dem Grossbrand neu?|Christopher Wren
+Kohle, Kies und Mäuse|Währungen der Welt|Womit bezahlt man in Liechtenstein?|Schweizer Franken|Wie heisst die Währung in Tschechien?|Krone|Wie heisst die Währung in Ungarn?|Forint|Wie heisst das Geld in Thailand?|Baht|Welche Währung Costa Ricas ist nach Kolumbus benannt?|Colón
+Alles im Fluss|Städte und ihre Flüsse|Welcher Fluss fliesst durch Köln?|Rhein|Welcher Fluss fliesst durch Paris?|Seine|Über welchen Fluss führt der Ponte Vecchio in Florenz?|Arno|Welcher Fluss fliesst durch Warschau?|Weichsel|Welcher Fluss teilt Dublin in Nord und Süd?|Liffey
+Olé, olé|Spanien|In welcher Stadt steht die Sagrada Família?|Barcelona|Wie heisst der leidenschaftliche Tanz aus Andalusien?|Flamenco|In welcher Stadt rennen im Juli Stiere durch die Gassen?|Pamplona|In welcher Stadt steht das Guggenheim-Museum mit der Titanhülle?|Bilbao|Welche Stadt nordwestlich von Madrid ist für ihren riesigen römischen Aquädukt bekannt?|Segovia
+Das ist der Gipfel|Berge der Welt|Wie heisst der höchste Berg der Alpen?|Mont Blanc|Auf welchem Berg wohnten die griechischen Götter?|Olymp|Wie heisst der höchste Berg Afrikas?|Kilimandscharo|Welcher Berg ist der zweithöchste der Welt?|K2|Wie heisst der höchste Berg der Antarktis?|Mount Vinson
+Kopfüber gefragt|Australien und Neuseeland|Welche Stadt hat ein Opernhaus, das an weisse Segel erinnert?|Sydney|Wie heisst das riesige Korallenriff vor Queensland?|Great Barrier Reef|Wie heissen die Ureinwohner Neuseelands?|Maori|Wie heisst die Hauptstadt von Tasmanien?|Hobart|Welche Meerenge trennt Neuseelands Nordinsel von der Südinsel?|Cookstrasse
+Heisse Eisen|Vulkane|Welcher Vulkan begrub Pompeji?|Vesuv|Wie heisst der grosse Vulkan auf Sizilien?|Ätna|Zu welchem Land gehört der Vulkan Krakatau?|Indonesien|Auf welcher Kanareninsel zerstörte 2021 ein Ausbruch viele Häuser?|La Palma|Welcher isländische Vulkan legte 2010 Europas Flugverkehr lahm?|Eyjafjallajökull
+Grenzerfahrung|Nachbarländer|Welches Land umschliesst den Vatikan?|Italien|Welches Land ist der einzige Landnachbar von Portugal?|Spanien|Welches Land liegt zwischen den USA und Guatemala?|Mexiko|Welches EU-Land hat eine Landgrenze mit Brasilien?|Frankreich|Welches Land teilt sich seit 2022 die kleine Hans-Insel mit Dänemark?|Kanada
+Nächster Halt|Züge und Bahnhöfe|Welche drei Buchstaben trägt Frankreichs Hochgeschwindigkeitszug?|TGV|In welchem Luxuszug spielt ein berühmter Mordfall von Agatha Christie?|Orient-Express|Welcher Zug bringt Reisende unter dem Meer von Paris nach London?|Eurostar|Welcher New Yorker Bahnhof hat einen Sternenhimmel an der Decke?|Grand Central|In welcher Hafenstadt endet die Transsibirische Eisenbahn?|Wladiwostok
+Flagge zeigen|Fahnen der Welt|Welches Land hat einen roten Kreis auf weissem Grund?|Japan|Wie viele Sterne hat die Flagge der USA?|50|Welches Land zeigt ein blaues Rad mit 24 Speichen?|Indien|Welches Land hat als einziges eine Flagge, die nicht rechteckig ist?|Nepal|Welches Himalaya-Land zeigt einen weissen Drachen?|Bhutan
+Bitte Schuhe ausziehen|Japan|Wie heisst Japans höchster Berg?|Fuji|Welche Stadt war über 1’000 Jahre lang Sitz des Kaisers?|Kyoto|Wie heissen die heissen Quellen, in denen man nackt badet?|Onsen|Wie heisst die nördlichste Hauptinsel?|Hokkaido|Wie heisst das laute Glücksspiel mit vielen kleinen Stahlkugeln?|Pachinko
+Über den grossen Teich|Bundesstaaten der USA|In welchem Bundesstaat liegt Hollywood?|Kalifornien|Welcher Bundesstaat besteht aus Inseln mitten im Pazifik?|Hawaii|In welchem Bundesstaat liegen Houston und Dallas?|Texas|Welcher Bundesstaat ist flächenmässig der kleinste?|Rhode Island|Welcher Bundesstaat grenzt als einziger an nur einen anderen?|Maine
+Servus und Baba|Österreich|In welcher Stadt kam Mozart zur Welt?|Salzburg|Wie heisst der Wiener Vergnügungspark mit dem Riesenrad?|Prater|Wie heisst die Hauptstadt des Tirols?|Innsbruck|Wie heisst der höchste Berg Österreichs?|Grossglockner|Welches Bundesland hat Eisenstadt als Hauptstadt?|Burgenland
+Grosser Kanton|Deutschland|In welcher Stadt findet das berühmteste Oktoberfest statt?|München|Wie heisst das Berliner Tor mit dem Pferdegespann obendrauf?|Brandenburger Tor|In welcher Stadt wurde die Frauenkirche 2005 wieder geweiht?|Dresden|Wie heisst die grösste Insel Deutschlands?|Rügen|Welches Bundesland ist flächenmässig das kleinste?|Bremen
+`);
+fragen('reihe','welt',`
+Sortiere diese Statuen nach Höhe ohne Sockel|am kleinsten|am grössten|Manneken Pis in Brüssel=rund 0,6 m;Kleine Meerjungfrau=1,25 m;David von Michelangelo=rund 5 m;Christus in Rio de Janeiro=30 m;Freiheitsstatue=46 m
+Sortiere diese US-Bundesstaaten nach Fläche|am kleinsten|am grössten|Hawaii=rund 28’000 km²;Florida=rund 170’000 km²;Kalifornien=rund 424’000 km²;Texas=rund 696’000 km²;Alaska=rund 1’720’000 km²
+Sortiere diese Bauwerke nach Alter|am ältesten|am neusten|Cheops-Pyramide=um 2600 v. Chr.;Kolosseum in Rom=80 n. Chr.;Angkor Wat=12. Jahrhundert;Taj Mahal=17. Jahrhundert;Oper von Sydney=1973
+Sortiere diese Staaten nach Fläche|am kleinsten|am grössten|Vatikanstadt=0,44 km²;Monaco=rund 2 km²;San Marino=61 km²;Liechtenstein=160 km²;Luxemburg=2’586 km²
+Sortiere diese grossen Länder nach Fläche|am kleinsten|am grössten|Japan=rund 0,38 Mio. km²;Ägypten=rund 1 Mio. km²;Argentinien=rund 2,8 Mio. km²;Brasilien=rund 8,5 Mio. km²;Russland=rund 17,1 Mio. km²
+Sortiere diese Flüsse nach Länge|am kürzesten|am längsten|Themse=346 km;Rhein=rund 1’230 km;Donau=rund 2’850 km;Mississippi=rund 3’770 km;Nil=rund 6’650 km
+Sortiere diese Hauptstädte von Süden nach Norden|am südlichsten|am nördlichsten|Rom=42° Nord;Bern=47° Nord;Berlin=52,5° Nord;Oslo=60° Nord;Reykjavík=64° Nord
+Sortiere diese Hauptstädte von Westen nach Osten|am westlichsten|am östlichsten|Lissabon=9° West;London=0°;Rom=12,5° Ost;Athen=24° Ost;Moskau=38° Ost
+Sortiere diese Meerengen nach ihrer schmalsten Stelle|am schmalsten|am breitesten|Bosporus=rund 0,7 km;Öresund=rund 4 km;Strasse von Gibraltar=rund 14 km;Strasse von Dover=rund 33 km;Beringstrasse=rund 82 km
+Sortiere diese kleineren Länder nach Einwohnerzahl (Stand 2024)|am wenigsten|am meisten|Vatikanstadt=unter 1’000;Liechtenstein=rund 40’000;Malta=rund 570’000;Slowenien=rund 2,1 Mio.;Dänemark=rund 6 Mio.
+Sortiere diese Inseln nach Fläche|am kleinsten|am grössten|Ibiza=rund 570 km²;Mallorca=rund 3’640 km²;Sizilien=rund 25’500 km²;Island=rund 103’000 km²;Madagaskar=rund 587’000 km²
+Sortiere diese Seen nach Fläche|am kleinsten|am grössten|Zürichsee=rund 88 km²;Gardasee=rund 370 km²;Genfersee=rund 580 km²;Titicacasee=rund 8’400 km²;Viktoriasee=rund 69’000 km²
+Sortiere diese Städte danach, wo es an Silvester zuerst Mitternacht schlägt|zuerst|zuletzt|Sydney=10 Stunden vor Bern;Tokio=8 Stunden vor Bern;Bangkok=6 Stunden vor Bern;Rio de Janeiro=4 Stunden nach Bern;Los Angeles=9 Stunden nach Bern
+Sortiere diese Städte nach Höhe über Meer|am tiefsten|am höchsten|Amsterdam=rund 0 m;Bern=rund 540 m;Nairobi=rund 1’800 m;Mexiko-Stadt=rund 2’240 m;La Paz=rund 3’650 m
+Sortiere diese Tunnel nach Länge|am kürzesten|am längsten|Mont-Blanc-Tunnel=11,6 km;Gotthard-Strassentunnel=16,9 km;Lærdalstunnel in Norwegen=24,5 km;Lötschberg-Basistunnel=34,6 km;Gotthard-Basistunnel=57,1 km
+Sortiere diese U-Bahnen nach Eröffnung|am ältesten|am neusten|London=1863;Paris=1900;Moskau=1935;Peking=um 1970;Dubai=2009
+Sortiere diese Länder nach dem Beitritt zur EU oder ihren Vorläufern|am frühsten|am spätesten|Dänemark=1973;Spanien=1986;Schweden=1995;Polen=2004;Kroatien=2013
+Sortiere diese Wasserfälle nach Höhe|am niedrigsten|am höchsten|Rheinfall=23 m;Niagarafälle=rund 55 m;Victoriafälle=rund 108 m;Staubbachfall=297 m;Salto Ángel in Venezuela=979 m
+Sortiere diese Vergnügungsparks nach Eröffnung|am ältesten|am neusten|Tivoli in Kopenhagen=1843;Disneyland in Kalifornien=1955;Europa-Park in Rust=1975;Disneyland Paris=1992;Disneyland Shanghai=2016
+Sortiere diese Wahrzeichen nach Eröffnung|am ältesten|am neusten|Brandenburger Tor=1791;Eiffelturm in Paris=1889;Golden Gate Bridge=1937;Atomium in Brüssel=1958;London Eye=2000
+Sortiere diese Gewässer nach ihrer grössten Tiefe|am seichtesten|am tiefsten|Bodensee=251 m;Ostsee=459 m;Baikalsee=1’642 m;Mittelmeer=über 5’000 m;Pazifik=fast 11’000 m
+`);
+fragen('raus','welt',`
+Oslo;Stockholm;Kopenhagen|Bergen|Die drei anderen sind Hauptstädte, Bergen ist nur Norwegens zweitgrösste Stadt.
+Mallorca;Menorca;Ibiza|Teneriffa|Die drei anderen sind Balearen im Mittelmeer, Teneriffa ist eine Kanareninsel im Atlantik.
+Japan;Malta;Australien|Island|In den drei anderen fährt man links, in Island rechts.
+Nepal;Laos;Mongolei|Vietnam|Die drei anderen haben keinen Zugang zum Meer, Vietnam hat eine lange Küste.
+Heathrow;Gatwick;Stansted|Orly|Die drei anderen sind Londoner Flughäfen, Orly gehört zu Paris.
+Vesuv;Ätna;Stromboli|Olymp|Die drei anderen sind Vulkane in Italien, der Olymp ist ein Berg in Griechenland.
+Florenz;Pisa;Siena|Verona|Die drei anderen liegen in der Toskana, Verona in Venetien.
+Portugal;Finnland;Irland|Schweden|Die drei anderen zahlen mit Euro, Schweden mit Kronen.
+Texas;Florida;Nevada|Ontario|Die drei anderen sind Bundesstaaten der USA, Ontario ist eine Provinz Kanadas.
+Thailand;Japan;Jordanien|Indien|Die drei anderen haben einen König oder Kaiser, Indien ist eine Republik.
+Hagia Sophia;Blaue Moschee;Topkapi-Palast|Akropolis|Die drei anderen stehen in Istanbul, die Akropolis steht in Athen.
+Kenia;Somalia;Gabun|Ägypten|Durch die drei anderen läuft der Äquator, Ägypten liegt weit nördlich davon.
+Suezkanal;Panamakanal;Nord-Ostsee-Kanal|Ärmelkanal|Die drei anderen haben Menschen gegraben, der Ärmelkanal ist ein natürliches Meer.
+Totes Meer;Kaspisches Meer;Aralsee|Rotes Meer|Die drei anderen sind Seen ohne Abfluss, nur das Rote Meer gehört zum Ozean.
+Istanbul;Zürich;Toronto|Rom|Die drei anderen sind die grösste Stadt ihres Landes, aber nicht die Hauptstadt. Rom ist beides.
+Frankreich;Italien;Irland|Deutschland|Die Streifen auf den drei anderen Flaggen stehen senkrecht, die deutschen liegen quer.
+Kanada;Singapur;Jamaika|Mexiko|In den drei anderen heisst das Geld Dollar, in Mexiko Peso.
+Kreta;Korfu;Rhodos|Sardinien|Die drei anderen gehören zu Griechenland, Sardinien zu Italien.
+Marokko;Ägypten;Irak|Iran|In den drei anderen ist Arabisch Amtssprache, im Iran ist es Persisch.
+Aberdeen;Edinburgh;Glasgow|Cardiff|Die drei anderen liegen in Schottland, Cardiff in Wales.
+Themse;Rhein;Elbe|Donau|Die drei anderen münden in die Nordsee, die Donau ins Schwarze Meer.
+Namaste;Aloha;Ciao|Merci|Mit den drei anderen begrüsst man sich, mit Merci bedankt man sich.
+Barcelona;Nizza;Genua|Madrid|Die drei anderen liegen am Mittelmeer, Madrid liegt mitten im Land.
+Asien;Afrika;Europa|Arktis|Die drei anderen sind Kontinente, die Arktis ist vor allem gefrorenes Meer.
+Taj Mahal;Cheops-Pyramide;Lenin-Mausoleum|Kolosseum|Die drei anderen wurden als Grabstätten gebaut, das Kolosseum als Arena.
+Argentinien;Peru;Chile|Brasilien|In den drei anderen spricht man Spanisch, in Brasilien Portugiesisch.
+Bremen;Hamburg;Berlin|München|Die drei anderen sind eigene Bundesländer, München ist die Hauptstadt von Bayern.
+`);
+fragen('emoji','welt',`
+Ort|🌮🌵🪅|Mexiko|Hier feiert man den Tag der Toten.
+Ort|🍣🗻🌸|Japan|Hier verbeugt man sich zur Begrüssung.
+Ort|🍁🏒🦫|Kanada|Das zweitgrösste Land der Welt.
+Ort|🌷🚲🧀|Niederlande|Ein grosser Teil des Landes liegt unter dem Meeresspiegel.
+Ort|🐂💃🥘|Spanien|Hier isst man gerne spät zu Abend.
+Ort|🏛️🫒🏺|Griechenland|Die Heimat der Olympischen Spiele.
+Ort|🧊🌋🐴|Island|Hier badet man im Freien in heissem Wasser, auch bei Schnee.
+Ort|🕌🧿🥙|Türkei|Die grösste Stadt dieses Landes liegt auf zwei Kontinenten.
+Ort|🐅🛕🍛|Indien|Hier leben über eine Milliarde Menschen.
+Ort|🌉🌫️🦭|San Francisco|Eine Stadt mit steilen Strassen in Kalifornien.
+Ort|🐰🥚🏝️🗿|Osterinsel|Sie gehört zu Chile.
+Ort|🐼🧱🧱🧱|Chinesische Mauer|Ein sehr, sehr langes Bauwerk.
+Ort|🎻🎡🍰|Wien|Eine Hauptstadt an der Donau.
+Ort|🏔️🔝🌍|Mount Everest|Er steht an der Grenze von Nepal und China.
+Ort|🖤🌲🌲|Schwarzwald|Eine Gegend gleich hinter der Schweizer Grenze.
+Ort|💀🌊🧂|Totes Meer|Hier geht man auch ohne Schwimmkurs kaum unter.
+Ort|🔥🏞️🐧|Feuerland|Die Inselgruppe liegt ganz unten in Südamerika.
+Ort|🐘🦷🏖️|Elfenbeinküste|Ein Land in Westafrika, bekannt für Kakao.
+Ort|👑🏎️🎰🛥️|Monaco|Ein winziger Staat am Mittelmeer.
+Ort|🧜‍♀️🚲🏰|Kopenhagen|Eine Hauptstadt im Norden, das Märchen zum ersten Bild stammt von Andersen.
+Ort|🧛🏰⛰️|Transsilvanien|Die Gegend liegt in Rumänien.
+Ort|🦕🌊🔦❓|Loch Ness|Ein tiefer See in Schottland mit berühmtem Bewohner.
+Begriff|👍🛣️🚗|Autostopp|So reist man gratis, wenn jemand anhält.
+Begriff|💒✈️🏝️🥰|Hochzeitsreise|Man macht sie normalerweise zu zweit.
+Begriff|🥾🐚⛪|Jakobsweg|Das Ziel liegt im Nordwesten Spaniens.
+Buch|🚂❄️🔪🕵️|Mord im Orient-Express|Hercule Poirot ermittelt.
+`);
+fragen('finale','welt',`
+Welcher Inselstaat liegt auf allen vier Erdhalbkugeln?|Kiribati|Seine Atolle verteilen sich beidseits von Äquator und 180. Längengrad.
+Welche Hauptstadt liegt Kinshasa am Kongo direkt gegenüber?|Brazzaville|Die beiden Hauptstädte sehen einander über den Fluss, doch keine Brücke verbindet sie.
+Wie heisst die Osterinsel in der Sprache ihrer Ureinwohner?|Rapa Nui|Den europäischen Namen gab ihr ein Niederländer, der am Ostersonntag 1722 dort ankam.
+Welches Land hat mit allen Überseegebieten am meisten Zeitzonen?|Frankreich|Es sind zwölf, eine mehr als in Russland.
+Welche afrikanische Hauptstadt hiess bis 1982 Salisbury?|Harare|Sie ist die Hauptstadt von Simbabwe, das selbst früher Rhodesien hiess.
+Welche deutsche Stadt hiess von 1953 bis 1990 Karl-Marx-Stadt?|Chemnitz|Der über sieben Meter hohe Kopf von Karl Marx steht dort immer noch.
+Welche Hauptstadt hiess bis Ende 1924 Kristiania?|Oslo|Der alte Name ehrte König Christian IV., der die Stadt nach einem Brand neu anlegen liess.
+Wie heisst das stürmische Kap ganz unten in Südamerika?|Kap Hoorn|Es ist nach der niederländischen Stadt Hoorn benannt.
+Welcher Fluss fliesst durch mehr Hauptstädte als jeder andere?|Donau|Es sind vier: Wien, Bratislava, Budapest und Belgrad.
+Welches afrikanische Land hat eine Hauptstadt, die nach einem US-Präsidenten heisst?|Liberia|Monrovia ehrt James Monroe. Freigelassene Sklaven aus den USA siedelten sich dort an.
+Welche marokkanische Stadt gab dem ganzen Land seinen Namen?|Marrakesch|Wegen ihrer Mauern und Häuser aus rötlichem Lehm nennt man sie auch die rote Stadt.
+Wie heisst der tiefste See Afrikas?|Tanganjikasee|Mit rund 1’470 Metern ist er nach dem Baikalsee der zweittiefste der Welt.
+Welches kleine Land ist ausser an der Küste ganz von Senegal umgeben?|Gambia|Es folgt dem gleichnamigen Fluss und ist an Land höchstens rund 50 Kilometer breit.
+Wie heisst die riesige buddhistische Tempelanlage auf Java?|Borobudur|Sie lag jahrhundertelang unter Vulkanasche und Dschungel verborgen.
+Auf welcher Insel liegt Hawaiis Hauptstadt Honolulu?|Oahu|Auch Pearl Harbor und der Strand von Waikiki liegen dort.
+In welcher Stadt sitzt die Regierung der Niederlande?|Den Haag|Hauptstadt ist trotzdem Amsterdam.
+Wie heisst die grösste Insel Japans?|Honshu|Auf ihr liegen Tokio, Osaka, Kyoto und Hiroshima.
+Welche britische Inselgruppe im Südatlantik gilt als abgelegenste bewohnte der Welt?|Tristan da Cunha|Einen Flugplatz gibt es nicht. Das Schiff ab Kapstadt braucht rund eine Woche.
+Welche viel befahrene Meerenge trennt Sumatra von der Malaiischen Halbinsel?|Strasse von Malakka|Sie ist einer der wichtigsten Seewege zwischen Europa und Ostasien.
 `);

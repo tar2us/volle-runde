@@ -390,6 +390,46 @@ fragen('blitz','wissen',`
 2|Welches orange Gerät im Flugzeug zeichnet Daten auf und hilft nach einem Absturz bei der Aufklärung?|Blackbox (Flugschreiber)
 3|Wie hiess das Überschallflugzeug von Briten und Franzosen?|Concorde
 2|Wie heisst die Bewegungsenergie mit dem Fachwort?|Kinetische Energie
+1|Welches Gerät erledigt Rechnungen auf dem Schulpult und passt in die Hand?|Taschenrechner
+1|Mit welchem Gerät holt man ferne Sterne nah ans Auge?|Teleskop (Fernrohr)
+1|Wie nennt man lästige Werbemails, die niemand bestellt hat?|Spam
+1|Welches Ding aus dem Werkzeugkasten zeigt mit einer Luftblase, ob das Regal gerade hängt?|Wasserwaage
+1|Welcher Himmelskörper steht im Zentrum unseres Sonnensystems?|Sonne
+1|Wie heisst das drahtlose Internet zu Hause mit vier Buchstaben?|WLAN (Wi-Fi)
+1|Wie viele Nullen hat eine Million?|6
+1|Welches Zeigegerät neben der Tastatur heisst wie ein Nagetier?|Maus
+1|Wie heisst das Papier mit Buchstaben und Zahlen, das alle chemischen Elemente ordnet?|Periodensystem
+1|Wie nennt man das Rückwärtszählen vor einem Raketenstart?|Countdown
+2|Wie heisst die weisse Spur, die ein Flugzeug am Himmel zieht?|Kondensstreifen
+1|Wie heisst das kleine Bildchen, das am Computer für ein Programm steht?|Icon (Symbol)
+2|Wie heisst das Zahlensystem, das nur Null und Eins kennt?|Binärsystem (Dualsystem)
+2|Wie viele Bit hat ein Byte?|8
+2|Welcher Markenname steht für die Antihaftschicht vieler Bratpfannen?|Teflon
+2|Wie nennt man die Kraft, die ein rutschendes Möbelstück am Boden bremst?|Reibung
+2|Wie heisst das Verfahren, bei dem man Metallteile durch Schmelzen dauerhaft verbindet?|Schweissen
+2|Welches Gerät macht aus Gleichstrom vom Solardach Wechselstrom für die Steckdose?|Wechselrichter
+2|Welches Gerät zeichnet Erdbeben auf?|Seismograf (Seismometer)
+2|Wie heisst Schadsoftware, die sich als nützliches Programm tarnt?|Trojaner
+2|Womit verbindet man elektronische Bauteile auf einer Platine, indem man es schmilzt?|Lötzinn (Lot)
+2|Wie heisst der Fachbegriff für eine Sternengruppe wie den Grossen Bären?|Sternbild
+2|Welches Gerät regelt an der Heizung automatisch die Raumtemperatur?|Thermostat
+2|Wie nennt man den Tag, der alle vier Jahre an den Februar gehängt wird?|Schalttag
+2|Welche Maschine macht im Kraftwerk aus Drehung Strom?|Generator
+2|Wie heisst das Raumfahrzeug, das 1986 kurz nach dem Start zerbrach?|Challenger
+2|Wie heisst der Weg, auf dem ein Planet um die Sonne zieht?|Umlaufbahn (Orbit)
+2|Welches Gas entsteht neben Sauerstoff, wenn man Wasser mit Strom zerlegt?|Wasserstoff
+3|Wie heisst der Zeitpunkt im März, an dem Tag und Nacht etwa gleich lang sind?|Tagundnachtgleiche (Äquinoktium)
+3|Wie heisst die Lehre davon, wie Luft um Flügel und Autos strömt?|Aerodynamik
+3|Welches Gas ist der Hauptbestandteil von Erdgas?|Methan
+3|Wie heisst der Wert, der in einer sortierten Zahlenreihe genau in der Mitte steht?|Median
+3|Welche Wissenschaft befasst sich mit dem Verschlüsseln von Nachrichten?|Kryptografie (Kryptologie)
+3|Wie heisst der äussere Strahlenkranz der Sonne, den man bei einer totalen Finsternis sieht?|Korona
+3|Wie heisst die Grösse, bei der man Masse durch Volumen teilt?|Dichte
+3|Wie heisst das Bauteil aus Halbleitern, das 1947 bei den Bell Labs entstand?|Transistor
+3|Wie heisst der Bereich jenseits der Neptunbahn, in dem Pluto liegt?|Kuipergürtel
+3|Welche Rechenart fragt: 10 hoch wie viel ergibt 1’000?|Logarithmus
+3|Wie heisst mit dem Fachwort die Fracht, die eine Rakete ins All bringt?|Nutzlast
+3|Welche Zahl steht für die Lichtgeschwindigkeit in Kilometern pro Sekunde, rund gerechnet?|300’000
 `);
 fragen('echt','wissen',`
 n|Blitze schlagen nie zweimal am gleichen Ort ein.|Das Empire State Building trifft es rund 20 bis 25 Mal im Jahr.
@@ -418,6 +458,25 @@ n|Die NASA gab Millionen für einen Weltraumstift aus, während die Sowjets Blei
 n|Naturdiamanten sind einfach stark zusammengepresste Steinkohle.|Falsch. Die meisten entstanden tief im Erdmantel und sind viel älter als die ersten Landpflanzen.
 n|Mit 100 km/h ist der Bremsweg genau doppelt so lang wie mit 50 km/h.|Falsch. Doppeltes Tempo bedeutet bei gleicher Bremsung den vierfachen Bremsweg.
 n|Nach fünfmal Rot beim Roulette ist Schwarz deutlich wahrscheinlicher.|Falsch. Die Kugel hat kein Gedächtnis. Der Irrtum heisst Spielerfehlschluss.
+j|Auf dem glühend heissen Merkur gibt es Eis.|Stimmt. Es liegt an den Polen in tiefen Kratern, in die nie ein Sonnenstrahl fällt.
+j|Der Erfinder des modernen Tempomats war blind.|Stimmt. Ralph Teetor störte sich der Überlieferung nach am ruckeligen Fahrstil seines Anwalts.
+j|Saturn ist im Schnitt weniger dicht als Wasser.|Stimmt. In einer genügend grossen Badewanne würde er rechnerisch schwimmen.
+j|Auf dem Mond liegen Säcke mit Ausscheidungen der Apollo-Astronauten.|Stimmt. Beim Rückflug zählte jedes Kilo, also blieb der Abfall oben.
+j|Das erste Handy im Handel hielt nur etwa eine halbe Stunde Gespräch durch.|Stimmt. Danach musste das Motorola DynaTAC rund zehn Stunden an den Strom. Es kostete 1983 fast 4’000 Dollar.
+j|Das Feuerzeug gab es schon vor dem Reibezündholz.|Stimmt. Döbereiners Feuerzeug stammt von 1823, John Walkers Zündhölzer kamen erst ein paar Jahre später.
+j|Der Name «Wi-Fi» ist gar keine echte Abkürzung.|Stimmt. Eine Agentur dachte sich den Namen aus, weil «IEEE 802.11b» niemand kaufen wollte.
+j|Ein Teelöffel Neutronenstern wiegt mehr als alle Menschen der Erde zusammen.|Stimmt. Es wären Milliarden Tonnen, die ganze Menschheit bringt nur etwa eine halbe Milliarde auf die Waage.
+j|Wasser kann gleichzeitig kochen und gefrieren.|Stimmt. Beim sogenannten Tripelpunkt, knapp über 0 Grad und bei sehr tiefem Druck, gibt es Eis, Wasser und Dampf zugleich.
+j|Auf der Raumstation ISS trinkt die Besatzung aufbereiteten Urin.|Stimmt. Er wird gereinigt, bis das Wasser sauberer ist als vieles, was auf der Erde aus dem Hahn kommt.
+n|Ein Zehnräppler vom Eiffelturm könnte unten einen Menschen erschlagen.|Falsch. Der Luftwiderstand bremst die leichte Münze stark. Es gäbe höchstens ein lautes «Aua».
+n|Schall ist im Wasser langsamer als in der Luft.|Falsch. Im Wasser ist er mehr als viermal so schnell.
+n|Vom Weltall aus gesehen ist die Sonne kräftig gelb.|Falsch. Dort sieht sie weiss aus. Erst unsere Atmosphäre gibt ihr den Gelbstich.
+n|Eine Sternschnuppe ist ein Stern, der vom Himmel fällt.|Falsch. Meist ist es ein Staubkorn, kaum grösser als ein Sandkorn, das in der Atmosphäre verglüht.
+n|Ohne Raumanzug erstarrt man im Weltall sofort zu Eis.|Falsch. Im Vakuum geht Wärme nur langsam verloren. Bewusstlos wäre man wegen des fehlenden Sauerstoffs nach etwa 15 Sekunden.
+n|Einen Laserstrahl sähe man im Weltall von der Seite so gut wie im Film.|Falsch. Ohne Staub oder Nebel wird kein Licht zur Seite gestreut. Die Weltraumschlacht wäre ziemlich unscheinbar.
+n|Bleistiftminen enthielten früher Blei.|Falsch. Es war schon immer Grafit. Man hielt ihn früher nur für ein Bleierz.
+n|Eine Kompassnadel zeigt genau zum geografischen Nordpol.|Falsch. Sie richtet sich nach dem Magnetfeld, und dessen Pol liegt woanders und wandert jedes Jahr um Kilometer.
+n|Würde die Sonne zu einem gleich schweren Schwarzen Loch, saugte es die Erde ein.|Falsch. Die Erde zöge ihre Bahn wie bisher, nur wäre es dunkel und bitterkalt.
 `);
 fragen('bluff','wissen',`
 Worin entdeckte Alexander Fleming 1928 das Penicillin?|In einer verschimmelten Laborschale|In altem Brot;In einem Mäusekäfig;In einer Suppe;In einem nassen Schuh|Alexander Fleming kam aus den Ferien zurück und fand Schimmel in seinen Kulturen.
@@ -473,10 +532,147 @@ n|Die 7 Basiseinheiten des internationalen Einheitensystems|Meter;Kilogramm=Kilo
 n|Die 5 Space Shuttles, die ins All flogen|Columbia;Challenger;Discovery;Atlantis;Endeavour|Die Enterprise war nur ein Testgerät und kam nie ins All.
 n|Die 6 natürlich vorkommenden Edelgase|Helium;Neon;Argon;Krypton;Xenon;Radon|Edel heissen sie, weil sie kaum mit anderen Stoffen reagieren.
 j|Die 5 häufigsten Elemente der Erdkruste nach Masse|Sauerstoff;Silizium=Silicium;Aluminium;Eisen;Kalzium=Calcium|Fast die Hälfte der Kruste ist Sauerstoff, fest gebunden im Gestein.
+n|Die 4 grossen Jupitermonde, die Galilei entdeckte|Io;Europa;Ganymed;Kallisto=Callisto|Galilei sah sie 1610 mit seinem Fernrohr. Mit einem guten Feldstecher findest du sie auch.
+n|Die 5 platonischen Körper|Tetraeder;Würfel=Hexaeder;Oktaeder;Dodekaeder;Ikosaeder|Mehr gibt es beweisbar nicht. Als Würfel liegen alle fünf in den Taschen von Rollenspielern.
+n|Die 5 von der Astronomischen Union anerkannten Zwergplaneten (Stand 2025)|Pluto;Ceres;Eris;Haumea;Makemake|Eris ist etwa so gross wie Pluto. Ihre Entdeckung kostete ihn den Planetenstatus.
+j|Die 5 grössten Monde im Sonnensystem nach Durchmesser|Ganymed;Titan;Kallisto=Callisto;Io;Mond=Erdmond|Ganymed und Titan sind sogar grösser als der Planet Merkur.
+n|Die 7 römischen Zahlzeichen|I;V;X;L;C;D;M|Eine Null kannten die Römer als Zahlzeichen nicht.
+n|Die 7 Metalle, die man schon in der Antike kannte|Gold;Silber;Kupfer;Zinn;Blei;Eisen;Quecksilber|Man ordnete jedem einen Himmelskörper zu, dem Eisen zum Beispiel den Mars.
+n|Die 4 Grundrechenarten|Addition=Addieren=Plus;Subtraktion=Subtrahieren=Minus;Multiplikation=Multiplizieren=Mal;Division=Dividieren=Geteilt|Das Gleichheitszeichen erfand 1557 der Waliser Robert Recorde, weil er das ewige «ist gleich» leid war.
 `);
 fragen('werbinich','wissen',`
 Bauwerk|Internationale Raumstation|Seit November 2000 ist sie durchgehend bewohnt.|Mein erstes Modul kam 1998 an seinen Platz.|Meine Aussichtskuppel hat sieben Fenster.|Bei mir geht die Sonne etwa sechzehnmal am Tag auf.|Man sieht mich nachts als hellen Punkt vorbeiziehen.|Astronauten wohnen in mir, rund 400 Kilometer über der Erde.
 Person|Nikola Tesla|Er starb 1943 verarmt in einem New Yorker Hotel.|Ich kam 1856 im heutigen Kroatien zur Welt.|In New York kümmerte ich mich liebevoll um Tauben.|In Colorado Springs liess ich künstliche Blitze zucken.|Ich machte mich für den Wechselstrom stark.|Eine Elektroautomarke trägt meinen Nachnamen.
 Ding|Quecksilber|Das Symbol Hg kommt vom griechisch-lateinischen «hydrargyrum», also flüssiges Silber.|Mein Symbol passt überhaupt nicht zu meinem deutschen Namen.|Eine Eisenkugel schwimmt auf mir.|Auf Englisch heisse ich wie ein Planet.|Ich bin giftig und stand früher im Fieberthermometer.|Ich bin das Metall, das bei Zimmertemperatur flüssig ist.
 Ding|Die Null|In Indien rechnete man schon im 7. Jahrhundert mit ihr nach festen Regeln.|Bei den römischen Zahlen sucht man mich vergeblich.|Ich bin gerade, obwohl viele daran zweifeln.|Durch mich darf man nicht teilen.|Wer mich addiert, hat nachher gleich viel wie vorher.|Beim Countdown komme ich ganz am Schluss.
+Person|Alan Turing|Seit 2021 ist er auf der britischen 50-Pfund-Note zu sehen.|Meine Tasse soll ich an den Heizkörper gekettet haben, damit sie niemand nimmt.|Einen Marathon lief ich in 2 Stunden und 46 Minuten.|Im Krieg arbeitete ich streng geheim in Bletchley Park.|Benedict Cumberbatch spielte mich im Kino.|Nach mir ist ein Test benannt, bei dem sich Maschinen als Menschen ausgeben.
+Person|Stephen Hawking|2009 lud er Zeitreisende zu einer Party ein, verschickte die Einladung aber erst danach. Niemand kam.|Ich kam genau 300 Jahre nach Galileis Tod zur Welt.|In Cambridge hatte ich denselben Lehrstuhl wie einst Newton.|Ich spielte mich selbst in «Star Trek» und bei den «Simpsons».|Mein Bestseller heisst «Eine kurze Geschichte der Zeit».|Ich sass im Rollstuhl, sprach per Computer und erforschte Schwarze Löcher.
+Person|Ada Lovelace|Die Programmiersprache Ada trägt ihren Namen.|Als Mädchen wollte ich eine Flugmaschine bauen und untersuchte dafür Vogelflügel.|Meine Mutter förderte bei mir Mathematik, damit ich nicht nach dem Vater komme.|Ich übersetzte einen Aufsatz, und meine Anmerkungen wurden länger als der Text.|Ich arbeitete mit Charles Babbage an Ideen für seine Analytical Engine.|Ich gelte oft als erste Programmiererin der Welt.
+Person|Juri Gagarin|Er starb 1968 mit nur 34 Jahren bei einem Übungsflug.|Ich lernte zuerst Giesser und war nur etwa 1,57 Meter gross.|Zum Schluss meiner berühmtesten Reise sprang ich mit dem Fallschirm ab.|Beim Start rief ich «Pojechali!», also «Los geht’s!».|Meine Reise im April 1961 dauerte nur 108 Minuten.|Ich war der erste Mensch im Weltall.
+Ding|Ein Schwarzes Loch|Das Bild von 2019 zeigt das Zentrum der Galaxie M87.|Ein englischer Pfarrer dachte schon 1783 über Dinge wie mich nach.|Wer mir zu nahe kommt, wird wie Spaghetti in die Länge gezogen.|In der Mitte unserer Galaxie sitzt ein besonders schweres von uns.|2019 zeigte man der Welt das erste Bild von mir, es sah aus wie ein Donut.|Aus mir kommt nicht einmal Licht heraus.
+Ding|Der Kompass|Auf ihn verlassen sich auch Orientierungsläufer noch heute.|Meine Urform in China soll wie ein Löffel ausgesehen haben.|Eisen in meiner Nähe verwirrt mich.|Seefahrer liebten mich lange vor dem GPS.|In mir dreht sich eine magnetische Nadel.|Ich zeige dir, wo Norden ist.
+Ding|Die Glühbirne|Edison machte sie alltagstauglich, erfunden haben sie viele gemeinsam.|Eine von mir brennt in einer kalifornischen Feuerwache seit 1901.|Den grössten Teil meines Stroms mache ich zu Wärme.|Die EU nahm mich ab 2009 schrittweise aus dem Verkauf.|Dank mir musste man abends keine Gaslampe mehr anzünden.|Im Comic leuchte ich über dem Kopf, wenn jemand eine Idee hat.
+Ding|Voyager 1|Seit 2012 fliegt sie durch den interstellaren Raum.|Ich startete 1977, sechzehn Tage nach meiner Zwillingsschwester.|Mein Computer hat viel weniger Speicher als jedes Handy.|Ich flog an Jupiter und Saturn vorbei.|An Bord habe ich eine goldene Schallplatte.|Kein von Menschen gebautes Ding ist weiter von der Erde weg als ich.
+Ding|Die Kreiszahl Pi|Am 14. März feiert man ihren Tag, weil die Amerikaner das Datum 3/14 schreiben.|Ein Politiker in Indiana wollte 1897 ein Gesetz, das mir einen falschen Wert gegeben hätte.|Archimedes kam mir mit einem 96-Eck ziemlich nahe.|Ich höre nie auf und wiederhole mich nie regelmässig.|Man schreibt mich mit einem griechischen Buchstaben.|Ich beginne mit 3,14.
+Bauwerk|Der grosse Teilchenbeschleuniger LHC|2012 fand man mit ihm das Higgs-Teilchen.|2016 legte mich ein Marder lahm.|In mir ist es stellenweise kälter als im Weltall.|Ich liege in einem Ring von 27 Kilometern unter der Erde.|Ich überquere unterirdisch mehrmals die Grenze zwischen der Schweiz und Frankreich.|Am CERN in Genf lasse ich Protonen zusammenkrachen.
+Ort|Mars|Er ist nur etwa halb so breit wie die Erde.|Bei mir dauert ein Tag nur rund 40 Minuten länger als bei euch.|Meine zwei Monde heissen übersetzt Furcht und Schrecken.|Bei mir flog 2021 ein kleiner Helikopter namens Ingenuity.|Ich bin nach dem römischen Kriegsgott benannt.|Man nennt mich den Roten Planeten.
+Ding|Das Passwort|Zu den beliebtesten der Welt gehört seit Jahren «123456».|Schon römische Wachen brauchten mich in der Nacht.|Ali Baba kam dank mir in die Höhle.|Viele kleben mich auf einem Zettel an den Bildschirm, was keine gute Idee ist.|Ich sollte lang sein und auf jeder Webseite anders lauten.|Beim Eintippen sieht man von mir nur Punkte oder Sternchen.
+`);
+fragen('wand','wissen',`
+Absturzgefahr|Computer und ihre Geschichte|Welche Taste löscht das Zeichen links vom Cursor?|Rücktaste (Backspace)|Welches englische Wort für Käfer steht für einen Programmfehler?|Bug|Welches Betriebssystem hat einen Pinguin als Maskottchen?|Linux|Welche Firma brachte 1981 den «Personal Computer» Modell 5150 heraus?|IBM|Wie heisst der programmierbare Rechner, den Konrad Zuse 1941 in Berlin vorführte?|Z3
+Elementar, Watson|Chemische Elemente|Welches Edelmetall hat das Symbol Au?|Gold|Welches Element riecht man im Hallenbad?|Chlor|Woraus besteht die Mine eines Bleistifts neben Ton?|Grafit (Kohlenstoff)|Welches Element benannte Marie Curie nach ihrer Heimat?|Polonium|Welches Metall heisst auf Englisch «tungsten»?|Wolfram
+Unter Strom|Elektrizität|Wie heisst das Gegenstück zum Minuspol?|Pluspol|In welcher Einheit misst man die elektrische Spannung?|Volt|Wie heisst ein Material, das keinen Strom leitet?|Isolator (Nichtleiter)|Welcher italienische Arzt liess Froschschenkel mit Metall zucken?|Luigi Galvani|In welcher Einheit gibt man die Kapazität eines Kondensators an?|Farad
+Rechnen Sie damit|Zahlen und Formen|Wie viele Ecken hat ein Stoppschild?|8|Welche ist die kleinste Primzahl?|2|Welche Zahl ergibt mit sich selbst multipliziert 169?|13|Wie heisst die längste Seite im rechtwinkligen Dreieck?|Hypotenuse|Wie heisst der regelmässige Körper aus 20 Dreiecken?|Ikosaeder
+Runde Sache|Planeten im Sonnensystem|Welcher Planet ist für seine auffälligen Ringe berühmt?|Saturn|Welcher Planet ist der Sonne am nächsten?|Merkur|Auf welchem Planeten ist es im Schnitt am heissesten?|Venus|Welcher Planet rollt fast auf der Seite um die Sonne?|Uranus|Um welchen Planeten kreist der Mond Triton?|Neptun
+Tritt in die Pedale|Die Technik des Velos|Welches Teil bringt die Kraft von den Pedalen zum Hinterrad?|Kette|Wie heissen die dünnen Stäbe zwischen Nabe und Felge?|Speichen|Wie heisst das alte Velo mit riesigem Vorderrad?|Hochrad|Welcher Badener stellte 1817 seine Laufmaschine vor?|Karl Drais|Welcher schottische Tierarzt patentierte 1888 den Luftreifen fürs Velo?|John Boyd Dunlop
+Es werde hell|Licht und Optik|Welche Farbe liegt beim normalen Regenbogen ganz aussen?|Rot|Wie heisst der Glaskörper, der weisses Licht in Farben zerlegt?|Prisma|Wie heisst die Luftspiegelung, die nach einer Fee benannt ist?|Fata Morgana|Wie heisst es, wenn Licht beim Eintritt ins Wasser die Richtung ändert?|Brechung (Refraktion)|Wie heisst das Teilchen des Lichts?|Photon
+Abgehoben|Flugzeuge und Flugtechnik|Wie heisst der Arbeitsplatz des Piloten im Flugzeug?|Cockpit|Welches Fluggerät mit Rotor kann in der Luft stehen bleiben?|Helikopter|Welche Brüder schafften 1903 in Kitty Hawk Motorflüge?|Wright|Welche Boeing trägt den Spitznamen «Jumbo»?|747|Mit welchen Klappen am Flügel rollt ein Flugzeug nach links oder rechts?|Querruder
+Kein Empfang|Handys|Welche kleine Karte vom Anbieter kommt klassisch ins Handy?|SIM-Karte|Welche finnische Firma baute das unverwüstliche 3310?|Nokia|Wie heisst das Betriebssystem des iPhones?|iOS|Welches Leichtmetall steckt in den meisten Handyakkus?|Lithium|Welche Funktechnik mit drei Buchstaben braucht es zum kontaktlosen Zahlen?|NFC
+Heisskalt erwischt|Wärme und Kälte|Bei wie viel Grad Celsius gefriert Wasser normalerweise?|0|Welche Flasche hält den Tee stundenlang warm?|Thermosflasche|In welcher Einheit misst man in den USA die Lufttemperatur?|Fahrenheit|Wie heisst der direkte Übergang von fest zu gasförmig?|Sublimation|Bei wie viel Grad Celsius liegt der absolute Nullpunkt, gerundet?|Minus 273
+Voll auf Beton|Bauen und Bauwerke|Welcher Baustoff entsteht aus Zement, Kies, Sand und Wasser?|Beton|In welcher Stadt steht der Burj Khalifa?|Dubai|Welche Heilige gilt als Schutzpatronin der Tunnelbauer?|Barbara|Wie heisst der Stein, der einen Torbogen zuoberst zusammenhält?|Schlussstein|Welcher Schweizer Ingenieur entwarf die Salginatobelbrücke?|Robert Maillart
+Kleinkram|Atome und Teilchen|Wie lautet die chemische Formel von Wasser?|H2O|Bei welcher Schweizer Stadt liegt das CERN?|Genf|Welche Teilchen bilden die Hülle eines Atoms?|Elektronen|Welches Teilchen im Atomkern ist elektrisch neutral?|Neutron|Aus welchen Teilchen bestehen Protonen?|Quarks
+`);
+fragen('reihe','wissen',`
+Sortiere diese Premieren nach ihrem Jahr|am ältesten|am neusten|Bells Patent fürs Telefon=1876;Erster Motorflug der Wrights=1903;Erster Mensch im All=1961;Erstes iPhone im Laden=2007;Erste Landung auf einem Kometen=2014
+Sortiere die Stoffe nach ihrem Siedepunkt|am tiefsten|am höchsten|Helium=−269 Grad;Stickstoff=−196 Grad;Trinkalkohol=78 Grad;Wasser=100 Grad;Eisen=rund 2’860 Grad
+Sortiere die Masse nach ihrer Länge|am kürzesten|am längsten|Zoll=2,54 cm;Fuss=30,48 cm;Yard=91,44 cm;Meile=rund 1’609 m;Lichtjahr=rund 9,5 Billionen km
+Sortiere die Metalle nach ihrem Schmelzpunkt|am tiefsten|am höchsten|Quecksilber=−39 Grad;Gallium=30 Grad;Zinn=232 Grad;Gold=1’064 Grad;Wolfram=3’422 Grad
+Sortiere die Raumfahrtgeräte nach ihrem Startjahr|am ältesten|am neusten|Sputnik 1=1957;Voyager 1=1977;Hubble-Teleskop=1990;Marsrover Curiosity=2011;James-Webb-Teleskop=2021
+Sortiere die Speichermedien nach ihrer Markteinführung|am ältesten|am neusten|Diskette=1971;Musik-CD=1982;DVD=1996;USB-Stick=2000;Blu-ray=2006
+Sortiere die Momente aus der Geschichte der KI|am ältesten|am neusten|Chatbot Eliza wird vorgestellt=1966;Deep Blue schlägt Kasparow=1997;Siri zieht ins iPhone=2011;AlphaGo schlägt Lee Sedol=2016;ChatGPT geht online=2022
+Sortiere nach der Geschwindigkeit|am langsamsten|am schnellsten|Fussgängerin=rund 5 km/h;Linienflugzeug im Reiseflug=rund 900 km/h;Schall in der Luft=rund 1’235 km/h;Raumstation ISS=rund 28’000 km/h;Erde um die Sonne=rund 107’000 km/h
+Sortiere die Lichtfarben nach ihrer Wellenlänge|am kürzesten|am längsten|Violett=rund 400 nm;Blau=rund 470 nm;Grün=rund 530 nm;Gelb=rund 580 nm;Rot=rund 700 nm
+Sortiere danach, wie schwer ein Liter davon ist|am leichtesten|am schwersten|Kork=rund 0,2 kg;Wasser=rund 1 kg;Aluminium=rund 2,7 kg;Eisen=rund 7,9 kg;Gold=rund 19,3 kg
+Sortiere die Vorsilben nach ihrem Wert|am kleinsten|am grössten|Kilo=Tausend;Mega=Million;Giga=Milliarde;Tera=Billion;Peta=Billiarde
+Sortiere diese winzigen Dinge nach ihrem Durchmesser|am dünnsten|am dicksten|Wasserstoffatom=rund 0,1 nm;DNA-Strang=rund 2 nm;Coronavirus=rund 100 nm;Rotes Blutkörperchen=rund 7’500 nm;Menschliches Haar=rund 70’000 nm
+Sortiere die Körper nach der Zahl ihrer Flächen|am wenigsten|am meisten|Tetraeder=4 Flächen;Würfel=6 Flächen;Oktaeder=8 Flächen;Dodekaeder=12 Flächen;Ikosaeder=20 Flächen
+Sortiere die Flüssigkeiten nach ihrem pH-Wert|am sauersten|am basischsten|Haushaltsessig=rund pH 2,5;Schwarzer Kaffee=rund pH 5;Reines Wasser=pH 7;Seifenlauge=rund pH 10;Abflussreiniger=rund pH 14
+Sortiere die Geräusche nach ihrer Lautstärke|am leisesten|am lautesten|Flüstern=rund 30 Dezibel;Normales Gespräch=rund 60 Dezibel;Staubsauger=rund 75 Dezibel;Presslufthammer=rund 100 Dezibel;Startender Düsenjet, ganz nah=rund 140 Dezibel
+Sortiere nach der Temperatur|am kältesten|am heissesten|Flüssiger Stickstoff=−196 Grad;Trockeneis=−78 Grad;Gesunder Mensch=rund 37 Grad;Glühende Basaltlava=rund 1’100 Grad;Oberfläche der Sonne=rund 5’500 Grad
+Sortiere nach der Leistung|am schwächsten|am stärksten|LED-Lampe=rund 8 Watt;Laptop=rund 50 Watt;Staubsauger=rund 800 Watt;Kleinwagen=rund 50’000 Watt;SBB-Lok Re 460=rund 6 Mio. Watt
+Sortiere die römischen Zahlzeichen nach ihrem Wert|am kleinsten|am grössten|X=10;L=50;C=100;D=500;M=1000
+Sortiere danach, wie lange es dauert|am kürzesten|am längsten|Licht vom Mond zur Erde=rund 1,3 Sekunden;Licht von der Sonne zur Erde=rund 8 Minuten;Die ISS umkreist die Erde=rund 90 Minuten;Der Mond umkreist die Erde=rund 27 Tage;Der Mars umkreist die Sonne=rund 687 Tage
+Sortiere die Forscher nach ihrem Geburtsjahr|am frühesten|am spätesten|Archimedes=um 287 v. Chr.;Nikolaus Kopernikus=1473;Isaac Newton=1643;Albert Einstein=1879;Stephen Hawking=1942
+Sortiere die Fahrten nach dem Jahr ihrer Premiere|am ältesten|am neusten|Heissluftballon mit Menschen=1783;Laufmaschine von Drais=1817;Londoner U-Bahn=1863;Patent-Motorwagen von Benz=1886;Auto auf dem Mond=1971
+Sortiere die Bauwerke nach ihrer Höhe|am niedrigsten|am höchsten|Schiefer Turm von Pisa=rund 56 m;Cheops-Pyramide heute=rund 139 m;Eiffelturm mit Antenne=330 m;Empire State Building mit Spitze=443 m;Burj Khalifa=828 m
+Sortiere die Alltagsdinge nach ihrem Patent oder Verkaufsstart|am ältesten|am neusten|Konservendose=1810;Jeans mit Nieten=1873;Kugelschreiber von Bíró=1938;Post-it in den ganzen USA=1980;Airfryer von Philips=2010
+Sortiere die Elemente nach ihrer Nummer im Periodensystem|am kleinsten|am grössten|Wasserstoff=1;Kohlenstoff=6;Eisen=26;Gold=79;Uran=92
+Sortiere danach, wie viele Daten hineinpassen|am wenigsten|am meisten|Eine einzelne SMS=140 Byte;3,5-Zoll-Diskette=1,44 Megabyte;CD-ROM=rund 700 Megabyte;DVD mit einer Schicht=4,7 Gigabyte;Blu-ray mit einer Schicht=25 Gigabyte
+`);
+fragen('raus','wissen',`
+Kilo;Mega;Giga|Milli|Die drei Vorsilben machen eine Einheit grösser, Milli macht sie tausendmal kleiner.
+Volt;Ampere;Watt|Lumen|Die drei Einheiten sind nach Forschern benannt, Lumen ist einfach das lateinische Wort für Licht.
+Helium;Neon;Argon|Chlor|Die drei sind Edelgase, Chlor ist ein sehr reaktionsfreudiges Halogen.
+11;13;17|15|Die drei sind Primzahlen, 15 ist durch 3 und 5 teilbar.
+Word;Excel;PowerPoint|Photoshop|Die drei gehören zu Microsoft Office, Photoshop stammt von Adobe.
+Gold;Silber;Platin|Messing|Die drei sind chemische Elemente und Edelmetalle, Messing ist eine Mischung aus Kupfer und Zink.
+JPG;PNG;GIF|MP3|Die drei sind Bildformate, MP3 ist ein Tonformat.
+Neil Armstrong;Buzz Aldrin;Pete Conrad|Juri Gagarin|Die drei standen auf dem Mond, Gagarin umrundete nur die Erde.
+Apollo;Gemini;Sojus|Hubble|Mit den drei Raumschiffen flogen Menschen ins All, Hubble ist ein Teleskop.
+Thermometer;Barometer;Hygrometer|Kilometer|Die drei sind Messgeräte, der Kilometer ist eine Längeneinheit.
+Würfel;Kugel;Pyramide|Quadrat|Die drei sind räumliche Körper, das Quadrat ist flach.
+Io;Europa;Ganymed|Titan|Die drei sind Monde des Jupiters, Titan kreist um den Saturn.
+Diamant;Grafit;Graphen|Quarz|Die drei bestehen aus reinem Kohlenstoff, Quarz aus Silizium und Sauerstoff.
+Albert Einstein;Max Planck;Werner Heisenberg|Isaac Newton|Die drei bekamen den Physiknobelpreis, zu Newtons Zeit gab es ihn noch nicht.
+Dieselmotor;Benzinmotor;Wankelmotor|Elektromotor|Die drei verbrennen Treibstoff, der Elektromotor nicht.
+Windkraft;Wasserkraft;Solarenergie|Erdgas|Die drei sind erneuerbar, Erdgas ist ein fossiler Brennstoff.
+Boeing;Airbus;Embraer|Stadler|Die drei bauen Flugzeuge, Stadler aus dem Thurgau baut Züge.
+Eisen;Nickel;Kobalt|Kupfer|Die drei Metalle werden bei Zimmertemperatur vom Magneten stark angezogen, Kupfer nicht.
+Radiowellen;Mikrowellen;Infrarot|Ultraschall|Die drei sind elektromagnetische Wellen, Ultraschall ist Schall.
+Siri;Alexa;Cortana|Karl Klammer|Mit den drei Assistentinnen kann man reden, die Büroklammer von Microsoft Office blendete nur Text ein.
+121;343;1331|1231|Die drei Zahlen liest man vorwärts und rückwärts gleich.
+Columbia;Discovery;Atlantis|Voyager|Die drei waren Space Shuttles, Voyager heissen zwei unbemannte Sonden.
+Meter;Kilogramm;Sekunde|Liter|Die drei sind Basiseinheiten des internationalen Systems, der Liter nicht.
+Zoll;Meile;Yard|Pint|Die drei messen Längen, mit dem Pint misst man Flüssigkeit.
+Sirius;Wega;Beteigeuze|Andromeda|Die drei sind einzelne Sterne, Andromeda heissen ein Sternbild und eine Galaxie.
+Bluetooth;WLAN;NFC|HDMI|Die drei funken ohne Kabel, HDMI braucht eines.
+Troposphäre;Stratosphäre;Mesosphäre|Biosphäre|Die drei sind Schichten der Atmosphäre, die Biosphäre umfasst alles Leben auf der Erde.
+`);
+fragen('emoji','wissen',`
+Zusammengesetztes Wort|💨🎡|Windrad|Es dreht sich und macht Strom.
+Zusammengesetztes Wort|🌙🚗|Mondauto|Es steht seit den 1970ern ohne Parkbusse herum.
+Begriff|🔥🧱|Firewall|Sie schützt den Computer, man sagt es auf Englisch.
+Begriff|☀️🌑😎|Sonnenfinsternis|Mitten am Tag wird es dunkel.
+Zusammengesetztes Wort|🧲☁️🚆|Magnetschwebebahn|Sie fährt, ohne die Schiene zu berühren.
+Zusammengesetztes Wort|🔥💨🎈|Heissluftballon|Im Januar treffen sich viele davon in Château-d’Oex.
+Zusammengesetztes Wort|👜💡|Taschenlampe|Praktisch im dunklen Keller.
+Begriff|⚫🕳️🌌|Schwarzes Loch|Nicht einmal Licht kommt da wieder raus.
+Zusammengesetztes Wort|🚀🏠👨‍🚀|Raumstation|Dort oben schläft man an der Wand.
+Zusammengesetztes Wort|💧👨‍🍳|Wasserkocher|Ohne ihn dauert der Tee länger.
+Begriff|🔵🦷|Bluetooth|Damit findet der Kopfhörer das Handy, wörtlich übersetzt auf Englisch.
+Zusammengesetztes Wort|💻🦠|Computervirus|Dagegen hilft kein Hustensirup.
+Zusammengesetztes Wort|🔋🚗|Elektroauto|Es braucht eine Steckdose, keine Zapfsäule.
+Zusammengesetztes Wort|⚡🏠⬇️🌍|Blitzableiter|Er sitzt auf dem Dach und wartet aufs Gewitter.
+Begriff|🍎🌳⬇️👨‍🔬|Schwerkraft|Sie hält uns alle am Boden.
+Begriff|🐱📦☠️❓|Schrödingers Katze|Ein Gedankenexperiment aus der Quantenphysik.
+Begriff|🦋➡️🌪️|Schmetterlingseffekt|Kleine Ursache, riesige Wirkung.
+Zusammengesetztes Wort|☀️🕰️|Sonnenuhr|Sie braucht keine Batterie, aber schönes Wetter.
+Zusammengesetztes Wort|⏳⚙️|Zeitmaschine|Bisher gibt es sie nur in Büchern und Filmen.
+Zusammengesetztes Wort|🤖🧹|Putzroboter|Er arbeitet, während du auf dem Sofa liegst.
+Begriff|💥🌌👶|Urknall|So begann vor 13,8 Milliarden Jahren alles.
+Zusammengesetztes Wort|⚛️💪🏭|Atomkraftwerk|In Gösgen steht eines.
+Zusammengesetztes Wort|📄✈️|Papierflieger|Fliegt mit Glück durchs ganze Schulzimmer.
+Zusammengesetztes Wort|👕🫧⚙️|Waschmaschine|Sie frisst angeblich einzelne Socken.
+`);
+fragen('finale','wissen',`
+Welches Element entdeckte man im Sonnenlicht, bevor man es auf der Erde fand?|Helium|1868 fiel eine unbekannte Linie im Sonnenspektrum auf, erst 1895 wies man das Gas auf der Erde nach. Der Name kommt vom griechischen Wort für Sonne.
+Welcher berühmte Dichter war der Vater der Computerpionierin Ada Lovelace?|Lord Byron|Er verliess England, als sie wenige Monate alt war, und sah sie nie wieder.
+Welchen Planeten sagte man per Rechnung voraus, bevor man ihn 1846 im Fernrohr fand?|Neptun|Johann Gottfried Galle fand ihn in Berlin noch am Abend, nachdem der Brief mit Le Verriers Berechnung angekommen war.
+Nach welchem schwedischen Dorf sind gleich vier chemische Elemente benannt?|Ytterby|Yttrium, Ytterbium, Terbium und Erbium verdanken ihren Namen einer Grube auf einer Insel bei Stockholm.
+Welcher Planet wurde als erster mit einem Teleskop entdeckt?|Uranus|Wilhelm Herschel fand ihn 1781 und wollte ihn nach König Georg III. benennen. Ausserhalb Englands kam das schlecht an.
+Welches Metall heisst nach einem Berggeist, weil sein Erz wie Kupfererz aussah, aber keines war?|Nickel|Enttäuschte Bergleute im Erzgebirge schimpften es «Kupfernickel». Den Metallnamen gab ihm 1754 der Schwede Axel Cronstedt.
+Welche Einheit entspricht rund 150 Millionen Kilometern?|Astronomische Einheit|Das ist der mittlere Abstand von der Erde zur Sonne. Neptun ist rund 30 solche Einheiten von ihr weg.
+Für welches englische Wort steht das R in «Laser»?|Radiation|Ausgeschrieben heisst er «Light Amplification by Stimulated Emission of Radiation». Der erste blitzte 1960 in Kalifornien.
+Vor welcher griechischen Insel lag ein über 2’000 Jahre alter Zahnradrechner im Meer?|Antikythera|Schwammtaucher stiessen auf das Wrack. Der Mechanismus zeigte unter anderem Mondphasen und Finsternisse an.
+Welches Element hat seinen Namen vom griechischen Wort für Gestank?|Brom|Neben Quecksilber ist es das einzige Element, das bei 20 Grad flüssig ist.
+Auf welchem Mond gibt es Seen aus flüssigem Methan?|Titan|2005 landete dort die Sonde Huygens. So weit draussen ist sonst noch nie etwas gelandet.
+Aus welchem damals kostbaren Metall besteht die Spitze des Washington Monument von 1884?|Aluminium|Damals kostete es etwa so viel wie Silber. Heute wickeln wir Sandwiches darin ein.
+Welcher Physiker fragte beim Mittagessen, wo denn all die Ausserirdischen seien?|Enrico Fermi|Bis heute heisst der Widerspruch zwischen riesigem Weltall und fehlendem Besuch Fermi-Paradoxon.
+Welches Informatikwort geht auf den Namen des Gelehrten al-Chwarizmi zurück?|Algorithmus|Er lebte im 9. Jahrhundert in Bagdad. Auch das Wort Algebra stammt aus einem seiner Buchtitel.
+Nach welcher deutschen Stadt ist das Element 110 benannt?|Darmstadt|Dort stellte man es 1994 erstmals her. Auch das Bundesland bekam mit Hassium sein eigenes Element.
+Welcher Komet kam in Mark Twains Geburtsjahr und wieder in seinem Todesjahr vorbei?|Halley|Twain hatte es im Jahr zuvor selbst vorausgesagt. Das nächste Mal kommt der Komet 2061.
+Welches Wort heisst auf Griechisch «unteilbar», obwohl man das Ding längst spalten kann?|Atom|Die Idee stammt von griechischen Denkern wie Demokrit, rund 400 Jahre vor Christus.
+Welches Element ist nach dem Titanen benannt, der den Göttern das Feuer stahl?|Promethium|Es ist radioaktiv und kommt in der Natur nur in winzigen Spuren vor.
+Welches chemische Element ist nach der griechischen Mondgöttin benannt?|Selen|Es ähnelt dem Tellur, und das heisst nach dem lateinischen Wort für Erde.
+Unter welchem Namen trat der unbekannte Erfinder des Bitcoins auf?|Satoshi Nakamoto|2011 verabschiedete er sich aus dem Projekt. Die kleinste Bitcoin-Einheit heisst nach ihm Satoshi.
 `);

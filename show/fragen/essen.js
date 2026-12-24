@@ -396,6 +396,46 @@ fragen('blitz','essen',`
 3|Wie heisst die grüne Paste aus Argentinien zum Grillfleisch?|Chimichurri
 3|Wie heisst der süsse, dickflüssige Milchaufstrich aus Südamerika?|Dulce de leche
 3|Aus welcher Wurzel macht man die Perlen im Bubble Tea?|Maniok
+1|Welches Gemüse hängt im Film gegen Vampire am Fenster?|Knoblauch
+1|Welches Gebäck mit Loch mampfen Polizisten in US-Filmen?|Donut
+1|Welches Getränk entsteht, wenn man Milch mit Beeren und Glace mixt?|Milchshake
+1|Welches Gemüse klebt dem Schneemann als Nase im Gesicht?|Rüebli
+1|Welches Insekt sorgt für den Brotaufstrich im Honigglas?|Biene
+1|Welcher Vogel landet in den USA an Thanksgiving im Ofen?|Truthahn
+1|Womit rollst du den Guetzliteig flach?|Wallholz
+1|Wie nennt man den Schaum auf dem frisch gezapften Bier?|Blume oder Krone
+1|Welche Grillspezialität isst man in St. Gallen aus Prinzip ohne Senf?|Bratwurst
+1|Wie heisst die Mahlzeit am Vormittag auf Schweizerdeutsch?|Znüni
+2|Welche gefüllten Teigtaschen sind das Nationalgericht Polens?|Piroggen (Pierogi)
+2|Aus welchem Fleisch macht man Coq au Vin?|Huhn
+2|Welche dicke rote Suppe aus Osteuropa verdankt ihre Farbe den Randen?|Borschtsch
+2|Welche japanische Nudelsuppe schlürft Naruto am liebsten?|Ramen
+2|Welches griechische Gericht schichtet Auberginen und Hackfleisch?|Moussaka
+2|Wie heisst der griechische Dip aus Joghurt, Gurke und Knoblauch?|Tzatziki
+2|Welche scharfe Tomatensauce heisst auf Italienisch «wütend»?|Arrabbiata
+2|Welche Alge hält das Maki zusammen?|Nori
+2|Welche Süssigkeit aus Nougat und Schoggi heisst wie ein Komponist?|Mozartkugel
+2|Welches österreichische Dessert ist ein zerrissener Pfannkuchen mit kaiserlichem Titel?|Kaiserschmarrn
+2|Welche italienischen Mandelguetzli tunkt man in Vin Santo?|Cantucci
+2|Welche frittierten Reiskugeln aus Sizilien heissen wörtlich «kleine Orangen»?|Arancini
+2|Welche Flüssigkeit bleibt übrig, wenn man Rahm zu Butter schlägt?|Buttermilch
+2|Welcher Zuchtpilz heisst auf Französisch einfach «Pilz»?|Champignon
+2|Welcher spanische Rohschinken kommt vom schwarzen Schwein?|Jamón ibérico
+2|Welches Gewürz schmeckt für manche Menschen nach Seife?|Koriander
+2|Welche flambierte Crêpe mit Orangensauce trägt einen Frauennamen?|Crêpe Suzette
+2|Welches schottische Gericht aus Innereien kocht traditionell im Schafsmagen?|Haggis
+2|Welches Dessert aus England besteht aus Schichten von Biskuit, Vanillecreme und Früchten?|Trifle
+2|Welches Tier liefert die Milch für echten Roquefort?|Schaf
+2|Welches Tier liefert die Milch für Mozzarella di Bufala?|Büffel
+3|Welcher Fachbegriff steht für das Anzünden von Alkohol über dem Essen?|Flambieren
+3|Wie heisst das französische Fachwort für alles, was vor dem Kochen bereitgestellt wird?|Mise en place
+3|Wie heissen die Bonitoflocken der japanischen Küche?|Katsuobushi
+3|Welcher Tee mit Milch und Gewürzen kommt aus Indien?|Masala Chai
+3|Welche japanische Zitrusfrucht ist kleiner als eine Orange und würzt gern Ponzu-Sauce?|Yuzu
+3|Welcher Süsswein aus Ungarn reift mit Edelfäule?|Tokajer
+3|Welcher Waadtländer Spitzenkoch wurde von Gault-Millau zum «Koch des Jahrhunderts» ernannt?|Frédy Girardet
+3|Wie heisst das koreanische Pendant zum Maki, wörtlich «Algenreis»?|Gimbap
+3|Welcher kleine Hefekuchen, in Neapel heiss geliebt, wird in Rum getränkt?|Baba
 `);
 fragen('echt','essen',`
 n|Die Hawaii-Pizza wurde auf Hawaii erfunden.|Sie stammt von Sam Panopoulos aus Kanada, 1962.
@@ -428,6 +468,26 @@ n|Öl im Kochwasser verhindert, dass Teigwaren zusammenkleben.|Das Öl schwimmt 
 n|Der German Chocolate Cake ist ein Rezept aus Deutschland.|Er kommt aus den USA und ist nach Samuel German benannt, der eine Backschokolade entwickelte.
 n|Dijon-Senf muss aus Dijon kommen.|Der Name bezeichnet nur ein Rezept und ist nicht geschützt. Senf dieser Art darf fast überall hergestellt werden.
 n|Zitronen enthalten mehr Vitamin C als rote Peperoni.|Rote Peperoni liefern pro 100 Gramm rund 150 Milligramm, Zitronen nur etwa 50. Sauer heisst nicht vitaminreich.
+j|Die Erdnuss ist keine Nuss.|Botanisch ist sie eine Hülsenfrucht und mit Bohnen und Linsen verwandt. Reif wird sie unter der Erde.
+j|Cashewkerne wachsen aussen an einer Frucht, die wie ein kleiner Apfel aussieht.|Der Kern hängt unten am Cashewapfel. In den Anbauländern macht man aus dem Apfel Saft und Schnaps.
+j|Das Wasabi im Sushilokal ist meistens gar kein Wasabi.|Oft ist es gefärbter Meerrettich mit Senf. Echter Wasabi ist teuer und verliert sein Aroma nach dem Reiben schnell.
+j|7Up enthielt ursprünglich ein Medikament gegen Stimmungsschwankungen.|Bis 1948 steckte Lithiumcitrat drin. Auf den Markt kam die Limonade 1929.
+j|Fanta wurde in Deutschland während des Zweiten Weltkriegs erfunden.|Weil der Sirup für Coca-Cola fehlte, mischte man 1940 etwas aus Molke und Apfelresten.
+j|In Worcestershiresauce stecken Sardellen.|Das Original von Lea & Perrins wird mit gesalzenen Sardellen vergoren und ist darum nichts für Vegetarier.
+j|Auf Sardinien gibt es einen Käse mit lebenden Maden.|Er heisst Casu Marzu. Der Verkauf ist verboten, und die Maden können etliche Zentimeter weit springen.
+j|Echter Parmesan ist nicht vegetarisch.|Für Parmigiano Reggiano ist Lab aus Kälbermägen vorgeschrieben.
+j|Ein britisches Gericht musste entscheiden, ob Jaffa Cakes Kuchen oder Guetzli sind.|1991 siegte der Kuchen, was Steuern spart. Ein Argument: Alt wird er hart wie ein Kuchen, ein Guetzli wird weich.
+j|In den USA war geschnittenes Brot einmal verboten.|Im Januar 1943 wollte man im Krieg sparen. Nach rund sieben Wochen und viel Ärger war das Verbot wieder weg.
+n|Im alten Rom gehörten Tomaten zur Alltagsküche.|Sie stammen aus Amerika und kamen erst im 16. Jahrhundert nach Europa. Römische Pasta al pomodoro gab es also nie.
+n|Das Wort «Sushi» bedeutet «roher Fisch».|Es bezieht sich auf den gesäuerten Reis. Sushi gibt es auch ganz ohne Fisch.
+n|In einer Tasse Espresso steckt mehr Koffein als in einer grossen Tasse Filterkaffee.|Pro Deziliter ist der Espresso viel stärker. Aber die Tasse ist winzig, darum gewinnt der Filterkaffee.
+n|Feldmarschall Radetzky brachte das Wiener Schnitzel nachweislich aus Mailand mit.|Die Geschichte ist eine Legende. Panierte Schnitzel kannte man in Wien schon vor ihm.
+n|Beim Kochen verdampft der Alkohol im Essen vollständig.|Nach einer halben Stunde Köcheln ist noch rund ein Drittel da, nach zweieinhalb Stunden etwa fünf Prozent.
+n|Truthahn macht müde, weil er aussergewöhnlich viel Tryptophan enthält.|Poulet enthält etwa gleich viel davon. Müde macht am Festtag eher die riesige Portion.
+n|Kaffeebohnen sind botanisch gesehen Bohnen.|Es sind die Samen einer roten Steinfrucht, der Kaffeekirsche.
+n|Orange Rüebli wurden nachweislich zu Ehren des Hauses Oranien gezüchtet.|Holländer verbreiteten die orange Sorte, aber für die Huldigung an Oranien fehlt jeder Beleg.
+n|Die weisse Haut an der Mandarine sollte man wegen Giftstoffen abziehen.|Sie ist harmlos und enthält sogar Ballaststoffe und Pflanzenstoffe. Sie schmeckt nur etwas fad.
+n|Pommes frites heissen auf Englisch French fries, weil sie nachweislich aus Paris kommen.|Ob sie aus Frankreich oder Belgien stammen, ist bis heute umstritten. Der Name beweist nichts.
 `);
 fragen('bluff','essen',`
 Womit war der Sandwich-Erfinder der Legende nach beschäftigt?|Mit Kartenspielen|Mit Fechten;Mit Geigespielen;Mit einer Belagerung;Mit Schachspielen|Der Earl of Sandwich wollte den Spieltisch nicht verlassen.
@@ -486,6 +546,14 @@ n|Die 5 klassischen Muttersaucen der französischen Küche|Béchamel=Weisse Sauc
 n|Die 4 Hauptzutaten von klassischem Bier|Wasser;Malz=Gerstenmalz=Gerste;Hopfen;Hefe|In den alten Vorschriften von 1516 fehlte die Hefe noch, denn man wusste kaum, was sie macht.
 n|Die 7 Zutaten eines klassischen Pesto alla genovese|Basilikum;Pinienkerne=Pinien;Parmesan=Parmigiano;Pecorino;Knoblauch;Olivenöl=Öl;Salz=Meersalz|Echte Fans zerreiben alles im Marmormörser mit einem Holzstössel.
 n|Die 5 Alkoholsorten in einem Long Island Iced Tea|Wodka=Vodka;Gin;Rum=Weisser Rum;Tequila;Triple Sec=Cointreau=Orangenlikör|Eistee ist keiner drin. Ein Schuss Cola sorgt für die Farbe.
+n|Die 7 Kräuter der Frankfurter Grünen Sosse|Borretsch;Kerbel;Kresse=Gartenkresse;Petersilie=Peterli;Pimpinelle;Sauerampfer;Schnittlauch|Der Name ist seit 2016 geschützt. Dazu gibt es Eier und Kartoffeln.
+n|Die 5 Gewürze im klassischen chinesischen Fünf-Gewürze-Pulver|Sternanis;Fenchel=Fenchelsamen;Zimt=Zimtkassie=Cassia;Nelken=Gewürznelken=Nelke;Szechuanpfeffer=Sichuanpfeffer=Szechuan-Pfeffer|Die Mischung würzt zum Beispiel knusprige Ente.
+n|Die 6 Geschmacksrichtungen der Haribo Goldbären aus Deutschland|Erdbeere=Erdbeer;Apfel;Zitrone;Orange;Himbeere=Himbeer;Ananas|Der Apfel kam erst 2007 dazu. Bis dahin schmeckte der grüne Bär nach Erdbeere.
+n|Die 6 Farben der klassischen M&M’s|Rot;Gelb;Grün;Blau;Orange;Braun|Blau kam erst 1995 dazu, nach einer Abstimmung. Es ersetzte Hellbraun.
+j|Die 5 grössten Kaffeeproduzenten der Welt (2022)|Brasilien;Vietnam;Indonesien;Kolumbien;Äthiopien|Brasilien allein erntet fast ein Drittel des Kaffees der Welt.
+n|Die 4 Zutaten einer klassischen Carbonara, ohne Teigwaren und Salz|Guanciale=Speck=Pancetta;Ei=Eigelb=Eier;Pecorino=Parmesan=Käse;Pfeffer=Schwarzer Pfeffer|Rahm gehört in Rom auf keinen Fall hinein.
+n|Die 9 Hauptallergene, die in den USA auf der Packung stehen müssen|Milch;Eier=Ei;Fisch;Krebstiere=Krustentiere=Crevetten;Nüsse=Baumnüsse=Schalenfrüchte;Erdnüsse=Erdnuss;Weizen;Soja=Sojabohnen;Sesam|Sesam kam erst 2023 als neuntes dazu.
+n|Die 5 Zutaten eines klassischen Mojito, ohne Eis|Rum=Weisser Rum;Limette=Limettensaft;Minze=Pfefferminze;Zucker=Rohrzucker;Sodawasser=Soda=Mineralwasser|Der Drink stammt aus Kuba und wird im Glas nur sanft gestampft.
 `);
 fragen('werbinich','essen',`
 Essen|Ananas|Sie ist keine einzelne Frucht. Sie besteht aus vielen verwachsenen Beeren.|1493 begegnete mir Kolumbus auf Guadeloupe.|Im 18. Jahrhundert war ich in England so kostbar, dass man mich für Feste mieten konnte.|Mein Enzym Bromelain verhindert, dass Gelatine fest wird.|Auf dem Kopf trage ich einen stacheligen Blätterschopf.|Auf der Pizza Hawaii streitet man sich wegen mir.
@@ -493,4 +561,148 @@ Essen|Safran|Er zählt nach Gewicht zu den teuersten Gewürzen der Welt.|Ich wer
 Essen|Toblerone|Sie kam 1908 in Bern auf den Markt.|In meinem Namen steckt ein italienisches Wort für Nougat.|2016 ärgerten sich die Briten über grössere Lücken zwischen meinen Zacken.|Im Flughafenshop bin ich ein Dauerbrenner.|Auf meiner alten Packung war das Matterhorn zu sehen.|Ich bin eine Schoggi aus lauter Dreiecken.
 Essen|Absinth|Er war in der Schweiz von 1910 bis 2005 verboten.|Meine Wiege steht im Val de Travers im Jura.|Pariser Künstler um 1900 waren verrückt nach mir.|Mein Bitterkraut heisst Wermut.|Zu mir gehören kaltes Wasser, oft Zucker und ein gelochter Löffel.|Man nennt mich die grüne Fee.
 Essen|Cervelat|Als die EU 2006 den Import brasilianischer Rinderdärme stoppte, fürchtete die Schweiz um ihre Nationalwurst.|Mein Name geht auf das Hirn zurück, das früher in mir steckte.|Meine Hülle stammt oft von Zebus aus Brasilien.|Nach mir benennt man Promis aus der zweiten Reihe.|Mit Käse, Zwiebeln und Essiggurken lande ich im Salat.|Am 1. August schneidet man mir die Enden ein und hält mich übers Feuer.
+Essen|Spargel|Traditionell endet seine Saison in Deutschland am 24. Juni.|Ludwig XIV. liebte mich so sehr, dass er mich fast das ganze Jahr ziehen liess.|Wer mich isst, riecht es später oft auf dem WC.|Im Dunkeln bleibe ich bleich.|Man sticht mich im Frühling aus der Erde.|Ich bin weiss oder grün und mag Hollandaise.
+Essen|Erdnuss|Nach der Blüte schiebt die Pflanze ihre Fruchtknoten in den Boden.|US-Präsident Jimmy Carter baute mich auf seiner Farm an.|Ich reife unter der Erde, bin aber keine Knolle.|Botanisch gehöre ich zu den Bohnen, auch wenn mein Name anderes behauptet.|Aus mir macht man Butter, die keine Butter ist.|Ich stecke neben Mandarinen im Säckli vom Samichlaus.
+Essen|Honig|Trocken und gut verschlossen hält er sich praktisch unbegrenzt.|Babys unter einem Jahr sollen mich nicht essen.|Ich war schon im Magen, bevor ich ins Glas kam.|Mit Wasser und Hefe werde ich zu Met.|Winnie Puuh kann mir nicht widerstehen.|Fleissige Insekten machen mich aus Nektar.
+Ding|Kaugummi|Finnische Funde aus Birkenpech sind über 5’000 Jahre alt.|Ich war eines der ersten Produkte, die je mit einem Strichcode gescannt wurden.|In Singapur darf man mich seit 1992 nur sehr eingeschränkt verkaufen.|Wer mich verschluckt, hört Märchen über sieben Jahre im Bauch.|Ich klebe gern unter Schulbänken.|Man kaut mich lange und macht Blasen mit mir.
+Figur|Betty Bossi|Eine Zürcher Werbetexterin erfand sie 1956, um Speisefett und Öl zu verkaufen.|Ich habe nie gelebt, bekam aber viel Post.|Mein Vorbild war die Amerikanerin Betty Crocker.|Zuerst erschien ich in einer Gratiszeitung mit Rezepten.|Heute gehöre ich zu Coop.|Mit meinen Kochbüchern gelingt in der Schweiz fast jeder Kuchen.
+Ding|Gabel|Im Mittelalter galt sie in Europa manchen als sündhafter Luxus.|Ich kam später auf den Tisch als meine zwei Kollegen.|In Vevey steht ein Riesenexemplar von mir im Genfersee.|Beim Velo halte ich das Vorderrad.|Ich habe meistens vier Zinken.|Ich liege links neben dem Teller.
+Essen|Croissant|Dass Wiener Bäcker es 1683 nach der Türkenbelagerung erfanden, ist eine Legende.|Mein Vorfahre ist das Kipferl aus Österreich.|Mein Teig wird immer wieder mit Butter gefaltet.|Mein Name bedeutet «zunehmend», wie beim Mond.|In der Schweiz heisse ich meist Gipfeli.|Ich bin das bekannteste Frühstück von Paris.
+Essen|Vanille|Madagaskar liefert den grössten Teil der Welternte.|Meine Mutter ist eine Orchidee.|Die Azteken würzten ihren Kakao mit mir.|Ausserhalb meiner Heimat bestäubt man mich von Hand.|Meine Schote ist lang, schwarz und teuer.|Von mir stammen die schwarzen Pünktchen in der gelblichen Glace.
+Essen|Kokosnuss|Sie ist botanisch eine Steinfrucht.|Ich kann wochenlang im Meer treiben und danach keimen.|John F. Kennedy liess 1943 mit meiner Schale Hilfe holen.|Aus meinen Fasern macht man Fussmatten.|Ich habe drei Keimlöcher, die wie ein Gesicht aussehen.|Ich wachse an Palmen und liefere Milch für Thai-Curry.
+Essen|Zwiebel|Beim Tod von Ramses IV. legte man sie ihm in die Augenhöhlen.|Ein Gas aus meinem Innern bildet auf der Hornhaut Säure.|In Bern bin ich am vierten Montag im November der Star.|Ein russischer Kirchturm sieht oben aus wie ich.|Ich habe viele Häute und kein Herz.|Wer mich schneidet, heult.
+Essen|Trüffel|Er lebt mit Baumwurzeln in einer Partnerschaft.|Früher suchten mich Schweine, heute meist Hunde.|Ich wachse unter der Erde und rieche stark.|Man hobelt mich hauchdünn über Teigwaren.|Alba feiert mich jeden Herbst mit einem Markt.|Ich bin der teuerste Pilz auf der Speisekarte.
+Essen|Rösti|Sie war einst das Frühstück der Berner Bauern.|Ein Graben, den niemand graben musste, trägt meinen Namen.|Über mich streitet man: roh oder gekocht gerieben?|Ich werde in der Pfanne gewendet, am besten mit einem Teller.|Zu Zürcher Geschnetzeltem passe ich perfekt.|Ich bin goldbraun, rund und aus Kartoffeln.
+Ding|Kühlschrank|Albert Einstein und Leó Szilárd liessen in den 1920er-Jahren ein eigenes Modell patentieren.|Meine Vorfahren brauchten Eisblöcke vom Lieferanten.|Hinten gebe ich Wärme ab.|Meine Tür trägt oft Magnete und Kinderzeichnungen.|Niemand weiss sicher, ob mein Licht ausgeht.|Nachts besuchst du mich, um hineinzuschauen und nichts zu finden.
+Essen|Brezel|Sie ist seit Jahrhunderten das Zunftzeichen der Bäcker.|Mein Name kommt vom lateinischen Wort für Arm.|2002 verschluckte sich George W. Bush an einer kleinen Verwandten von mir.|Vor dem Backen bade ich in Lauge.|Am Oktoberfest bin ich riesig.|Ich bin verschlungen und mit grobem Salz bestreut.
+Essen|Zuckerwatte|1904 war sie an der Weltausstellung in St. Louis ein Riesenerfolg.|Ausgerechnet ein Zahnarzt hat meine Maschine miterfunden.|In den USA hiess ich zuerst «Feenseide».|Ich entstehe durch schnelles Drehen und Hitze.|Ich bin fast nur Luft und schrumpfe, wenn ich nass werde.|An der Chilbi klebe ich dir rosa im Gesicht.
+Essen|Chili|Kolumbus hielt sie für eine Art Pfeffer.|Vögel spüren von meiner Waffe nichts und verbreiten meine Samen.|Meine Stärke misst man in Scoville.|Wasser hilft gegen mich kaum, Milch schon eher.|Ich bin klein, oft rot und mit der Peperoni verwandt.|Wer mich isst und dann die Augen reibt, bereut es.
+`);
+fragen('wand','essen',`
+Alles Käse|Rund um den Käselaib|Welcher Käse wird geschmolzen und mit Gschwellti gegessen?|Raclette|Welcher Schweizer Käse wird mit einer Kurbel zu Rosetten geschabt?|Tête de Moine|Aus welchem Land kommt der Halloumi?|Zypern|In welchem Land ist der Manchego zu Hause?|Spanien|Wie heisst die Flüssigkeit, die beim Käsen übrig bleibt?|Molke
+Nudelholz|Italienische Teigwaren|Welche Teigware ist lang, dünn und in Italien nie zerschnitten?|Spaghetti|Wie heissen die Teigplatten, die man mit Hackfleischsauce schichtet?|Lasagne|Welche Teigwaren heissen auf Italienisch «Öhrchen»?|Orecchiette|Welches Getreide steckt in klassischen italienischen Trockenteigwaren?|Hartweizen|Welche Spaghetti mit Loch in der Mitte isst man in Rom gern all’amatriciana?|Bucatini
+Schnell, fettig, gut|Fast Food|Wie heisst der Clown von McDonald’s mit Vornamen?|Ronald|Welche Kette verkauft Poulet im Kübel?|KFC|Welche Sandwichkette heisst wie die New Yorker U-Bahn?|Subway|Welche US-Kette trägt ein rothaariges Mädchen mit Zöpfen im Logo?|Wendy’s|In welchem US-Bundesstaat eröffneten die Brüder McDonald ihr erstes Restaurant?|Kalifornien
+Brotzeit|Brote aus aller Welt|Welches Land ist die Heimat der Baguette?|Frankreich|Welches italienische Brot heisst wörtlich «Pantoffel»?|Ciabatta|Aus welchem Getreide bäckt man Pumpernickel?|Roggen|Wie heisst das geflochtene jüdische Brot zum Schabbat?|Challa|Wie heisst das weiche Milchbrot aus Japan?|Shokupan
+Kein Leben ohne|Kaffee|Welcher Kaffee kommt aus der Siebträgermaschine im winzigen Tässchen?|Espresso|Welche Kaffeesorte ist neben Arabica die zweite grosse und hat mehr Koffein?|Robusta|Welcher Hafen im Jemen gab einem Kaffee mit Schokolade den Namen?|Mokka|Welches Land gilt als Ursprung des Arabica-Kaffees?|Äthiopien|Wie heisst der kleine griechische oder türkische Stielkessel für Mokka auf Türkisch?|Cezve
+Abwarten und …|Tee|Welche Frucht kommt in Schnitzen gern in den Schwarztee?|Zitrone|Wie heisst der knallgrüne japanische Pulvertee?|Matcha|Welcher indische Tee trägt den Namen einer Stadt am Himalaya?|Darjeeling|Wie heisst der halb oxidierte Tee zwischen Grün und Schwarz?|Oolong|Welcher chinesische Tee wird gepresst und reift jahrelang nach?|Pu-Erh
+Im Wein liegt Wahrheit|Rebensaft und Keller|Womit verschliesst man die Weinflasche traditionell?|Korken|Welcher Süsswein ist nach einer Stadt an der Mündung des Douro benannt?|Portwein|Wie heisst der Weinprofi im Restaurant?|Sommelier|Welche Traube steckt im Chianti hauptsächlich?|Sangiovese|Wie heisst der Edelpilz, der Sauternes süss macht?|Botrytis
+Hopfen und Malz|Bier|Wie heisst das Fest in München, an dem Bier in Litern fliesst?|Oktoberfest|Welche irische Biermarke hat eine Harfe im Logo?|Guinness|Welche Stadt gab dem Pils seinen Namen?|Pilsen|In welcher deutschen Stadt trinkt man Kölsch?|Köln|Welches belgische Bier gärt mit wilden Hefen aus der Luft?|Lambic
+Scharf gewürzt|Gewürze und ihre Herkunft|Welches Gewürz bildet mit Salz das klassische Tischpaar?|Pfeffer|Welches Gewürz ist die eingerollte Rinde eines Baums?|Zimt|Welches Gewürz färbt Currymischungen gelb?|Kurkuma|Welches Gewürz ist der getrocknete Samenmantel der Muskatnuss?|Macis|Welches knallrote Gewürz aus dem Nahen Osten schmeckt nach Zitrone?|Sumach
+Schoggiseiten|Schokolade und Kakao|Welche Schoggifigur versteckt man an Ostern im Garten?|Osterhase|Welche Farbe hat die Verpackung von Milka?|Lila|Wie heisst die Creme aus Schokolade und Rahm in Truffes?|Ganache|Welches Land erntet am meisten Kakao?|Elfenbeinküste|Wie heisst die Schoggi-Haselnuss-Masse, die in Turin erfunden wurde?|Gianduja
+Itadakimasu|Essen aus Japan|Wie heisst Fisch auf gesäuertem Reis?|Sushi|Wie heisst die japanische Lunchbox mit Fächern?|Bento|Wie heissen Gemüse und Crevetten im luftigen Ausbackteig?|Tempura|Wie heissen die dicken weissen Weizennudeln?|Udon|Wie heisst die Brühe aus Kombu und Bonitoflocken?|Dashi
+Viva la Tortilla|Essen aus Mexiko|Welche gefüllte, gefaltete Tortilla isst man am Strassenstand aus der Hand?|Taco|Welcher Schnaps wird oft mit Salz und Limette getrunken?|Tequila|In welche Blätter wickelt man Tamales meistens?|Maisblätter|Wie heisst die dunkle Sauce aus Chilis und oft etwas Schokolade?|Mole|Wie heisst das Einweichen von Mais in Kalkwasser?|Nixtamalisation
+Oh là là, Hunger|Französische Küche|Welche Weichtiere isst man in Frankreich mit Kräuterbutter?|Schnecken|Welches Gemüsegericht aus Nizza ist auch ein Pixar-Film?|Ratatouille|Welcher Speckkuchen kommt aus Lothringen?|Quiche|Wie heisst Huhn in Wein geschmort auf Französisch?|Coq au Vin|Wie heisst das Kochen in Fett bei tiefer Temperatur, etwa bei der Ente?|Confit
+Obstsalat extrem|Exotische Früchte|Welche braune Frucht von der Palme hat Wasser im Bauch?|Kokosnuss|Welche Frucht stinkt so, dass Hotels in Asien sie verbieten?|Durian|Welche Frucht ergibt aufgeschnitten sternförmige Scheiben?|Karambole|Welche asiatische Baumfrucht ist die grösste der Welt?|Jackfrucht|Welche rote, haarige Frucht ist mit der Litschi verwandt?|Rambutan
+Geschüttelt, gerührt|Cocktails|Welche Frucht steckt im klassischen Martini am Spiesschen?|Olive|Welcher Cocktail mischt Rum, Kokos und Ananas?|Piña Colada|Welcher brasilianische Schnaps gehört in den Caipirinha?|Cachaça|Welcher rote Bitterlikör gehört mit Gin und Wermut in den Negroni?|Campari|Welcher Cocktail aus Peru und Chile hat Eiweissschaum obendrauf?|Pisco Sour
+Das Gelbe davon|Eier in der Küche|Welches Tier legt das klassische Frühstücksei?|Huhn|Wie heisst ein zusammengeklapptes Eiergericht aus der Pfanne?|Omelette|Wie heissen Eier, die ohne Schale im heissen Wasser garen?|Pochierte Eier|Wie heisst das luftige Dessert aus Eischnee und Zucker, das nach Meiringen benannt sein soll?|Meringue|Wie heisst das Gericht aus Eiern in Tomatensauce aus Nordafrika und Israel?|Shakshuka
+Grünzeug|Gemüse, das Rätsel aufgibt|Welches Gemüse bringt dich beim Schneiden zum Weinen?|Zwiebel|Welches Gemüse höhlt man an Halloween aus?|Kürbis|Welche Farbe bekommt Spargel, wenn er Sonne sieht?|Grün|Welches Wurzelgemüse heisst auch «Winterspargel»?|Schwarzwurzel|Welcher grüne Kohl sieht aus wie ein Fraktal aus spitzen Türmchen?|Romanesco
+Küchenschlacht|Kochgeräte und Werkzeug|Womit siebst du die Teigwaren ab?|Sieb|In welcher runden asiatischen Pfanne rührst du Gemüse?|Wok|Welcher Gemüsehobel heisst wie ein Zupfinstrument?|Mandoline|Wie heisst das Garen im Vakuumbeutel bei tiefer Temperatur?|Sous-vide|Wie heisst das kegelförmige Spitzsieb der Profiköche?|Chinois
+`);
+fragen('reihe','essen',`
+Sortiere die Ketten nach ihrem Gründungsjahr|am ältesten|am neusten|McDonald’s=1940;Burger King=1953;Pizza Hut=1958;Subway=1965;Starbucks=1971
+Sortiere die Getränke nach ihrem Geburtsjahr|am ältesten|am neusten|Schweppes=1783;Coca-Cola=1886;Fanta=1940;Rivella=1952;Red Bull (Österreich)=1987
+Sortiere die Schweizer Süssigkeiten nach dem Marktstart|am ältesten|am neusten|Ovomaltine=1904;Toblerone=1908;Sugus=1931;Ragusa=1942;Kägi fret=1958
+Sortiere die Naschereien nach dem Marktstart|am ältesten|am neusten|Oreo=1912;Snickers=1930;M&M’s=1941;Nutella=1964;Magnum-Glace=1989
+Sortiere nach Kalorien pro 100 Gramm|am wenigsten|am meisten|Gurke=rund 15 kcal;Apfel=rund 52 kcal;Avocado=rund 160 kcal;Mandeln=rund 580 kcal;Olivenöl=rund 880 kcal
+Sortiere nach dem pH-Wert|am sauersten|am wenigsten sauer|Zitronensaft=rund 2,3;Orangensaft=rund 3,7;Schwarzer Kaffee=rund 5;Milch=rund 6,7;Älteres Hühnereiweiss=rund 9
+Sortiere nach dem Wassergehalt|am trockensten|am wässrigsten|Butter=rund 16 %;Brot=rund 37 %;Pouletbrust, roh=rund 75 %;Apfel=rund 86 %;Gurke=rund 95 %
+Sortiere nach Zucker pro 100 Gramm|am wenigsten|am meisten|Zitrone=rund 2,5 g;Erdbeere=rund 5 g;Apfel=rund 10 g;Traube=rund 16 g;Dattel=rund 65 g
+Sortiere nach dem üblichen Alkoholgehalt|am schwächsten|am stärksten|Lagerbier=rund 5 %;Rotwein=rund 13 %;Portwein=rund 20 %;Wodka=rund 40 %;Absinth=rund 60 %
+Sortiere nach Koffein pro Deziliter|am wenigsten|am meisten|Kaffee ohne Koffein=rund 1 mg;Cola=rund 10 mg;Schwarztee=rund 20 mg;Filterkaffee=rund 40 mg;Espresso=rund 210 mg
+Sortiere nach dem Fettgehalt|am magersten|am fettesten|Vollmilch=rund 3,5 %;Kaffeerahm=rund 15 %;Halbrahm=rund 25 %;Vollrahm=rund 35 %;Butter=rund 82 %
+Sortiere die Weinflaschen nach ihrem Inhalt|am kleinsten|am grössten|Normalflasche=0,75 Liter;Magnum=1,5 Liter;Jeroboam=3 Liter;Methusalem=6 Liter;Nebukadnezar=15 Liter
+Sortiere die Gerichte nach ihrem Entstehungsjahr|am ältesten|am neusten|Sachertorte=1832;Pfirsich Melba=um 1893;Caesar Salad=um 1924;Pizza Hawaii=1962;Banoffee Pie=um 1971
+Sortiere die Küchenhelfer nach ihrem Alter|am ältesten|am neusten|Konservendose (Patent)=1810;Geschirrspüler von J. Cochrane=1886;Moka-Kanne von Bialetti=1933;Mikrowellenofen=1947;Nespresso=1986
+Sortiere die Eier nach ihrem Gewicht|am leichtesten|am schwersten|Wachtelei=rund 12 g;Hühnerei=rund 60 g;Gänseei=rund 150 g;Emu-Ei=rund 600 g;Straussenei=rund 1’500 g
+Sortiere die Käselaibe nach ihrem Gewicht|am leichtesten|am schwersten|Camembert=rund 250 g;Tête de Moine=rund 850 g;Appenzeller=rund 7 kg;Gruyère=rund 35 kg;Emmentaler=rund 100 kg
+Sortiere die Schweizer Firmen nach dem Gründungsjahr|am ältesten|am neusten|Cailler=1819;Nestlé=1866;Hero=1886;Migros=1925;Betty Bossi=1956
+Sortiere nach der üblichen Temperatur|am kältesten|am heissesten|Tiefkühler=−18 °C;Kühlschrank=rund 5 °C;Rotwein im Glas=rund 17 °C;Wasser für Grüntee=rund 75 °C;Öl zum Frittieren=rund 175 °C
+Sortiere nach Vitamin C pro 100 Gramm|am wenigsten|am meisten|Apfel=rund 5 mg;Tomate=rund 14 mg;Zitrone=rund 53 mg;Schwarze Johannisbeere=rund 180 mg;Acerola=rund 1’700 mg
+Sortiere nach dem Wasserverbrauch pro Kilo|am wenigsten|am meisten|Tomaten=rund 210 Liter;Äpfel=rund 820 Liter;Reis=rund 2’500 Liter;Poulet=rund 4’300 Liter;Rindfleisch=rund 15’400 Liter
+Sortiere die Filme nach dem Kinostart|am ältesten|am neusten|Frühstück bei Tiffany=1961;Das grosse Fressen=1973;Grüne Tomaten=1991;Chocolat=2000;Ratatouille=2007
+Sortiere die Fast-Food-Klassiker nach ihrem Start|am ältesten|am neusten|Whopper=1957;Big Mac=1967;Egg McMuffin=um 1972;Happy Meal=1979;McFlurry=1995
+`);
+fragen('raus','essen',`
+Kirsch;Williams;Pflümli|Absinth|Die drei sind Obstbrände, Absinth verdankt sein Aroma Kräutern.
+Mozzarella;Burrata;Mascarpone|Feta|Die drei kommen aus Italien, Feta aus Griechenland.
+Penne;Rigatoni;Makkaroni|Fettuccine|Die drei sind Röhren, Fettuccine sind flache Bänder.
+Camembert;Brie;Roquefort|Manchego|Die drei sind französische Käse, Manchego ist spanisch.
+Rüebli;Rande;Pastinake|Kartoffel|Die drei sind Wurzelgemüse. Die Kartoffel ist eine Sprossknolle.
+Wodka;Gin;Rum|Prosecco|Die drei werden gebrannt, Prosecco wird nur vergoren.
+Sencha;Matcha;Assam|Rooibos|Die drei stammen von der Teepflanze, Rooibos von einem südafrikanischen Strauch.
+Ristretto;Lungo;Americano|Cappuccino|Die drei kommen ohne Milch aus.
+Tofu;Sojasauce;Miso|Seitan|In den dreien steckt Soja, Seitan ist Weizeneiweiss.
+Emmentaler;Sbrinz;Appenzeller|Comté|Die drei sind Schweizer Käse, Comté kommt aus Frankreich.
+Riesling;Chardonnay;Sauvignon blanc|Merlot|Die drei sind weisse Traubensorten, Merlot ist eine rote.
+Nigiri;Maki;Temaki|Sashimi|Zu den dreien gehört Reis, Sashimi ist nur Fisch.
+Kaffee;Mate;Guaraná|Hagebuttentee|Die drei enthalten von Natur aus Koffein.
+Hollandaise;Béarnaise;Mayonnaise|Béchamel|Die drei werden mit Eigelb gebunden, Béchamel mit Mehl.
+Paella;Risotto;Biryani|Couscous|Die drei sind Reisgerichte, Couscous ist aus Weizengriess.
+Polenta;Nachos;Popcorn|Bulgur|Die drei sind aus Mais, Bulgur ist aus Weizen.
+Capuns;Maluns;Pizokel|Papet|Die drei sind Bündner Spezialitäten, Papet kommt aus der Waadt.
+Saltimbocca;Ossobuco;Piccata|Caprese|Die drei sind Fleischgerichte, Caprese ist ein Salat aus Tomaten und Mozzarella.
+Mandarine;Pomelo;Limette|Granatapfel|Die drei sind Zitrusfrüchte.
+Himbeere;Brombeere;Erdbeere|Heidelbeere|Die drei sind Rosengewächse und Sammelfrüchte, die Heidelbeere ist eine echte Beere.
+Ingwer;Kurkuma;Galgant|Zimt|Die drei sind Wurzelstöcke, Zimt ist Baumrinde.
+Éclair;Profiterole;Ofenküchlein|Croissant|Die drei sind aus Brandteig, das Croissant aus Plunderteig.
+Lindt;Cailler;Frey|Ritter Sport|Die drei sind Schweizer Schokoladen, Ritter Sport ist deutsch.
+Basilikum;Thymian;Rosmarin|Petersilie|Die drei sind Lippenblütler, Petersilie ist ein Doldenblütler.
+Gazpacho;Vichyssoise;Salmorejo|Minestrone|Die drei isst man kalt, Minestrone klassisch warm.
+Bloody Mary;Moscow Mule;Cosmopolitan|Mojito|In den dreien steckt Wodka, im Mojito Rum.
+Soufflé;Meringue;Pavlova|Panna cotta|Die drei leben vom Eischnee, Panna cotta besteht vor allem aus Rahm.
+Tatar;Carpaccio;Ceviche|Vitello tonnato|Die drei kommen ohne Hitze auf den Teller, das Kalbfleisch im Vitello tonnato wird gegart.
+Kalter Hund;Arme Ritter;Bienenstich|Falscher Hase|Die drei sind süss, der falsche Hase ist ein Hackbraten.
+Cervelat;Wienerli;Lyoner|Salami|Die drei sind Brühwürste, Salami ist eine Rohwurst.
+`);
+fragen('emoji','essen',`
+Redewendung|🧂🍲😈|Jemandem die Suppe versalzen|Wer das tut, verdirbt einem anderen den Plan.
+Redewendung|💔🍅|Treulose Tomate|So nennt man jemanden, der sich nie meldet.
+Redewendung|🔥🥣🔄🗣️|Um den heissen Brei herumreden|Einfach nicht zur Sache kommen.
+Redewendung|🍎⚖️🍐|Äpfel mit Birnen vergleichen|Zwei Dinge, die nicht zusammenpassen.
+Redewendung|🙅🍒🍽️|Mit dem ist nicht gut Kirschen essen|Vorsicht, dieser Mensch ist unangenehm.
+Redewendung|🟡🥚👎|Nicht das Gelbe vom Ei|Es geht so, begeistert aber niemanden.
+Redewendung|🚫👤🍺|Das ist nicht mein Bier|Damit habe ich nichts zu tun.
+Redewendung|👨‍🍳👩‍🍳👨‍🍳🥣👎|Viele Köche verderben den Brei|Zu viele reden mit.
+Redewendung|😖🍏🦷|In den sauren Apfel beissen|Etwas Unangenehmes halt doch tun.
+Redewendung|❤️🚶🍝|Liebe geht durch den Magen|Wer gut kocht, hat bessere Chancen.
+Redewendung|🍬🍞➕🪢|Zuckerbrot und Peitsche|Mal belohnen, mal bestrafen.
+Zusammengesetztes Wort|🥚🧽|Eierschwämmli|Gelber Pilz, in Deutschland heisst er Pfifferling.
+Zusammengesetztes Wort|🦁🦷🥗|Löwenzahnsalat|Manche nennen die Zutat Unkraut.
+Zusammengesetztes Wort|🧊⛰️🥗|Eisbergsalat|Knackig, blass und oft im Burger.
+Zusammengesetztes Wort|🐝🗡️|Bienenstich|Kuchen mit Mandeldecke und Crèmefüllung.
+Zusammengesetztes Wort|⚫🌲🎂|Schwarzwäldertorte|Mit Kirsch, Rahm und Schoggispänen.
+Zusammengesetztes Wort|🐟🥢|Fischstäbchen|Paniert, eckig und meist tiefgekühlt.
+Zusammengesetztes Wort|🪞🥚|Spiegelei|Aus der Pfanne, mit Dotter in der Mitte.
+Zusammengesetztes Wort|🌳🥜|Baumnuss|Sieht geknackt aus wie ein kleines Hirn.
+Zusammengesetztes Wort|🪶🥬|Federkohl|Wurde als Chips und im Smoothie berühmt.
+Zusammengesetztes Wort|🐱👅|Katzenzunge|Dünne Süssigkeit aus Schokolade.
+Zusammengesetztes Wort|🥜🏔️|Nussgipfel|Pausenklassiker aus der Schweizer Bäckerei.
+Zusammengesetztes Wort|🎓🐴🥜🍇|Studentenfutter|Mischung für unterwegs, angeblich gut fürs Hirn.
+Zusammengesetztes Wort|🔥🍰|Flammkuchen|Dünn, knusprig und aus dem Elsass.
+Zusammengesetztes Wort|🐂➰🍲|Ochsenschwanzsuppe|Kräftige Brühe, bei der das hintere Ende zählt.
+Zusammengesetztes Wort|🧈🥨|Butterbrezel|Laugengebäck mit Aufstrich.
+Zusammengesetztes Wort|🧄🍞|Knoblauchbrot|Danach küsst dich keiner mehr.
+Begriff|🔥🐶|Hotdog|Amerikanischer Klassiker, wörtlich übersetzt.
+Begriff|❌🐰|Falscher Hase|Hackbraten mit irreführendem Tiernamen.
+Film|☁️🍝🍔🌧️|Wolkig mit Aussicht auf Fleischbällchen|Ein Erfinder lässt es Essen regnen.
+`);
+fragen('finale','essen',`
+Um welches Gewürz ging es, als die Niederlande 1667 die Insel Run behielten und England New York?|Muskatnuss|Im Frieden von Breda galt das winzige Run in Indonesien als guter Tausch gegen Manhattan.
+Wie heisst der Junge, der 1841 auf Réunion zeigte, wie man Vanille von Hand bestäubt?|Edmond Albius|Er war etwa zwölf und versklavt. Sein Handgriff wird bis heute verwendet.
+Welche Säure macht Rhabarberblätter giftig?|Oxalsäure|Sie steckt in kleinerer Menge auch in den Stängeln und macht die Zähne beim Essen stumpf.
+Von welcher Hülsenfrucht leitet sich der Name des römischen Redners Cicero ab?|Kichererbse|Sie heisst auf Lateinisch «cicer». Laut Plutarch hatte ein Vorfahre eine Kerbe in der Nase, die an sie erinnerte.
+Wie heisst der Baumsaft, aus dem Kaugummi früher gemacht wurde?|Chicle|Schon die Maya kauten ihn. Heute steckt im Kaugummi meist Kunststoff.
+Von welcher Frucht hat das Karat bei Edelsteinen seinen Namen?|Johannisbrot|Griechisch «keration» heisst Hörnchen, so sieht die Schote aus. Ihre Samen dienten als Gewichte.
+Welche Pflanze heisst botanisch «Speise der Götter»?|Kakao|Theobroma ist Griechisch. Den Namen gab ihr der Schwede Carl von Linné.
+Welcher französische Apotheker machte die Kartoffel in seiner Heimat salonfähig?|Parmentier|In der Pariser Métro-Station mit seinem Namen steht er als Statue und überreicht eine Kartoffel.
+Wie hiess die Würzsauce aus vergorenem Fisch, ohne die im alten Rom kaum gekocht wurde?|Garum|Die Fabriken stanken so sehr, dass sie meist am Rand der Städte lagen.
+Welches Enzym aus einer Tropenfrucht macht zähes Fleisch zart?|Papain|Es steckt im Milchsaft unreifer Papayas. In Mittelamerika wickelte man Fleisch schon früh in Papayablätter.
+Wie heisst das Eiweiss der Wunderbeere, das Zitronen süss schmecken lässt?|Miraculin|Die Wirkung hält etwa eine halbe Stunde an, manchmal auch länger. Die Beere selbst schmeckt eher fad.
+Aus welchem winzigen Getreide bäckt man das äthiopische Fladenbrot Injera?|Teff|Die Körnchen sind kaum grösser als Mohnsamen. Der Teig gärt mehrere Tage, daher die Löcher und die Säure.
+Welcher Franzose erfand das Haltbarmachen von Essen in luftdicht verschlossenen Gläsern?|Nicolas Appert|Er bekam 1810 vom Staat 12’000 Francs. Warum es klappte, erklärte erst Pasteur Jahrzehnte später.
+In welchem Land wurde der Apfel Granny Smith gezüchtet?|Australien|Maria Ann Smith fand den Sämling in den 1860er-Jahren in ihrem Garten bei Sydney.
+Welche Bananensorte beherrschte den Weltmarkt, bevor die Cavendish sie ablöste?|Gros Michel|Ein Pilz, die Panamakrankheit, ruinierte bis in die 1960er-Jahre ihre Plantagen.
+Aus welchem Insekt gewinnt man den roten Lebensmittelfarbstoff E 120?|Cochenilleschildlaus|Sie lebt auf Kaktusfeigen. Der Farbstoff Karmin färbt Lippenstifte und Süssigkeiten.
+Welche Hafenstadt gab der Tangerine ihren Namen?|Tanger|Von der marokkanischen Stadt aus wurden die Früchte im 19. Jahrhundert verschifft.
+Welches Geliermittel aus Rotalgen dient Köchen und Bakterienforschern gleichermassen?|Agar-Agar|Auf die Idee fürs Labor kam Fanny Hesse, die es aus ihrer Küche kannte.
 `);

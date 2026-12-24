@@ -443,6 +443,46 @@ fragen('blitz','musik',`
 2|Wie heisst die Stimmlage von Luciano Pavarotti?|Tenor
 2|Welches Benefizkonzert für Äthiopien lief 1985 in London und Philadelphia?|Live Aid
 2|Wie heisst der gesprochene Rhythmusgesang im Hip-Hop?|Rap
+1|Welches Saiteninstrument klemmt man zwischen Kinn und Schulter?|Geige
+1|Wie heisst das Singen vor Publikum mit eingeblendetem Text?|Karaoke
+1|Wie nennt man es, wenn Sänger auf der Bühne nur die Lippen bewegen?|Playback
+1|Welches Instrument besteht aus Becken und mehreren Trommeln?|Schlagzeug
+1|Was fordert das Publikum, wenn das Konzert nicht enden soll?|Zugabe
+1|Wie nennt man ein Stück für zwei Singstimmen?|Duett
+1|Welcher Popstar hat Fans, die sich «Swifties» nennen?|Taylor Swift
+1|Wie heisst ein Lied, mit dem man kleine Kinder ins Bett begleitet?|Schlaflied (Wiegenlied)
+1|Welche Rasseln mit Stiel spielt man meistens paarweise?|Maracas (Rumbarasseln)
+2|Welche US-Stadt gilt als Wiege des Jazz?|New Orleans
+2|Welcher Jazztrompeter hatte den Spitznamen «Satchmo»?|Louis Armstrong
+2|Welcher Musikstil machte «The Girl from Ipanema» berühmt?|Bossa nova
+1|Wie heisst der Tontest kurz vor einem Konzert?|Soundcheck
+2|Wie heisst das improvisierte Singen von Silben im Jazz?|Scat
+2|Welches Schlaginstrument heisst auf Griechisch wörtlich «Holzklang»?|Xylofon
+2|Wie heisst das Pfeifen, wenn das Mikrofon den eigenen Lautsprecher aufnimmt?|Rückkopplung
+2|Welche flache Handtrommel hat Schellen im Rahmen?|Tamburin
+2|Was steckt man in den Trichter einer Trompete, damit sie leiser klingt?|Dämpfer
+2|Welche Handorgel trägt einen Innerschweizer Kanton im Namen?|Schwyzerörgeli
+2|Welches Musikfestival findet jeden Sommer bei Nyon statt?|Paléo
+2|Wie nennt man den Sprung von der Bühne in die Arme der Fans?|Stagediving
+2|Wer komponierte das Ballett «Der Nussknacker»?|Pjotr Tschaikowski
+2|Aus welchem Musical stammt das Lied «Edelweiss»?|The Sound of Music
+2|In welches kleine Instrument summt man hinein, bis es schnarrt?|Kazoo
+2|Welche Berliner Band sang «Du hast»?|Rammstein
+2|Welcher Liedermacher besang die Freiheit «Über den Wolken»?|Reinhard Mey
+1|Wie nennt man das allererste Album einer Band mit einem französischen Wort?|Debüt
+2|Welche zerstrittenen Brüder machten Oasis berühmt?|Gallagher
+2|Welcher Franzose veröffentlichte 1976 das Synthesizer-Album «Oxygène»?|Jean-Michel Jarre
+2|Welcher wummernde Elektrostil aus London machte Skrillex berühmt?|Dubstep
+2|Welche Kanadierin sang 2002 mit Krawatte und Skaterlook «Complicated»?|Avril Lavigne
+3|Welche strenge Form lässt ein Thema nacheinander durch alle Stimmen wandern?|Fuge
+3|Welcher armenische Komponist schrieb den «Säbeltanz»?|Aram Chatschaturjan
+3|Wer sang 1972 «Walk on the Wild Side»?|Lou Reed
+3|Wie heisst der Schlussteil eines Stücks, auf Italienisch wörtlich «Schwanz»?|Coda
+3|Wie heisst ein Klavierstück, das vor allem eine bestimmte Technik übt?|Etüde
+3|Welcher Russe schrieb «Bilder einer Ausstellung»?|Modest Mussorgski
+3|Welcher Russe schrieb das Ballett «Der Feuervogel»?|Igor Strawinsky
+3|Welcher ungarische Tanz beginnt langsam und wird immer wilder?|Csárdás
+3|Wie heisst der wehmütige Gesang aus den Kneipen von Lissabon?|Fado
 `);
 fragen('bluff','musik',`
 Was war laut Vertrag von Van Halen hinter der Bühne strikt verboten?|Braune M&M’s|Rote Kerzen;Bananen;Spiegel;Teppiche|So prüfte die Band, ob der Veranstalter den ganzen Vertrag gelesen hatte.
@@ -493,6 +533,26 @@ n|Die Sängerin Mama Cass erstickte an einem Schinkensandwich.|Neben ihr lag zwa
 n|Der Bandname Kiss ist eine offizielle Abkürzung für «Knights in Satan’s Service».|Das ist ein Gerücht besorgter Eltern. Die Band bestritt immer, dass der Name eine Abkürzung sei.
 n|Auf einem Alphorn spielt man die Töne mit kleinen Grifflöchern.|Es hat weder Löcher noch Ventile. Alle Töne entstehen allein mit Lippen und Atem.
 j|Leo Fender, der Vater der Stratocaster, konnte nicht Gitarre spielen.|Er war gelernter Buchhalter und Radiotechniker. Zum Ausprobieren gab er die Gitarren an Musiker.
+j|Für «Happy Birthday» kassierte ein Musikverlag noch in den 2000er-Jahren Lizenzgebühren.|Erst 2015 kippte ein US-Gericht den Anspruch. Seither darf man es dort auch im Film gratis singen.
+j|Keith Richards von den Rolling Stones verletzte sich 2006 beim Sturz von einem Baum.|Es passierte auf Fidschi. Er musste am Kopf operiert werden, und die Tournee verschob sich.
+j|«Jingle Bells» wurde schon 1965 im Weltall gespielt.|Die Besatzung von Gemini 6 hatte Mundharmonika und Glöckchen an Bord geschmuggelt.
+j|Ringo Starr ist Linkshänder, spielte aber auf einem Schlagzeug für Rechtshänder.|Darum klingen manche seiner Trommelwirbel so eigenwillig.
+j|Die Melodie der US-Hymne gehörte ursprünglich zum Lied eines Londoner Herrenklubs.|Der Klub nannte sich nach Anakreon, einem griechischen Dichter, der gern Wein und Liebe besang.
+j|Auf seinem ersten Album spielte Prince sämtliche Instrumente selbst.|Auf der Hülle von «For You» sind 27 Instrumente aufgeführt. Er war damals 19 Jahre alt.
+j|Die Metalband Napalm Death nahm einen Song auf, der keine zwei Sekunden dauert.|«You Suffer» steht als kürzester Song im Guinness-Buch der Rekorde.
+j|In einer britischen Studie gaben Kühe mit ruhiger Musik mehr Milch als mit schneller.|Der Unterschied betrug 2001 rund drei Prozent. Gespielt wurde unter anderem Beethovens «Pastorale».
+j|Michael Jackson hatte ein Patent auf einen Schuh für unmöglich schräges Vorbeugen.|Der Absatz hakte sich an einem Bolzen im Bühnenboden ein.
+j|Barry Manilow landete mit «I Write the Songs» einen Hit, den er gar nicht geschrieben hat.|Geschrieben hat ihn Bruce Johnston von den Beach Boys.
+n|Mozart komponierte die Melodie von «Morgen kommt der Weihnachtsmann».|Sie stammt aus einem französischen Lied. Mozart schrieb zwölf Variationen darüber.
+n|Beethovens «Für Elise» war schon zu seinen Lebzeiten ein Hit.|Das Stück erschien erst 1867, vierzig Jahre nach seinem Tod.
+n|Die Melodie von «My Way» wurde für Frank Sinatra geschrieben.|Sie stammt vom französischen Lied «Comme d’habitude». Paul Anka schrieb den englischen Text.
+n|Der «Flohwalzer» ist ein Walzer.|Er steht in einem geraden Takt. Dazu im Dreivierteltakt zu tanzen, wird schwierig.
+n|Andy Warhol entwarf das Zungenlogo der Rolling Stones.|Es stammt vom Studenten John Pasche, der dafür zuerst nur 50 Pfund bekam.
+n|Eine normale LP hat pro Seite Hunderte einzelner Rillen.|Es ist meistens eine einzige, die sich spiralförmig nach innen zieht.
+n|«Born in the U.S.A.» ist als Loblied auf Amerika gedacht.|Bruce Springsteen erzählt von einem Vietnam-Veteranen, den seine Heimat im Stich lässt.
+n|Der Dudelsack wurde in Schottland erfunden.|Sackpfeifen gab es schon in der Antike, und sie sind von Spanien bis zum Balkan verbreitet.
+n|Der Schweizerpsalm ist seit der Gründung des Bundesstaats 1848 die offizielle Hymne.|Definitiv wurde er es erst 1981. Vorher sang man «Rufst du, mein Vaterland» zur Melodie der britischen Hymne.
+n|Bach und Händel waren eng befreundet.|Beide kamen 1685 zur Welt, nur rund 130 Kilometer voneinander entfernt, trafen sich aber nie.
 `);
 fragen('bust','musik',`
 Wie viele Pfeifen hat die grösste Orgel der Welt in Atlantic City ungefähr?|33000|Pfeifen|2.2|Nur ein Teil davon ist heute spielbar.
@@ -523,6 +583,14 @@ n|Die 7 Figuren mit eigener Melodie in «Peter und der Wolf»|Peter;Wolf;Vogel;E
 n|Die 10 Tänze im Tanzsport, Standard und Latein|Langsamer Walzer=English Waltz;Tango;Wiener Walzer;Slowfox=Slow Foxtrott;Quickstep;Samba;Cha-Cha-Cha=Cha-Cha;Rumba;Paso doble;Jive|Salsa gehört nicht dazu, obwohl sie fast jede Tanzschule anbietet.
 n|Die 5 Mitglieder der Supergruppe Traveling Wilburys|Bob Dylan;George Harrison;Tom Petty;Roy Orbison;Jeff Lynne|Auf dem ersten Album traten alle unter falschen Namen als Wilbury-Brüder auf.
 n|Die 4 üblichen Blechblasinstrumente im Sinfonieorchester|Horn=Waldhorn;Trompete;Posaune;Tuba=Basstuba|Saxofon und Querflöte glänzen zwar metallisch, zählen aber zu den Holzbläsern.
+n|Die 7 Planeten in Gustav Holsts Orchesterwerk «Die Planeten»|Mars;Venus;Merkur;Jupiter;Saturn;Uranus;Neptun|Die Erde liess Holst weg, und Pluto war noch gar nicht entdeckt.
+n|Die 5 Mitglieder der Backstreet Boys|Nick Carter=Nick;Brian Littrell=Brian;AJ McLean=AJ;Howie Dorough=Howie;Kevin Richardson=Kevin|Benannt ist die Band nach einem Flohmarkt in Orlando.
+n|Die 4 Opern in Wagners «Ring des Nibelungen»|Das Rheingold=Rheingold;Die Walküre=Walküre;Siegfried;Götterdämmerung|Zusammen dauern sie rund 15 Stunden, verteilt auf vier Abende.
+n|Die 7 Stammtöne der C-Dur-Tonleiter|C;D;E;F;G;A;H=B|Im englischen Sprachraum heisst das H schlicht B.
+n|Die 4 Länder, die sich 1969 den Sieg am Eurovision teilten|Spanien;Grossbritannien=Vereinigtes Königreich=England;Niederlande=Holland;Frankreich|Eine Regel für den Gleichstand gab es damals noch nicht.
+n|Die 5 Brüder der ursprünglichen Jackson 5, nach Vornamen|Michael;Jermaine;Tito;Marlon;Jackie|Randy, der jüngste Bruder, ersetzte 1975 Jermaine.
+n|Die 6 klassischen Kostüme der Village People|Polizist;Cowboy;Bauarbeiter;Soldat=GI=Matrose;Biker=Rocker=Ledermann;Indianer=Ureinwohner=Häuptling|«Y.M.C.A.» besingt die Unterkünfte eines christlichen Vereins für junge Männer.
+n|Die 6 grundlegenden Stimmlagen im klassischen Gesang|Sopran;Mezzosopran=Mezzo;Alt;Tenor;Bariton;Bass|Im üblichen vierstimmigen Chor fehlen Mezzosopran und Bariton.
 `);
 fragen('werbinich','musik',`
 Ding|Saxofon|Der Belgier Adolphe Sax benannte es nach sich selbst.|Mein Patent stammt aus dem Jahr 1846.|Ich bin aus Metall, zähle aber zu den Holzblasinstrumenten.|Bill Clinton spielte mich 1992 im Fernsehen.|Charlie Parker und John Coltrane machten mich im Jazz unsterblich.|Lisa Simpson spielt mich im Vorspann der «Simpsons».
@@ -530,4 +598,164 @@ Ding|Musikkassette|Philips stellte sie 1963 an der Funkausstellung in Berlin vor
 Person|Dolly Parton|Das Klonschaf Dolly wurde nach ihr benannt.|Mein Vater soll meinen Geburtshelfer mit einem Sack Maismehl bezahlt haben.|Ich wuchs mit elf Geschwistern in einer Hütte in Tennessee auf.|Ich habe über hundert Millionen Kinderbücher verschenken lassen.|In meiner Heimat trägt ein Freizeitpark meinen Vornamen.|Ich bin die blonde Country-Königin, die «Jolene» anfleht.
 Person|Mani Matter|Er starb 1972 mit 36 Jahren bei einem Autounfall auf dem Weg zu einem Auftritt.|Mit vollem Namen hiess ich Hans Peter.|Tagsüber arbeitete ich als Jurist für die Stadt Bern.|Ich gehörte zu den Berner Troubadours.|Meine Lieder kommen mit Mundart, Witz und einer Gitarre aus.|Ich besang ein Zündhölzli, das fast die ganze Welt in Brand steckt.
 Ding|Alphorn|Mit seinen Naturtönen gibt es einen Ton, der für viele Ohren leicht schief klingt.|Ich habe weder Klappen noch Löcher noch Ventile.|Ich werde meistens aus Fichtenholz gebaut.|Hirten verständigten sich mit mir über weite Distanzen.|In der Werbung für ein Schweizer Kräuterbonbon bin ich ein Star.|Ich bin über drei Meter lang und liege beim Spielen vorne am Boden auf.
+Ding|Triangel|Der Kritiker Eduard Hanslick verspottete Liszts erstes Klavierkonzert ihretwegen als «Triangelkonzert».|Franz Liszt gab mir in einem Klavierkonzert einen grossen Auftritt.|Ich bin aus Metall, aber niemand bläst in mich hinein.|An einer Ecke bin ich offen.|Man hängt mich an einer Schnur auf und schlägt mich mit einem Stäbchen.|Meine Form kennst du aus der Geometrie: drei Ecken, drei Seiten.
+Ding|Dudelsack|Am D-Day 1944 spielte ihn Bill Millin mitten im Beschuss am Strand der Normandie.|Schon Kaiser Nero soll mich gespielt haben.|Mein Vorrat reicht, um beim Einatmen weiterzuklingen.|Neben der Melodie brummen bei mir ständig tiefe Töne mit.|Man klemmt mich unter den Arm und drückt.|In Schottland trägt man zu mir gern Kilt.
+Ding|Discokugel|Schon vor hundert Jahren glitzerte sie in Tanzsälen, lange vor John Travolta.|Meine Karriere begann lange vor den 1970er-Jahren.|Ohne Scheinwerfer bin ich eine Langweilerin.|Madonna stieg 2006 auf der Bühne aus einer Riesenversion von mir.|Ich drehe mich die ganze Nacht, ohne dass mir schwindlig wird.|Ich hänge über der Tanzfläche und bestehe aussen aus lauter kleinen Spiegeln.
+Ding|Theremin|Sein Erfinder Lew Termen führte es sogar Lenin vor.|Ich kam um 1920 in Russland zur Welt.|Ich klinge ein wenig wie eine singende Säge.|In alten Science-Fiction-Filmen begleite ich gern Ausserirdische.|Aus mir ragen zwei Antennen, eine für die Tonhöhe und eine für die Lautstärke.|Man spielt mich, ohne mich zu berühren.
+Ding|Blockflöte|Trotz ihres braven Rufs schrieben Bach und Vivaldi anspruchsvolle Stücke für sie.|Mein Name kommt vom Holzklötzchen in meinem Mundstück.|Auf Englisch heisse ich gleich wie ein Aufnahmegerät.|Im Barock war ich ein ernsthaftes Konzertinstrument.|Mich gibt es heute oft aus Plastik, traditionell aber aus Holz.|Generationen von Schulkindern haben mit mir ihre Eltern geprüft.
+Person|Bob Marley|1976 wurde er zu Hause angeschossen und trat zwei Tage später trotzdem auf.|Ich kam 1945 in einem Bergdorf namens Nine Mile zur Welt.|Fussball liebte ich fast so sehr wie die Musik.|Eric Clapton machte aus einem meiner Lieder einen Nummer-1-Hit.|Meine Band hiess The Wailers.|Ich trug Dreadlocks und machte Reggae weltberühmt.
+Person|Édith Piaf|Bei ihrer Beerdigung 1963 säumten Zehntausende die Strassen von Paris.|Mein Vater war Strassenakrobat.|Entdeckt wurde ich, als ich auf der Strasse sang.|Meine grosse Liebe, ein Boxer, starb 1949 bei einem Flugzeugabsturz.|Ich war sehr klein, meine Stimme dafür riesig, etwa in «La vie en rose».|Man nannte mich den «Spatz von Paris».
+Person|Johnny Cash|Zuerst hiess er nur J. R., weil sich die Eltern nicht auf einen Vornamen einigen konnten.|Als Soldat hörte ich in Bayern sowjetische Funksprüche ab.|Auf dem Feld meiner Eltern pflückte ich als Kind Baumwolle.|Meine zweite Frau June war ebenfalls ein Countrystar.|Zwei meiner berühmtesten Alben nahm ich in Gefängnissen auf.|Man nannte mich «Man in Black».
+Figur|Carmen|Ihr Komponist starb drei Monate nach der Uraufführung und erlebte den Welterfolg nicht mehr.|Erfunden hat mich der Schriftsteller Prosper Mérimée.|Ich arbeite in einer Tabakfabrik.|Ein Soldat verliert wegen mir den Kopf, ich bevorzuge dann aber einen Torero.|Meine berühmteste Arie ist eine Habanera.|Ich bin die Titelheldin der Oper von Georges Bizet, die in Sevilla spielt.
+Person|Céline Dion|Ihren Eurovision gewann sie mit einem einzigen Punkt Vorsprung.|Ich bin das jüngste von vierzehn Kindern.|Meine Muttersprache ist Französisch, Europäerin bin ich aber nicht.|In Las Vegas hatte ich jahrelang meine eigene Show.|2024 sang ich zur Olympia-Eröffnung auf dem Eiffelturm.|Mein grösster Hit begleitet den Untergang der «Titanic».
+Person|Björk|Ihren Nachnamen Guðmundsdóttir braucht sie auf der Bühne nicht.|Mein erstes Album erschien, als ich noch ein Kind war.|Danach sang ich bei den Sugarcubes.|In Cannes wurde ich 2000 als beste Schauspielerin ausgezeichnet.|An den Oscars trug ich 2001 einen Schwan als Kleid.|Ich bin die berühmteste Sängerin Islands.
+Figur|Papageno|An der Uraufführung sang ihn Emanuel Schikaneder, der auch den Text der Oper schrieb.|Für eine Lüge bekomme ich ein Schloss vor den Mund.|Mutig bin ich nicht, dafür esse und trinke ich gern.|Zur Hilfe erhalte ich ein magisches Glockenspiel.|Ich trage Federn und fange Vögel.|Ich komme in Mozarts «Zauberflöte» vor und suche dringend ein Weibchen.
+Figur|Phantom der Oper|Die Figur stammt aus einem Roman von Gaston Leroux.|Eigentlich heisse ich Erik.|Ich verlange, dass die Loge Nummer fünf für mich frei bleibt.|Mein Zuhause liegt an einem unterirdischen See.|Ich verliebe mich in die junge Sängerin Christine.|Mein Gesicht verstecke ich hinter einer Maske, im Musical von Andrew Lloyd Webber nur zur Hälfte.
+Bauwerk|Elbphilharmonie|Ihr Bau wurde rund zehnmal so teuer wie anfangs angekündigt.|Entworfen haben mich Architekten aus Basel.|Mein Unterbau ist ein alter Speicher für Kakao, Tee und Tabak.|Wer zu mir will, fährt mit einer gebogenen Rolltreppe.|Mein Dach sieht aus wie Wellen aus Glas.|Ich bin das berühmte Konzerthaus im Hamburger Hafen.
+Bauwerk|Graceland|Elvis kaufte das Haus 1957. Benannt ist es nach einer Verwandten der früheren Besitzer.|Paul Simon benannte 1986 ein Album nach mir.|Ich habe weisse Säulen und ein Tor mit Noten darauf.|Ein Zimmer von mir ist im Dschungelstil eingerichtet, mit Teppich an der Decke.|Man findet mich in Memphis, Tennessee.|Mein berühmtester Bewohner war Elvis Presley.
+Ort|Abbey Road|Ihr Zebrastreifen steht seit 2010 unter Denkmalschutz.|Ich liege im Londoner Stadtteil St John’s Wood.|An meiner Hausnummer 3 nahm Pink Floyd «The Dark Side of the Moon» auf.|Autofahrer brauchen bei mir Geduld, denn ständig posieren Touristen.|1969 überquerten mich vier Männer im Gänsemarsch, einer davon barfuss.|Die Beatles benannten ein Album nach mir.
+`);
+fragen('wand','musik',`
+Tastenlöwen|Klavier und Verwandte|Welche Farbe haben die kürzeren Tasten eines normalen Klaviers?|Schwarz|Wie nennt man das grosse Klavier mit waagrecht liegenden Saiten?|Flügel|Welcher Jazzpianist trug den Spitznamen «Duke»?|Duke Ellington|Welcher Pole komponierte fast nur fürs Klavier und starb 1849 in Paris?|Frédéric Chopin|Welcher Italiener gilt als Erfinder des Hammerklaviers?|Bartolomeo Cristofori
+Sechs Saiten, ein Plan|Gitarren und Gitarrenhelden|Wie heisst das Plättchen, mit dem man die Saiten anschlägt?|Plektrum|Wer zündete 1967 am Festival in Monterey seine Gitarre an?|Jimi Hendrix|Wie heisst die Klemme am Gitarrenhals, mit der alles höher klingt?|Kapodaster|Welche Firma baut die E-Gitarre «Les Paul»?|Gibson|Welchen Frauennamen gab B. B. King seinen Gitarren?|Lucille
+Vier Pilzköpfe|Die Beatles|Aus welcher Stadt kamen die Beatles?|Liverpool|Wer sass auf den Beatles-Alben meistens am Schlagzeug?|Ringo Starr|Welche Strasse überqueren die Beatles auf einem Albumcover von 1969?|Abbey Road|In welcher deutschen Stadt spielten die Beatles ab 1960 nächtelang in Klubs?|Hamburg|Welcher Schlagzeuger musste 1962 für Ringo Starr gehen?|Pete Best
+Glitzer und Plateau|Rund um ABBA|Aus welchem Land kommt ABBA?|Schweden|Um welches Brettspiel geht es in einem Musical der beiden ABBA-Männer?|Schach|Welcher US-Star baute 2005 ein Stück ABBA in den Hit «Hung Up» ein?|Madonna|In welchem Land kam ABBA-Sängerin Frida zur Welt?|Norwegen|In welcher englischen Stadt gewann ABBA 1974 den Eurovision?|Brighton
+Grüezi Hitparade|Schweizer Pop und Rock|Wer landete in den 1990ern mit «Somebody Dance with Me» einen Hit?|DJ Bobo|Nach welchem Alpenpass heisst eine Hardrockband aus dem Tessin?|Gotthard|Welcher Berner sang mit der SchmetterBand «Alperose»?|Polo Hofer|Mit welchem Duo wurde Dieter Meier durch «Oh Yeah» weltbekannt?|Yello|Welche Taschentuchmarke wehrte sich gegen den Namen einer Zürcher Punkband?|Kleenex
+Zwölf Punkte|Eurovision Song Contest|In welcher Schweizer Stadt stieg der Eurovision 2025?|Basel|Welche Kanadierin gewann 1988 für die Schweiz?|Céline Dion|Welches Land gewann 2022 mit dem Kalush Orchestra?|Ukraine|Wer gewann 1956 den allerersten Eurovision?|Lys Assia|Welches Land gewann 2007 gleich bei der ersten Teilnahme als eigener Staat?|Serbien
+Sterben in Schönschrift|Oper|In welcher Stadt steht das Opernhaus La Scala?|Mailand|Wer komponierte «Die Zauberflöte»?|Mozart|Welche Verdi-Oper spielt im alten Ägypten?|Aida|Wie heisst das Textbuch einer Oper?|Libretto|Aus welcher Oper stammt die Arie «La donna è mobile»?|Rigoletto
+Genies mit Perücke|Barock und Klassik|In welcher Stadt wurde Mozart geboren?|Salzburg|In welcher Stadt war Johann Sebastian Bach Thomaskantor?|Leipzig|Wer schrieb die «Wassermusik» für eine Bootsfahrt auf der Themse?|Georg Friedrich Händel|Wie lautete der Kosename von Mozarts ebenso begabter Schwester?|Nannerl|Welcher Komponist diente Jahrzehnte bei den Fürsten Esterházy?|Joseph Haydn
+Reimemonster|Hip-Hop aus den USA|Welcher Rapper spielt im Film «8 Mile» die Hauptrolle?|Eminem|Welches Trio rappte «Fight for Your Right»?|Beastie Boys|Welcher 1996 erschossene Rapper hiess wie ein Rebell aus Peru?|Tupac Shakur|Welche Gruppe aus New York benannte sich nach einem Kung-Fu-Film?|Wu-Tang Clan|Wessen Party von 1973 gilt als Geburtsstunde des Hip-Hop?|DJ Kool Herc
+Pling und Plong|Instrumente aus aller Welt|In welchem Land ist das Didgeridoo zu Hause?|Australien|Welches Land verbindet man mit der dreieckigen Balalaika?|Russland|Welche Flöte aus vielen Rohren gehört zur Musik der Anden?|Panflöte|Unter welchem Namen wurde das afrikanische Daumenklavier weltweit verkauft?|Kalimba|Wie heisst das Gong-Orchester aus Java und Bali?|Gamelan
+Laut und lauter|Rock und Metal|Welche Band hat eine herausgestreckte Zunge als Logo?|The Rolling Stones|Welcher AC/DC-Gitarrist tritt in Schuluniform auf?|Angus Young|Welche Band schrieb «Enter Sandman»?|Metallica|Welcher Sänger biss 1982 auf der Bühne einer Fledermaus den Kopf ab?|Ozzy Osbourne|Wie heisst das gruselige Maskottchen von Iron Maiden?|Eddie
+Alle Jahre wieder|Weihnachtslieder|Welches Rentier wird für seine rote Nase besungen?|Rudolph|Wer singt «All I Want for Christmas Is You»?|Mariah Carey|Welches Popduo nahm «Last Christmas» auf?|Wham!|Wer singt «Driving Home for Christmas»?|Chris Rea|Welcher Amerikaner komponierte «White Christmas»?|Irving Berlin
+Hüftschwung|Tänze aus aller Welt|Aus welchem Land stammt die Samba?|Brasilien|Wie heisst das Tanzen in Reihen, das man mit Cowboystiefeln verbindet?|Line Dance|Welchen Tanz zeigt Neuseelands Rugbyteam vor dem Spiel?|Haka|In welchem Land entstand der Bachata?|Dominikanische Republik|Welcher polnische Tanz im Dreiertakt inspirierte Chopin zu Dutzenden Stücken?|Mazurka
+Notenlage ernst|Noten und Fachwörter|Wie viele Viertel hat ein normaler Walzertakt?|Drei|Welches Vorzeichen erhöht eine Note um einen Halbton?|Kreuz|Was heisst «piano» auf Deutsch, wenn es über den Noten steht?|Leise|Wie heisst das allmähliche Lauterwerden?|Crescendo|Wie heissen drei gleich lange Noten im Zeitraum von zweien?|Triole
+Damenwahl|Grosse Sängerinnen|Welche Britin benannte Alben nach ihrem Alter, etwa «21»?|Adele|Welche Rocksängerin lebte bis zu ihrem Tod 2023 in Küsnacht?|Tina Turner|Wer trug 2010 an einer Preisverleihung ein Kleid aus Fleisch?|Lady Gaga|Welche Isländerin erschien 2001 im Schwanenkleid an den Oscars?|Björk|Welche Kapverdierin nannte man «barfüssige Diva»?|Cesária Évora
+Schulterpolster-Pop|Hits der 80er und 90er|Wer sang «99 Luftballons»?|Nena|Welche Band sang 1997 «Barbie Girl»?|Aqua|Welche Norweger sangen «Take on Me»?|a-ha|Welche schwedische Band sang «The Final Countdown»?|Europe|Wer sang 1993 «What Is Love»?|Haddaway
+Drehmoment|Tonträger und Technik|Wofür steht die Abkürzung LP?|Langspielplatte|Wie hiess Apples Musikspieler von 2001?|iPod|Welche Firma brachte den Walkman heraus?|Sony|Mit wie vielen Umdrehungen pro Minute läuft eine typische Vinyl-Single?|45|Wie nannte Thomas Edison seine Sprechmaschine von 1877?|Phonograph
+Stimmt so|Instrumente im Orchester|Wer steht vorne und fuchtelt mit einem Stab?|Dirigent|Welches Streichinstrument im Orchester spielt am tiefsten?|Kontrabass|Bei welchem Blechblasinstrument steckt der Musiker die Hand in den Trichter?|Horn|Welchen Titel trägt die Person am ersten Pult der ersten Geigen?|Konzertmeister|Welche tiefere Schwester der Oboe klingt dem Namen nach britisch?|Englischhorn
+`);
+fragen('reihe','musik',`
+Sortiere diese Eurovision-Siegerlieder nach Jahr|am ältesten|am neusten|Waterloo=1974;Ein bisschen Frieden=1982;Ne partez pas sans moi=1988;Satellite=2010;The Code=2024
+Sortiere diese Komponisten nach Geburtsjahr|am ältesten|am neusten|Johann Sebastian Bach=1685;Wolfgang Amadeus Mozart=1756;Giuseppe Verdi=1813;Giacomo Puccini=1858;George Gershwin=1898
+Sortiere diese Erfindungen nach Entstehung|am ältesten|am neusten|Hammerklavier=um 1700;Mälzels Metronom=1815;Saxofon=um 1840;Theremin=um 1920;Moog-Synthesizer=1964
+Sortiere, was wann auf den Markt kam|am ältesten|am neusten|Langspielplatte aus Vinyl=1948;Musikkassette=1963;Walkman=1979;Musik-CD=1982;iPod=2001
+Sortiere diese Alben nach Erscheinungsjahr|am ältesten|am neusten|Abbey Road (Beatles)=1969;Rumours (Fleetwood Mac)=1977;Thriller (Michael Jackson)=1982;Nevermind (Nirvana)=1991;Back to Black (Amy Winehouse)=2006
+Sortiere nach Anzahl Saiten in der üblichen Bauart|am wenigsten|am meisten|Balalaika=3 Saiten;Geige=4 Saiten;Konzertgitarre=6 Saiten;Mandoline=8 Saiten;Konzertharfe=47 Saiten
+Sortiere nach Anzahl Mitglieder in der bekanntesten Besetzung|am wenigsten|am meisten|Daft Punk=2 Mitglieder;Bee Gees=3 Mitglieder;Queen=4 Mitglieder;Spice Girls=5 Mitglieder;BTS=7 Mitglieder
+Sortiere diese Instrumente nach Länge|am kürzesten|am längsten|Piccolo=rund 32 cm;Geige=rund 60 cm;Cello=rund 120 cm;Kontrabass=rund 180 cm;Schweizer Alphorn=rund 340 cm
+Sortiere diese Bands nach Gründungsjahr|am ältesten|am neusten|The Rolling Stones=1962;Queen=1970;U2=1976;Nirvana=1987;Tokio Hotel=2001
+Sortiere diese Musicals nach ihrer Premiere|am ältesten|am neusten|My Fair Lady=1956;Hair=1967;Cats=1981;Mamma Mia!=1999;Hamilton=2015
+Sortiere diese Opern nach ihrer Uraufführung|am ältesten|am neusten|Die Zauberflöte=1791;Der Barbier von Sevilla=1816;Aida=1871;Tosca=1900;Turandot=1926
+Sortiere diese Festivals nach dem Jahr der ersten Ausgabe|am ältesten|am neusten|Bayreuther Festspiele=1876;Salzburger Festspiele=1920;Montreux Jazz Festival=1967;OpenAir St. Gallen=1977;Tomorrowland=2005
+Sortiere diese Songs nach Dauer auf dem Album|am kürzesten|am längsten|Yesterday=2:05 Minuten;Imagine=3:03 Minuten;Billie Jean=4:54 Minuten;Bohemian Rhapsody=5:55 Minuten;Stairway to Heaven=8:02 Minuten
+Sortiere diese Stars nach Geburtsjahr|am ältesten|am jüngsten|Elvis Presley=1935;Elton John=1947;Madonna=1958;Eminem=1972;Billie Eilish=2001
+Sortiere diese Schweizer Lieder nach Entstehung|am ältesten|am neusten|O mein Papa=1939;Grüezi wohl, Frau Stirnimaa!=1969;Campari Soda=1977;Alperose=1985;Bring en hei=2006
+Sortiere diese Instrumente nach ihrem tiefsten Ton|am tiefsten|am höchsten|Kontrabass=rund 41 Hertz;Cello=rund 65 Hertz;Bratsche=rund 131 Hertz;Geige=rund 196 Hertz;Piccolo=rund 587 Hertz
+Sortiere nach Anzahl nummerierter Sinfonien|am wenigsten|am meisten|Johannes Brahms=4 Sinfonien;Pjotr Tschaikowski=6 Sinfonien;Ludwig van Beethoven=9 Sinfonien;Wolfgang Amadeus Mozart=41 Sinfonien;Joseph Haydn=104 Sinfonien
+Sortiere diese Tanzhits nach Erscheinungsjahr|am ältesten|am neusten|The Twist (Chubby Checker)=1960;Y.M.C.A.=1978;Lambada=1989;The Ketchup Song=2002;Gangnam Style=2012
+Sortiere nach dem Start für das Publikum|am ältesten|am neusten|Musiksender MTV=1981;Musiksender Viva=1993;Tauschbörse Napster=1999;Videoportal Youtube=2005;Streamingdienst Spotify=2008
+Sortiere diese Musikfilme nach Kinostart|am ältesten|am neusten|Saturday Night Fever=1977;Dirty Dancing=1987;Sister Act=1992;8 Mile=2002;Bohemian Rhapsody=2018
+Sortiere diese Songs von Queen nach Jahr|am ältesten|am neusten|Killer Queen=1974;We Are the Champions=1977;Another One Bites the Dust=1980;Radio Ga Ga=1984;Innuendo=1991
+`);
+fragen('raus','musik',`
+Pauke;Xylofon;Kastagnetten|Oboe|Die anderen gehören zum Schlagwerk, die Oboe ist ein Holzblasinstrument.
+Querflöte;Fagott;Klarinette|Waldhorn|Die anderen gehören zu den Holzblasinstrumenten, das Waldhorn zum Blech.
+Geige;Bratsche;Cello|Harfe|Die anderen streicht man mit einem Bogen, die Harfe wird gezupft.
+John Lennon;Ringo Starr;George Harrison|Mick Jagger|Die anderen waren Beatles, Mick Jagger ist der Sänger der Rolling Stones.
+Kurt Cobain;Jimi Hendrix;Jim Morrison|Elvis Presley|Die anderen starben mit 27 Jahren. Elvis wurde 42.
+Aida;Rigoletto;La Traviata|Carmen|Die anderen Opern sind von Giuseppe Verdi, «Carmen» ist von Georges Bizet.
+Figaros Hochzeit;Don Giovanni;Così fan tutte|Fidelio|Die anderen Opern sind von Mozart, «Fidelio» ist von Beethoven.
+Cats;Evita;Starlight Express|Mamma Mia!|Die anderen Musicals komponierte Andrew Lloyd Webber. «Mamma Mia!» besteht aus ABBA-Hits.
+Walzer;Menuett;Ländler|Polka|Die anderen Tänze stehen im Dreiertakt, die Polka im Zweiertakt.
+Allegro;Presto;Vivace|Adagio|Die anderen Angaben verlangen ein schnelles Tempo, Adagio ein langsames.
+Fortissimo;Pianissimo;Mezzoforte|Andante|Die anderen regeln die Lautstärke, Andante regelt das Tempo.
+Sopran;Mezzosopran;Alt|Bariton|Die anderen sind klassische Frauenstimmlagen, der Bariton ist eine Männerstimme.
+Züri West;Patent Ochsner;Span|Krokus|Die anderen sind Mundartbands aus Bern. Krokus kommt aus Solothurn und singt englisch.
+Waterloo;Satellite;The Code|Volare|Die anderen gewannen den Eurovision. «Volare» wurde 1958 nur Dritter und trotzdem ein Welthit.
+Céline Dion;Nemo;Lys Assia|Luca Hänni|Die anderen gewannen den Eurovision für die Schweiz. Luca Hänni wurde 2019 Vierter.
+Eric Clapton;Brian May;Keith Richards|Phil Collins|Die anderen sind als Gitarristen berühmt, Phil Collins als Schlagzeuger und Sänger.
+Billie Jean;Beat It;Bad|Purple Rain|Die anderen Hits sind von Michael Jackson, «Purple Rain» ist von Prince.
+Stradivari;Guarneri;Amati|Bechstein|Die anderen waren Geigenbauer aus Cremona, Bechstein baute in Berlin Klaviere.
+Gibson;Fender;Martin|Zildjian|Die anderen sind für Gitarren bekannt, Zildjian für Schlagzeugbecken.
+Bach;Händel;Vivaldi|Chopin|Die anderen sind Komponisten des Barocks, Chopin gehört zur Romantik.
+Spotify;Deezer;Tidal|Shazam|Die anderen streamen ganze Musiksammlungen. Shazam erkennt, welches Lied gerade läuft.
+Reggae;Ska;Dancehall|Bossa nova|Die anderen Stile stammen aus Jamaika, Bossa nova aus Brasilien.
+Samba;Rumba;Jive|Quickstep|Die anderen sind im Tanzsport Lateintänze, der Quickstep ist ein Standardtanz.
+Nirvana;Pearl Jam;Soundgarden|Oasis|Die anderen machten den Grunge aus dem Raum Seattle gross, Oasis den Britpop aus Manchester.
+Gary Barlow;Robbie Williams;Howard Donald|Ronan Keating|Die anderen gehörten zu Take That, Ronan Keating sang bei Boyzone.
+Falco;Udo Jürgens;DJ Ötzi|Herbert Grönemeyer|Die anderen stammen aus Österreich, Herbert Grönemeyer aus Deutschland.
+Rammstein;Die Ärzte;Seeed|Die Toten Hosen|Die anderen Bands kommen aus Berlin, Die Toten Hosen aus Düsseldorf.
+Becken;Gong;Triangel|Bongo|Die anderen klingen, weil Metall schwingt. Beim Bongo schwingt ein Fell.
+`);
+fragen('emoji','musik',`
+Song|👁️🐅|Eye of the Tiger|Boxer Rocky trainiert dazu.
+Song|💛🌊🚢|Yellow Submarine|Die Beatles gehen auf Tauchstation.
+Song|🟣🌧️|Purple Rain|Prince wird nass, und zwar farbig.
+Song|👨🪞|Man in the Mirror|Michael Jackson schaut sich selbst ins Gesicht.
+Song|🤫🌃|Stille Nacht|Dieses Lied kommt aus Österreich und passt zu Kerzenlicht.
+Song|🪜👼|Stairway to Heaven|Led Zeppelin baut etwas zum Hinaufsteigen.
+Song|🖤🐦|Blackbird|Die Beatles besingen einen Vogel.
+Zusammengesetztes Wort|⛪🎹|Kirchenorgel|Sie hat Tasten, Pedale und Hunderte von Pfeifen.
+Song|🏨🌴☀️|Hotel California|Die Eagles checken an der Westküste ein.
+Song|💍🔥|Ring of Fire|Johnny Cash und brennender Schmuck.
+Song|🚀👨|Rocket Man|Elton John hebt ab.
+Song|🔵👞🎸|Blue Suede Shoes|Elvis sorgt sich um seine Füsse.
+Song|🏠🌅|House of the Rising Sun|Das berühmte Gebäude der Animals steht in New Orleans.
+Song|👧☁️💎|Lucy in the Sky with Diamonds|Die Beatles funkeln hoch oben.
+Song|🕯️💨|Candle in the Wind|Elton John sang es 1997 für Prinzessin Diana.
+Song|🍓🌾♾️|Strawberry Fields Forever|Die Beatles auf einem sehr fruchtigen Acker.
+Song|💃👸|Dancing Queen|ABBA bittet eine Monarchin aufs Parkett.
+Song|💵💵💵|Money, Money, Money|ABBA zählt dreimal nach.
+Song|🦁😴🌃|The Lion Sleeps Tonight|Ein Raubtier hat Feierabend.
+Song|🌉🌊😟|Bridge over Troubled Water|Simon und Garfunkel überqueren etwas Unruhiges.
+Song|✊🚪☁️|Knockin’ on Heaven’s Door|Bob Dylan klopft weit oben an.
+Song|👧🔥|Girl on Fire|Alicia Keys braucht die Feuerwehr trotzdem nicht.
+Song|🤠🐴🛣️|Old Town Road|Lil Nas X reitet durch die Charts.
+Song|🚶☀️|Walking on Sunshine|Gute Laune zu Fuss, von Katrina and the Waves.
+Song|💨💧🎸|Smoke on the Water|Ein Brand in Montreux lieferte Deep Purple den Stoff.
+Song|⬆️🌈|Over the Rainbow|Judy Garland sang es im «Zauberer von Oz».
+Song|😮‍💨🌃|Atemlos durch die Nacht|Helene Fischer kommt ins Schnaufen.
+Song|🎹👨|Piano Man|Billy Joel erinnert sich an seine Zeit als Barmusiker.
+Song|3️⃣🤏🐦|Three Little Birds|Bob Marley beobachtet gefiederte Besucher.
+Song|👋🟡🧱🛣️|Goodbye Yellow Brick Road|Elton John verlässt den Weg aus dem «Zauberer von Oz».
+Song|🍽️🐺|Hungry Like the Wolf|Duran Duran mit Raubtierappetit.
+Song|🔟9️⃣8️⃣🚀🔚|The Final Countdown|Die Band heisst wie ein Kontinent.
+Song|👶🦈|Baby Shark|Kinder lieben es, Eltern hören es im Schlaf.
+Begriff|🛼🪨|Rolling Stones|Diese Band rockt seit 1962.
+Begriff|🔫🌹|Guns N’ Roses|Band mit Axl und Slash.
+Begriff|🔴🔥🌶️|Red Hot Chili Peppers|Scharfe Band aus Kalifornien.
+Begriff|🥶▶️|Coldplay|Britische Band mit leuchtenden Armbändern im Publikum.
+Begriff|🦂🎸🇩🇪|Scorpions|Die Band aus Hannover pfeift gern im Wind.
+Begriff|💀👖|Die Toten Hosen|Punkrock aus Düsseldorf.
+Begriff|🧊🐒|Arctic Monkeys|Britische Band mit Tieren aus der Kälte.
+Begriff|🌶️👧👧|Spice Girls|Fünf Britinnen, gut gewürzt.
+Begriff|🏖️👦👦|The Beach Boys|Kalifornische Band mit Surfbrett.
+Begriff|🗼🏨|Tokio Hotel|Band aus Magdeburg mit Zimmern in Japan.
+Zusammengesetztes Wort|⛰️📯|Alphorn|Über drei Meter Schweizer Holz.
+Zusammengesetztes Wort|🌲📯|Waldhorn|Ein Blechblasinstrument mit Heimat zwischen Tannen.
+Zusammengesetztes Wort|🗣️🍴|Stimmgabel|Sie gibt den Ton an und taugt nicht für Spaghetti.
+Zusammengesetztes Wort|🎵🔑|Notenschlüssel|Steht am Anfang der Zeile und öffnet keine Tür.
+Zusammengesetztes Wort|🔔🎲|Glockenspiel|Klingt hell, oft auch vom Turm herunter.
+Zusammengesetztes Wort|👄🪗|Mundharmonika|Passt in die Hosentasche und braucht viel Puste.
+`);
+fragen('finale','musik',`
+Welcher Finne komponierte «Finlandia»?|Jean Sibelius|In seinen letzten rund dreissig Lebensjahren veröffentlichte er fast nichts Neues mehr.
+In welcher Stadt wurde 1742 Händels «Messias» uraufgeführt?|Dublin|Weil der Saal so voll wurde, bat man die Damen, ohne Reifröcke zu kommen.
+Welcher Franzose komponierte die «Gymnopédies»?|Erik Satie|Er kaufte sich auf einen Schlag sieben gleiche Samtanzüge und trug jahrelang nichts anderes.
+Welches Gerät liess Johann Nepomuk Mälzel 1815 patentieren?|Metronom|Beethoven gehörte zu den ersten Komponisten, die damit genaue Tempi angaben.
+Mit welchem Vornamen kam Freddie Mercury zur Welt?|Farrokh|Mit Nachnamen hiess er Bulsara. Freddie nannten ihn schon die Schulkameraden im Internat in Indien.
+Welcher Russe komponierte die Oper «Fürst Igor»?|Alexander Borodin|Er war hauptberuflich Chemiker und starb, bevor die Oper fertig war.
+Welches Instrument spielte Bandleader Glenn Miller?|Posaune|1944 verschwand er mit einem Flugzeug über dem Ärmelkanal. Gefunden wurde er nie.
+Welche Sängerin kam als Anna Mae Bullock zur Welt?|Tina Turner|2013 wurde sie Schweizerin und gab ihren amerikanischen Pass ab.
+Wie heisst ein Mann, der mit ausgebildeter Kopfstimme in Alt- oder Sopranlage singt?|Countertenor|Heute übernehmen solche Sänger oft Barockrollen, die einst für Kastraten geschrieben wurden.
+Welcher Jazzsaxofonist hatte den Spitznamen «Bird»?|Charlie Parker|Er spielte zeitweise auf einem weissen Saxofon aus Kunststoff.
+Welcher Deutsche schrieb die Filmmusik zu «Gladiator» und «Inception»?|Hans Zimmer|Im Videoclip «Video Killed the Radio Star» steht er kurz schwarz gekleidet an den Keyboards.
+Auf welchem kleinen Instrument wurde der Belgier Toots Thielemans zum Weltstar?|Mundharmonika|Sein Spiel hört man auch im Abspann der amerikanischen «Sesamstrasse».
+Wie heisst ein Tonsystem mit nur fünf Tönen pro Oktave?|Pentatonik|Man hört sie sofort, wenn man am Klavier nur die schwarzen Tasten spielt.
+Unter welchem Künstlernamen wurde Sex-Pistols-Bassist Simon John Ritchie bekannt?|Sid Vicious|Namensgeber soll der bissige Hamster von Sänger Johnny Rotten gewesen sein.
+Wie heisst Beethovens einzige Oper?|Fidelio|Er rang so sehr mit dem Werk, dass er dafür vier verschiedene Ouvertüren schrieb.
+Welcher Pianist löste im 19. Jahrhundert eine Fan-Hysterie aus, für die Heine ein Wort erfand?|Franz Liszt|Heinrich Heine nannte den Rummel 1844 «Lisztomanie».
+Welcher Russe liess sich am Vierwaldstättersee die Villa Senar bauen?|Sergei Rachmaninow|Der Name besteht aus den Anfängen von Sergei und Natalja plus dem R des Nachnamens.
+Unter welchem Spitznamen kannte man das New Yorker Viertel der Musikverlage um 1900?|Tin Pan Alley|Das Geklimper der vielen Klaviere soll wie Schläge auf Blechpfannen geklungen haben.
 `);
