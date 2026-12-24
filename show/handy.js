@@ -1,0 +1,194 @@
+// Handys als Eingabegeräte: liest die Bühne aus und schickt jedem Team genau seine Bedienung
+(()=>{
+const HD=new Map();// id -> {f: Teamfarbe als Kennung, zuletzt, gm: Game Master, fuer: spielt für dieses Team ohne Handy, fig: Figur}
+let ws=null,netz=[],timer=0,ids=new WeakMap(),lfd=0,abK=null,ab=new Set(),autoT=0,fernL=[],offenQR=false;
+const kid=el=>{if(!ids.has(el))ids.set(el,++lfd);return ids.get(el)};
+const team=f=>G.teams.findIndex(t=>t.f===f),da=i=>[...HD.values()].some(d=>d.f===G.teams[i]?.f);
+// Mehrere Handys pro Team. th: alle im Team, wach: davon kürzlich benutzt, spielt: wer gerade allein an der Reihe ist (reihum)
+const th=i=>{const l=[];for(const[id,d]of HD)if(d.f!=null&&d.f===G.teams[i]?.f)l.push(id);return l};
+const wach=i=>{const l=th(i),j=performance.now(),a=l.filter(id=>j-HD.get(id).tat<150000);return a.length?a:l};
+const hname=id=>{const d=HD.get(id);return d?d.name||(d.f==null?'Game Master':`Handy ${th(team(d.f)).indexOf(id)+1}`):''};
+const gmId=()=>[...HD].find(([,d])=>d.gm)?.[0]??null,ziel=d=>d.gm&&d.fuer!=null&&team(d.fuer)>=0&&!da(team(d.fuer))?team(d.fuer):d.f==null?-1:team(d.f);
+// Figuren der Handys gehören zum Team. Geht ein Handy weg, bleibt die letzte Figur stehen
+function figNeu(){G.teams.forEach((t,i)=>{const l=th(i).map(x=>HD.get(x).fig).filter(Boolean);if(l.length&&JSON.stringify(l)!==JSON.stringify(t.fig)){t.fig=l;avNeu(i)}})}
+const solo={},braucht=i=>H.solo===i||H.geheim?.t===i||!!H.spiel?.solo||!!$('#stage .pads');
+function spielt(i){const l=th(i);if(l.length<2)return l[0]??null;const s=solo[G.teams[i].f]||(solo[G.teams[i].f]={id:null,an:false});if(!s.an||!l.includes(s.id)){s.id=l[(l.indexOf(s.id)+1)%l.length];s.an=true}return s.id}
+const mehrheit=l=>{const z=new Map();for(const v of l)z.set(v,(z.get(v)||0)+1);return[...z].sort((a,b)=>b[1]-a[1])[0]?.[0]};
+const abVon=new Map(),entw=new Map();// pro Team: wer abgeschickt hat, angefangene Texte
+const und=l=>l.length<2?l.join(''):l.slice(0,-1).join(', ')+' und '+l[l.length-1],fehlt=(i,da)=>und(wach(i).filter(x=>!da.has(x)).map(hname));
+// Tipps im Team: Jedes Handy zeigt den anderen, was es denkt. Eingeloggt wird gemeinsam, sobald alle dasselbe antippen oder jemand einloggt
+const TIPP=new Set(['abcd','liste','wette','verteil','wahl']),tipps=new Map(),ideen=new Map();
+const topf=(M,f,k)=>{let t=M.get(f);if(!t||t.k!==k)M.set(f,t={k,m:new Map()});for(const x of[...t.m.keys()])if(HD.get(x)?.f!==f)t.m.delete(x);return t};
+const einig=(i,t)=>{const l=wach(i);if(!l.length||!l.every(x=>t.m.has(x)))return;const v=t.m.get(l[0]);return l.every(x=>t.m.get(x)===v)?v:undefined};
+function festlegen(i,g,v,id){const f=G.teams[i].f;if(g.art==='wahl'){const b=$$(`[data-t="${i}"][data-o]`,letztes('.vote'))[v];if(!b)return;b.closest('.vt').classList.add('verdeckt');b.click();fertig(i)}else H.spiel?.an(i,{t:g.art,k:g.k,v,e:topf(tipps,f,g.k).e??g.e},id)}
+// Das Feld für ein Handy, bei mehreren im Team mit den Tipps und Ideen der anderen
+function feld(i,id){const g=feld0(i,id);if(!g)return g;const f=G.teams[i].f,s=SPK.get(f+'|'+g.k),z=SPI.get(f);if(s?.weg)g.weg=s.weg;if(s?.t)g.spick=s.t;if(z&&z.k===g.k)g.spion=`${G.teams[z.z].n}: ${antwortVon(z.z)}`;return g}
+/* Spickzettel und Spion */
+const SPK=new Map(),SPI=new Map(),RUND=new Set(['abcd','liste','wette','verteil','wahl','text','zahl']),rd=v=>{const e=10**Math.max(0,Math.floor(Math.log10(Math.abs(v)||1))-1);return num(Math.abs(v)<10?Math.round(v*10)/10:Math.round(v/e)*e)};
+function spick(i){const g=roh(i);if(!g||!RUND.has(g.art)||g.best)return null;const key=G.teams[i].f+'|'+g.k;if(SPK.has(key))return null;const c=H.spiel?H.spiel.richtig:H.richtig;
+ if(g.l&&Number.isInteger(c)&&g.l.length>2&&!(g.v>=0&&g.art!=='wahl'))return()=>SPK.set(key,{weg:mix(g.l.map((_,j)=>j).filter(j=>j!==c&&!g.l[j].z)).slice(0,g.l.length>3?2:1)});
+ if(g.art==='zahl'&&H.schaetz?.a>0)return()=>{const{a,u}=H.schaetz,jahr=Number.isInteger(a)&&a>1000&&a<2100&&!u,r=Math.random;SPK.set(key,{t:jahr?`Zwischen ${a-5-Math.round(r()*35)} und ${a+5+Math.round(r()*35)}`:`Zwischen ${rd(a*(.5+r()*.4))} und ${rd(a*(1.1+r()*.8))}`})};return null}
+function antwortVon(j){const q=roh(j);if(!q)return'…';const f=G.teams[j].f,t=tipps.get(f),n=v=>typeof q.l[v]==='string'?q.l[v]:q.l[v]?.t;if(q.art==='verteil')return(q.v||[]).map((x,y)=>x?`${x}× ${n(y)}`:'').filter(Boolean).join(', ')||'noch nichts gesetzt';if(q.l&&q.v>=0)return n(q.v);if(q.l&&t?.k===q.k&&t.m.size)return n(mehrheit(t.m.values()))+', noch nicht eingeloggt';const w=abVon.get(f)?.v||[...(ideen.get(f)?.k===q.k?ideen.get(f).m.values():[])].at(-1);return w?`«${w}»`:'überlegen noch'}
+function feld0(i,id){const g=roh(i,id);if(!g||th(i).length<2)return g;const f=G.teams[i].f;
+ if(g.art==='text'||g.art==='zahl'){g.ideen=[...topf(ideen,f,g.k).m].filter(([x,v])=>x!==id&&v).map(([x,v])=>({n:hname(x),v}));return g}
+ if(!TIPP.has(g.art)||g.best)return g;const t=topf(tipps,f,g.k),l=[...t.m];g.viele=1;g.tipps=l.map(([x,v])=>({v,n:hname(x),du:x===id}));if(g.art==='verteil')return g;
+ if(g.art==='wahl'&&!g.ab)g.v=-1;if(g.art==='wette')g.e=t.e??g.e;
+ const andere=l.filter(([x])=>x!==id).map(([x])=>hname(x)),rest=fehlt(i,t.m);
+ g.wir=g.v>=0?g.art==='wette'?'Eure Wette steht. Einigt ihr euch neu, wechselt sie.':g.art==='wahl'?'Euer Team hat eingeloggt. Ihr könnt noch wechseln.':'Euer Team hat eingeloggt!':!l.length?'Tipp an, was du denkst. Dein Team sieht es sofort.':!t.m.has(id)?`${und(andere)} ${andere.length>1?'haben':'hat'} schon einen Tipp. Und du?`:rest?`Dein Tipp ist da. ${rest} ${rest.includes(' und ')?'überlegen':'überlegt'} noch.`:'Ihr seid euch noch nicht einig!';return g}
+const halt=new Set();let haltK='';// Handys, die das Spiel beenden wollen
+const noetig=()=>Math.floor([...HD.values()].filter(d=>team(d.f)>=0).length/2)+1;
+function beenden(){halt.clear();if(offen())zu();abbruch()}
+const RG={echt:['Ihr seht eine Behauptung und beratet euch leise.','Tippt auf dem Handy, ob sie stimmt.','Pro Treffer 100 Punkte, ab drei in Folge gibt es Extrapunkte.'],boss:['Alle gemeinsam gegen einen Boss. Jede richtige Antwort macht Schaden.','Wählt auf dem Handy 1 bis 4. Richtig bringt 50, 100 oder 150 Punkte.','Fällt der Boss, bevor die Runden um sind, bekommen alle 200 Punkte extra.'],hoelle:['Schnelle Minispiele, alle gleichzeitig.','Pro Team spielt ein Handy. Habt ihr mehrere, wechselt ihr euch ab.','Platz eins bringt 300 Punkte, dahinter gibt es je nach Teamzahl 200 und 100.'],arena:['Alle Teams spielen live gegeneinander, jedes mit einem einzigen Knopf. Mehrere Handys im Team wechseln sich ab.','Sechs verschiedene Spiele, die Regeln kommen jeweils davor.','Platz eins bringt 300 Punkte. Schaut auf den Fernseher, der Daumen bleibt auf dem Handy.'],
+tempo:['Vier Antworten, eine stimmt. Tippt sie auf dem Handy an.','Je schneller, desto mehr Punkte: von 150 bis 50. Habt ihr mehrere Handys, zeigt euch gegenseitig eure Tipps und werdet euch schnell einig.','Ab drei in Folge gibt es 50 extra. Die letzte Frage zählt doppelt.'],
+fall:['Ihr startet mit zehn Jetons und verteilt sie auf dem Handy auf die Antworten. Mindestens eine Falltür muss leer bleiben.','Falsche Falltüren gehen auf, und die Jetons darauf sind weg.','Was am Ende übrig ist, bringt 50 Punkte pro Jeton.'],
+flunker:['Unglaubliche Tatsachen, bei denen ein Stück fehlt. Erfindet auf dem Handy eine Lüge, die echt klingt.','Danach sucht jedes Team die Wahrheit. Gefunden gibt 200 Punkte.','Für jedes Team, das auf eure Lüge hereinfällt, bekommt ihr 100.'],
+krakel:['Reihum zeichnet ein Team auf dem Handy, mit mehreren Handys sogar gemeinsam. Alle sehen es live.','Die anderen buzzern: Wer es zuerst erkennt, holt 200 bis 100 Punkte.','Das zeichnende Team bekommt dann auch 100 und entscheidet, ob die Antwort stimmt.'],
+bombe:['Die Bombe tickt, und eine Kategorie steht auf dem Bildschirm.','Wer sie hat, sagt ein passendes Wort und drückt auf dem Handy. Dann hat sie das nächste Team.','Explodiert sie bei euch, verliert ihr 100 Punkte. Alle anderen bekommen 50.'],
+top:['Reihum tippt jedes Team etwas ein, das auf der Liste steht.','Je schwieriger der Platz, desto mehr Punkte.','Zwei Leben pro Team. Falsch oder zu langsam kostet eines.'],
+euch:['Wer passt am besten? Jedes Handy stimmt geheim für eine Person.','Wer die meistgewählte Person trifft, holt 50 Punkte fürs eigene Team.','Erzählt die gewählte Person eine Geschichte dazu, gibt es 100 Punkte extra.'],
+kuh:['Sechs Kühe, ein Ziel, null Ehrgeiz. Setzt auf dem Handy auf eure Favoritin.','Gewinnt sie, bekommt ihr euren Einsatz mal Quote.','Während des Rennens hämmert ihr auf den Buzzer, um sie anzufeuern. Das hilft wirklich. Ein bisschen.']};
+const EMO=['😂','🔥','👏','😱','🐮','💩'];
+H={geheim:null,text:null,spiel:null,solo:null,letzter:'',letzteFig:null,richtig:null,schaetz:null,spick,
+ spion:(i,z)=>SPI.set(G.teams[i].f,{z,k:roh(i)?.k}),gleicheRunde:(i,j)=>{const a=roh(i),b=roh(j);return!!a&&!!b&&a.k!==undefined&&a.k===b.k&&RUND.has(a.art)&&RUND.has(b.art)&&!a.best},
+ fx:(z,o)=>th(z).forEach(x=>sende(x,{fx:o})),leute:()=>[...HD].filter(([,d])=>team(d.f)>=0).map(([id,d])=>({id,i:team(d.f),f:d.f,name:d.name||hname(id),fig:d.fig||null})),gm:()=>{const x=gmId();return x===null?null:hname(x)},einladung,zahl:i=>th(i).length,wach,name:hname,fehlt,
+ // Läuft die Zeit ab, zählt der häufigste Tipp im Team, bei Gleichstand der erste
+ tippen:i=>{const g=roh(i),t=tipps.get(G.teams[i].f);return g&&t&&t.k===g.k&&t.m.size&&['abcd','liste','wette'].includes(g.art)?{t:g.art,k:g.k,v:mehrheit(t.m.values()),e:t.e??g.e}:null},
+ wer:i=>th(i).length>1?hname(spielt(i)):'',ctl:()=>ctl(),alle:()=>G.teams.length>0&&G.teams.every((_,i)=>da(i)),da,neu,regeln:s=>H.alle()&&(s.id!=='euch'||H.leute().length>2)?RG[s.id]:null,
+ // Finale: Vorschlag anhand der getippten Antwort, entschieden wird am PC oder per Fernbedienung
+ urteil(a,w){const el=$$('.vote').at(-1);if(!el)return;el.dataset.nurhost=1;neu();if(!w)return;G.teams.forEach((t,i)=>{const x=(w[t.f]||'').trim(),v=$$('.vt',el)[i],p=document.createElement('p');p.className='getippt';p.textContent=x?`«${x}»`:'keine Antwort';v.querySelector('b').after(p);$(`[data-t="${i}"][data-o="${passt(x,a)?0:1}"]`,el)?.click()});add('<p class="fact">Vorschlag der Show. Korrigiert, was nicht stimmt, dann verteilt die Punkte.</p>')}};
+const norm=s=>s.toLowerCase().replace(/ß/g,'ss').replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\b(der|die|das|den|dem|ein|eine|einen|the|a|an|le|la|les|il)\b/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
+function abstand(a,b){let v=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const n=[i];for(let j=1;j<=b.length;j++)n[j]=Math.min(n[j-1]+1,v[j]+1,v[j-1]+(a[i-1]!==b[j-1]));v=n}return v[b.length]}
+function passt(x,a){const n=norm(x);if(!n)return false;const t=[a,a.replace(/\(.*?\)/g,''),...a.split(/\s*(?:\/|,|\boder\b|\(|\))\s*/)].map(norm).filter(Boolean);return t.some(z=>{if(z===n||z.replace(/ /g,'')===n.replace(/ /g,''))return true;if(/^\d+$/.test(z)||/^\d+$/.test(n))return false;if(n.length>=4&&(` ${z} `.includes(` ${n} `)||` ${n} `.includes(` ${z} `)))return true;return z.length>=5&&abstand(z,n)<=(z.length>8?2:1)})}
+H.passt=passt;
+const txt=e=>{if(!e)return'';const c=e.cloneNode(true);c.querySelectorAll('kbd,svg').forEach(x=>x.remove());return c.textContent.replace(/\s+/g,' ').trim()};
+const frage=()=>txt($('#stage .q:not([aria-label])')).slice(0,260);
+const kat=c=>{const s=c.querySelector('span').cloneNode(true);s.querySelector('small')?.remove();return txt(s)};
+const EING=/^(Auflösen|Abstimmen|Wetten schliessen|Hände bereit|Einsätze stehen|Angriff!|Punkte verteilen)$/,eing=()=>ctlEl().some(b=>EING.test(txt(b)));
+const letztes=s=>$$('#stage '+s).at(-1);
+// Was sieht Team i gerade auf dem Handy?
+function roh(i,id){const f=G.teams[i].f,on=!!tm(i)?.classList.contains('on'),mehr=th(i).length>1,ich=()=>!mehr||id===undefined||spielt(i)===id,wer=()=>hname(spielt(i));
+ if(offen())return{art:'pause'};
+ if(G.phase==='start')return{art:'lobby',setup:!!$('.setup')};
+ if(G.phase==='ende')return{art:'ende'};
+ if(H.spiel){const s=H.spiel.feld(i,id);if(s)return H.spiel.solo&&s.art!=='schau'&&!ich()?{art:'schau',t:`${wer()} spielt für euch`,s:'Helft mit und ruft, was ihr gesehen habt!'}:s}
+ if(H.geheim){const g=H.geheim;if(g.t===i&&!ich())return{art:'schau',t:`${wer()} ${g.no?'erklärt':'spielt vor'}`,s:'Ihr ratet. Ruft laut, was es sein könnte!'};if(g.t===i)return{art:'geheim',du:mehr,k:'g'+g.k,w:g.w,no:g.no||[],ctl:ctl()};if(g.no)return{art:'waechter',k:'w'+g.k,w:g.w,no:g.no,ctl:ctl().filter(c=>c.c==='no'),wer:G.teams[g.t].n};return{art:'schau',t:`${G.teams[g.t].n} ist dran`}}
+ if(H.solo===i&&mehr)return ich()?{art:'dran',t:'Du bist dran!',s:'Gleich steht der Begriff nur auf deinem Handy.'}:{art:'schau',t:`${wer()} ist dran`,s:'Ihr dürft gleich raten.'};
+ if(H.text)return{art:'text',k:'t'+H.text.k,q:frage(),ab:ab.has(f),wir:geschickt(f,id)};
+ if(DR.size){const p=$(`.pad[data-p="${i}"]`);if(p&&!ich())return{art:'schau',t:`${wer()} spielt für euch`,s:'Anfeuern! Nächstes Mal ist jemand anderes dran.'};return{art:'buzz',k:p?'pad':'buzz',spiel:!!p,aus:tm(i)?.classList.contains('off')||!!p?.classList.contains('done'),s:p&&txt($('.pv',p))!==G.teams[i].k?txt($('.pv',p)):''}}
+ if(mehr&&$('#stage .pads'))return ich()?{art:'schau',t:'Du spielst für euer Team!',s:'Schau auf den Fernseher, der Daumen bleibt hier.'}:{art:'schau',t:`${wer()} spielt für euch`,s:'Anfeuern! Nächstes Mal ist jemand anderes dran.'};
+ const bz=$('.buzzed');if(bz)return on?{art:'dran',t:'Ihr seid dran!',s:'Sagt eure Antwort laut.'}:{art:'schau',t:`Antwort von ${txt(bz)}`};
+ const so=$('.sort');if(so&&!so.dataset.zu)return on?{art:'sort',k:'s'+kid(so),q:txt($('#stage h3')).replace(G.teams[i].n+': ',''),von:txt($$('.end')[0]),bis:txt($$('.end')[1]),l:[...so.children].map(li=>({x:li.dataset.x,t:txt($('span',li))}))}:{art:'schau',t:'Die anderen sortieren',s:'Verwirren ist erlaubt.'};
+ const wa=$('.wand');if(wa)return on?{art:'wand',k:'w'+kid(wa),c:$$('.c',wa).map((c,x)=>({n:kat(c),l:$$(`[data-f^="${x}-"]`,wa).map(b=>({f:b.dataset.f,p:txt(b),z:b.disabled}))}))}:{art:'schau',t:'Ein anderes Team wählt',s:'Danach dürfen alle buzzern.'};
+ const ki=$('.kisten');if(ki&&(ki.querySelector('button:enabled')))return on?{art:'kisten',k:'k'+kid(ki),l:$$('button',ki).map(b=>b.disabled),s:txt($('#lt')),topf:txt($('#tp')),ctl:ctl()}:{art:'schau',t:'Ein anderes Team öffnet Kisten'};
+ const w18=$('.wahl18');if(w18)return on?{art:'karten',k:'c'+kid(w18),l:$$('[data-f]',w18).map(b=>({f:b.dataset.f,t:txt(b.children[0]),p:txt(b.children[1])}))}:{art:'schau',t:'Ein anderes Team wählt eine Karte'};
+ const es=letztes('.est');if(es&&eing()){const k='e'+kid(es),inp=[...es.querySelectorAll('input')].find(x=>x.id.slice(1)===String(i)||x.id==='er'+i);
+  if(inp){const r=inp.type==='range';return{art:r?'regler':'zahl',k,q:r?txt($('#stage h2')):frage()||txt($('#stage .pts')),max:r?+inp.max:0,v:inp.value,e:txt($('#stage .fact b')).replace(/\.$/,''),ab:ab.has(f),wir:r?'':geschickt(f,id)}}
+  const stk=es.querySelector(`.te[data-i="${i}"] .stk`);if(stk)return{art:'wahl',k,q:'Euer Einsatz',l:[...stk.children].map(txt),v:[...stk.children].findIndex(b=>b.getAttribute('aria-pressed')==='true'),best:1,ab:ab.has(f)}}
+ const vo=letztes('.vote');if(vo&&!vo.dataset.nurhost&&eing()){const k='v'+kid(vo),o=$$(`[data-t="${i}"][data-o]`,vo);if(o.length){const an=$$('.ant div');return{art:'wahl',k,q:frage(),l:o.map((b,j)=>an[j]?txt($('b',an[j]))+'  '+txt(an[j]).slice(txt($('b',an[j])).length).trim():txt(b)),v:o.findIndex(b=>b.getAttribute('aria-pressed')==='true'),ab:ab.has(f)}}
+  const n=$(`[data-t="${i}"][data-n="1"]`,vo);if(n)return{art:'zaehl',k,q:frage(),t:'Wie viele von euch haben auf die meistgewählte Person gezeigt?',v:+txt($('.ct',n.parentNode)),ab:ab.has(f)}}
+ if($('#stage .hub'))return{art:'studio',jk:$('#stage .jks')?MULT.filter(x=>G.teams[i].jk?.[x]).map(x=>({x,n:G.teams[i].jk[x],an:G.teams[i].j===x})):null,s:txt($('#stage .gleich h2'))};
+ if(on)return{art:'dran',t:'Ihr seid dran!',s:''};
+ return{art:'schau',t:'Schaut auf den Fernseher'}}
+const geschickt=(f,id)=>{const x=abVon.get(f);return x&&x.id!==id&&HD.has(x.id)?`${hname(x.id)} hat «${x.v}» für euch abgeschickt. Ihr könnt noch ändern.`:''};
+const ctlEl=()=>$$('#ctl button').filter(b=>!b.hidden);
+const ctl=()=>ctlEl().map((b,n)=>({n,l:txt(b),c:/\bok\b/.test(b.className)?'ok':/\bno\b/.test(b.className)?'no':/\bp\b/.test(b.className)?'p':'',z:b.disabled}));
+// Alles, was der Game Master gerade antippen kann. g: Gruppe, t: Team, zu dem der Knopf gehört
+function fern(){const l=[],art=b=>/\bok\b/.test(b.className)?'ok':/\bno\b/.test(b.className)?'no':/\bp\b/.test(b.className)?'p':'',zu=(b,g,t,c,f)=>l.push({b,g,l:t||txt(b),c:c||'',z:!!b.disabled,t:f}),an=b=>b.getAttribute('aria-pressed')==='true'?'an':'';
+ if(offen()){$$('#over [data-a]').forEach(b=>zu(b,'dialog','',art(b)));return l}
+ ctlEl().filter(b=>!['zur','wei'].includes(b.id)).forEach(b=>zu(b,'haupt','',art(b)));
+ if(G.phase==='start'){const n=$('#neu');if(n)zu(n,'haupt','','p');const f=$('#fort');if(f)zu(f,'haupt');return l}
+ const tf=b=>G.teams[b.dataset.t]?.f;
+ $$('#stage .vote[data-nurhost] [data-o]').forEach(b=>zu(b,'wert','',an(b),tf(b)));
+ $$('#stage .vote button[data-t]:not([data-o]):not([data-n])').forEach(b=>zu(b,'wahl',G.teams[b.dataset.t].n,an(b),tf(b)));
+ $$('#stage .step [data-d]').forEach(b=>zu(b,'mehr',+b.dataset.d>0?`Eine Hand mehr (${txt($('#stage .step output'))})`:'Eine Hand weniger'));
+ $$('#stage .stufe button').forEach(b=>zu(b,'mehr',txt(b),an(b)));
+ $$('#stage .left [data-m]').forEach(b=>zu(b,'spiele'));
+ $$('#stage .jk').forEach(b=>{const i=+b.dataset.j;if(!da(i))zu(b,'joker',`${G.teams[i].n} ×${b.dataset.x}`,an(b))});return l}
+// Was der Game Master sonst noch wissen muss
+function regie(d){const o=offen()?$('#over .card'):null,q=o?null:$('#stage .q:not([aria-label])')||$('#stage .q'),r=/Runde (\d+) von (\d+)/.exec(txt($('#where'))),laeuft=!$('#bSkip').hidden;
+ return{ph:G.phase,ti:txt(o?$('h2',o):$('#stage .home h1,#stage h2,#stage h1,#stage h3')).slice(0,90),q:(o?txt($('p',o)):txt(q)).slice(0,220),lo:o?'':txt($('#stage .reveal .ans')).slice(0,90),bz:txt($('#stage .buzzed')),ton:[Ton.m,Ton.s,Stimme.da?Stimme.an:null],ed:modus,
+  spiel:laeuft?aktuell.n:'',noch:!!(laeuft&&r&&+r[1]<+r[2]&&!schlussNach),nach:schlussNach,fin:aktuell.n==='Finale',pkt:G.teams.map(t=>t.p||0),ohne:G.teams.filter((t,i)=>!da(i)).map(t=>t.f),fuer:d.fuer??null,ew:!!evWunsch,opt:Object.fromEntries(Object.keys(OPT0).map(k=>[k,opt(k)])),
+  setup:G.phase==='start'&&$('.setup')?{la:G.laenge,stil:stilJetzt(),sp:liste().map(s=>[s.id,sp(s.id).n,G[mk()].includes(s.id)?1:0,s.mini?1:0])}:null}}
+function neu(){if(!timer)timer=setTimeout(schub,25)}
+const sende=(an,m)=>ws?.readyState===1&&ws.send(JSON.stringify({an,m}));
+function schub(){timer=0;
+ figNeu();G.teams.forEach((t,i)=>{if(solo[t.f]&&!braucht(i))solo[t.f].an=false});
+ const sk=$('#bSkip').hidden?'':aktuell.n;if(sk!==haltK){haltK=sk;halt.clear()}for(const x of halt)if(!HD.has(x))halt.delete(x);
+ // Neue Eingaberunde: Häkchen löschen
+ const e=H.text?'t'+H.text.k:(()=>{const v=letztes('.vote:not([data-nurhost])'),s=letztes('.est'),x=v||s;return x?kid(x):null})();if(e!==abK){abK=e;ab.clear();abVon.clear();entw.clear();clearTimeout(autoT);autoT=0}
+ const zeichen=(el,i)=>{const h=ab.has(G.teams[i]?.f);if(el&&el.classList.contains('ab')!==h)el.classList.toggle('ab',h)};
+ $$('#stage .te').forEach((el,j)=>{const x=el.querySelector('input,[id^=ev]'),i=el.dataset.i??x?.id.replace(/\D/g,'')??j;zeichen(el,+i)});$$('#stage .vote:not([data-nurhost]) .vt').forEach((el,i)=>zeichen(el,i));
+ const b=$('#bHandy'),n=HD.size;if(b){const s=n?`Handys (${n})`:'Handys';if(b.textContent!==s)b.textContent=s}if(offenQR)liste2();
+ fernL=fern();const fl=fernL.map(({l,c,z,g,t},i)=>({n:i,l,c,z,g,t})),gm=gmId(),gn=gm===null?null:hname(gm),r=G.phase==='start'?[]:rang();
+ for(const[id,d]of HD){const i=ziel(d),T=G.teams[i];const m={m:modus,gm:gn,teams:G.teams.map((t,j)=>({f:t.f,n:t.n,c:FARBEN[t.f][0],ci:FARBEN[t.f][1],da:[...HD].filter(([x,y])=>x!==id&&y.f===t.f).length})),ich:i<0?null:{f:T.f,p:regel.dunkel?'???':num(T.p||0),fl:T.fx?.fluch||'',pl:r.length?1+G.teams.filter(t=>t.p>G.teams[i].p).length:0,x2:faktor[i]?1+faktor[i]:0,roh:regel.dunkel?0:T.p||0,n:d.fuer!=null&&T.f===d.fuer?'Ihr spielt für dieses Team':d.name||''},tasche:i>=0&&opt('items')&&G.phase==='show'?(T.it||[]).map(k=>({k,g:itemGrund(i,k),z:ITEMS[k].art==='du'?ziele(i,k).map(j=>G.teams[j].f):null})):null,stop:sk&&i>=0?{n:halt.size,g:noetig(),du:halt.has(id),was:sk}:null,wo:txt($('#where')),feld:i<0?null:feld(i,id),fern:d.gm?fl:null,regie:d.gm?regie(d):null};
+  const s=JSON.stringify(m);if(s!==d.zuletzt){d.zuletzt=s;const k=modus+T?.f;if(d.bild!==k&&i>=0){d.bild=k;m.bild=chip(T.f)}sende(id,m)}
+  // Kommt ein Handy erst später dazu, bekommt es die angefangene Zeichnung
+  if(m.feld?.art==='malen'&&d.mk!==m.feld.k+m.feld.w){d.mk=m.feld.k+m.feld.w;const l=H.spiel?.blatt?.(i);if(l?.length)sende(id,{st:{k:m.feld.k,alles:l}})}}
+ }
+// Sind alle fertig, geht es von allein weiter
+function fertig(i){ab.add(G.teams[i].f);S.klick();neu();const k=abK,es=letztes('.est'),vo=letztes('.vote:not([data-nurhost])');const wer=H.text||vo||!es?G.teams.map((_,j)=>j):G.teams.map((_,j)=>j).filter(j=>es.querySelector(`#e${j},#s${j},#h${j},#w${j},#er${j},.te[data-i="${j}"] .stk`));
+ if(wer.every(j=>ab.has(G.teams[j].f))){clearTimeout(autoT);autoT=setTimeout(function los(){autoT=0;if(abK!==k)return;if(offen()){autoT=setTimeout(los,400);return}const b=$('#ctl .p');if(b&&!b.disabled)b.click()},900/speed)}}
+const knopf=(l,t)=>{const b=ctlEl()[l];if(b&&!b.disabled&&txt(b)===t)b.click()};
+function nachricht(id,m){const d=HD.get(id);if(!d||!m||typeof m!=='object')return;
+ if(m.t==='team'){const i=team(m.f);if(m.f===null||[0,1,2,3,4,5].includes(m.f)){d.f=m.f;d.name=String(m.n||'').replace(/\s+/g,' ').trim().slice(0,14);if(Array.isArray(m.z))d.fig=figOk(m.z);d.fuer=null;d.mk='';d.bild=null;d.zuletzt='';if(i>=0)S.buzz(i)}return neu()}
+ if(m.t==='fig'){d.fig=figOk(m.z);figNeu();return neu()}
+ // Game Master: Es gibt immer nur einen. auto heisst, das Handy meldet sich nach einem Unterbruch zurück
+ if(m.t==='gm'){const alt=gmId();if(m.an&&m.auto&&alt!==null&&alt!==id)return neu();if(m.an){for(const x of HD.values())x.gm=false;if(typeof m.n==='string'&&m.n.trim()&&!d.name)d.name=m.n.trim().slice(0,14)}d.gm=!!m.an;if(!m.an)d.fuer=null;if(!m.auto){toast(m.an?`${hname(id)} ist jetzt Game Master`:'Game Master hat abgegeben');if(m.an)S.auf()}if(G.phase==='start')setupMal?.();return neu()}
+ if(d.gm){d.tat=performance.now();
+  if(m.t==='set')return setze(String(m.k),m.v);
+  if(m.t==='pkt'){const i=team(m.f),p=Math.max(-5000,Math.min(5000,Math.round(+m.d||0)));if(i>=0&&p&&G.phase!=='start'){punkte(i,p,{ohneJ:1});toast(`Game Master: ${p>0?'+':'−'}${Math.abs(p)} für ${G.teams[i].n}`)}return neu()}
+  if(m.t==='ton'){({m:$('#bMus'),s:$('#bSnd'),st:$('#bStim')})[m.k]?.click();return neu()}
+  if(m.t==='ed'&&['normal','gaming','heiss'].includes(m.v)&&m.v!==modus){klickModus(m.v);return neu()}
+  if(m.t==='regeln'){if(offen())zu();else if(!$('#bRules').hidden)$('#bRules').click();return neu()}
+  if(m.t==='fuer'){d.fuer=m.f==null||team(m.f)<0?null:m.f;d.zuletzt='';return neu()}
+  if(m.t==='ev'){evWunsch=evWunsch?null:m.k&&EREIG[m.k]?m.k:true;return neu()}
+  if(m.t==='geb'){const i=team(m.f);if(i>=0&&opt('items')&&G.phase==='show'){const l=gibItem(i);if(l.length){toast(`${G.teams[i].n} bekommt ${ITEMS[l[0]].i} ${ITEMS[l[0]].n}`);S.ding()}}return}
+  if(m.t==='ende'&&!$('#bSkip').hidden){if(offen())zu();if(m.v==='nach'){schlussNach=!schlussNach;$('#bSkip').classList.toggle('bald',schlussNach);toast(schlussNach?'Nach dieser Runde ist Schluss':'Es geht doch weiter');return neu()}if(m.v==='show'&&aktuell.n!=='Finale')showEnde=true;toast(`Game Master beendet «${aktuell.n}»`);halt.clear();abbruch();return neu()}}
+ if(m.t==='f'&&d.gm){const x=fern()[m.n];if(x&&x.l===m.l&&!x.z){x.b.click();neu()}return}
+ const i=ziel(d);if(i<0)return;const F=G.teams[i].f;d.tat=performance.now();const mehr=th(i).length>1;
+ if(m.t==='item'){const j=m.z==null?null:team(m.z);if(typeof m.id==='string'&&ITEMS[m.id])einsetzen(i,m.id,j,d.name);return neu()}
+ if(eisig(i)&&m.t!=='emo'&&m.t!=='stopp')return;
+ if(m.t==='stopp'){if($('#bSkip').hidden)return;halt.has(id)?halt.delete(id):halt.add(id);const g=noetig();if(halt.size>=g){toast(`Abgestimmt: «${aktuell.n}» ist zu Ende`);beenden()}else if(halt.has(id))toast(`${d.name||G.teams[i].n} will aufhören, ${halt.size} von ${g} Stimmen`);return neu()}
+ if(m.t==='name'&&G.phase==='start'){const n=String(m.n||'').replace(/\s+/g,' ').trim().slice(0,18);if(n)setze('name',{f:F,n});return}
+ // Zuschauende Teams schicken Emojis auf den Fernseher
+ if(m.t==='emo'){const e=EMO[m.v],j=performance.now();if(e&&j-(d.emo||0)>260){d.emo=j;fxEmoji(e,i)}return}
+ if(offen())return;
+ if(m.t==='b'){if(mehr&&$('#stage .pad')&&id!==spielt(i))return;H.letzter=mehr?hname(id):'';H.letzteFig=mehr?d.fig:null;for(const c of[...DR])c(i);H.letzter='';H.letzteFig=null;return}
+ const f=feld(i,id);if(m.t==='jk'&&f.art==='studio'){jokerUm(i,+m.x);return neu()}
+ if(m.k!==undefined&&m.k!==f.k)return;
+ if((f.art==='text'||f.art==='zahl')&&m.t===f.art){topf(ideen,F,f.k).m.set(id,String(m.v||'').trim().slice(0,60));neu()}
+ if(f.viele){if(['abcd','liste','wahl','wette'].includes(m.t))m={...m,t:'tipp'};const t=topf(tipps,F,f.k);
+  if(m.t==='tipp'){if(f.art==='wette'&&[50,100,150].includes(m.e)&&m.v===undefined){t.e=m.e;if(f.v>=0)festlegen(i,f,f.v,id);return neu()}
+   if(!Number.isInteger(m.v)||!f.l?.[m.v]||f.l[m.v].z||(f.v>=0&&['abcd','liste'].includes(f.art)))return;
+   if(f.art==='verteil'){t.m.get(id)===m.v?t.m.delete(id):t.m.set(id,m.v);return neu()}
+   t.m.set(id,m.v);const v=einig(i,t);if(v!==undefined)festlegen(i,f,v,id);
+   // Noch uneinig: Der häufigste Tipp gilt schon als Zwischenstand, falls am Fernseher aufgelöst wird
+   else if(f.art==='wahl'&&!ab.has(F)){const b=$$(`[data-t="${i}"][data-o]`,letztes('.vote'))[mehrheit(t.m.values())];b?.closest('.vt').classList.add('verdeckt');b?.click()}
+   const streit=v===undefined&&new Set(t.m.values()).size>1;$$(`#stage [data-b="${i}"]`).forEach(e=>e.classList.toggle('uneinig',streit));return neu()}
+  if(m.t==='fix'){const v=t.m.get(id);if(v!==undefined)festlegen(i,f,v,id);return neu()}}
+ if(m.t==='ctl'&&f.ctl){const c=f.ctl.find(c=>c.n===m.n&&c.l===m.l);if(c)knopf(m.n,m.l);return neu()}
+ if(f.sp){if(f.art==='malen'&&m.t==='mal'&&mehr&&!m.fer&&!m.tausch){const s={k:m.k,v:id};if(m.leer)s.leer=1;else if(m.zur)s.zur=1;else s.s=m.s;for(const x of th(i))if(x!==id)sende(x,{st:s})}H.spiel?.an(i,m,id);if(m.t!=='mal'||m.fer||m.tausch)neu();return}
+ if(m.t==='text'&&f.art==='text'){const v=String(m.v||'').slice(0,80);if(m.ab){H.text.w[F]=v;abVon.set(F,{id,v});fertig(i)}else if(!mehr||abVon.get(F)?.id===id)H.text.w[F]=v;else if(!ab.has(F)){const e=entw.get(F)||new Map();entw.set(F,e);e.set(id,v);H.text.w[F]=[...e.values()].sort((a,b)=>b.length-a.length)[0]}return}
+ if(m.t==='zahl'&&f.art==='zahl'){if(mehr&&!m.ab&&ab.has(F)&&abVon.get(F)?.id!==id)return;if(m.ab)abVon.set(F,{id,v:String(m.v||'').slice(0,24)});const e=[...letztes('.est').querySelectorAll('input')].find(x=>x.id.slice(1)===String(i));if(e){e.value=String(m.v||'').slice(0,24);e.classList.add('geheim');if(m.ab)fertig(i)}return}
+ if(m.t==='regler'&&f.art==='regler'){const e=$('#er'+i);e.value=+m.v||0;e.dispatchEvent(new Event('input'));if(m.ab)fertig(i);return neu()}
+ if(m.t==='wahl'&&f.art==='wahl'){const s=letztes('.est')?.querySelector(`.te[data-i="${i}"] .stk`);const einsatz=s&&!letztes('.vote'),bs=einsatz?[...s.children]:$$(`[data-t="${i}"][data-o]`,letztes('.vote'));const b=bs[m.v];if(!b)return;if(!s)b.closest('.vt').classList.add('verdeckt');b.click();if(m.ab||!s)fertig(i);return neu()}
+ if(m.t==='zaehl'&&f.art==='zaehl'){if(m.d)$(`[data-t="${i}"][data-n="${m.d>0?1:-1}"]`,letztes('.vote'))?.click();if(m.ab)fertig(i);return neu()}
+ if(m.t==='sort'&&f.art==='sort'&&Array.isArray(m.l)){const L=$('.sort'),ks=[...L.children],n=m.l.map(x=>ks.find(k=>k.dataset.x===String(x)));if(new Set(n).size===ks.length&&n.every(Boolean)){L.append(...n);S.klick()}if(m.ab)$('#ctl .p')?.click();return}
+ if(m.t==='feld'&&['wand','kisten','karten'].includes(f.art)){const b=$$('#stage [data-f]').find(b=>b.dataset.f===String(m.f));if(b&&!b.disabled)b.click();return neu()}}
+/* Übersicht mit QR-Code */
+const url=()=>{const a=store.get('netz',null);return`http://${netz.includes(a)?a:netz[0]||location.hostname}:${location.port||80}`};
+function qr(t){const q=qrcode(0,'M');q.addData(t);q.make();const n=q.getModuleCount();let d='';for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(q.isDark(y,x))d+=`M${x+3} ${y+3}h1v1h-1z`;return`<svg viewBox="0 0 ${n+6} ${n+6}" role="img" aria-label="QR-Code für die Handys"><path d="M0 0h${n+6}v${n+6}H0z" fill="#fff"/><path d="${d}" fill="#000" shape-rendering="crispEdges"/></svg>`}
+function liste2(){const l=$('#hdl');if(!l){offenQR=false;return}const ohne=[...HD.values()].filter(d=>d.f==null).length,h=G.teams.map((t,i)=>{const n=th(i).length;return`<li><i style="background:${FARBEN[t.f][0]}"></i><b>${esc(t.n)}</b> ${n?th(i).map(x=>{const d=HD.get(x);return`<span class="pers">${d.fig?figSvg(d.fig,FARBEN[t.f][0]):''}${esc(d.name||hname(x))}${d.gm?' 🎛️':''}</span>`}).join(''):'<em>noch kein Handy</em>'}</li>`}).join('')+(gmId()!==null&&HD.get(gmId()).f==null?`<li><i></i><b>${esc(hname(gmId()))}</b> 🎛️ nur Game Master</li>`:'')+(ohne-(gmId()!==null&&HD.get(gmId()).f==null?1:0)>0?`<li><i></i>${ohne===1?'Ein Handy wählt':ohne+' Handys wählen'} noch ein Team</li>`:'');if(l.dataset.h!==h){l.dataset.h=h;l.innerHTML=h||'<li>Zuerst eine neue Show anlegen, dann erscheinen hier die Teams.</li>'}}
+async function zeigQR(){try{netz=(await(await fetch('/info')).json()).adressen}catch(e){}const u=url();ueber(`<h2>Handys verbinden</h2><div class="qrb"><div class="qr">${qr(u)}</div><div><ol><li>Handy ins gleiche WLAN wie dieser PC</li><li>QR-Code mit der Kamera scannen</li><li>Team antippen, Figur basteln, fertig</li><li>Eine Person tippt auf «Ich bin Game Master» und steuert alles vom Handy</li></ol><p class="adr">${esc(u.replace('http://',''))}</p><ul id="hdl"></ul></div></div><details><summary>Es klappt nicht?</summary><p>Fragt Windows nach der Firewall, müssen <b>private Netzwerke</b> erlaubt sein. Gäste-WLANs trennen Geräte oft voneinander, nehmt das normale WLAN. VPN auf dem PC ausschalten.</p>${netz.length>1?`<p>Andere Adresse probieren: ${netz.map(a=>`<button class="b kl" data-a="n${esc(a)}">${esc(a)}</button>`).join(' ')}</p>`:''}</details><div class="row"><button class="b p" data-a="zu">Weiter</button></div>`,a=>{if(a==='zu')return zu();store.set('netz',a.slice(1));zeigQR()});offenQR=true;liste2()}
+// Rechte Seite der Einrichtung: QR-Code, wer schon da ist und wer Game Master ist
+const infoHolen=()=>fetch('/info').then(r=>r.json()).then(j=>{netz=j.adressen;if(G.phase==='start')setupMal?.()}).catch(()=>{});infoHolen();
+function einladung(){const u=url(),g=gmId();setTimeout(()=>{offenQR=true;liste2()});return`<h2>Handys verbinden</h2><div class="einl"><div class="qr">${qr(u)}</div><div><p>QR-Code scannen, Team antippen, Figur basteln. Mehrere Handys pro Team sind erlaubt.</p><p class="adr">${esc(u.replace('http://',''))}</p><button class="b kl" onclick="document.querySelector('#bHandy').click()">Es klappt nicht?</button></div></div><ul id="hdl"></ul><p class="gmz ${g===null?'':'da'}">${g===null?'🎛️ <b>Noch kein Game Master.</b> Wer das Handy dafür nimmt, tippt dort auf «Ich bin Game Master» und steuert den ganzen Abend vom Sofa aus.':`🎛️ <b>${esc(hname(g))} ist Game Master</b> und steuert die Show vom Handy.`}</p>`}
+const hb=document.createElement('button');hb.id='bHandy';hb.className='ic';hb.textContent='Handys';hb.onclick=zeigQR;$('#bRules').before(hb);
+const alt=einrichten;einrichten=function(){alt();neu()};
+/* Verbindung zum Server */
+function verbinde(){ws=new WebSocket(`ws://${location.host}/ws/show`);let puls;ws.onopen=()=>{HD.clear();puls=setInterval(()=>ws.send('p'),4000);neu()};
+ ws.onmessage=e=>{if(e.data==='p'||e.data==='x')return;const m=JSON.parse(e.data);if(m.ev==='ersetzt'){ws.onclose=null;clearInterval(puls);ueber('<h2>Die Show läuft in einem anderen Fenster</h2><p style="margin-top:.6em">Dieses Fenster hat keine Verbindung mehr zu den Handys.</p><div class="row"><button class="b p" data-a="ja">Hier weiterspielen</button></div>',()=>location.reload());return}
+  if(m.ev==='da'){HD.set(m.id,{f:null,zuletzt:'',gm:false,fuer:null,fig:null,name:'',tat:performance.now()});sende(m.id,{wer:1})}else if(m.ev==='weg'){const d=HD.get(m.id);HD.delete(m.id);if(d?.gm&&G.phase!=='start')toast(`Game Master ${d.name||''} ist kurz weg. Der PC geht auch.`);const i=d?.f==null?-1:team(d.f);if(i>=0&&!da(i)&&G.phase==='show')toast(`Handy von ${G.teams[i].n} ist weg`);if(i>=0&&th(i).length>1){const x=th(i)[0],g=feld(i,x);if(g.viele&&g.art!=='verteil'&&!(g.v>=0)){const v=einig(i,topf(tipps,d.f,g.k));if(v!==undefined)festlegen(i,g,v,x)}}H.spiel?.pruef?.()}else if(m.m)nachricht(m.id,m.m);neu()};
+ ws.onclose=()=>{clearInterval(puls);HD.clear();neu();setTimeout(verbinde,1200)}}
+new MutationObserver(neu).observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['class','disabled','aria-pressed','hidden','data-zu']});
+setInterval(neu,1000);verbinde()})();

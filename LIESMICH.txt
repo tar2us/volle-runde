@@ -1,0 +1,115 @@
+﻿VOLLE RUNDE MIT HANDYS
+
+START
+1. Zip-Datei ganz entpacken (Windows: Rechtsklick, «Alle extrahieren»).
+2. Windows: «Start Windows.bat» doppelklicken.
+   Mac: «Start Mac.command» doppelklicken.
+3. Die Show öffnet sich im Browser. PC an den Fernseher anschliessen, Vollbild.
+4. «Neue Show», dann den QR-Code mit den Handys scannen und das Team antippen.
+   Eine Person tippt dort auf «Ich bin Game Master». Ab dann steuert sie
+   alles vom Handy aus, und niemand muss mehr zum PC.
+Das schwarze Fenster muss während der Show offen bleiben.
+
+GAME MASTER
+- Am Handy gibt es unten zwei Reiter: «Mitspielen» und «Regie». Der Game
+  Master darf ganz normal mitspielen oder ohne Team nur moderieren.
+- In der Regie: Teams, Spiele und Regeln einstellen, Show starten, Rad drehen,
+  weiterschalten, Antworten bewerten, Punkte anpassen, Spiel beenden, Ton,
+  Ereignisse bestellen und Items verschenken.
+- Für Teams ohne Handy kann der Game Master mittippen.
+- Es gibt immer nur einen. Über «Menü» übernimmt ein anderes Handy.
+
+VOR DEM START EINSTELLEN
+- Spiele: alles gemischt, nur Mitmachen, nur Quiz, Bild und Ton, nur
+  Minispiele oder eine eigene Auswahl. Dazu die Länge.
+- Spielstil: Klassisch (ohne Items und Zufall), Party oder Chaos. Darunter
+  lässt sich alles einzeln ein- und ausschalten: Joker ×2, ×3 und ×5,
+  Endspurt, Items, Zufallsereignisse, Aufholhilfe, Finale, Glücksrad oder
+  Spiele direkt hintereinander, Weiterschalten von allein.
+- Die Einstellungen merkt sich die Show fürs nächste Mal.
+
+SO LÄUFT DER ABEND
+- Figur: Jede Person bastelt sich am Handy eine eigene. Ändern geht
+  jederzeit über «Menü».
+- Joker: vor einem Spiel setzen, dann zählen dort alle Pluspunkte mehrfach.
+- Items: Der gelbe Rucksack oben am Handy. Damit helft ihr euch selbst oder
+  ärgert ein anderes Team, auch mitten in der Runde.
+- Zufallsereignisse können vor einem Spiel auftauchen. Liegt ein Team weit
+  zurück, kommen eher solche, die den Abstand verkleinern.
+- Im Studio dreht ihr das Rad oder tippt ein Spiel direkt an.
+- Finale «Kampf um die Krone»: Eure Punkte geben Vorsprung auf der Treppe.
+  Vor jeder Frage riskiert ihr eine, zwei oder drei Stufen. Tiefer als euren
+  Start fallt ihr nie. Wer oben steht, bekommt die Kronenfrage, und die
+  entscheidet den Abend.
+- Zwischenspiel (Taste Z): Der Spielautomat zieht ein schnelles Minispiel
+  mit halben Preisen. Gut, wenn jemand Nachschub holt.
+- Nach dem Finale: «Revanche mit denselben Teams» startet gleich die nächste.
+- Keine Lust mehr auf ein Spiel? Oben auf «Spiel beenden» klicken oder Esc
+  drücken: sofort, nach dieser Runde oder gleich die ganze Show.
+  Die Punkte bis dahin bleiben. Im Vollbild schliesst Esc zuerst das Vollbild.
+
+MEHRERE HANDYS PRO TEAM
+- Mehrere Handys dürfen ins gleiche Team, am besten mit Namen.
+  Insgesamt gehen bis zu 40 Handys.
+- Fragen mit Auswahl: Tippt an, was ihr denkt. Euer Name erscheint sofort
+  auf den anderen Handys im Team. Seid ihr euch einig, wird eingeloggt.
+  Sonst wechselt jemand, oder ihr drückt «Für unser Team einloggen».
+- Läuft die Zeit ab, gilt der häufigste Tipp im Team.
+- Falltür: Tippt eine Antwort an, um dem Team euren Tipp zu zeigen.
+  Die Jetons verteilt ihr gemeinsam.
+- Texte und Schätzungen: Ihr seht, was die anderen gerade schreiben, und
+  könnt es übernehmen. Es zählt, was zuletzt abgeschickt wurde.
+- Zeichnen: Alle im Team malen gleichzeitig auf demselben Bild.
+- Minispiele, Arena, Wortverbot und Bühne frei: Es ist immer ein Handy dran,
+  beim nächsten Mal das nächste. So bleibt es fair.
+- Spiel beenden geht auch am Handy über «Menü»: Sobald mehr als die Hälfte
+  der Handys dafür ist, ist Schluss. Der Game Master darf es allein.
+
+DIE NEUEN SPIELE
+- Tempoquiz: vier Antworten, wer schnell tippt, holt mehr.
+- Falltür: Jetons auf Antworten verteilen, falsche Klappen gehen auf.
+- Flunkerrunde: Lügen erfinden und die Wahrheit finden.
+- Krakelmeister: Auf dem Handy zeichnen, am Fernseher raten. Mit Radierer.
+- Stille Post: zeichnen, beschreiben, zeichnen. Braucht drei Teams mit Handy.
+  Am Schluss hängen alle Bilder und Sätze an der Wand. Antippen macht sie gross.
+- Wer von euch? Haben alle Teams Handys, wird geheim auf dem Handy gewählt.
+- Tickende Bombe: Wort sagen, buzzern, weitergeben.
+- Topliste: Wer nennt etwas, das auf der Liste steht?
+- Das grosse Kuhrennen: wetten, dann die eigene Kuh anfeuern.
+- Flaggen-Alarm und Logo-Alarm: zerlegt und grau, wird langsam klar.
+- Bildstörung: echte Fotos, verpixelt, verdreht oder viel zu nah.
+- Bildersalat: Fotos, Logos, Flaggen und Emojis, immer doppelt gestört.
+- Arena: neu mit Flatterhuhn, Jeton-Sumo und Schneeballhagel.
+- Spielhölle: sieben neue Minispiele, vom Tresorknacker bis zum Farbecho.
+
+SCHALTER OBEN RECHTS
+- «Stimme»: Eine Computerstimme liest die Fragen vor. Sie braucht eine
+  deutsche Stimme auf dem PC. Zu Beginn ist sie aus.
+- «Musik» und «Ton» lassen sich einzeln ausschalten.
+- Auf dem Handy könnt ihr zwischendurch Emojis auf den Fernseher schicken.
+
+EINMALIG
+- Python wird gebraucht (gratis). Fehlt es, sagt euch das Startfenster,
+  was zu tun ist. Auf dem Mac bietet das System die Installation selbst an.
+- Windows warnt eventuell vor einer unbekannten Datei:
+  «Weitere Informationen», dann «Trotzdem ausführen».
+- Fragt die Windows-Firewall nach, private Netzwerke zulassen.
+- Mac blockiert die Datei: Systemeinstellungen, Datenschutz & Sicherheit,
+  ganz unten «Trotzdem öffnen».
+
+HANDY FINDET DIE SHOW NICHT?
+- PC und Handy müssen im selben WLAN sein, nicht im Gäste-WLAN.
+- VPN auf dem PC und auf dem Handy ausschalten.
+- Oben auf «Handys» klicken, dann «Es klappt nicht?»: Dort könnt ihr eine
+  andere Adresse des PCs probieren.
+- Notlösung: am PC den mobilen Hotspot einschalten und die Handys damit verbinden.
+
+GUT ZU WISSEN
+- Hat ein Team kein Handy, geht es mit Tastatur und Maus am PC. Nur die
+  Stille Post und das Farbecho brauchen für jedes Team ein Handy.
+- Alles bleibt in eurem WLAN, Internet braucht die Show nicht.
+- Kein Passwort: Wer in eurem WLAN ist, kann mitspielen.
+
+Die Fotos stammen von Wikimedia Commons, siehe Bildnachweis.txt.
+Enthaltene freie Software: qrcode-generator (Kazuhiko Arase, MIT),
+NoSleep.js (Rich Tibbett, MIT). Schriften unter der SIL Open Font License.

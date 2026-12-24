@@ -1,0 +1,20 @@
+/* 18+-Modus: Nachtclub, roter Samt, Lippenstift */
+.heiss{--ink:#1c020b;--paper:#fff0ec;--hot:#d1002f;--gelb:#ffc2b3;--f:"Abril Fatface","Didot","Bodoni MT",Georgia,serif;color-scheme:dark}
+.heiss.g-orange{--g:#8f001f;--g2:#b1042d;--t:#ffe4dc}.heiss.g-petrol{--g:#2a0311;--g2:#45081f;--t:#ffe4dc}.heiss.g-pink{--g:#c70a48;--g2:#e01c5b;--t:#fff}
+.heiss.g-gelb{--g:#ff9d92;--g2:#ffb3a7;--t:#2b0410}.heiss.g-beere{--g:#5c0030;--g2:#780440;--t:#ffe4dc}.heiss.g-nacht{--g:#100208;--g2:#270613;--t:#ffe4dc}
+.heiss #rings{background:radial-gradient(ellipse 60% 90% at 50% 0,rgb(255 160 150/.3),transparent 70%),linear-gradient(transparent 55%,rgb(0 0 0/.38)),repeating-linear-gradient(92deg,var(--g) 0,var(--g2) calc(var(--u)*2.2),var(--g) calc(var(--u)*4.6),color-mix(in srgb,var(--g) 72%,#000) calc(var(--u)*6.4),var(--g) calc(var(--u)*7.4))}
+.heiss h1{letter-spacing:-.01em;color:#fff;text-shadow:0 0 .08em #ff6b8a,0 0 .32em #ff1f55,0 0 .7em #ff1f55}.heiss.g-nacht h2,.heiss.g-petrol h2,.heiss.g-beere h2,.heiss.g-orange h2{text-shadow:0 0 .5em rgb(255 60 100/.65)}
+.heiss .card h2{text-shadow:none!important}.heiss .b.p,.heiss.g-beere .b.p{background:linear-gradient(#ff2f62,#b8002a);color:#fff}.heiss .reveal,.heiss.g-gelb .reveal{background:#16020a;color:#ffd9d0;box-shadow:0 0 0 4px #ff2f62,0 0 calc(var(--u)*3) rgb(255 31 85/.55)}
+.heiss .reveal .ans{color:#fff;text-shadow:0 0 .4em #ff1f55}.heiss .te.win{background:#ffb3a7}.heiss .wand .c{background:#16020a;color:#ffc2b3;box-shadow:inset 0 0 0 2px #ff2f62}.heiss #clock{background:conic-gradient(#ff2f62 var(--d,360deg),rgb(0 0 0/.35) 0)}
+.heiss :focus-visible{outline-color:#ffc2b3}.heiss .card :focus-visible,.heiss.g-gelb :focus-visible{outline-color:#8f001f}.heiss .rk .bar b{color:var(--ink)}.heiss .bar{background:rgb(0 0 0/.32)}.heiss .hint.ph{background:rgb(255 194 179/.1)}
+.heiss #hud{background:#0d0106;color:#ffe4dc}.heiss #over{background:rgb(13 1 6/.86)}.heiss .bars i{background:#ff5c80}.heiss .left button:hover{background:#ffe4dc;color:#1c020b}
+/* Vorhang */
+#vor.samt{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}#vor.samt::before,#vor.samt::after{content:"";position:absolute;top:0;bottom:0;width:51%;background:linear-gradient(transparent 60%,rgb(0 0 0/.5)),repeating-linear-gradient(91deg,#7a0019 0,#c4042f 46px,#8f001f 92px,#4d0010 130px,#7a0019 150px);animation:vl 1.7s cubic-bezier(.6,0,.3,1) both}#vor.samt::before{left:0;--x:-102%}#vor.samt::after{right:0;--x:102%}@keyframes vl{0%,100%{transform:translateX(var(--x))}42%,58%{transform:none}}
+#toast{position:fixed;left:50%;bottom:150px;translate:-50% 0;background:var(--ink);color:#fff;border-radius:99px;padding:12px 24px;z-index:25;font-weight:700;text-align:center;max-width:90vw;box-shadow:0 0 0 2px #ff1f55;animation:in .4s}
+/* Neue Spiele */
+.wahl18{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*1.4) calc(var(--u)*2.4);width:min(100%,calc(var(--u)*74))}.wahl18 h3{text-align:center}.wahl18 button{background:var(--paper);color:var(--ink);border-radius:18px;padding:.5em .8em;font:max(19px,calc(var(--u)*2.7)) var(--f);box-shadow:0 5px 0 rgb(0 0 0/.35);display:flex;justify-content:space-between;align-items:center;gap:.5em}.wahl18 button:hover{background:#16020a;color:#fff}.fl18{height:1.1em;vertical-align:-.15em}.w3{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:1em}.w3 span{background:var(--hot);color:#fff;border-radius:99px;padding:.25em .9em;font:max(20px,calc(var(--u)*2.8)) var(--f)}
+.step{display:flex;align-items:center;justify-content:center;gap:16px}.step button{width:64px;height:64px;border-radius:50%;background:var(--hot);color:#fff;font:32px var(--f)}.step output{font:max(54px,calc(var(--u)*9))/1 var(--f);min-width:2ch}
+@media(prefers-reduced-motion:reduce){#vor.samt{display:none}}
+.heiss .reveal .cat{color:#ff8fa3}
+/* Diskretion: Wird im Finale zurückgeschaltet, verschwimmt die offene Frage */
+.zensur .card>*,.zensur>h2{filter:blur(22px)}

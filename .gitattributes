@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+LIESMICH.txt text eol=crlf
+Bildnachweis.txt text eol=crlf
+*.webp binary

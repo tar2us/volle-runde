@@ -1,0 +1,25 @@
+# Volle Runde
+
+Eine Quizshow für den Spieleabend: Der PC zeigt sie am Fernseher, die Handys sind Buzzer, Zeichenblock und Fernsteuerung. Alles läuft im eigenen WLAN, ohne Internet, Konto oder App.
+
+Es gibt drei Editionen: Normal, Gaming und 18+ (nur für Erwachsene).
+
+## Spielen
+
+Ihr braucht [Python](https://www.python.org/downloads/) 3.8 oder neuer, sonst nichts.
+
+1. Auf GitHub «Code», dann «Download ZIP», und die Datei ganz entpacken. Oder das Repository klonen.
+2. Windows: `Start Windows.bat` doppelklicken. Mac: `Start Mac.command`. Linux: `python3 server.py`.
+3. «Neue Show» wählen und den QR-Code mit den Handys scannen.
+
+Die ganze Anleitung steht in [LIESMICH.txt](LIESMICH.txt).
+
+## Mitentwickeln
+
+Mit [Claude Code](https://claude.com/claude-code) geht es am einfachsten: Repository klonen, im Ordner `claude` starten und sagen, was du ändern willst. Claude liest [CLAUDE.md](CLAUDE.md) und kennt damit Aufbau und Regeln des Projekts. Der Ablauf steht in [CONTRIBUTING.md](CONTRIBUTING.md), die Versionen in [CHANGELOG.md](CHANGELOG.md).
+
+## Fremde Inhalte
+
+- Fotos von Wikimedia Commons, Urheber und Lizenzen in [Bildnachweis.txt](Bildnachweis.txt)
+- Logos aus Simple Icons (CC0). Die Marken gehören ihren Inhabern.
+- qrcode-generator (Kazuhiko Arase, MIT), NoSleep.js (Rich Tibbett, MIT), Schriften unter der SIL Open Font License
