@@ -6,7 +6,7 @@ Quizshow für den Spieleabend. Der PC zeigt `show/index.html` am Fernseher, die 
 
 - Starten: `python server.py` (öffnet den Browser, Port ab 8080; mit `--still` ohne Browser, `PORT=8093` wählt den Port)
 - Prüfen, nach jeder Änderung: `node tests/pruefe.js`, `node tests/fragen.js` (alle Fragen) und `node tests/spiele.js` (ist alles überall eingetragen?)
-- Durchspielen im echten Browser: `node tests/browser.js`, gezielt mit `--spiele tempo,kuh --handys 0,4`. Tempo messen, vorher und nachher: `node tests/browser.js --tempo`
+- Durchspielen im echten Browser: `node tests/browser.js`, gezielt mit `--spiele tempo,kuh --handys 0,4`. Tempo messen, vorher und nachher: `node tests/browser.js --tempo`. Kommt wirklich Ton heraus: `node tests/browser.js --ton`
 - Rezepte zum Erweitern: `docs/ERWEITERN.md`. Innenleben: `docs/AUFBAU.md`. Vor neuen Spielen, Fragen, Items oder Ereignissen lesen
 - Fertiges Programm (PyInstaller): baut `.github/workflows/programm.yml` bei jedem Tag `v*`, geprüft mit `tests/programm.py`. Python bleibt für die Entwicklung.
 - Mit virtuellen Handys durchspielen: siehe `tests/README.md`

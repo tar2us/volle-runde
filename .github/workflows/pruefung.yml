@@ -32,3 +32,15 @@ jobs:
         with:
           node-version: 22
       - run: node tests/browser.js --handys ${{ matrix.handys }}
+  # Kommt unter Windows wirklich Ton aus dem Browser? Mit Chrome und Edge
+  ton:
+    needs: pruefen
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tests/browser.js --ton
+      - run: node tests/browser.js --ton --edge

@@ -3,6 +3,9 @@ const Ton=(()=>{
  let ac,master,mus,sfx,hall,duckG,musOn=true,sndOn=true,loop=null,style='lounge',step=0,next=0,rate=1,MV=.2;const hooks=[];
  // bus: Ausgang der laufenden Musik. wunsch: was gerade laufen soll, auch wenn der Ton noch blockiert oder aus ist
  let bus=null,wunsch=null,bauAlt=null;
+ // mess: hört am Ausgang mit. versuche: wie oft der Ton neu gestartet wurde, ohne dass er lief
+ let mess=null,versuche=0,tonFehler='';const messB=new Float32Array(2048);
+ const pegel=()=>{if(!mess||ac.state!=='running')return 0;mess.getFloatTimeDomainData(messB);let m=0;for(const x of messB){if(x!==x)return NaN;const a=Math.abs(x);if(a>m)m=a}return m};
  /* Puffer in Sekunden. Ohne Angabe nimmt der Browser rund 10 ms, und unter Windows knackst es dann, sobald der PC viel zu tun hat.
     Meldet der Browser trotzdem Aussetzer, geht es eine Stufe höher. Die Stufe merkt sich der PC */
  const PUFFER=[.06,.12,.2];let stufeP=0;try{stufeP=Math.min(2,+localStorage.getItem('vr_puffer')||0)}catch(e){}
@@ -11,9 +14,11 @@ const Ton=(()=>{
  const sfxNeu=()=>{sfx=ac.createGain();sfx.gain.value=sndOn?.8:0;sfx.connect(master);sfx.connect(hall)};
  // Alle laufenden Klänge ausblenden, zum Beispiel wenn ein Spiel abgebrochen wird
  function ruhe(){stopp();if(!ac)return;const alt=sfx;alt.gain.setTargetAtTime(0,ac.currentTime,.05);setTimeout(()=>alt.disconnect(),500);sfxNeu()}
- function init(){if(ac){if(ac.state!=='running')ac.resume().catch(()=>{});return}try{ac=new(window.AudioContext||window.webkitAudioContext)({latencyHint:PUFFER[stufeP]})}catch(e){return}
+ function init(){if(ac){if(ac.state!=='running')ac.resume().catch(()=>{});return}const AC=window.AudioContext||window.webkitAudioContext;
+  // Klappt es mit dem grossen Puffer nicht, dann so, wie es der Browser am liebsten hat
+  try{ac=versuche>1?new AC():new AC({latencyHint:PUFFER[stufeP]})}catch(e){try{ac=new AC()}catch(f){tonFehler=String(f.message||f);return}}
   ac.onstatechange=melde;ac.resume().catch(()=>{});
-  master=ac.createDynamicsCompressor();master.threshold.value=-14;master.ratio.value=5;master.attack.value=.004;master.release.value=.18;master.connect(ac.destination);
+  master=ac.createDynamicsCompressor();master.threshold.value=-14;master.ratio.value=5;master.attack.value=.004;master.release.value=.18;mess=ac.createAnalyser();mess.fftSize=2048;master.connect(mess);mess.connect(ac.destination);
   // Hall: ein kurzer, künstlicher Studioraum
   const len=ac.sampleRate*1.5|0,b=ac.createBuffer(2,len,ac.sampleRate);for(let c=0;c<2;c++){const x=b.getChannelData(c);for(let i=0;i<len;i++)x[i]=(Math.random()*2-1)*(1-i/len)**3.2}const cv=ac.createConvolver();cv.buffer=b;hall=ac.createGain();hall.gain.value=.2;hall.connect(cv);cv.connect(master);
   sfxNeu();duckG=ac.createGain();duckG.connect(master);const mh=ac.createGain();mh.gain.value=.45;duckG.connect(mh);mh.connect(hall);mus=ac.createGain();mus.gain.value=musOn?MV:0;mus.connect(duckG);
@@ -164,12 +169,14 @@ const Ton=(()=>{
  const durfte=()=>navigator.userActivation?navigator.userActivation.hasBeenActive:true;
  const blockiert=()=>!!ac&&ac.state!=='running'&&(musOn||sndOn);
  const melde=()=>{if(bauAlt!==blockiert()){bauAlt=blockiert();dispatchEvent(new CustomEvent('tonstatus',{detail:bauAlt}))}if(ac?.state==='running'&&wunsch&&!loop)spiel()};
- setInterval(()=>{if(!ac)return;melde();if(ac.state!=='running'){if(durfte()){ac.resume().catch(()=>{});if(++steht>3){steht=0;neu()}}return}
-  if(ac.currentTime===zuletzt){if(++steht>1){steht=0;return neu()}}else steht=0;zuletzt=ac.currentTime;
+ setInterval(()=>{if(!ac)return;melde();/* Läuft er nicht an, wird neu gestartet, dreimal schnell, danach nur noch alle zwanzig Sekunden */const geduld=versuche<3?2:10;
+  if(ac.state!=='running'){if(durfte()){ac.resume().catch(()=>{});if(++steht>geduld+1){steht=0;versuche++;neu()}}return}
+  if(ac.currentTime===zuletzt||Number.isNaN(pegel())){if(++steht>=geduld){steht=0;versuche++;return neu()}}else{steht=0;if(ac.currentTime>8)versuche=0}zuletzt=ac.currentTime;
   const n=ac.playbackStats?.underrunEvents;if(n===undefined)return;if(n<aussetzer)aussetzer=0;
   if(n-aussetzer>=3&&stufeP<PUFFER.length-1&&!stufeNeu){stufeP++;stufeNeu=true;try{localStorage.setItem('vr_puffer',stufeP)}catch(e){}}aussetzer=n},2000);
  for(const t of['pointerdown','keydown'])addEventListener(t,()=>{if(ac&&ac.state!=='running')init()},true);
- navigator.mediaDevices?.addEventListener?.('devicechange',()=>setTimeout(()=>{if(ac&&durfte())neu()},700));
+ // Windows meldet einen Wechsel oft mehrmals. Erst wenn Ruhe ist, einmal neu starten, damit der Ton zum neuen Gerät geht
+ let gerT=0;navigator.mediaDevices?.addEventListener?.('devicechange',()=>{clearTimeout(gerT);gerT=setTimeout(()=>{if(ac&&durfte())neu()},1500)});
  document.addEventListener('visibilitychange',()=>{if(!document.hidden&&ac&&ac.state!=='running'&&durfte())init();if(loop){clearInterval(loop.iv);loop.iv=setInterval(play,document.hidden?500:100);play()}});
  // Musik kurz leiser machen, zum Beispiel wenn die Stimme spricht
  function leise(an){if(!ac)return;const g=duckG.gain,t=ac.currentTime;g.cancelScheduledValues(t);g.setTargetAtTime(an?.28:1,t,an?.08:.3)}
@@ -185,6 +192,8 @@ const Ton=(()=>{
   setModus(v){hot=v==='heiss';chipM=v==='gaming';if(loop&&wunsch&&style!==name(wunsch[0]))spiel()},
   // Verzögerung bis zum Lautsprecher in Sekunden, für Spiele nach Gehör
   get verzug(){return ac?ac.outputLatency||ac.baseLatency||0:0},
-  get bericht(){return{an:!!ac,zustand:ac?.state||'noch nicht gestartet',puffer:Math.round((ac?.baseLatency||0)*1000),verzug:Math.round((ac?.outputLatency||0)*1000),aussetzer,stueck:loop?style+(loop.stueck?' (vorausberechnet)':' (live)'):'keins',bereit:[...fertig.values()].filter(x=>x.dauer).length}},
+  // Wie laut ist es gerade am Ausgang des Spiels? 0 bis 1
+  get pegel(){return ac?pegel():0},
+  get bericht(){return{an:!!ac,fehler:tonFehler,neustarts:versuche,rate:ac?.sampleRate||0,zustand:ac?.state||'noch nicht gestartet',puffer:Math.round((ac?.baseLatency||0)*1000),verzug:Math.round((ac?.outputLatency||0)*1000),aussetzer,stueck:loop?style+(loop.stueck?' (vorausberechnet)':' (live)'):'keins',bereit:[...fertig.values()].filter(x=>x.dauer).length}},
   get m(){return musOn},get s(){return sndOn},get alle(){return{S:Object.keys(S),M:Object.keys(M)}}}
 })();

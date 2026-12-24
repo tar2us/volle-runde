@@ -100,8 +100,10 @@ PROBLEME MIT DEM TON?
   und den Fernseher oder die Box auswählen.
 - Es knackt: Die Show vergrössert ihren Tonpuffer von allein. Danach
   klingt es ab dem nächsten Musikstück sauber.
-- F8 öffnet «Bild und Ton prüfen». Dort «Ton testen» oder «Bericht
-  kopieren» und schicken, wenn ihr nicht weiterkommt.
+- Auf der Startseite «Kein Ton? Hier testen» anklicken. Der Test sagt
+  euch, ob es am Spiel, am Browser oder an Windows liegt. Mitten in der
+  Show öffnet ihn F8, auf manchen Laptops Fn und F8 zusammen.
+- Steht oben rechts 🔇, ist der Ton im Spiel ausgeschaltet.
 
 SCHALTER OBEN RECHTS
 - «Stimme»: Eine Computerstimme liest die Fragen vor. Sie braucht eine

@@ -3,16 +3,18 @@
 //   --handys 0,4         mit wie vielen virtuellen Handys (Vorgabe 0,2,4)
 //   --edition normal     normal, gaming, heiss oder alle (Vorgabe alle)
 //   --spiele tempo,kuh   nur diese Spiele
+//   --ton                nimmt auf, was der Browser wirklich ausgibt, und klickt dabei wie ein Mensch
 //   --tempo              misst Bilder pro Sekunde, statt zu spielen
 // Läuft auch bei jedem Pull Request auf GitHub
 const { spawn } = require('child_process'), fs = require('fs'), http = require('http'), os = require('os'), path = require('path');
 const wurzel = path.join(__dirname, '..'), PORT = 8092, warte = ms => new Promise(r => setTimeout(r, ms));
 const arg = (n, vor) => { const i = process.argv.indexOf('--' + n); return i < 0 ? vor : process.argv[i + 1]; };
-const nurTempo = process.argv.includes('--tempo');
+const nurTempo = process.argv.includes('--tempo'), nurTon = process.argv.includes('--ton');
 
 /* Browser suchen: Umgebungsvariable CHROME oder die üblichen Orte */
 function browserPfad() {
   const pf = [process.env['ProgramFiles'], process.env['ProgramFiles(x86)'], process.env.LOCALAPPDATA].filter(Boolean);
+  if (process.argv.includes('--edge')) return pf.map(p => path.join(p, 'Microsoft/Edge/Application/msedge.exe')).find(p => fs.existsSync(p));
   const orte = [process.env.CHROME, ...pf.flatMap(p => [path.join(p, 'Google/Chrome/Application/chrome.exe'), path.join(p, 'Microsoft/Edge/Application/msedge.exe')]),
     '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/google-chrome-stable', '/usr/bin/chromium', '/usr/bin/chromium-browser'];
   return orte.find(p => p && fs.existsSync(p));
@@ -31,7 +33,7 @@ class Seite {
   }
   ruf(method, params = {}) { return new Promise((ja, nein) => { const id = ++this.nr; this.offen.set(id, { ja, nein }); this.ws.send(JSON.stringify({ id, method, params })); }); }
   async js(code) {
-    const r = await this.ruf('Runtime.evaluate', { expression: code, awaitPromise: true, returnByValue: true, userGesture: true });
+    const r = await this.ruf('Runtime.evaluate', { expression: code, awaitPromise: true, returnByValue: true, userGesture: !nurTon || /getDisplayMedia/.test(code) });
     if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text);
     return r.result.value;
   }
@@ -105,6 +107,36 @@ async function tempo(oeffne) {
   return 0;
 }
 
+/* Hört am Tab mit, also hinter allem, was das Spiel macht. Kommt hier Ton an, liegt Stille am Browser, an Windows oder am Gerät */
+async function ton(oeffne) {
+  const s = await oeffne();
+  const spuren = await s.js(`(async()=>{const st=await navigator.mediaDevices.getDisplayMedia({video:true,audio:true,preferCurrentTab:true}),ac=new AudioContext();await ac.resume();
+    const a=ac.createAnalyser(),b=new Float32Array(a.fftSize=2048);ac.createMediaStreamSource(new MediaStream(st.getAudioTracks())).connect(a);window.PEG=0;setInterval(()=>{a.getFloatTimeDomainData(b);for(const x of b)PEG=Math.max(PEG,Math.abs(x))},30);return st.getAudioTracks().length})()`);
+  const klick = async wahl => {
+    const p = await s.js(`(()=>{const r=document.querySelector(${JSON.stringify(wahl)}).getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2}})()`);
+    for (const type of ['mousePressed', 'mouseReleased']) await s.ruf('Input.dispatchMouseEvent', { type, ...p, button: 'left', clickCount: 1 });
+  };
+  let schlecht = 0;
+  const hoere = async (name, ms, soll = true) => {
+    await s.js('PEG=0'); await warte(ms);
+    const p = await s.js('PEG'), gut = soll ? p > .02 : p < .02;
+    if (!gut) schlecht++;
+    console.log(`${gut ? 'gut   ' : 'FEHLER'} ${name.padEnd(30)} ${Math.round(p * 100)} %   ${await s.js('JSON.stringify(Ton.bericht)')}`);
+  };
+  console.log(`${await s.js('navigator.userAgent')}\nTonspuren am Tab: ${spuren}`);
+  await hoere('Vor dem ersten Klick: still', 1000, false);
+  await klick('#neu'); await hoere('Neue Show, Fanfare', 2500);
+  await klick('#los'); await hoere('Studio, Musik', 4000);
+  await klick('[data-w=rad]'); await hoere('Rad dreht', 5000);
+  await s.js('abbruch();Ton.ruhe();selbsttest()'); await klick('[data-a=ton]'); await warte(6000);
+  const urteil = await s.js("document.querySelector('#urteil').textContent.trim().slice(0,60)");
+  console.log('Urteil des Tontests:', urteil);
+  if (!urteil.startsWith('Das Spiel gibt Ton aus')) schlecht++;
+  if (s.fehler.length) { schlecht++; console.error(s.fehler.join('\n')); }
+  await s.zu();
+  return schlecht;
+}
+
 (async () => {
   const pfad = browserPfad();
   if (!pfad) { console.error('Kein Chrome, Edge oder Chromium gefunden. Pfad angeben mit der Umgebungsvariable CHROME.'); process.exit(1); }
@@ -115,7 +147,7 @@ async function tempo(oeffne) {
   try {
     await new Promise((ja, nein) => { dateien.on('error', nein); dateien.listen(8094, '127.0.0.1', ja); });
     kinder.push(spawn(process.platform === 'win32' ? 'python' : 'python3', ['server.py', '--still'], { cwd: wurzel, env: { ...process.env, PORT: String(PORT) }, stdio: 'ignore' }));
-    kinder.push(spawn(pfad, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profil}`, '--no-first-run', '--disable-background-networking', '--disable-component-update', '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--mute-audio', '--autoplay-policy=no-user-gesture-required', ...(process.platform === 'linux' ? ['--no-sandbox'] : []), 'about:blank'], { stdio: 'ignore' }));
+    kinder.push(spawn(pfad, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profil}`, '--no-first-run', '--disable-background-networking', '--disable-component-update', '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', ...(nurTon ? ['--auto-accept-this-tab-capture', '--autoplay-policy=document-user-activation-required'] : ['--mute-audio', '--autoplay-policy=no-user-gesture-required']), ...(process.platform === 'linux' ? ['--no-sandbox'] : []), 'about:blank'], { stdio: 'ignore' }));
     for (let i = 0; ; i++) { try { await fetch(`http://127.0.0.1:${PORT}/info`); break; } catch (e) { if (i > 60) throw new Error('server.py startet nicht'); await warte(250); } }
     const datei = path.join(profil, 'DevToolsActivePort');
     for (let i = 0; i < 100 && !(fs.existsSync(datei) && fs.readFileSync(datei, 'utf8').includes('\n')); i++) await warte(200);
@@ -133,7 +165,7 @@ async function tempo(oeffne) {
       if (!await s.js('typeof SPIELE!=="undefined"')) throw new Error('Die Show lädt nicht. Fehler: ' + (s.fehler[0] || 'keiner gemeldet'));
       return s;
     };
-    const schlecht = await (nurTempo ? tempo : durchspielen)(oeffne);
+    const schlecht = await (nurTempo ? tempo : nurTon ? ton : durchspielen)(oeffne);
     if (!nurTempo) console.log(schlecht ? `${schlecht} Fehler.` : 'Alles gut.');
     code = schlecht ? 1 : 0;
   } catch (e) { console.error(e); }

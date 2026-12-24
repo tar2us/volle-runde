@@ -33,3 +33,4 @@
 /* Bild und Ton prüfen */
 #stest{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:16px 0;font-size:18px}#stest dt{font-weight:700}#stest dd{margin:0}#bLaut{background:#2b0f1e;color:#ffc93c;border-radius:99px;padding:0 1em}
 .opts>div:nth-child(5) .oz b{flex:none;white-space:nowrap}.opts>div:nth-child(5) h3{flex:none;white-space:nowrap}
+#pegel{height:18px;border-radius:99px;background:rgb(43 15 30/.15);overflow:hidden;margin:16px 0 10px}#pegel i{display:block;height:100%;background:#1c8a4e;transform:scaleX(0);transform-origin:0}#urteil{font-size:18px;line-height:1.45;min-height:3em}#urteil ol{margin:.5em 0 0;padding-left:1.3em;display:grid;gap:.35em}.fussz{margin-top:16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}.fussz button{font:inherit;font-weight:700;color:inherit;background:none;border:2px solid;border-radius:99px;padding:.35em 1em;cursor:pointer}

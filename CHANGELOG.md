@@ -2,6 +2,14 @@
 
 Versionen nach dem Muster gross.mittel.klein: gross für Umbauten, mittel für neue Spiele und Funktionen, klein für Korrekturen.
 
+## 1.2.1 (2026-12-24)
+
+- «Kein Ton? Hier testen» auf der Startseite, ohne F8. Der Test misst, ob das Spiel Ton ausgibt, spielt zum Vergleich einen Ton ganz ohne das Spiel und sagt danach, woran es liegt.
+- Die Startseite zeigt die Version.
+- Lehnt der Browser den Tonpuffer ab, startet der Ton trotzdem. Bleibt er stehen, wird er neu gestartet.
+- Ausgeschalteter Ton ist mit 🔇 markiert, und beim Start einer Show kommt ein Hinweis.
+- `node tests/browser.js --ton` nimmt auf, was wirklich aus dem Browser kommt. GitHub macht das bei jedem Pull Request unter Windows, mit Chrome und Edge.
+
 ## 1.2.0 (2026-12-24)
 
 Ton, vor allem unter Windows:
