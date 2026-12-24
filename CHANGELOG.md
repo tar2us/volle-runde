@@ -2,6 +2,30 @@
 
 Versionen nach dem Muster gross.mittel.klein: gross für Umbauten, mittel für neue Spiele und Funktionen, klein für Korrekturen.
 
+## 1.1.4 (2026-12-24)
+
+Leichter für alle, die zum ersten Mal spielen:
+
+- Die Regeln stehen vor jedem Spiel auch auf dem Handy. Am Fernseher steht dazu, wer womit spielt.
+- Beim Buzzern steht da, wie man buzzert, was gefragt ist, wann man antworten soll und wer entscheidet, ob es stimmt.
+- Joker, Items, Bust-Grenze, Sonderfelder im Finale und Game Master sind dort erklärt, wo sie vorkommen.
+- «Direkt ins Finale» fragt nach, bevor Spiele ausfallen. Die Startseite sagt, welcher Spielstand gespeichert ist.
+
+Handys:
+
+- Angefangener Text bleibt stehen, wenn am PC ein Fenster aufgeht.
+- Hinweis, wenn noch zehn Sekunden bleiben. In der Topliste zählt bei Zeitablauf, was schon getippt ist.
+- «Ihr seid dran!» erscheint nur noch, wenn das stimmt.
+- Eine neue Aufgabe schliesst Figur und Menü, damit sie niemand verpasst.
+- Wer keinen Namen eingibt, heisst in «Wer von euch?» wie sein Team statt «Handy 1».
+- Stille Post und Flunkerrunde übernehmen Änderungen auch nach dem Abgeben.
+
+Flüssiger:
+
+- Szenenwechsel, Flaggen-Alarm und Kuhrennen bewegen sich ohne Neuberechnung der Seite. Die Kühe gleiten jetzt, statt zu ruckeln.
+- Der Hintergrund hält still, solange eine Frage dasteht, das Rad dreht oder die Kühe rennen.
+- Der erste Applaus stockt nicht mehr.
+
 ## 1.1.3 (2026-12-24)
 
 Keine Handzeichen mehr:

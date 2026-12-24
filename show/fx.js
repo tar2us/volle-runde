@@ -28,7 +28,7 @@ function kurz(id,html,ms,stil=''){$('#'+id)?.remove();if(RUHIG.matches)return nu
 const blitz2=c=>kurz('blz','',420,`background:${c}`);
 function wackeln(s=1){if(RUHIG.matches)return;const e=$('#sw');e.style.setProperty('--wk',s);e.classList.remove('wackel');void e.offsetWidth;e.classList.add('wackel');setTimeout(()=>e.classList.remove('wackel'),650)}
 // Irisblende beim Szenenwechsel
-let blTimer=0;function blende(alt){if(performance.now()-blTimer<500)return;blTimer=performance.now();kurz('iris',gam?Array.from({length:10},(_,i)=>`<i style="background:${alt};animation-delay:${i%2?i*18:(9-i)*18}ms"></i>`).join(''):'<i></i>',gam?620:760,`--alt:${alt}`)?.classList.toggle('pix',gam)}
+let blTimer=0;function blende(alt){if(performance.now()-blTimer<500)return;blTimer=performance.now();kurz('iris',gam?Array.from({length:10},(_,i)=>`<i style="background:${alt};animation-delay:${i%2?i*18:(9-i)*18}ms"></i>`).join(''):Array.from({length:6},(_,i)=>`<i style="--r:${i*60}deg"></i>`).join(''),gam?620:760,`--alt:${alt}`)?.classList.toggle('pix',gam)}
 function fxBuzz(i){const[c,ci]=FARBEN[G.teams[i].f];kurz('bzz',`<i></i>${H?.letzteFig?figSvg(H.letzteFig,c,'yes'):av(i,'yes')}<b>${esc(G.teams[i].n)}${H?.letzter?`<small>${esc(H.letzter)}</small>`:''}</b>`,1050,`--c:${c};--ci:${ci}`)}
 // Die Buzzer-Runde bekommt ihren Auftritt, ohne dass jedes Spiel etwas davon wissen muss
 Ton.hook((k,a)=>{if(k==='wirbel'){const e=document.body;e.classList.add('spannend');clearTimeout(e._sp);e._sp=setTimeout(()=>e.classList.remove('spannend'),(a[0]||2)*1000/speed)}});

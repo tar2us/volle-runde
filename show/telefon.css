@@ -70,3 +70,8 @@ input:not([type=range]):not([type=checkbox]){font:700 30px Figtree,sans-serif;te
 /* Angriffe */
 .fx-kopf #m{transform:rotate(180deg);transition:transform .5s}.fx-schrumpf #m{transform:scale(.33);transition:transform .5s}#fx{position:fixed;inset:0;z-index:8;touch-action:none;display:grid;place-content:center;text-align:center;color:#fff}#fx.eis{background:linear-gradient(160deg,rgb(190 235 255/.9),rgb(90 170 230/.88));color:#0b2f4d;font:400 34px var(--f);backdrop-filter:blur(5px)}#fx.eis b{font-size:90px;font-weight:400;line-height:1.1}#fx canvas{position:absolute;inset:0;width:100%;height:100%}#fx.tinte p{position:relative;font:400 44px var(--f);pointer-events:none}.fxs{position:fixed;left:12px;right:12px;top:84px;z-index:10;background:#b3182f;color:#fff;font-weight:700;border-radius:14px;padding:12px;text-align:center;animation:huh .35s;box-shadow:0 6px 20px rgb(0 0 0/.5)}
 [data-nurgm]{flex:none!important}
+/* Verbindung weg liegt über allem anderen. Knappe Zeit steht oben, ohne etwas zu verschieben */
+#weg{z-index:12}#knapp{position:sticky;top:0;z-index:4;background:var(--gelb);color:var(--ink);text-align:center;font-weight:700;padding:8px}
+.regeln{text-align:left;margin:0;padding-left:1.2em;display:grid;gap:8px;font-size:17px}
+.o,.gross,.q,.sort span,.ver span{overflow-wrap:anywhere;hyphens:auto}.a-sort{gap:8px}.a-sort [data-ab]{position:sticky;bottom:8px;z-index:2}
+@media(max-width:420px){.far{grid-template-columns:repeat(6,1fr)}}

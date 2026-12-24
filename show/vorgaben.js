@@ -6,15 +6,15 @@ const OPTS=[
   {k:'folge',n:'Wie kommt das nächste Spiel?',v:[['rad','Glücksrad'],['reihe','Direkt hintereinander']]},
   {k:'auto',n:'Weiterschalten',v:[[0,'Von Hand'],[14,'Von allein, gemütlich'],[7,'Von allein, flott']],h:'Von allein gilt nur für «Weiter» und Ähnliches. Bewertet wird immer von Hand.'},
   {k:'malus',n:'Falsch gebuzzert',v:[[1,'Kostet Punkte'],[0,'Kostet nichts']]},
-  {k:'stufe',n:'Arena',v:[[0,'Locker'],[1,'Schwer'],[2,'Albtraum']]},
+  {k:'stufe',n:'Schwierigkeit der Arena',v:[[0,'Locker'],[1,'Schwer'],[2,'Albtraum']],h:'Die Arena sind Arcade-Spiele mit einer einzigen Taste.'},
   {k:'finale',n:'Finale',v:[['krone','Kampf um die Krone'],['alt','Einsätze setzen'],['aus','Kein Finale']]}]},
  {g:'Multiplikatoren',i:'✖️',l:[
   {k:'j2',n:'Joker ×2 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']],h:'Vor einem Spiel gesetzt, zählen dort alle Pluspunkte mehrfach.'},
   {k:'j3',n:'Joker ×3 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']]},
   {k:'j5',n:'Joker ×5 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']]},
-  {k:'spurt',n:'Endspurt',v:[[0,'Aus'],[1,'Letztes Spiel ×2'],[2,'Letzte zwei ×2']]}]},
+  {k:'spurt',n:'Endspurt',v:[[0,'Aus'],[1,'Letztes Spiel ×2'],[2,'Letzte zwei ×2']],h:'Am Schluss zählen alle Pluspunkte doppelt.'}]},
  {g:'Items',i:'🎒',l:[
-  {k:'items',n:'Items zum Einsetzen',v:[[1,'An'],[0,'Aus']],h:'Jederzeit vom Handy aus, auch mitten in der Runde.'},
+  {k:'items',n:'Items zum Einsetzen',v:[[1,'An'],[0,'Aus']],h:'Kleine Hilfen und Gemeinheiten. Einsetzen, während ein Spiel läuft: am Handy oder am PC mit einem Klick auf euer Team.'},
   {k:'istart',n:'Items zu Beginn',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3'],[5,'5']],wenn:'items'},
   {k:'inach',n:'Nachschub nach jedem Spiel',v:[['aus','Keiner'],['letzte','Für den letzten Platz'],['alle','Für alle']],wenn:'items'},
   {k:'iaus',n:'Diese Items sind dabei',liste:'ITEMS',wenn:'items'}]},
