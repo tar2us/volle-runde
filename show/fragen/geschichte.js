@@ -391,7 +391,7 @@ fragen('blitz','geschichte',`
 2|Auf welcher Gefängnisinsel in Südafrika sass Nelson Mandela?|Robben Island
 2|Welcher Hafen auf Hawaii wurde 1941 von Japan angegriffen?|Pearl Harbor
 2|Wer führte die Revolution auf Kuba an und regierte danach jahrzehntelang?|(Fidel) Castro
-3|Welche Epoche folgte in Europa auf das Mittelalter und bedeutet Wiedergeburt?|Renaissance
+2|Welche Epoche folgte in Europa auf das Mittelalter und bedeutet Wiedergeburt?|Renaissance
 3|Welcher Seefahrer umsegelte 1488 als erster Europäer das Kap der Guten Hoffnung?|(Bartolomeu) Dias
 3|Welcher König der Franken liess sich um 500 taufen?|Chlodwig (I.)
 3|Welche Seeschlacht gewannen die Griechen 480 vor Christus gegen die Perser?|Salamis
@@ -402,7 +402,7 @@ fragen('blitz','geschichte',`
 1|Welcher Beruf vollstreckte früher Todesurteile mit dem Beil?|Henker (Scharfrichter)
 1|Wie heisst der verzierte Stab in der Hand eines Königs?|Zepter
 1|In welche Stadt führen laut Sprichwort alle Wege?|Rom
-1|Wie nannte man die Reisewagen, die von Pferden gezogen wurden?|Kutsche
+1|Wie nennt man einen Reisewagen, der von Pferden gezogen wird?|Kutsche
 2|In welchem Tal bei Luxor wurden viele Pharaonen begraben?|Tal der Könige
 2|Welcher Geheimbund wurde 1776 in Bayern gegründet?|Illuminaten
 2|Unter welchem Spitznamen kennt man den Jagdflieger Manfred von Richthofen?|Roter Baron
@@ -557,9 +557,9 @@ Ding|Guillotine|In Frankreich wurde sie 1977 zum letzten Mal eingesetzt.|Beim Ba
 Bauwerk|Kolosseum|Es fasste vermutlich rund 50’000 Menschen.|Ich wurde unter Kaiser Vespasian begonnen.|Bezahlt wurde ich wohl mit Beute aus Jerusalem.|Unter meinem Boden warteten Tiere in Gängen und Aufzügen.|Eine Seite von mir ist wegen Erdbeben niedriger.|In mir kämpften in Rom Gladiatoren.
 Person|Winston Churchill|1953 erhielt er den Nobelpreis für Literatur.|Als junger Mann floh ich in Südafrika aus der Gefangenschaft.|Zur Entspannung malte ich und mauerte Ziegelwände.|1946 hielt ich in Zürich eine Rede über Europa.|Mein Markenzeichen waren Zigarre und V-Zeichen.|Ich war britischer Premierminister im Zweiten Weltkrieg.
 Person|Johannes Gutenberg|Von seiner Bibel sind heute rund 49 Exemplare bekannt.|Ich hiess eigentlich Gensfleisch.|In Strassburg stellte ich Spiegel für Pilger her.|Mein Geldgeber Johannes Fust brachte mich vor Gericht.|Ich kam aus Mainz und arbeitete mit Blei.|Ich machte den Buchdruck in Europa gross.
-Person|Ferdinand Magellan|Von seinen fünf Schiffen kam nur eines wieder nach Hause.|Ich war Portugiese, segelte aber für Spanien.|Ich gab dem Pazifik seinen friedlichen Namen.|1521 starb ich im Kampf auf den Philippinen.|Eine Meerenge im Süden von Chile trägt meinen Namen.|Meine Flotte umsegelte als erste die Welt.
+Person|Ferdinand Magellan|Von seinen fünf Schiffen schaffte nur eines die ganze Runde um die Welt.|Ich war Portugiese, segelte aber für Spanien.|Ich gab dem Pazifik seinen friedlichen Namen.|1521 starb ich im Kampf auf den Philippinen.|Eine Meerenge im Süden von Chile trägt meinen Namen.|Meine Flotte umsegelte als erste die Welt.
 Person|Dschingis Khan|Wo er begraben liegt, weiss bis heute niemand.|Als Bub hiess ich Temüdschin.|Meine Armee konnte tagelang fast nur im Sattel leben.|Mein Enkel Kublai wurde Kaiser von China.|Eine deutsche Band sang 1979 beim Eurovision über mich.|Ich gründete das Reich der Mongolen.
-Tier|Trojanisches Pferd|Es ist wohl eine Sage, Beweise gibt es keine.|Vergil erzählt meine Geschichte in der «Aeneis».|Ein Priester namens Laokoon warnte vor mir.|Ich habe Räume im Bauch, fresse aber nichts.|Heute ist ein Computerschädling nach mir benannt.|In mir aus Holz versteckten sich griechische Krieger.
+Ding|Trojanisches Pferd|Es ist wohl eine Sage, Beweise gibt es keine.|Vergil erzählt meine Geschichte in der «Aeneis».|Ein Priester namens Laokoon warnte vor mir.|Ich habe Räume im Bauch, fresse aber nichts.|Heute ist ein Computerschädling nach mir benannt.|In mir aus Holz versteckten sich griechische Krieger.
 Person|Galileo Galilei|Erst 1992 gab ihm der Papst offiziell recht.|Mein Vater war Musiker und spielte Laute.|Ich kam 1564 in Pisa zur Welt.|Ich entdeckte vier Monde des Jupiter.|Die Inquisition stellte mich unter Hausarrest.|Mir schreibt man den Satz «Und sie bewegt sich doch» zu.
 Person|Marco Polo|Sein Buch entstand im Gefängnis, er erzählte es einem Mithäftling.|Ich starb 1324 in meiner Heimatstadt.|Mit 17 Jahren brach ich mit Vater und Onkel auf.|Ich staunte über Geld aus Papier.|Viele Jahre lang stand ich im Dienst von Kublai Khan.|Ich war der Venezianer, der über die Seidenstrasse nach China reiste.
 `);
@@ -574,7 +574,7 @@ Kopf und Krone|Königshäuser in England|Wie viele Ehefrauen hatte Heinrich VIII
 Land in Sicht!|Entdecker und Seefahrer|In welchem Jahr landete Kolumbus in der Karibik?|1492|Welcher Kontinent trägt den Vornamen von Herrn Vespucci?|Amerika|Welcher Portugiese fand den Seeweg um Afrika nach Indien?|Vasco da Gama|Welcher Kapitän wurde 1779 auf Hawaii getötet?|(James) Cook|Nach welchem Niederländer ist Tasmanien benannt?|(Abel) Tasman
 Arrr!|Piraten der Geschichte|Welches Motiv zierte die typische Piratenflagge?|Totenkopf|Wie wird diese Flagge auf Englisch genannt?|Jolly Roger|Wie hiess der Pirat Edward Teach wegen seiner Gesichtsbehaarung?|Blackbeard|Wie hiess die staatliche Erlaubnis, fremde Schiffe zu überfallen?|Kaperbrief|Welche Piratenhochburg auf Jamaika versank 1692 bei einem Erdbeben?|Port Royal
 Alles Blech|Ritter und Burgen|Womit war der Burggraben idealerweise gefüllt?|Wasser|Wie heisst der klappbare Gesichtsschutz am Helm?|Visier|Wie hiess ein junger Mann in der letzten Stufe vor dem Ritterschlag?|Knappe|Wie heisst der Hauptturm einer mittelalterlichen Burg?|Bergfried|Wie heisst das grosse Katapult, das mit einem Gegengewicht schleudert?|Tribok (Blide)
-Oben ohne Luft|Der Wettlauf ins All|Wer betrat 1969 als Erster den Mond?|(Neil) Armstrong|Wer umkreiste 1961 als erster Mensch die Erde?|(Juri) Gagarin|Wie hiess die Landefähre von Apollo 11, benannt nach einem Vogel?|Eagle (Adler)|Welche Frau flog 1963 als Erste ins All?|(Walentina) Tereschkowa|Wer schwebte 1965 als Erster frei im Weltraum?|(Alexei) Leonow
+Oben ohne Luft|Der Wettlauf ins All|Wer betrat 1969 als Erster den Mond?|(Neil) Armstrong|Wer umkreiste 1961 als erster Mensch die Erde?|(Juri) Gagarin|Wie hiess die Landefähre von Apollo 11, benannt nach einem Vogel?|Eagle (Adler)|Welche Frau flog 1963 als Erste ins All?|(Walentina) Tereschkowa|Wer stieg 1965 als Erster im Weltraum aus seiner Kapsel aus?|(Alexei) Leonow
 Drache auf dem Thron|Das chinesische Kaiserreich|Welches Bauwerk sollte Reiter aus dem Norden aufhalten?|Chinesische Mauer|Wie heisst der riesige Kaiserpalast in Peking?|Verbotene Stadt|Woraus bestehen die Soldaten im Grab des ersten Kaisers?|Terrakotta|Wie hiess der letzte Kaiser von China?|Puyi|Welche Dynastie regierte China bis 1912?|Qing
 Hände hoch!|Der Wilde Westen|Welches englische Wort stand gross auf den Steckbriefen?|Wanted|Unter welchem Namen wurde der junge Revolverheld William Bonney bekannt?|Billy the Kid|Welcher Reiterkurier brachte ab 1860 Briefe quer durch den Westen?|Pony-Express|Wie hiess die berühmte Kunstschützin in der Show von Buffalo Bill?|Annie Oakley|In welcher Stadt fand 1881 die Schiesserei am O.K. Corral statt?|Tombstone
 Geistesblitze|Erfinder und ihre Ideen|Welcher Mainzer druckte Bibeln mit beweglichen Lettern?|(Johannes) Gutenberg|Welcher Deutsche baute 1885 einen dreirädrigen Motorwagen?|(Carl) Benz|Welcher Amerikaner erfand den Blitzableiter?|(Benjamin) Franklin|Welcher Italiener baute um 1800 die erste Batterie?|(Alessandro) Volta|Welcher Franzose liess Webstühle ab 1805 mit Lochkarten steuern?|(Joseph-Marie) Jacquard
@@ -593,7 +593,7 @@ Sortiere diese Momente der Raumfahrt nach dem Jahr|am ältesten|am neusten|Start
 Sortiere diese Herrscher nach der Länge ihrer Regierungszeit|am kürzesten|am längsten|Edward VIII.=rund 11 Monate;Zar Nikolaus II.=rund 22 Jahre;Friedrich der Grosse=46 Jahre;Königin Victoria=63 Jahre;Ludwig XIV.=72 Jahre
 Sortiere diese Berühmtheiten nach ihrem Alter beim Tod|am jüngsten|am ältesten|Jeanne d’Arc=rund 19 Jahre;Alexander der Grosse=32 Jahre;Kleopatra=39 Jahre;Napoleon=51 Jahre;Königin Victoria=81 Jahre
 Sortiere diese Berühmtheiten nach ihrer Geburt|am frühsten|am spätesten|Kleopatra=69 v. Chr.;Karl der Grosse=um 747;Dschingis Khan=um 1160;Leonardo da Vinci=1452;Mozart=1756
-Sortiere diese historischen Fahrzeuge nach ihrer Länge|am kürzesten|am längsten|Wright Flyer=rund 6 Meter;Gokstad-Wikingerschiff=rund 23 Meter;Kriegsschiff «Vasa»=rund 69 Meter;Schlachtschiff «Dreadnought»=rund 160 Meter;Titanic=rund 269 Meter
+Sortiere diese historischen Fahrzeuge nach ihrer Länge|am kürzesten|am längsten|Wright Flyer=rund 6 Meter;Gokstad-Wikingerschiff=rund 24 Meter;Kriegsschiff «Vasa»=rund 69 Meter;Schlachtschiff «Dreadnought»=rund 160 Meter;Titanic=rund 269 Meter
 Sortiere die Länder nach Einführung des nationalen Frauenstimmrechts|am frühsten|am spätesten|Neuseeland=1893;Finnland=1906;Deutschland=1918;Frankreich=1944;Schweiz=1971
 Sortiere diese Hochschulen nach ihrer Gründung|am ältesten|am neusten|Universität Bologna=1088;Universität Heidelberg=1386;Universität Basel=1460;Harvard=1636;ETH Zürich=1855
 Sortiere diese Länder nach ihrer Unabhängigkeit|am frühsten|am spätesten|USA=1776;Haiti=1804;Norwegen=1905;Indien=1947;Südsudan=2011
@@ -646,23 +646,23 @@ Nofretete;Kleopatra;Hatschepsut|Boudicca|Die anderen drei waren Königinnen in �
 fragen('emoji','geschichte',`
 Begriff|🚢🧊🌊😱|Untergang der Titanic|Das passierte 1912 im Nordatlantik.
 Begriff|👨‍🚀🚀🌕🚩|Mondlandung|1969 sassen dafür Hunderte Millionen vor dem Fernseher.
-Begriff|🧱🔨🎉🇩🇪|Mauerfall|Das passierte im November 1989.
-Begriff|🥶⚔️🇺🇸🇷🇺|Kalter Krieg|Ost und West rüsteten auf und drohten einander.
+Begriff|🧱🔨🎉|Mauerfall|Das passierte im November 1989.
+Begriff|🥶⚔️|Kalter Krieg|Ost und West rüsteten auf und drohten einander.
 Zusammengesetztes Wort|🪨⏰|Steinzeit|Damals machte man Feuer noch von Hand.
 Zusammengesetztes Wort|🥉⏰|Bronzezeit|Die Epoche dauerte, bis Eisen in Mode kam.
 Begriff|🌹⚔️🌹👑|Rosenkriege|Zwei englische Adelshäuser stritten um den Thron.
-Begriff|🐍👸🇪🇬|Kleopatra|Sie war die letzte Königin am Nil.
+Begriff|🐍👸🏺|Kleopatra|Sie war die letzte Königin am Nil.
 Ort|🌋🏛️😱|Pompeji|Heute spazieren Touristen durch die Ruinen bei Neapel.
 Begriff|🧙‍♀️👉🔥|Hexenverbrennung|Ein düsteres Kapitel der frühen Neuzeit.
-Begriff|🫖🎉🚢🇺🇸|Boston Tea Party|1773 landete die Ladung im Hafenbecken.
-Begriff|🐫🧣🛣️🇨🇳|Seidenstrasse|Auf diesem Weg reisten Händler durch Asien.
+Begriff|🫖🎉🚢🌊|Boston Tea Party|1773 landete die Ladung im Hafenbecken.
+Begriff|🐫🧣🛣️|Seidenstrasse|Auf diesem Weg reisten Händler durch Asien.
 Zusammengesetztes Wort|💨⚙️|Dampfmaschine|James Watt machte sie viel sparsamer.
-Begriff|☀️👑🇫🇷|Sonnenkönig|Er baute Versailles zum Prunkschloss aus.
+Begriff|☀️👑|Sonnenkönig|Er baute Versailles zum Prunkschloss aus.
 Begriff|🤠🌵🐎🔫|Wilder Westen|Hier duellierte man sich angeblich um zwölf Uhr mittags.
-Begriff|⛵👀🌎🇺🇸|Entdeckung Amerikas|Eigentlich wollte der Kapitän nach Indien.
+Begriff|⛵👀🌎🗽|Entdeckung Amerikas|Eigentlich wollte der Kapitän nach Indien.
 Begriff|✝️⚔️🐎🏰|Kreuzzug|Ritter zogen damit Richtung Jerusalem.
-Begriff|👑🔪🇫🇷🧺|Guillotine|Ein Arzt gab diesem Gerät seinen Namen, gebaut hat er es nicht.
-Begriff|🍎🏹👦🇨🇭|Wilhelm Tell|Ein Schütze aus Uri mit ruhiger Hand.
+Begriff|👑🔪🧺|Guillotine|Ein Arzt gab diesem Gerät seinen Namen, gebaut hat er es nicht.
+Begriff|🍎🏹👦|Wilhelm Tell|Ein Schütze aus Uri mit ruhiger Hand.
 Zusammengesetztes Wort|🧳👨‍👩‍👧‍👦🚶🗺️|Völkerwanderung|In der Spätantike zogen Goten und Vandalen quer durch Europa.
 `);
 fragen('finale','geschichte',`

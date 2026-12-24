@@ -474,7 +474,7 @@ fragen('blitz','kunst',`
 3|Wie nennt man Wörter, die gleich klingen, wie «Lerche» und «Lärche»?|Homophone
 3|Wie nennt man eine Reihe aus vier zusammengehörigen Romanen?|Tetralogie
 3|In welcher Stadt hängt Botticellis «Geburt der Venus»?|Florenz
-3|Wie heisst der eifersüchtig machende Bösewicht in Shakespeares «Othello»?|Jago
+3|Welcher Bösewicht macht Othello bei Shakespeare mit Lügen eifersüchtig?|Jago
 2|Welcher Vogel wird das hässliche Entlein am Ende?|Ein Schwan
 1|Wie heisst der Bösewicht mit Haken bei «Peter Pan»?|Captain Hook
 1|Wie heisst die kleine Fee bei «Peter Pan»?|Tinker Bell
@@ -482,7 +482,6 @@ fragen('blitz','kunst',`
 1|Wie nennt man ein Bild, das direkt auf die Haut gestochen wird?|Tattoo
 1|Wie heisst der letzte Buchstabe im deutschen Alphabet?|Z
 1|Wie nennt man ein Buch, in das man täglich seine Erlebnisse schreibt?|Tagebuch
-2|Wie heisst die Vorsilbe in «unglücklich»?|Un
 2|Wie heisst die höchste Steigerungsform eines Adjektivs?|Superlativ
 2|Wie nennt man ein Wort mit zwei Bedeutungen wie «Bank» im Kinderspiel?|Teekesselchen
 2|Wie heisst die Blindenschrift nach ihrem Erfinder?|Braille
@@ -494,7 +493,7 @@ fragen('blitz','kunst',`
 2|Welcher antike Grieche ist für seine Tierfabeln bekannt?|Äsop
 3|Wie heisst der Hund des Odysseus?|Argos
 3|Wie nennt man die Hell-Dunkel-Malerei mit italienischem Fachwort?|Chiaroscuro
-3|Wie heisst die Kunst des Gartenschnitts in Figurenform?|Topiari
+3|Mit welchem Fachwort bezeichnet man die Kunst, Büsche zu Figuren zu schneiden?|Topiari
 3|Wie heisst Leonardos Technik der weichen, rauchigen Übergänge?|Sfumato
 3|Welcher Stil um 1900 heisst auf Französisch «Art nouveau»?|Jugendstil
 3|Wie heisst das Fachwort für die Wiederholung am Satzanfang?|Anapher
@@ -526,7 +525,7 @@ n|Goethes letzte Worte «Mehr Licht!» sind zweifelsfrei belegt.|Überliefert ha
 n|«Nichtsdestotrotz» ist ein uraltes Wort aus dem Mittelalter.|Es entstand als scherzhafte Mischung aus «nichtsdestoweniger» und «trotzdem», vermutlich im 19. Jahrhundert.
 n|Der Friedhof der Kuscheltiere heisst im englischen Original «Cemetery of Cuddly Toys».|Stephen Kings Buch heisst «Pet Sematary», mit Absicht falsch geschrieben wie auf einem Kinderschild.
 j|Mark Twain schrieb einen Aufsatz über die schreckliche deutsche Sprache.|Er ärgerte sich darin über endlose Sätze und darüber, dass das Mädchen sächlich ist, die Rübe aber weiblich.
-n|Cervantes und Shakespeare starben am genau gleichen Tag.|Beide Male gilt zwar der 23. April 1616. England rechnete aber noch mit dem alten Kalender und lag zehn Tage zurück.
+n|Cervantes und Shakespeare starben am genau gleichen Tag.|Für beide wird zwar oft der 23. April 1616 genannt. England rechnete aber noch mit dem alten Kalender und lag zehn Tage zurück.
 n|Hänsel und Gretel finden im Märchen dank ihrer Brotkrumen wieder nach Hause.|Die Vögel haben alles aufgepickt. Nur beim ersten Mal klappte es, da streute Hänsel Kieselsteine.
 j|Franz Kafka wollte, dass seine Manuskripte nach seinem Tod verbrannt werden.|Sein Freund Max Brod hielt sich nicht daran. Sonst gäbe es den «Prozess» heute nicht zu lesen.
 j|Karl May war noch nie in Amerika, als er seine berühmten Winnetou-Romane schrieb.|Er reiste erst 1908 hin, als alter Mann. Den Wilden Westen sah er auch dann nicht.
@@ -604,9 +603,9 @@ n|Die 4 Helden aus «Die drei Musketiere», inklusive des Neulings|Athos;Porthos
 n|Die 5 Flüsse der griechischen Unterwelt|Styx;Acheron;Lethe;Kokytos;Phlegethon|Wer aus der Lethe trinkt, vergisst sein ganzes Leben.
 n|Die 7 freien Künste des Mittelalters|Grammatik;Rhetorik;Dialektik=Logik;Arithmetik;Geometrie;Musik;Astronomie|Malerei gehörte nicht dazu, sie galt als Handwerk.
 n|Die 6 Zeitformen des Deutschen|Präsens=Gegenwart;Präteritum=Imperfekt;Perfekt;Plusquamperfekt;Futur I=Zukunft;Futur II|Das Schweizerdeutsche kommt ohne Präteritum aus.
-n|Die 5 Dinge und Tiere, die «Hans im Glück» nach seinem Goldklumpen bekommt|Pferd;Kuh;Schwein;Gans;Schleifstein=Wetzstein|Am Ende fällt ihm der Stein in den Brunnen, und er ist glücklich.
-n|Die 5 Mitglieder der «Fünf Freunde» von Enid Blyton|Julian;Dick=Richard;Anne;George=Georgina;Timmy=Tim|Der Fünfte im Bund ist ein Hund.
-n|Die 5 Bücher Mose mit ihren lateinischen Namen|Genesis;Exodus;Levitikus;Numeri;Deuteronomium|Zusammen bilden sie im Judentum die Tora.
+n|Die 5 Dinge und Tiere, die «Hans im Glück» nach seinem Goldklumpen bekommt|Pferd;Kuh;Schwein;Gans;Schleifstein=Wetzstein|Einen gewöhnlichen Feldstein gibt es noch dazu. Am Ende plumpsen beide Steine in den Brunnen, und Hans ist glücklich.
+n|Die 5 Mitglieder der «Fünf Freunde» von Enid Blyton|Julian=Julius;Dick=Richard;Anne;George=Georg=Georgina;Timmy=Tim|Der Fünfte im Bund ist ein Hund.
+n|Die 5 Bücher Mose mit ihren lateinischen Namen|Genesis;Exodus;Levitikus=Leviticus;Numeri;Deuteronomium|Zusammen bilden sie im Judentum die Tora.
 `);
 fragen('werbinich','kunst',`
 Ding|Duden|Mein erster Band erschien 1880 und hatte rund 27’000 Stichwörter.|Ein Gymnasialdirektor hat mich geschaffen und mir seinen Namen vererbt.|Eine Zeit lang gab es mich doppelt, in Leipzig und in Mannheim.|Alle paar Jahre nimmt man mir Wörter weg und schenkt mir neue.|Man erkennt mich an meinem gelben Einband.|Wer wissen will, wie man «Rhythmus» schreibt, schlägt bei mir nach.
@@ -640,14 +639,14 @@ Pinsel und Promille|Berühmte Maler|Wer malte Sonnenblumen und verletzte sich am
 Punkt, Punkt, Komma|Rund um Satzzeichen|Welches Satzzeichen beendet eine Frage?|Fragezeichen|Welches Zeichen steht in «Heidi’s Imbiss» eigentlich zu viel?|Apostroph|Welches Satzzeichen heisst mit Fachwort Kolon, genau wie ein Stück Darm?|Doppelpunkt|Wie heissen die spitzen Anführungszeichen mit französischem Namen?|Guillemets|Wie heisst die Mischung aus Frage- und Ausrufezeichen auf Englisch?|Interrobang
 Mord im Bücherregal|Ermittler aus Romanen|In welcher Londoner Strasse wohnt Sherlock Holmes?|Baker Street|Welche alte Dame löst in St. Mary Mead Mordfälle?|Miss Marple|Welcher Belgier lobt ständig seine kleinen grauen Zellen?|Hercule Poirot|Welcher Pariser Kommissar stammt von Georges Simenon?|Maigret|Wie heisst der kranke Kommissär in Dürrenmatts «Der Richter und sein Henker»?|Bärlach
 Zoff im Olymp|Griechische Götter|Wer schleudert als Göttervater die Blitze?|Zeus|Wer regiert die Unterwelt?|Hades|Wer ist für Wein und Rausch zuständig?|Dionysos|Welche Göttin entsprang in voller Rüstung dem Kopf ihres Vaters?|Athene|Welche Göttin warf den goldenen Zankapfel unter die Gäste?|Eris
-Vorhang auf|Rund ums Theater|Wie heisst die erste Vorstellung eines Stücks?|Premiere|Wer flüstert den Schauspielern vergessenen Text zu?|Souffleuse|Wie heissen Gegenstände, die auf der Bühne gebraucht werden?|Requisiten|Wie heisst die letzte Vorstellung einer Spielzeit?|Dernière|Wie hiess das Londoner Theater, das Shakespeares Truppe 1599 eröffnete?|Globe
+Vorhang auf|Rund ums Theater|Wie heisst die erste Vorstellung eines Stücks?|Premiere|Wer flüstert den Schauspielern vergessenen Text zu?|Souffleuse|Wie heissen Gegenstände, die auf der Bühne gebraucht werden?|Requisiten|Wie heisst die letzte Vorstellung eines Stücks?|Dernière|Wie hiess das Londoner Theater, das Shakespeares Truppe 1599 eröffnete?|Globe
 Zack, Bumm, Peng|Comics|Wie heisst Charlie Browns Hund?|Snoopy|Wie nennt man Comics aus Japan?|Manga|Was liefert Obelix von Beruf aus?|Hinkelsteine|Wie heisst der Bub, dessen Stofftiger Hobbes lebendig wird?|Calvin|Wer erzählt im Comic «Maus» die Geschichte seines Vaters im Holocaust?|Art Spiegelman
 Reif für die Insel|Inseln in Büchern|Welcher Schiffbrüchige trifft auf seiner Insel Freitag?|Robinson Crusoe|Auf welcher Insel wohnt Peter Pan?|Nimmerland|Auf welcher Insel begegnet Gulliver winzigen Menschen?|Liliput|Wie heisst der einbeinige Schiffskoch in «Die Schatzinsel»?|Long John Silver|Wer hilft den Gestrandeten in Jules Vernes «Die geheimnisvolle Insel» heimlich?|Kapitän Nemo
 Falsche Freunde|Englische Wörter mit Tücken|Was heisst das englische Wort «gift»?|Geschenk|Was heisst «become» auf Deutsch?|Werden|Was heisst «sensible» auf Deutsch?|Vernünftig|Wie viel ist eine amerikanische «billion» auf Deutsch?|Eine Milliarde|Was heisst «fabric» auf Deutsch?|Stoff
 Kauderwelsch|Erfundene Sprachen|Welche Sprache sprechen die Krieger mit der zerfurchten Stirn in «Star Trek»?|Klingonisch|Welche erfundene Weltsprache bedeutet übersetzt «Hoffender»?|Esperanto|Wie heisst die Sprache der blauen Wesen in «Avatar»?|Na’vi|Welche Sprache lernt Daenerys in «Game of Thrones» vom Reitervolk?|Dothraki|Welche Elbensprache Tolkiens ist vom Finnischen beeinflusst?|Quenya
 Steife Gesellen|Statuen und Skulpturen|Wer pinkelt in Brüssel seit Jahrhunderten in einen Brunnen?|Manneken Pis|Welche Figur von Rodin stützt das Kinn auf die Hand?|Der Denker|Welcher Göttin fehlen im Louvre beide Arme?|Venus von Milo|Welcher Bergeller schuf spindeldürre Figuren?|Alberto Giacometti|Welcher Amerikaner machte das Mobile zur Kunstform?|Alexander Calder
 Dichter dran|Deutsche Klassiker|Wer schrieb «Faust»?|Goethe|Welchen Schweizer Helden brachte Schiller 1804 auf die Bühne?|Wilhelm Tell|Was wird in Schillers langem Gedicht gegossen, das früher alle auswendig lernten?|Eine Glocke|Welcher junge Goethe-Held leidet unglücklich an der Liebe zu Lotte?|Werther|Wer schrieb «Nathan der Weise»?|Lessing
-Schnurre wie d Grosi|Schweizerdeutsche Wörter|Was sind «Herdöpfel»?|Kartoffeln|Was für ein Tier ist ein «Güggel»?|Ein Hahn|Was bekommt man, wenn man in Bern ein «Müntschi» bekommt?|Einen Kuss|Was ist im Berndeutschen der «Gring»?|Der Kopf|Was krabbelt in Bern als «Ambeissi» herum?|Eine Ameise
+Schnurre wie s Grosi|Schweizerdeutsche Wörter|Was sind «Herdöpfel»?|Kartoffeln|Was für ein Tier ist ein «Güggel»?|Ein Hahn|Was bekommt man, wenn man in Bern ein «Müntschi» bekommt?|Einen Kuss|Was ist im Berndeutschen der «Gring»?|Der Kopf|Was krabbelt in Bern als «Ambeissi» herum?|Eine Ameise
 Buchstabensalat|Das Alphabet und seine Tücken|In welcher Sprache heisst das W «doppeltes U»?|Englisch|Welcher Buchstabe kommt in deutschen Texten am häufigsten vor?|E|Welchen deutschen Buchstaben braucht man in der Schweiz nicht?|Eszett|Welchen Buchstaben nennen die Franzosen «griechisches I»?|Y|Welches Zeichen heisst auf Englisch auch «octothorpe»?|Raute
 Navi findet nichts|Erfundene Orte in Büchern|Wie heisst Pippi Langstrumpfs Haus?|Villa Kunterbunt|Welches Land erreicht man durch einen Kleiderschrank?|Narnia|Wie heisst die Heimat der Hobbits auf Deutsch?|Auenland|Wie heisst das Reich der Kindlichen Kaiserin bei Michael Ende?|Phantásien|Welche ideale Insel beschrieb Thomas Morus 1516?|Utopia
 Dicke Schinken|Weltliteratur|Welche Farbe hat der Wal Moby Dick?|Weiss|Wer schrieb «Krieg und Frieden»?|Leo Tolstoi|In welcher Stadt spielt «Ulysses» von James Joyce?|Dublin|Welches Gebäck weckt bei Marcel Proust Erinnerungen?|Madeleine|Wie heisst der Mörder in Dostojewskis «Schuld und Sühne»?|Raskolnikow
@@ -662,7 +661,7 @@ Sortiere die Künstler nach Geburtsjahr|am ältesten|am neusten|Botticelli=rund 
 Sortiere die Figuren nach Höhe ohne Sockel|am kleinsten|am grössten|Manneken Pis=rund 60 cm;Kleine Meerjungfrau=125 cm;Michelangelos David=rund 5.2 m;Christus in Rio=30 m;Freiheitsstatue=46 m
 Sortiere die Sprachen nach Zahl der Muttersprachler|am wenigsten|am meisten|Rätoromanisch=rund 40’000;Isländisch=rund 350’000;Norwegisch=rund 5 Millionen;Niederländisch=rund 25 Millionen;Japanisch=rund 120 Millionen
 Sortiere die Buchstaben nach ihrem Wert im deutschen Scrabble|am wenigsten|am meisten|E=1 Punkt;H=2 Punkte;F=4 Punkte;J=6 Punkte;Y=10 Punkte
-Sortiere die Alphabete nach Anzahl Buchstaben|am wenigsten|am meisten|Hawaiisch=13;Italienisch=21;Spanisch=27;Russisch=33;Khmer=74
+Sortiere die Alphabete nach Anzahl Buchstaben|am wenigsten|am meisten|Hawaiisch=13;Italienisch=21;Spanisch=27;Russisch=33;Khmer=über 70
 Sortiere nach der Anzahl im Märchen|am wenigsten|am meisten|Die kleinen Schweinchen=3;Die Bremer Stadtmusikanten=4;Zwerge bei Schneewittchen=7;Weise Frauen bei Dornröschen=13;Räuber bei Ali Baba=40
 Sortiere die Museen nach Eröffnung|am ältesten|am neusten|British Museum=1759;Louvre=1793;Metropolitan Museum=1872;Museum of Modern Art=1929;Guggenheim Bilbao=1997
 Sortiere die Kunststile nach ihrem Beginn|am ältesten|am neusten|Gotik=rund 1140;Renaissance=rund 1400;Barock=rund 1600;Impressionismus=rund 1870;Pop-Art=rund 1955
@@ -726,7 +725,7 @@ Redewendung|🦊🐰👋🌙|Wo sich Fuchs und Hase gute Nacht sagen|Sehr weit w
 Redewendung|🆕🧹✨|Neue Besen kehren gut|Der neue Chef räumt auf.
 Redewendung|🦪⚪➡️🐷|Perlen vor die Säue werfen|Der Empfänger weiss es nicht zu schätzen.
 Redewendung|👔👗➡️👥|Kleider machen Leute|So heisst auch eine Novelle von Gottfried Keller.
-Redewendung|🛣️🛣️➡️🏛️🇮🇹|Alle Wege führen nach Rom|Man kommt auf viele Arten ans Ziel.
+Redewendung|🛣️🛣️➡️🏛️🍝|Alle Wege führen nach Rom|Man kommt auf viele Arten ans Ziel.
 Märchen|👦👧🍞🏠🧙‍♀️|Hänsel und Gretel|Am Schluss ist der Ofen heiss.
 Märchen|🐺🐐7️⃣|Der Wolf und die sieben Geisslein|Einer versteckt sich im Uhrenkasten.
 Märchen|👸🧵💤💯|Dornröschen|Ein ganzes Schloss hält ein langes Nickerchen.
@@ -744,7 +743,7 @@ Märchen|👧🌟⬇️🪙|Die Sterntaler|Wer alles verschenkt, wird vom Himmel
 Märchen|🐇🏃🦔🦔|Der Hase und der Igel|Ick bün all hier!
 Buch|🐛🍎🍐🦋|Die kleine Raupe Nimmersatt|Sie hat nach einer Woche Bauchweh.
 Buch|👴🎣🐟🌊|Der alte Mann und das Meer|Hemingway schickt einen Kubaner aufs Wasser.
-Buch|⚪🐋🚢😡|Moby-Dick|Ein Kapitän mit Holzbein sucht Rache.
+Buch|⚪🐋🚢😡|Moby-Dick|Ein Kapitän mit nur einem Bein sucht Rache.
 Buch|👧🐇🕳️🎩|Alice im Wunderland|Hier gibt es eine verrückte Teegesellschaft.
 Buch|🌍🎩⏱️8️⃣0️⃣|In 80 Tagen um die Welt|Es begann mit einer Wette in London.
 Buch|🐷🐴🐑✊|Farm der Tiere|Alle sind gleich, aber manche sind gleicher.
@@ -753,7 +752,7 @@ Buch|🧛🏰🩸|Dracula|Knoblauch hilft.
 Buch|👧💪🐒🐴|Pippi Langstrumpf|Ihr Vater ist auf See, sie wohnt allein.
 Buch|✨🐟🌈|Der Regenbogenfisch|Wer teilt, findet Freunde.
 Buch|👃🌹🧴🔪|Das Parfum|Ein Mörder mit unheimlich feiner Nase.
-Buch|⚔️🕊️🇷🇺|Krieg und Frieden|Über tausend Seiten von Tolstoi.
+Buch|⚔️🕊️📖|Krieg und Frieden|Über tausend Seiten von Tolstoi.
 Buch|👦🐺🐻🐅|Das Dschungelbuch|Ein Findelkind wächst bei Wölfen auf.
 Zusammengesetztes Wort|🫏👂|Eselsohr|Bücherfreunde hassen es.
 Zusammengesetztes Wort|🫏🌉|Eselsbrücke|Sie hilft beim Merken.

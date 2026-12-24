@@ -151,10 +151,9 @@ Storch
 Steinbock
 Murmeltier
 Zähne putzen
-Seil springen
+Seilspringen
 Kuchen backen
 Wäsche aufhängen
-Rasen mähen
 Fenster putzen
 Auto waschen
 Schneeschaufeln
@@ -189,7 +188,7 @@ Zaubern
 Karaoke
 Selfie machen
 Koffer packen
-Per Anhalter fahren
+Autostopp machen
 Zug verpassen
 Im Stau stehen
 Parkplatz suchen
@@ -203,7 +202,7 @@ Kaffee verschütten
 Pizza ausliefern
 Marshmallow grillieren
 Guetzli ausstechen
-Käse ins Fondue verlieren
+Brot im Fondue verlieren
 Omelette wenden
 Zwiebeln schneiden
 Spaghetti essen
@@ -231,7 +230,7 @@ Möbel zusammenbauen
 Bild schief aufhängen
 Wand streichen
 Umzug mit Klavier
-Bienen züchten
+Imker mit Bienen
 Kuh melken
 Pferd reiten
 Schaf scheren
@@ -278,7 +277,6 @@ Vergnügungspark
 Geisterbahn
 Riesenrad
 Campingplatz
-Autobahnraststätte
 Kreisverkehr
 Alphütte
 Gletscherspalte
@@ -287,7 +285,7 @@ Flohmarkt
 Museum
 Fussballstadion
 Schwingfest
-Openair im Schlamm
+Open Air im Schlamm
 Schulzimmer
 Friedhof bei Nacht
 Baumhaus
@@ -301,7 +299,6 @@ Polonaise
 Luftgitarre spielen
 Limbo tanzen
 Yoga
-Flugzeug verpassen
 Rolltreppe falsch herum
 Stern vom Himmel holen
 Pinguin im Liegestuhl
@@ -316,7 +313,6 @@ Schneemann in der Sauna
 Drache mit Feuerlöscher
 Einhorn im Stau
 Roboter mit Liebeskummer
-Zombie beim Yoga
 Pirat mit Schwimmflügeln
 Ritter auf der Toilette
 Meerjungfrau auf Rollschuhen
@@ -350,12 +346,10 @@ Flamingo auf Stelzen
 Ente badet mit Gummimensch
 Schwein mit Flügeln
 Kuh springt über Mond
-Pferd auf dem Sofa
 Esel im Anzug
 Affe macht Selfie
 Gorilla mit Teddybär
 Löwe mit Lockenwicklern
-Schlange mit Knoten
 Schildkröte mit Raketenantrieb
 Tausendfüssler kauft Schuhe
 Spinne strickt Pullover
@@ -378,26 +372,24 @@ Toast macht Köpfler
 Heulende Zwiebel
 Verliebte Ananas
 Kaktus umarmt Ballon
-Avocado in Rente
+Avocado mit Gehstock
 Kartoffel auf dem Sofa
 Rüebli mit Muskeln
-Käse mit Höhenangst
+Käse am Fallschirm
 Cervelat im Schlafsack
 Pizza als Ufo
 Donut als Rettungsring
 Glace mit Sonnenbrand
 Popcorn als Feuerwerk
 Brezel im Yogakurs
-Tomate wird rot
 Wassermelone als Helm
 Spaghetti als Frisur
-Muffin mit Bizeps
 Kaffeetasse mit Augenringen
 Beleidigte Leberwurst
 Toaster im Bikini
 Kühlschrank mit Schal
 Staubsauger frisst Socke
-Waschmaschine auf Weltreise
+Waschmaschine mit Reisekoffer
 Wütender Drucker
 Traktor auf dem Laufsteg
 Velo mit eckigen Rädern
@@ -408,24 +400,19 @@ U-Boot in der Badewanne
 Matterhorn mit Zipfelmütze
 Eiffelturm mit Turnschuhen
 Mond mit Nachttopf
-Sonne mit Sonnenbrille
 Wolke mit Schirm
 Vulkan spuckt Konfetti
-Regenbogen in Schwarzweiss
 Baum mit Socken
 Schneemann isst Rüebli
 Gartenzwerg am Grill
-Vogelscheuche mit Fanclub
-Mumie ohne WC-Papier
+Vogelscheuche umarmt Krähe
 Skelett beim Röntgen
 Zyklop beim Optiker
 Yeti im Skilift
-Teufel mit Schnupfen
 Riese im Kleinwagen
 Zwerg beim Basketball
 Ninja im Bällebad
 Cowboy auf dem Schaukelpferd
-Astronaut am Skilift
 Superheld im Unterhemd
 König auf dem Trottinett
 Wikinger im Pedalo
@@ -433,19 +420,19 @@ Höhlenmensch am Laptop
 Opa auf dem Skateboard
 Oma auf dem Motorrad
 Baby mit Aktenkoffer
-Zauberer findet Hase nicht
+Zauberer mit Riesenhase
 Alphorn mit Knoten
 Velofahrer im Schwimmbad
 Dirigent mit Kochlöffel
 Koch mit brennender Mütze
 Pilot im Papierflieger
 Feuerwehrauto brennt
-Bademeister kann nicht schwimmen
+Bademeister geht unter
 Fisch angelt Mensch
 Stier mit rotem Kleid
 Einbrecher klingelt
 Hamster im Fitnesscenter
-Eichhörnchen vergisst Nuss
+Eichhörnchen mit Riesennuss
 Taube als Briefträger
 Klavier fällt vom Himmel
 Socke sucht Partner
@@ -456,7 +443,6 @@ Drei Schnecken überholen einen Rennwagen
 Mit dem Schmutzli auf dem Rücken galoppiert der Esel davon
 Eine Giraffe putzt das Kirchturmfenster von aussen
 Zwei Skelette streiten um die letzte Sonnencreme
-Ein Kaktus umarmt weinend einen Luftballon
 Unter dem Bett spielen Monster Jass
 Ein Pirat rührt mit seinem Holzbein im Kaffee
 Eine Kuh lässt sich beim Coiffeur Locken drehen
@@ -464,9 +450,8 @@ Der Mond trägt eine Zahnspange und lächelt
 Ein Hai wartet brav am Fussgängerstreifen
 Fünf Pinguine quetschen sich in ein Zelt
 Eine Oma fährt auf dem Staubsauger durchs Weltall
-Ein Fondue-Caquelon badet zwei nackte Kartoffeln
+Zwei Kartoffeln baden nackt im Fondue-Caquelon
 Ein Ritter wärmt sein Raclette auf der heissen Rüstung
-Ein Tintenfisch spielt acht Trommeln gleichzeitig
 Drei Eiszapfen schwitzen auf der obersten Saunabank
 Eine Maus zieht den Schwanz eines Löwen als Schal an
 Ein Zahnarzt bohrt einem Krokodil in der Nase
@@ -479,8 +464,6 @@ Ein Bär im Pyjama klopft beim Nachbarn wegen Lärm
 Ein Astronaut hängt auf dem Mond Wäsche auf
 Eine Ameise trägt ein Klavier die Treppe hoch
 Ein Drache pustet Kerzen aus und die Torte brennt
-Ein Gespenst bleibt im Wäschetrockner stecken
-Ein Flamingo steht auf Stelzen im Planschbecken
 Ein Zwerg mäht den Bart eines Riesen
 Eine Banane rutscht auf einem Menschen aus
 Ein Vampir trinkt Tomatensaft mit Röhrli
@@ -489,18 +472,16 @@ Ein Igel arbeitet als Nadelkissen
 Ein Schaf strickt sich selber einen Pullover
 Ein Einhorn bleibt mit dem Horn im Käse stecken
 Ein Bäcker schläft in einem riesigen Gipfeli
-Eine Katze angelt im Aquarium mit Schwimmweste
-Ein Matterhorn mit Sonnenbrille raucht wie ein Vulkan
+Eine Katze mit Schwimmweste angelt im Aquarium
+Das Matterhorn trägt eine Sonnenbrille und spuckt Lava
 Ein Gorilla balanciert Eier auf dem Kopf
 Ein Bademeister rettet eine ertrinkende Ente
 Eine Hexe tankt ihren Besen an der Tankstelle
 Ein Känguru stiehlt Einkäufe in seinem Beutel
 Ein Clown jongliert mit wütenden Hamstern
 Ein Wikinger rudert in einer Badewanne
-Ein Faultier gewinnt einen Marathon im Schlaf
 Ein Dinosaurier versucht, Liegestützen zu machen
 Ein Kamel trinkt den Swimmingpool leer
-Ein Tausendfüssler probiert im Schuhladen Stiefel an
 Ein Koch jagt eine Wurst durch den Park
 Eine Eule liest Schäfchen ein Buch vor
 Ein Alphorn verschluckt seinen Bläser
@@ -512,9 +493,7 @@ Ein Roboter giesst sich Kaffee in den Kopf
 Eine Biene sticht einen Reifen platt
 Ein König sitzt mit Krone auf dem WC
 Ein Frosch küsst eine schlafende Prinzessin wach
-Ein Storch liefert eine Pizza durchs Fenster
 Ein Wal steckt im Kreisel fest
-Ein Murmeltier drückt den Schlummerknopf am Wecker
 Eine Seilbahngondel voller Kühe im Skianzug
 Ein Taucher findet am Meeresgrund ein Tram
 Ein Papagei erzählt einem Piraten Witze
@@ -552,7 +531,7 @@ Ein Affe macht ein Passfoto von einer Banane
 Eine Prinzessin wirft Zwiebeln vom Turm
 Ein Krokodil kauft sich eine neue Handtasche
 Ein Lama spuckt einen Springbrunnen voll
-Ein Wecker wirft einen Mann aus dem Fenster
+Ein Wecker wirft einen Mann aus dem Bett
 Ein Zauberer zieht einen Elefanten aus der Socke
 Eine Schlange verschluckt einen Gartenschlauch
 Ein Adler hat Höhenangst und trägt einen Fallschirm
@@ -561,7 +540,6 @@ Ein Eisbär leckt an einer Verkehrsampel
 Der Sensenmann hilft dem Bauern beim Heuen
 Ein Chirurg operiert einen Teddybären
 Eine Wolke regnet Spaghetti auf ein Dorf
-Ein Marienkäfer lässt seine Punkte zählen
 Ein Skifahrer rast durch eine Bibliothek
 Ein Pfau klappt sein Rad als Sonnenschirm auf
 Ein Stier strickt ein rotes Tuch
@@ -586,8 +564,7 @@ Aus dem Briefkasten winkt ein kleiner Bär
 Vor einer Klasse voller Hühner steht der Fuchs als Lehrer
 Auf der Autobahn überholt ein Einkaufswagen einen Panzer
 Vor dem Lift stehen sieben Elefanten Schlange
-In der Waschmaschine surft ein Socken auf der Welle
-Auf dem Zebrastreifen fehlt ein Zebra
+In der Waschmaschine surft eine Socke auf der Welle
 Im Nest liegt ein Handy und die Vögel füttern es
 Am Skilift hängt eine ganze Blasmusik
 Über dem Bauernhof schwebt ein Ufo und stiehlt Käse
@@ -613,7 +590,7 @@ Beim Fotografen lächelt ein Piranha mit Zahnlücke
 Auf der Waage steht ein Elefant und zieht den Rüssel ein
 Im Rucksack des Wanderers schnarcht ein Murmeltier
 Unter Wasser jassen vier Taucher mit nassen Karten
-Mit der Gabel föhnt sich eine Meerjungfrau
+Eine Meerjungfrau kämmt sich mit der Gabel die Haare
 Am Flughafen landet ein Teppich mit Koffern
 Im Spital liegt ein gebrochener Bleistift im Gips
 Hoch über Zürich reitet eine Oma auf einer Taube
@@ -621,12 +598,10 @@ Am Nordpol verkauft ein Mann Ventilatoren
 Auf der Parkbank füttern Tauben eine alte Frau
 Im Schachspiel fällt der König vom Pferd
 Quer durchs Wohnzimmer fährt die Rhätische Bahn
-Beim Zahnarzt sitzt ein Hai mit Lätzchen
 Zwei Mücken trinken einen Vampir leer
 Vier Musketiere kämpfen mit Baguettes
 Sieben Zwerge stecken in einem einzigen Mantel
 Hundert Mäuse tragen eine schlafende Katze weg
-Drei Nonnen fahren Tandem
 Elf Hühner spielen Fussball mit einem Ei
 Zwei Kühe schieben einen kaputten Traktor
 Tausend Enten verstopfen den Kreisel
@@ -649,7 +624,7 @@ Kaffeetasse nimmt ein heisses Bad
 Mann im Hühnerkostüm wird von Füchsen verfolgt
 Klavier spielt auf einem Pianisten
 Frau tauscht am Bahnhof ihren Kopf gegen eine Ananas
-Regenwurm benutzt Spaghetti als Verkleidung
+Ein Regenwurm versteckt sich in einem Teller Spaghetti
 Detektiv verfolgt mit der Lupe einen Dinosaurier
 Schnauz fliegt davon und der Mann rennt hinterher
 Gurke im Whirlpool mit Menschenscheiben auf den Augen
@@ -667,7 +642,7 @@ Känguru mit Rollator hüpft trotzdem
 Lehrerin schreibt mit einer Schlange an die Wandtafel
 Trauben stampfen barfuss einen Winzer
 Der Eiffelturm bückt sich und bindet seine Schuhe
-Der Nikolaus rutscht auf Rentiermist aus
+Der Weihnachtsmann rutscht auf Rentiermist aus
 Die Mona Lisa streckt den Besuchern die Zunge heraus
 Der Froschkönig schwimmt im Bierglas
 Rotkäppchen bringt dem Wolf ein Fondue
@@ -700,11 +675,9 @@ Ein Alien probiert auf dem Mond Skischuhe an
 Ein Orang-Utan massiert einen Buchhalter
 Eine Spinne fängt im Netz einen Heissluftballon
 Ein Müllmann leert eine Tonne voller Sterne aus
-Ein Stachelschwein kauft im Laden Luftballons
 Ein Taschendieb klaut einem Känguru das Junge
 Ein Fahnenschwinger wirft aus Versehen seine Hose hoch
 Ein Schneepflug räumt Schlagrahm von der Strasse
-Eine Qualle geht als Lampenschirm an die Fasnacht
 Ein Geiger spielt mit einer Säge auf einem Schinken
 Ein Kartoffelsack gewinnt gegen Kinder im Sackhüpfen
 Ein Gletscher zieht warme Finken an
@@ -722,7 +695,6 @@ Ein Mops rollt als Sushi über das Fliessband
 Eine Ballerina tanzt in Skischuhen
 Ein Torwart hechtet nach einer Melone
 Ein Turm aus Schildkröten pflückt Äpfel
-Weil der Lift kaputt ist, klettert King Kong die Treppe hoch
 Statt Rentieren ziehen Dackel den Weihnachtsschlitten
 Nach dem Regen wachsen auf der Wiese Regenschirme
 Anstelle von Wasser speit der Brunnen Rivella
@@ -730,7 +702,6 @@ Während der Predigt fliegt die Orgel davon
 Kaum ist der Bauer weg, feiern die Schweine eine Poolparty
 Sobald der Jäger niest, lachen alle Hasen
 Als Hut trägt der Bürgermeister eine lebende Ente
-Trotz Gewitter grilliert der Nachbar unter dem Bett
 Weil es kalt ist, trägt das Haus eine Mütze
 Statt Bällen schlägt der Golfer Knödel ins Loch
 Beim Tauziehen gewinnt eine Ameise gegen zehn Männer
@@ -748,7 +719,6 @@ Eine Burg aus Toastbrot wird von Tauben belagert
 Ein Labyrinth aus Lasagne verwirrt drei Touristen
 Ein Zug aus Käse fährt an hungrigen Mäusen vorbei
 Eine Insel entpuppt sich als Rücken eines Wals
-Ein U-Boot taucht in der Badewanne auf
 Eine Rutschbahn führt vom Kirchturm direkt in den Kuchen
 Ein Iglu mit Swimmingpool und Palme
 Ein Karussell aus lebenden Kühen dreht sich
@@ -765,7 +735,7 @@ Der Ehemann steckt kopfüber in der Geschirrspülmaschine
 Der Metzger wird von seinen Würsten gefesselt
 Die Feuerwehr löscht eine Kerze mit Konfetti
 Der Bundesrat rutscht auf Plastiksäcken den Hügel hinunter
-Die Putzfrau saugt aus Versehen den Kronprinzen ein
+Die Königin saugt aus Versehen den Kronprinzen ein
 Der Tierarzt verbindet einer Schlange den Hals
 Die Blaskapelle marschiert in ein Schwimmbecken
 Der Kondukteur kontrolliert das Billett einer Kuh
@@ -788,7 +758,7 @@ Eine Zahnbürste putzt die Zähne eines Kammes
 Eine Lawine aus Tennisbällen rollt auf einen Hund zu
 Ein Staubsauger hat die Katze verschluckt und miaut
 Ein Radiergummi radiert einem Mann die Beine weg
-Eine Mausefalle fängt den Fuss von Sankt Nikolaus
+Eine Mausefalle erwischt den Stiefel vom Samichlaus
 Ein Bumerang bringt ein Känguru zurück
 Ein Regenschirm mit Löchern schützt einen Schwamm
 Ein Spiegelei schaut sich im Spiegel an
@@ -800,13 +770,12 @@ Eine Rakete aus einer Gurke startet im Garten
 Ein Föhn trocknet eine weinende Wolke
 Eine Giesskanne schwimmt mit Taucherbrille
 Ein Reissverschluss öffnet einen ganzen Berg
-Ein Eichhörnchen führt Buch über seine Nüsse
 `);
 fragen('bombe','party',`
 Dinge, die man im Handschuhfach findet
 Schweizer Skiorte
 Ausreden, warum man zu spät kommt
-Dinge, die in der Badi verboten sind
+Dinge, die man in der Badi sieht
 Tiere mit Hörnern oder Geweih
 Sachen, die man in ein Fondue tunken könnte
 Dinge, die der Hund besser nicht frisst
@@ -818,10 +787,10 @@ Namen für eine Kuh
 Was man am Bahnhof hört
 Filme mit Tieren in der Hauptrolle
 Glacesorten
-Sachen, die man immer im falschen Moment verliert
+Sachen, die man ständig verliert
 Dinge, die Lärm machen
 Was in einen Rucksack für die Wanderung gehört
-Dinge, die ein Pirat besitzt
+Dinge auf einem Piratenschiff
 Sachen, die man auf dem Estrich findet
 Dinge, die man mit den Füssen macht
 Dinge, die man mit geschlossenen Augen tun kann
@@ -830,7 +799,6 @@ Was man in einer Bäckerei kaufen kann
 Musikinstrumente
 Was man auf eine Pizza legen kann
 Dinge, die auf keine Pizza gehören
-Dinge, die man im Schnee verlieren kann
 Berühmte Bauwerke
 Dinge, die man aufblasen kann
 Dinge mit Rädern
@@ -843,7 +811,6 @@ Dinge, die in einer Handtasche stecken
 Bekannte Brettspiele
 Kartenspiele und Würfelspiele
 Dinge, die nach Weihnachten riechen
-Zutaten für Weihnachtsguetsli
 Dinge, die man an der Migros-Kasse sieht
 Dinge, die man in eine Zeitkapsel legt
 Wörter, die mit «Berg» beginnen
@@ -853,18 +820,15 @@ Dinge, die schneller sind als ein Velo
 Dinge, die man nur einmal benutzen kann
 Was man auf einer einsamen Insel braucht
 Was auf einer einsamen Insel völlig nutzlos wäre
-Dinge, die man im Keller vergisst
 Sachen, die man im Zug nicht tun sollte
 Schweizer Kantone und ihre Hauptorte
 Geräusche, die einen nachts wecken
 Gründe, eine Party früh zu verlassen
 Sachen, die beim Grillieren schiefgehen können
 Was der Nachbar um drei Uhr nachts macht
-Dinge, die ein Koch in der Hand hält
 Alles, was im Badezimmer steht
 Dinge, die ein Astronaut vermisst
 Womit man einen Einbrecher vertreiben könnte
-Womit man Suppe essen kann, wenn der Löffel fehlt
 Worüber sich Schweizer gern beschweren
 Worauf man sitzen kann
 Worin man sich verstecken kann
@@ -874,7 +838,7 @@ Woran man merkt, dass Ferien sind
 Worauf man besser nicht tritt
 Womit man einen Kuchen verzieren kann
 Worüber man im Lift redet
-Was laut knackt oder knuspert
+Was kracht, knackt oder knuspert
 Was in der Nacht leuchtet
 Was fliegt, aber kein Vogel ist
 Was schwimmt, aber kein Fisch ist
@@ -889,11 +853,10 @@ Was man falten kann
 Was man schälen kann
 Was man schütteln muss oder kann
 Was man rollen kann
-Was man werfen darf
+Was man werfen kann
 Was man ausschalten kann
 Was man sammeln kann
 Was man anzünden kann
-Was man giessen kann
 Was man nie seinem Chef sagen würde
 Was man auf ein Brot streichen kann
 Was mit Käse besser schmeckt
@@ -904,9 +867,7 @@ Was in einen Hamburger passt
 Was in einem Birchermüesli stecken kann
 Was man im Mixer besser nicht zerkleinert
 Was in der WG immer fehlt
-Was man am Sonntag macht
 Was man beim Camping vergisst
-Was man auf dem Jupiter nicht kaufen kann
 Was ein Baby zum Weinen bringt
 Was Katzen vom Tisch werfen
 Was ein Gespenst den ganzen Tag treibt
@@ -920,12 +881,9 @@ Was Kühe auf der Weide besprechen
 Was ein Huhn auf die andere Strassenseite lockt
 Was man mit einer einzelnen Socke anfangen kann
 Was man mit einer leeren Kartonschachtel machen kann
-Was man mit einer Büroklammer machen kann
 Was man mit Zeitungspapier machen kann
-Was man mit einem Löffel machen kann, ausser essen
 Was man im Stau machen kann
 Was man bei Stromausfall machen kann
-Was man im Wartezimmer macht
 Was man an einem Regentag macht
 Was man am Strand liegen sieht
 Was man im Wald findet
@@ -952,13 +910,11 @@ Insekten und andere Krabbeltiere
 Hunderassen
 Schlechte Namen für einen Hund
 Schlechte erste Sätze in einem Bewerbungsgespräch
-Schlechte Geschenke für die Schwiegermutter
+Schlechte Geschenke für den Chef
 Schlechte Orte für ein Nickerchen
 Schlechte Ideen für einen Kindergeburtstag
 Schlechte Tattoo-Motive
-Schlechte Zeitpunkte für einen Schluckauf
 Schlechte Orte für ein erstes Date
-Schlechte Werbesprüche für Zahnpasta
 Neue Glacesorten, die niemand will
 Neue olympische Disziplinen für Faule
 Neue Feiertage, die es geben sollte
@@ -966,23 +922,20 @@ Neue Emojis, die noch fehlen
 Superkräfte, die nichts nützen
 Erfindungen, die niemand braucht
 Schulfächer, die es geben sollte
-Schweizer Dörfer mit lustigem Namen
+Schweizer Dörfer und Städte
 Schweizer Gerichte
-Schweizer Flüsse und Bäche
+Schweizer Flüsse und Seen
 Schweizer Spezialitäten zum Mitbringen
 Schweizer Bahnhöfe
 Schweizer Bräuche und Feste
-Schweizer Getränke
-Schweizer Vornamen von früher
-Schweizerdeutsche Verben
+Vornamen, die nach Grosseltern klingen
+Schweizerdeutsche Wörter, die in Berlin niemand versteht
 Wörter mit «ch», die Touristen nicht aussprechen können
-Sachen, die auf einer Alp stehen
-Sachen im Militärrucksack
+Was man auf einer Alp sieht
 Was auf dem 1.-August-Buffet steht
 Was man in einer Beiz bestellt
 Was der Kondukteur alles sieht
-Was ein Tourist in Luzern macht
-Titel für die Memoiren einer Hauskatze
+Was Touristen in der Schweiz machen
 Sätze, die man nie von einem Piloten hören will
 Sätze, die im Fitnessstudio fallen
 Sätze, mit denen jede Familienfeier entgleist
@@ -994,14 +947,13 @@ Befehle, die ein Hund ignoriert
 Vorsätze fürs neue Jahr, die im Januar scheitern
 Fragen, die Kinder auf langen Autofahrten stellen
 Drohungen für einen streikenden Drucker
-Trinksprüche und Wörter zum Anstossen
 Arten, Kartoffeln zuzubereiten
-Arten, Ei zu essen oder zu verwenden
+Speisen, in denen Ei steckt
 Arten, jemanden zu begrüssen
 Arten, sich fortzubewegen
 Arten von Schuhen
 Arten von Hüten und Kopfbedeckungen
-Arten von Wetter
+Wörter rund ums Wetter
 Brotsorten und Gebäck
 Kaffeespezialitäten und andere Heissgetränke
 Kräuter und Gewürze
@@ -1026,26 +978,22 @@ Hobbys, die man im Sitzen ausübt
 Hobbys, die richtig teuer werden
 Wintersportarten
 Berufe, die es vor 200 Jahren schon gab
-Berufe, die es vor 50 Jahren noch nicht gab
 Berufe, bei denen man früh aufsteht
 Traumberufe von Kindern
-Fahrzeuge für die Baustelle oder den Bauernhof
 Länder, in denen es im Winter warm ist
 Länder mit A, E oder I am Anfang
 Länder mit Rot in der Flagge
 Länder am Meer
 Inseln
 Flüsse der Welt
-Ferienziele, von denen alle Fotos posten
+Beliebte Ferienziele
 Sprachen, die man lernen könnte
 Wörter mit Doppelvokal wie «Boot» oder «See»
-Wörter, die vorne und hinten den gleichen Buchstaben haben
 Wörter mit einem Tier drin, wie «Eselsbrücke»
 Wörter mit einer Farbe drin, wie «Blaulicht»
 Wörter mit einer Zahl drin, wie «Dreirad»
 Wörter mit einem Körperteil drin, wie «Handschuh»
 Wörter mit X oder Y
-Wörter, die mit «Ur» beginnen
 Zusammengesetzte Wörter mit «Hand»
 Zusammengesetzte Wörter mit «Schnee»
 Zusammengesetzte Wörter mit «Sonne»
@@ -1069,33 +1017,31 @@ Songs mit einer Farbe oder einer Zahl im Titel
 Tänze und Tanzschritte
 Musikstile
 Apps auf dem Handy
-Bekannte Logos, die man zeichnen könnte
+Bekannte Marken
 Zeichentrickfiguren
 Dinge aus den Neunzigern
 Gegenstände, die das Handy ersetzt hat
 Gegenstände, die Grosseltern noch haben
 Gegenstände in einem Spukhaus
 Verkleidungen für die Fasnacht
-Requisiten für einen Zauberer
-Beute für einen sehr unbegabten Dieb
+Was ein Zauberer aus dem Hut ziehen könnte
+Dinge, die kein Dieb mitnehmen würde
 Orte, an denen man anstehen muss
 Orte, an denen man leise sein sollte
 Orte, an denen es seltsam riecht
 Orte, an denen man das Portemonnaie liegen lässt
 Orte, an denen man barfuss ist
-Orte, an denen es kein Netz gibt
 Gerüche, die man sofort erkennt
-Ängste, die man zugeben darf
+Dinge, vor denen sich viele Leute fürchten
 Momente, in denen man besser nicht lacht
 Momente, in denen die Zeit langsam vergeht
 Regeln für eine WG
-Regeln, die im Hallenbad gelten sollten
 Rekorde, die du heute Abend brechen könntest
 Tricks, um am Morgen aus dem Bett zu kommen
 Beschäftigungen für einen gelangweilten König
 Mannschaften aus dem Fussball
 Olympische Sportarten im Sommer
-Fussballer von früher und heute
+Berühmte Sportlerinnen und Sportler
 Berühmte Schweizerinnen und Schweizer
 Berühmte Personen mit Schnauz oder Bart
 Berühmte Tiere aus Film, Buch und Comic
@@ -1109,15 +1055,13 @@ Sachen, die in keinen Kofferraum passen
 Sachen aus Holz
 Sachen aus Glas
 Sachen aus Gummi oder Plastik
-Sachen, die nach Regen anders aussehen
-Sachen, die man zweimal im Jahr putzt
+Sachen, die man viel zu selten putzt
 Sachen, die im Weltall herumfliegen
 Sachen, die an einer Hochzeit schiefgehen
 Sachen, die in jeder Schublade mit Krimskrams liegen
-Sachen, die man mit Schnee bauen kann
+Was man im Schnee machen kann
 Sachen, die ein Kleinkind in den Mund steckt
 Sachen, für die man zwei Hände braucht
-Sachen, die auf Knopfdruck funktionieren
 Sachen, die mit «P» beginnen und in die Küche gehören
 Sachen, die teurer sind, als sie aussehen
 Sachen, die ein Schneemann bestellen würde
@@ -1143,7 +1087,7 @@ Schaukelstuhl|sitzen;Grossmutter;wippen;Veranda;Möbel
 Liegestuhl|Strand;Sonne;Badetuch;Ferien;klappen
 Badewanne|Wasser;Schaum;Ente;liegen;Dusche
 Lavabo|Hände;waschen;Bad;Wasser;Becken
-Klobürste|WC;putzen;Schüssel;Borsten;braun
+WC-Bürste|Klo;putzen;Schüssel;Borsten;sauber
 Zahnbürste|putzen;Pasta;Mund;Borsten;elektrisch
 Türklingel|läuten;Besuch;Knopf;Haus;Ton
 Briefkasten|Post;Schlitz;gelb;Umschlag;einwerfen
@@ -1156,7 +1100,6 @@ Steckdose|Strom;Kabel;Wand;Löcher;Ladegerät
 Giesskanne|Blumen;Wasser;Garten;Pflanzen;Durst
 Wärmflasche|Bett;Bauch;Wasser;Winter;Gummi
 Sparschwein|Geld;Münzen;Schlitz;Kind;Tier
-Akkubohrer|Loch;Schraube;Wand;Werkzeug;Batterie
 Dübel|Wand;Schraube;Loch;bohren;Plastik
 Klebeband|Rolle;Geschenk;Leim;Schere;durchsichtig
 Kaffeemaschine|Bohnen;Espresso;Kapsel;Morgen;Tasse
@@ -1365,7 +1308,6 @@ Dirigent|Orchester;Stab;Musik;Taktstock;klassisch
 Skilehrer|Schnee;Piste;Winter;Pflug;Pizza
 Lokführer|Zug;Schienen;SBB;Bahnhof;Verspätung
 Kondukteur|Billett;Zug;kontrollieren;SBB;schwarzfahren
-Taxifahrer|Auto;gelb;Bahnhof;Uber;bezahlen
 Bestatter|tot;Sarg;Friedhof;Beerdigung;schwarz
 Imker|Honig;Biene;Wabe;Schutzanzug;stechen
 Uhrmacher|Zeit;Zahnräder;Lupe;Genf;reparieren
@@ -1389,7 +1331,6 @@ Gutenachtgeschichte|vorlesen;Bett;einschlafen;Buch;Kind
 Hausarrest|Teenager;Strafe;Eltern;Zimmer;drinnen
 Sackgeld|Kinder;Eltern;Franken;Woche;sparen
 Wohngemeinschaft|Studenten;Zimmer;teilen;Ämtli;Miete
-Umzug|Kisten;Wohnung;zügeln;Lastwagen;neu
 Vermieter|Wohnung;Zins;Haus;Vertrag;kündigen
 Keller|unten;Wein;Treppe;dunkel;Haus
 Estrich|Dach;oben;Haus;Kisten;Staub
@@ -1401,8 +1342,6 @@ Treppenhaus|Stufen;Stock;Geländer;Wohnblock;Lift
 Wohnwagen|Camping;Ferien;Auto;Anhänger;Holländer
 Erbschaft|Testament;Geld;tot;Verwandte;Notar
 Planschbecken|Wasser;Kinder;Garten;aufblasen;Sommer
-Weihnachtsbaum|Kugeln;Kerzen;Tanne;Geschenke;schmücken
-Jass|Karten;Trumpf;Stöck;vier;Differenzler
 Schwingen|Sägemehl;Hosen;König;Muni;kämpfen
 Alpabzug|Kühe;Blumen;Herbst;Glocken;Tal
 Bünzli|spiessig;kleinlich;Schweizer;Regeln;Nachbar
@@ -1421,7 +1360,6 @@ Landsgemeinde|Glarus;Appenzell;Hand;Ring;abstimmen
 Röstigraben|Romandie;Deutschschweiz;Grenze;Kartoffeln;Sprache
 Schweizerdeutsch|Dialekt;Sprache;Grüezi;Hochdeutsch;reden
 Gotthard|Tunnel;Tessin;Stau;Berg;Uri
-Autobahnvignette|vierzig;Scheibe;kleben;Windschutz;Januar
 Badi|schwimmen;Sommer;Sprungbrett;Pommes;Becken
 Chilbi|Karussell;Putschautos;Magenbrot;Riesenrad;Dorf
 Matterhorn|Zermatt;Toblerone;Berg;Spitze;Wallis
@@ -1458,7 +1396,7 @@ Geschenkpapier|einpacken;Weihnachten;Rolle;Masche;aufreissen
 Steinbock|Hörner;Berge;klettern;Graubünden;Sternzeichen
 Dackel|Hund;kurz;Beine;Wurst;Jäger
 Pudel|Hund;Locken;frisieren;Rasse;nass
-Mops|Hund;Schnauze;Falten;schnarchen;Loriot
+Mops|Hund;Schnauze;Falten;schnarchen;klein
 Maulwurf|graben;blind;Hügel;Garten;Erde
 Igel|Stacheln;Kugel;Garten;Laub;Winterschlaf
 Eichhörnchen|Nuss;Baum;Schwanz;buschig;Wald
@@ -1532,7 +1470,6 @@ Bambus|Panda;China;Rohr;schnell;Holz
 Trauerweide|hängen;Äste;See;Baum;Blätter
 Fliegenpilz|rot;giftig;Punkte;weiss;Wald
 Unkraut|Garten;jäten;Pflanze;Löwenzahn;Gift
-Mistel|Weihnachten;Kuss;Baum;Zweig;Druide
 Venusfliegenfalle|Pflanze;fleischfressend;Insekt;zuschnappen;Topf
 Palme|Strand;Kokosnuss;Insel;Ferien;Baum
 Regenbogen|Farben;bunt;Sonne;Himmel;Goldtopf
@@ -1584,7 +1521,7 @@ Hollywood|Filme;Stars;Kalifornien;Schriftzug;Schauspieler
 Rio de Janeiro|Karneval;Brasilien;Zuckerhut;Copacabana;Christusstatue
 Zermatt|Matterhorn;autofrei;Wallis;Skifahren;Touristen
 Bern|Hauptstadt;Bär;Aare;Bundeshaus;YB
-Genf|UNO;Springbrunnen;Calvin;Autosalon;Westschweiz
+Genf|UNO;Springbrunnen;See;Calvin;Westschweiz
 Island|Geysir;Reykjavik;Vulkan;Pony;Norden
 Schweden|Ikea;Stockholm;Elch;Abba;Köttbullar
 Italien|Pizza;Rom;Stiefel;Pasta;Tessin
@@ -1607,17 +1544,15 @@ Schloss Neuschwanstein|Bayern;Ludwig;Märchen;Disney;König
 Kapellbrücke|Luzern;Holz;Reuss;Brand;Wasserturm
 Rheinfall|Schaffhausen;Wasser;Schiff;tosen;Neuhausen
 Jungfraujoch|Bahn;Eiger;Mönch;Touristen;Sphinx
-Mount Everest|höchster;Berg;Himalaya;Nepal;Sherpa
+Mount Everest|höchster;Berg;Himalaja;Nepal;Sherpa
 Amazonas|Regenwald;Fluss;Brasilien;Piranha;Südamerika
 Niagarafälle|Kanada;Wasser;Amerika;Fass;Touristen
-Loch Ness|Schottland;Monster;See;Ungeheuer;Legende
 Bermudadreieck|verschwinden;Schiffe;Flugzeuge;Atlantik;Rätsel
 Totes Meer|Salz;schwimmen;Israel;Zeitung;Jordanien
 Reisepass|Ausweis;Zoll;rot;Flughafen;Stempel
 Koffer|packen;Ferien;Rollen;Kleider;Flughafen
 Handgepäck|Flugzeug;Kabine;Flüssigkeiten;Ryanair;Tasche
 Stewardess|Flugzeug;Tomatensaft;Uniform;Schwimmweste;Service
-Campingplatz|Zelt;Wohnwagen;Ferien;Dusche;Natur
 Souvenir|Ferien;Andenken;kaufen;Tourist;Kitsch
 Postkarte|Ferien;Briefmarke;Grüsse;schreiben;Bild
 Rucksack|wandern;Rücken;tragen;Schule;Tasche
@@ -1625,7 +1560,6 @@ Bahnhof|Zug;Gleis;Perron;SBB;warten
 Speisewagen|Zug;Essen;Restaurant;SBB;Kaffee
 Verspätung|Zug;warten;Fahrplan;SBB;pünktlich
 Notbremse|Zug;ziehen;Gefahr;anhalten;rot
-Gotthardtunnel|Tessin;Stau;Uri;lang;Alpen
 Autobahn|schnell;Spur;Stau;Vignette;Raststätte
 Vignette|Autobahn;kleben;Franken;Scheibe;Jahr
 Blitzer|Foto;schnell;Polizei;Busse;Auto
@@ -1640,7 +1574,6 @@ Blinker|Auto;abbiegen;links;orange;rechts
 Airbag|Auto;Unfall;Luft;Lenkrad;Aufprall
 Scheibenwischer|Regen;Auto;Gummi;quietschen;Windschutz
 Auspuff|Auto;Abgas;hinten;Rohr;laut
-Anhalter|Daumen;Strasse;Autostopp;mitnehmen;Galaxis
 Kompass|Norden;Nadel;Magnet;Richtung;wandern
 Rückspiegel|Auto;hinten;Duftbaum;schauen;Glas
 Nummernschild|Auto;Kanton;Kennzeichen;Buchstaben;Kontrollschild
@@ -1875,7 +1808,6 @@ Schiedsrichter|Pfeife;Karte;Spiel;Regeln;Fussball
 Goalie|Handschuhe;Tor;halten;Fussball;Pfosten
 La Ola|Welle;Stadion;Arme;aufstehen;Publikum
 Marathon|laufen;42;Kilometer;Griechenland;Ziel
-Liegestütz|Arme;Boden;Übung;hinauf;Bizeps
 Hometrainer|Velo;strampeln;Stube;Pedale;fit
 Hornussen|Nouss;Schindel;Bern;schlagen;Emmental
 Curling|Stein;wischen;Besen;Eis;Haus
@@ -1893,7 +1825,7 @@ Tischtennis|Pingpong;Kelle;Netz;China;Ball
 Federball|Netz;Schläger;Badminton;leicht;Garten
 Boxen|Ring;Handschuhe;Faust;Ali;Runde
 Judo|Gürtel;Japan;werfen;Matte;Kampf
-Sumoringer|Japan;schwer;Windel;Kampf;Kreis
+Sumoringer|Japan;schwer;dick;Kampf;Kreis
 Fechten|Degen;Maske;weiss;stechen;Duell
 Bogenschiessen|Pfeil;Zielscheibe;Sehne;Köcher;spannen
 Stabhochsprung|Latte;Anlauf;biegen;Matte;über
@@ -1902,7 +1834,6 @@ Aquafit|Wasser;Hallenbad;Senioren;Nudel;Turnen
 Tour de France|Velo;Etappe;gelb;Juli;Berge
 Siegerehrung|Podest;Medaille;Hymne;gewinnen;Gold
 Doping|verboten;Spritze;Leistung;Urin;Test
-Fallschirmspringen|Flugzeug;Himmel;Leine;fallen;Mut
 Bungee-Jumping|Seil;Brücke;springen;Gummi;kopfüber
 Surfen|Welle;Brett;Meer;Hawaii;stehen
 Rudern|Boot;Paddel;rückwärts;See;Achter
@@ -1964,7 +1895,6 @@ Polterabend|Hochzeit;Junggeselle;Freunde;vorher;peinlich
 Brautstrauss|Hochzeit;werfen;Blumen;fangen;Kleid
 Goldene Hochzeit|fünfzig;Jahre;verheiratet;Paar;Jubiläum
 Beerdigung|tot;Sarg;Friedhof;schwarz;trauern
-Geburtstagskerze|Kuchen;ausblasen;Wunsch;Jahre;Wachs
 Piñata|Süssigkeiten;schlagen;Stock;Mexiko;Augen
 Eifersucht|Liebe;Partner;Vertrauen;grün;andere
 Schadenfreude|lachen;Pech;andere;Missgeschick;Gefühl
@@ -1977,7 +1907,6 @@ Langeweile|nichts;Zeit;Sonntag;gähnen;öde
 Vorfreude|warten;bald;Ferien;Weihnachten;schönste
 Höhenangst|Turm;unten;schwindlig;Leiter;Brücke
 Platzangst|Lift;eng;Panik;Raum;eingesperrt
-Reue|leid;Entschuldigung;schlecht;Fehler;Gewissen
 Schüchtern|rot;still;reden;scheu;verstecken
 Geizig|sparen;Geld;Dagobert;teilen;ausgeben
 Neugierig|wissen;Nase;fragen;Nachbarin;schauen
@@ -1996,7 +1925,7 @@ Streber|Schule;Noten;lernen;Lehrer;Brille
 Spielverderber|Spass;mitmachen;nein;Laune;Party
 Schlechter Verlierer|gewinnen;Spiel;wütend;Brett;Niederlage
 Faulpelz|Sofa;arbeiten;Tier;liegen;nichts
-Quasselstrippe|reden;viel;Telefon;Mund;aufhören
+Plaudertasche|reden;viel;Telefon;Mund;schwatzen
 Geduld|warten;ruhig;Zeit;Faden;Schlange
 Mut|Angst;trauen;Löwe;Held;springen
 Glück|Klee;Pech;Lotto;Schwein;zufrieden
@@ -2066,13 +1995,10 @@ Macarena|Sommerhit;Spanien;Hände;Hüfte;Neunziger
 Moonwalk|Jackson;rückwärts;gleiten;tanzen;Schuhe
 Fensterputzen|Glas;sauber;Lappen;Streifen;Leiter
 Bügeln|heiss;Falten;Hemd;Dampf;Brett
-Staubsaugen|Teppich;Boden;laut;Beutel;putzen
-Zähneputzen|Bürste;Mund;Zahnpasta;Morgen;gurgeln
 Abwaschen|Teller;Schwamm;Küche;Geschirr;Schaum
 Zügeln|Kisten;Wohnung;Möbel;Lastwagen;tragen
 Schneeschaufeln|Winter;weiss;Trottoir;Rücken;räumen
 Holzhacken|Axt;Beil;Cheminée;Scheit;spalten
-Babysitten|Kinder;Eltern;Abend;hüten;Windeln
 Fremdschämen|peinlich;andere;rot;wegschauen;Fernseher
 Autostopp|Daumen;Strasse;mitfahren;gratis;Fremde
 Flirten|zwinkern;Bar;verliebt;lächeln;Kompliment
@@ -2084,7 +2010,6 @@ Funkloch|Handy;Empfang;Tunnel;telefonieren;Balken
 Kater|Alkohol;Kopfweh;Morgen;trinken;Katze
 Smalltalk|Wetter;reden;Lift;Party;Höflichkeit
 Montagmorgen|Woche;Büro;Kaffee;müde;Wochenende
-Bewerbungsgespräch|Stelle;Chef;Stärken;Lebenslauf;nervös
 Autopanne|TCS;Motor;Strasse;abschleppen;Reifen
 Strafzettel|Polizei;parkieren;Scheibenwischer;Busse;bezahlen
 Filmriss|Alkohol;erinnern;Party;vergessen;Morgen
@@ -2109,7 +2034,6 @@ Angeber|prahlen;Auto;Protz;blöffen;Muskeln
 Humor|lachen;Witz;lustig;schwarz;Spass
 Schicksal|bestimmt;Sterne;Leben;Zufall;Zukunft
 Ausrede|Hausaufgaben;Hund;Grund;Lüge;spät
-Gravitation|Newton;Apfel;fallen;Erde;Schwerkraft
 Zaubertrank|Asterix;Hexe;stark;Kessel;brauen
 Zyklop|Auge;Riese;Odysseus;eins;Stirn
 Verwechslung|falsch;Zwilling;ähnlich;Person;Irrtum
@@ -2157,7 +2081,7 @@ Wer von euch würde die eigene Zimmerpflanze zum Geburtstag beschenken?
 Wer von euch würde den Abfallsack so lange zusammendrücken, bis er platzt?
 Wer von euch würde ein Möbel aufbauen und am Schluss sieben Schrauben übrig haben?
 Wer von euch würde im Büro aus Versehen «Allen antworten» drücken?
-Wer von euch würde an der Videokonferenz oben Hemd und unten Pyjama tragen?
+Wer von euch würde in der Videokonferenz oben Hemd und unten Pyjama tragen?
 Wer von euch würde in einer Sitzung «Bingo!» rufen, weil genug Floskeln gefallen sind?
 Wer von euch würde das Sitzungszimmer für einen Mittagsschlaf reservieren?
 Wer von euch würde den Chef beim Tischfussball absichtlich nicht gewinnen lassen?
@@ -2171,10 +2095,10 @@ Wer von euch würde den Drucker anschreien und danach um Verzeihung bitten?
 Wer von euch würde Nudelwasser anbrennen lassen?
 Wer von euch würde für einen Toast den Rauchmelder auslösen?
 Wer von euch würde beim Rezept aus Prinzip die dreifache Menge Knoblauch nehmen?
-Wer von euch würde die Pfanne mit dem Finger prüfen: «Ist die heiss?»
+Wer von euch würde mit dem Finger prüfen, ob die Pfanne heiss ist?
 Wer von euch würde ein Fünf-Gang-Menü ankündigen und dann Pizza bestellen?
 Wer von euch würde heimlich vom Guetzliteig essen, bis kein Guetzli mehr übrig bleibt?
-Wer von euch würde beim Fondue als Erster das Brot verlieren?
+Wer von euch würde beim Fondue zuerst das Brot verlieren?
 Wer von euch würde Ravioli direkt aus der Büchse essen und es «rustikal» nennen?
 Wer von euch würde eine Kochshow gewinnen, aber die Küche in Trümmern hinterlassen?
 Wer von euch würde beim Grillieren die Zange nie mehr aus der Hand geben?
@@ -2182,7 +2106,6 @@ Wer von euch würde am Buffet zuerst das Dessert sichern?
 Wer von euch würde ein Tupperware ausleihen, das nie mehr zurückkommt?
 Wer von euch würde die schärfste Sauce probieren, nur weil «Gefahr» draufsteht?
 Wer von euch würde das Essen erst fotografieren, bis es kalt ist?
-Wer von euch würde dem Sauerteig im Kühlschrank einen Vornamen geben?
 Wer von euch würde das eigene Handy suchen, während man damit telefoniert?
 Wer von euch würde «Passwort123» für ein sicheres Passwort halten?
 Wer von euch würde einem Roboterstaubsauger beim Putzen zuschauen und ihn loben?
@@ -2196,7 +2119,7 @@ Wer von euch würde tausend ungelesene Mails haben und trotzdem ruhig schlafen?
 Wer von euch würde beim Videospiel verlieren und dem Controller die Schuld geben?
 Wer von euch würde ein Selfie machen und dabei rückwärts in den Brunnen fallen?
 Wer von euch würde alle Cookies akzeptieren und dann fragen, wo die Guetzli bleiben?
-Wer von euch würde der Familie den Computer flicken, indem der Stecker eingesteckt wird?
+Wer von euch würde als Computergenie gelten, weil einmal der Stecker draussen war?
 Wer von euch würde von einem smarten Kühlschrank ausgesperrt werden?
 Wer von euch würde mit dem Hund ein ernstes Gespräch über seine Zukunft führen?
 Wer von euch würde von einer Katze erzogen werden statt umgekehrt?
@@ -2231,7 +2154,7 @@ Wer von euch würde in der Steinzeit das Feuer erfinden und dann aus Versehen l�
 Wer von euch würde als Ritter über das eigene Schwert stolpern?
 Wer von euch würde eine Überraschungsparty verraten, noch bevor sie geplant ist?
 Wer von euch würde ein Geheimnis mit ins Grab nehmen, aber vorher noch «fast niemandem» erzählen?
-Wer von euch würde schon seit Jahren ein Doppelleben als Geheimagent führen können?
+Wer von euch würde ein Doppelleben als Geheimagent führen, ohne dass es jemand merkt?
 Wer von euch würde als Spion beim ersten Verhör alles erzählen, sogar ungefragt?
 Wer von euch würde unter dem Bett eine geheime Schoggireserve verstecken?
 Wer von euch würde bei der Nachbarschaft durchs Guckloch spionieren und dabei niesen?
@@ -2248,54 +2171,51 @@ Wer von euch würde eine eigene Parfümmarke herausbringen, die nach Raclette ri
 Wer von euch würde auf dem roten Teppich über den roten Teppich stolpern?
 Wer von euch würde einen Weltstar treffen und nur «Schöne Schuhe» herausbringen?
 Wer von euch würde eine Realityshow gewinnen, ohne zu merken, dass man mitspielt?
-Wer von euch würde im Hotelzimmer statt eines Fernsehers nur die Minibar verwüsten?
+Wer von euch würde als Rockstar statt des Hotelzimmers nur das Frühstücksbuffet verwüsten?
 Wer von euch würde dem Butler dauernd beim Abwaschen helfen?
-Wer von euch würde sich selbst googeln und dann die Bilder kritisieren?
-Wer von euch würde eine Autobiografie schreiben, in der jedes zweite Kapitel vom Essen handelt?
+Wer von euch würde sich selbst googeln und den Treffer auf Seite zehn feiern?
 Wer von euch würde Autogramme geben, ohne dass jemand gefragt hat?
 Wer von euch würde eine Castingshow mit einer Blockflöte gewinnen?
-Wer von euch würde den Text der Nationalhymne nach der ersten Zeile summen?
+Wer von euch würde die Nationalhymne ab der zweiten Zeile nur noch summen?
 Wer von euch würde im Ruheabteil am lautesten «Psst!» machen?
 Wer von euch würde wegen zwei Minuten Zugverspätung einen Leserbrief schreiben?
 Wer von euch würde beim Jassen auch nach drei Tagen noch über den falschen Stich reden?
 Wer von euch würde am Sonntag heimlich Glas entsorgen und sich dabei wie ein Bankräuber fühlen?
 Wer von euch würde den Waschküchenplan mit dem Leben verteidigen?
 Wer von euch würde beim Wandern jede einzelne Person grüssen, auch die Kühe?
-Wer von euch würde für einen Rabattkleber einen Umweg von zehn Kilometern fahren?
+Wer von euch würde für eine gute Glace einen Umweg von zehn Kilometern fahren?
 Wer von euch würde am 1. August das ganze Feuerwerk aus Versehen auf einmal zünden?
 Wer von euch würde auf dem Bänkli mit der besten Aussicht zuerst das Sandwich anschauen?
 Wer von euch würde beim Raclette noch ein Pfännchen machen, wenn alle schon den Mantel anhaben?
 Wer von euch würde das Fondue mit Ketchup retten wollen?
 Wer von euch würde beim Schwingfest nur wegen der Bratwurst zuschauen?
-Wer von euch würde Senf zur St. Galler Bratwurst verlangen und das in St. Gallen?
+Wer von euch würde Senf zur St. Galler Bratwurst verlangen, und das mitten in St. Gallen?
 Wer von euch würde an der Fasnacht das beste Kostüm haben, aber eine Woche zu früh?
 Wer von euch würde im Postauto die ganze Strecke den Dreiklang mitsingen?
 Wer von euch würde beim Aromat-Verbot in den Widerstand gehen?
 Wer von euch würde am Skilift hängen bleiben und eine Runde rückwärts mitfahren?
-Wer von euch würde im Skigebiet mehr Zeit in der Beiz als auf der Piste verbringen?
+Wer von euch würde im Skigebiet mehr Zeit im Liegestuhl als auf der Piste verbringen?
 Wer von euch würde beim Schlitteln bremsen wie ein Güterzug: laut und viel zu spät?
 Wer von euch würde in der Aare schwimmen und den Ausstieg verpassen?
 Wer von euch würde sich für einen Röstigraben-Grenzposten freiwillig melden?
 Wer von euch würde den Cervelat perfekt einschneiden und dann ins Feuer fallen lassen?
 Wer von euch würde nach dem Abschied an der Tür noch eine Stunde weiterreden?
 Wer von euch würde dreimal Küsschen geben und beim zweiten schon durcheinanderkommen?
-Wer von euch würde auf dem Trottoir schnell laufen, damit das Auto nicht warten muss?
-Wer von euch würde in der Zombie-Gruppe freiwillig das Kochen übernehmen?
+Wer von euch würde auf dem Fussgängerstreifen rennen, damit das Auto nicht warten muss?
 Wer von euch würde für die Zombies einen Sprachkurs anbieten?
 Wer von euch würde das letzte Auto der Welt noch korrekt in die blaue Zone stellen?
-Wer von euch würde sich im Bunker als Einziger über die Ruhe freuen?
+Wer von euch würde sich im Bunker heimlich über die Ruhe freuen?
 Wer von euch würde eine Festung aus Sofakissen bauen und sie für zombiesicher erklären?
 Wer von euch würde im Ernstfall mit der Bratpfanne die ganze Gruppe retten?
-Wer von euch würde nach dem Weltuntergang noch die Kehrichtsäcke am richtigen Tag rausstellen?
 Wer von euch würde vor den Zombies davonlaufen, zurückkommen und das Ladekabel holen?
 Wer von euch würde einen Vampir zum Znacht einladen und Knoblauchbrot servieren?
 Wer von euch würde mit einem Werwolf Gassi gehen?
 Wer von euch würde das Monster unter dem Bett um Miete bitten?
 Wer von euch würde bei der Geisterbahn die Geister erschrecken?
-Wer von euch würde im Reisebus nach fünf Minuten einschlafen und mit offenem Mund schnarchen?
+Wer von euch würde im Reisebus nach fünf Minuten einschlafen und das Ziel verpassen?
 Wer von euch würde im Flugzeug beim Landen klatschen?
-Wer von euch würde beim Sprachkurs nur lernen, wie man Bier und Pommes bestellt?
-Wer von euch würde auf dem Bazar so schlecht feilschen, dass der Preis steigt?
+Wer von euch würde im Sprachkurs nur lernen, wie man Glace und Pommes bestellt?
+Wer von euch würde auf dem Flohmarkt so schlecht feilschen, dass der Preis steigt?
 Wer von euch würde im Hotel alle Mini-Shampoos einpacken?
 Wer von euch würde im Liegestuhl nach zehn Minuten fragen: «Und was machen wir jetzt?»
 Wer von euch würde eine Reise als Tabelle mit Minutenplan verschicken?
@@ -2313,7 +2233,7 @@ Wer von euch würde den Backofen als zusätzlichen Schrank benutzen?
 Wer von euch würde Pfand für ausgeliehene Tassen verlangen?
 Wer von euch würde sieben Wecker stellen und trotzdem nur die Mitbewohner wecken?
 Wer von euch würde eine WG-Sitzung einberufen, weil jemand die Käsereibe verlegt hat?
-Wer von euch würde den Haustürschlüssel in der Wohnung und sich selbst draussen haben?
+Wer von euch würde sich ausgerechnet im Pyjama aus der Wohnung aussperren?
 Wer von euch würde aus Versehen mit dem Badetuch der anderen den Boden aufwischen?
 Wer von euch würde den Christbaum bis Ostern stehen lassen?
 Wer von euch würde zum Einzug eine Pflanze bekommen, die nach einer Woche den Dienst quittiert?
@@ -2321,7 +2241,6 @@ Wer von euch würde eine kaputte Lampe drei Jahre lang «am Wochenende» flicken
 Wer von euch würde beim Ausmisten jedes Ding noch einmal ans Herz drücken und behalten?
 Wer von euch würde mit den Nachbarn so gut auskommen, dass das Paket nie zu Hause ankommt?
 Wer von euch würde beim Vorhangaufhängen die ganze Stange mit nach unten nehmen?
-Wer von euch würde im Bürokühlschrank jedes Sandwich mit Warnhinweis versehen?
 Wer von euch würde beim Teamausflug den Bus verpassen, den man selber organisiert hat?
 Wer von euch würde eine Präsentation halten und dabei die falschen Ferienfotos zeigen?
 Wer von euch würde mit dem Bürostuhl ein Rennen durch den Gang starten?
@@ -2339,9 +2258,9 @@ Wer von euch würde Excel für alles benutzen, sogar für den Einkaufszettel?
 Wer von euch würde Salz und Zucker verwechseln und es als neue Küche verkaufen?
 Wer von euch würde den Mixer ohne Deckel starten?
 Wer von euch würde eine Zwiebel mit Taucherbrille schneiden?
-Wer von euch würde das Geheimrezept der Grossmutter verraten: Es stand auf der Packung?
+Wer von euch würde ein Geheimrezept hüten, das hinten auf der Packung steht?
 Wer von euch würde für drei Leute Spaghetti für dreissig kochen?
-Wer von euch würde beim Pfannkuchenwenden die Decke treffen?
+Wer von euch würde beim Omelettenwenden die Decke treffen?
 Wer von euch würde nachts um drei vor dem offenen Kühlschrank philosophieren?
 Wer von euch würde die Lasagne mit dem Geodreieck in gleiche Stücke teilen?
 Wer von euch würde im Restaurant nach langem Überlegen wieder dasselbe bestellen wie immer?
@@ -2365,7 +2284,6 @@ Wer von euch würde das Kabel in der Schublade seit 1998 aufbewahren: «Das brau
 Wer von euch würde bei jedem Technikproblem dreimal kräftig draufklopfen?
 Wer von euch würde bei jeder Autokorrektur laut mit dem Handy streiten?
 Wer von euch würde einem Roboter das Tanzen beibringen und dann schlechter tanzen als er?
-Wer von euch würde mit Tauben im Park eine Sitzung abhalten?
 Wer von euch würde ein Pony in der Wohnung verstecken und den Vermieter anlügen?
 Wer von euch würde für Igel im Garten ein Hotel mit fünf Sternen bauen?
 Wer von euch würde beim Tierarzt nervöser sein als das Haustier?
@@ -2373,13 +2291,9 @@ Wer von euch würde in jedem fremden Garten zuerst die Katze begrüssen und dann
 Wer von euch würde ein Murmeltier nachpfeifen und eine Antwort bekommen?
 Wer von euch würde ein Eichhörnchen als Komplizen für einen Banküberfall anheuern?
 Wer von euch würde vom Esel beim Ponyreiten an den falschen Ort gebracht werden?
-Wer von euch würde mit Delfinen schwimmen und dabei die Badehose verlieren?
 Wer von euch würde eine Schnecke über die Strasse tragen und deswegen den Zug verpassen?
 Wer von euch würde sich im Heissluftballon plötzlich an die eigene Höhenangst erinnern?
 Wer von euch würde auf einer Expedition zum Südpol die Handschuhe vergessen?
-Wer von euch würde sich beim Klettern nach zwei Metern am Felsen festreden statt festhalten?
-Wer von euch würde mit einem Einhorn auf dem Mond landen und es für normal halten?
-Wer von euch würde im Kanu paddeln und dabei nur im Kreis fahren?
 Wer von euch würde im Astronautenanzug merken, dass die Nase juckt?
 Wer von euch würde einen Drachen zähmen und ihn zum Grillieren einsetzen?
 Wer von euch würde im Piratenschiff zuerst die Hängematten verteilen?
@@ -2390,7 +2304,7 @@ Wer von euch würde mit einem Dschinn über einen vierten Wunsch verhandeln?
 Wer von euch würde drei Wünsche haben und alle für Käse ausgeben?
 Wer von euch würde als Indiana Jones vor der rollenden Kugel noch die Schuhe binden?
 Wer von euch würde einen Bankraub perfekt planen und dann den Parkschein vergessen?
-Wer von euch würde im Krimi zu Unrecht verdächtigt werden, weil man so komisch lacht?
+Wer von euch würde im Krimi verdächtigt werden, weil man im dümmsten Moment kichert?
 Wer von euch würde als Gärtner im Krimi tatsächlich der Mörder sein?
 Wer von euch würde beim Versteckspiel so gut sein, dass man am nächsten Tag noch gesucht wird?
 Wer von euch würde mit falschem Schnauz verkleidet sofort von allen erkannt werden?
@@ -2402,7 +2316,7 @@ Wer von euch würde beim Pokern ein so gutes Gesicht machen, dass alle aussteige
 Wer von euch würde eine geheime Botschaft schreiben, die man am Schluss selbst nicht lesen kann?
 Wer von euch würde auf Fan-Fotos immer genau im falschen Moment blinzeln?
 Wer von euch würde eine Statue von sich selbst im Vorgarten aufstellen?
-Wer von euch würde im Privatjet nach dem günstigsten Menü fragen?
+Wer von euch würde im Privatjet nach dem Speisewagen fragen?
 Wer von euch würde als Popstar auf Tournee zuerst nach dem Znüni verlangen?
 Wer von euch würde in einer Quizsendung mit der falschen Antwort das Publikum begeistern?
 Wer von euch würde als König oder Königin den Montag abschaffen?
@@ -2414,7 +2328,7 @@ Wer von euch würde an der Modeschau die Finken zum Trend machen?
 Wer von euch würde in jeder Tierdoku die Tiere mit eigener Stimme synchronisieren?
 Wer von euch würde als Comicfigur dauernd gegen Laternenpfähle laufen?
 Wer von euch würde eine Talkshow leiten und keinen einzigen Gast zu Wort kommen lassen?
-Wer von euch würde im Musical mitten im Alltag plötzlich zu singen beginnen?
+Wer von euch würde mitten in der Migros zu singen beginnen wie in einem Musical?
 Wer von euch würde am Selbstscan nach Hilfe rufen, bevor das erste Rüebli gescannt ist?
 Wer von euch würde im Coop und in der Migros Punkte sammeln und beide Karten verwechseln?
 Wer von euch würde mit dem Laubbläser eine Fehde im Quartier auslösen?
@@ -2423,11 +2337,11 @@ Wer von euch würde an der Gemeindeversammlung wegen einer Parkbank eine Brandre
 Wer von euch würde beim Eierütschen an Ostern ein Holzei einschmuggeln?
 Wer von euch würde im Alphornkurs einen Alpaufzug umleiten?
 Wer von euch würde den Samichlaus mit einem Gegenvers aus der Fassung bringen?
-Wer von euch würde beim Dreikönigskuchen das Königlein herausbohren, bevor die anderen kommen?
+Wer von euch würde beim Dreikönigskuchen den König herausbohren, bevor die anderen kommen?
 Wer von euch würde beim Fahnenschwingen die Fahne in den Nachbargarten werfen?
 Wer von euch würde bei Nebel im Mittelland täglich ein Foto vom Uetliberg verschicken?
-Wer von euch würde im Freibad vom Dreimeterbrett die Leiter wieder hinunterklettern?
-Wer von euch würde auf der Rodelbahn von einem Kind überholt werden und eine Revanche fordern?
+Wer von euch würde in der Badi vom Sprungturm winken, bis unten niemand mehr hinschaut?
+Wer von euch würde auf dem Schlittelweg von einem Kind überholt werden und Revanche fordern?
 Wer von euch würde mit dem Pedalo auf dem See eine Kreuzfahrt anbieten?
 Wer von euch würde dem Velo einen Namen geben und ihm Gute Nacht sagen?
 Wer von euch würde im Kreisel fünf Runden drehen, weil die Ausfahrt zu früh kommt?
@@ -2462,7 +2376,7 @@ Pantomime|Selfie mit einem Lama
 Pantomime|Zahnarztbesuch
 Pantomime|Beim Coiffeur
 Pantomime|Eine Spinne im Badezimmer entdecken
-Pantomime|Jemand hat die Dusche auf kalt gestellt
+Pantomime|Unter der eiskalten Dusche
 Pantomime|Handy ins WC gefallen
 Pantomime|Rasenmäher springt nicht an
 Pantomime|Den Bus knapp verpassen
@@ -2528,7 +2442,6 @@ Pantomime|Katze will nicht gebadet werden
 Pantomime|Hund schüttelt sich trocken
 Pantomime|Huhn legt ein Ei
 Pantomime|Maulwurf
-Pantomime|Gorilla
 Pantomime|Schlange wird beschworen
 Pantomime|Schmetterling schlüpft
 Pantomime|Elefant duscht sich
@@ -2550,7 +2463,7 @@ Pantomime|Einen Pullover verkehrt anziehen
 Pantomime|Krawatte binden
 Pantomime|Augenbrauen zupfen
 Pantomime|Sich beim Rasieren schneiden
-Pantomime|Pfannkuchen wenden
+Pantomime|Omelette wenden
 Pantomime|Eine Kokosnuss öffnen
 Pantomime|Glace schmilzt schneller, als man isst
 Pantomime|Zuckerwatte essen
@@ -2569,7 +2482,7 @@ Pantomime|Höhenangst
 Pantomime|Geisterbahn
 Pantomime|Achterbahn
 Pantomime|Karussell
-Pantomime|Autoscooter
+Pantomime|Putschauto fahren
 Pantomime|Parklücke zu klein
 Pantomime|Fahrprüfung
 Pantomime|Koffer geht nicht zu
@@ -2607,25 +2520,21 @@ Zeichnen|Hai im Swimmingpool
 Zeichnen|Elefant auf dem Einrad
 Zeichnen|Schnecke auf der Autobahn
 Zeichnen|Katze im Karton
-Zeichnen|Hund am Steuer
 Zeichnen|Kuh auf dem Mond
 Zeichnen|Oktopus beim Jonglieren
 Zeichnen|Flamingo mit Gummistiefeln
-Zeichnen|Schaf beim Coiffeur
-Zeichnen|Maus mit Käsefalle
+Zeichnen|Maus klaut Käse aus der Falle
 Zeichnen|Faultier in der Hängematte
 Zeichnen|Papagei auf der Schulter
 Zeichnen|Storch mit Baby
 Zeichnen|Frosch mit Krone
 Zeichnen|Bienenstock
 Zeichnen|Spinnennetz
-Zeichnen|Tausendfüssler mit Schuhen
 Zeichnen|Dinosaurier-Ei
 Zeichnen|Drache mit Schnupfen
 Zeichnen|Einhorn mit Velohelm
 Zeichnen|Meerjungfrau in der Badewanne
 Zeichnen|Vampir beim Zahnarzt
-Zeichnen|Gespenst in der Waschmaschine
 Zeichnen|Zombie im Pyjama
 Zeichnen|Mumie mit WC-Papier
 Zeichnen|Ufo über dem Bauernhof
@@ -2639,7 +2548,6 @@ Zeichnen|Vulkanausbruch
 Zeichnen|Regenbogen
 Zeichnen|Tornado
 Zeichnen|Iglu mit Fernsehantenne
-Zeichnen|Schneemann in der Sauna
 Zeichnen|Eiffelturm
 Zeichnen|Schiefer Turm von Pisa
 Zeichnen|Pyramide mit Sphinx
@@ -2675,26 +2583,22 @@ Zeichnen|Kettensäge
 Zeichnen|Staubsauger
 Zeichnen|Hochzeitstorte
 Zeichnen|Spaghettiknoten
-Zeichnen|Glacecornet mit drei Kugeln
 Zeichnen|Sushi
 Zeichnen|Spiegelei
 Zeichnen|Brezel
 Zeichnen|Blinder Passagier
 Zeichnen|Schmetterlinge im Bauch
 Zeichnen|Tomaten auf den Augen
-Geräusch|Dampfkochtopf
 Geräusch|Töff beim Anlassen
 Geräusch|Formel-1-Auto fährt vorbei
 Geräusch|Dampflokomotive
 Geräusch|Postauto-Horn
 Geräusch|Ambulanz
 Geräusch|Helikopter
-Geräusch|Propellerflugzeug
 Geräusch|Rakete beim Start
-Geräusch|Türe, die quietscht
+Geräusch|Quietschende Tür
 Geräusch|WC-Spülung
 Geräusch|Elektrische Zahnbürste
-Geräusch|Föhn
 Geräusch|Staubsauger
 Geräusch|Mikrowelle ist fertig
 Geräusch|Rasenmäher
@@ -2727,7 +2631,7 @@ Geräusch|Chips essen
 Geräusch|Suppe schlürfen
 Geräusch|Speck in der Bratpfanne
 Geräusch|Popcorn in der Pfanne
-Geräusch|Durch den Strohhalm den Rest austrinken
+Geräusch|Mit dem Röhrli den letzten Rest trinken
 Geräusch|Gurgeln
 Geräusch|Schluckauf
 Geräusch|Niesen in der Bibliothek
@@ -2757,7 +2661,6 @@ Zeichnen|Vogel im Goldfischglas
 Zeichnen|Toaster mit fliegendem Toast
 Zeichnen|Baumhaus
 Zeichnen|Fledermaus kopfüber
-Zeichnen|Krokodil mit Zahnbürste
 Geräusch|Ente
 Geräusch|Truthahn
 Geräusch|Reissverschluss

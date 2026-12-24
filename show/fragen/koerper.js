@@ -354,7 +354,7 @@ fragen('blitz','koerper',`
 2|Welches Fahrzeug mit zwei grossen Rädern hilft Menschen, die nicht gehen können?|Rollstuhl
 2|Welcher Beruf hilft Frauen bei der Geburt?|Hebamme
 2|Welche Tierchen krabbeln in Schulklassen von Kopf zu Kopf?|Läuse
-2|Wie nennt man das Loch im Zahn mit einem Fachwort?|Karies
+2|Welche Zahnkrankheit frisst Löcher in die Zähne?|Karies
 2|Welche Allergie plagt viele, wenn die Gräser blühen?|Heuschnupfen
 2|Welche Untersuchung schiebt einen in eine laute Röhre mit starkem Magnet?|MRI (MRT)
 2|Welcher Arzt untersucht Tote, um die Todesursache zu finden?|Pathologe (Rechtsmediziner)
@@ -412,7 +412,7 @@ n|Kreative Menschen denken mit der rechten Hirnhälfte, logische mit der linken.
 n|Bei Nasenbluten sollte man den Kopf in den Nacken legen.|Falsch. Dann läuft das Blut in den Rachen. Besser nach vorne beugen und die Nasenflügel zudrücken.
 j|Für eine berüchtigte Hirnoperation, die Lobotomie, gab es einen Nobelpreis.|Stimmt. Der Portugiese Egas Moniz bekam ihn 1949. Heute gilt der Eingriff als dunkles Kapitel der Medizin.
 j|Bei einer Nierentransplantation bleiben die alten Nieren meistens im Körper.|Stimmt. Die neue Niere kommt zusätzlich hinein, und zwar unten ins Becken.
-j|Bei manchen gesunden Menschen schlägt das Herz auf der rechten Seite.|Stimmt. Beim Situs inversus sind sogar alle Organe spiegelverkehrt angeordnet. Viele erfahren es nur durch Zufall.
+j|Bei manchen gesunden Menschen schlägt das Herz auf der rechten Seite.|Stimmt. Beim Situs inversus sind sogar alle inneren Organe spiegelverkehrt angeordnet. Viele erfahren es nur durch Zufall.
 j|Zu viel Wasser zu trinken, kann lebensgefährlich sein.|Stimmt. Wer in kurzer Zeit viele Liter trinkt, verdünnt das Salz im Blut. Das Gehirn kann dann anschwellen.
 j|Im Körper leben ungefähr so viele Bakterien, wie er eigene Zellen hat.|Stimmt. Es sind je rund 30 bis 40 Billionen. Die oft gehörte Angabe «zehnmal mehr Bakterien» ist überholt.
 j|Ob Ohrenschmalz feucht oder trocken ist, bestimmt vor allem ein einziges Gen.|Stimmt. In Ostasien ist es meistens trocken und krümelig, in Europa meistens feucht.
@@ -606,7 +606,7 @@ Zusammengesetztes Wort|🤰💃|Bauchtanz|Eine Kunst mit orientalischen Wurzeln 
 Zusammengesetztes Wort|🦵🧦|Kniestrumpf|Er gehört zum Schotten im Kilt.
 `);
 fragen('finale','koerper',`
-Welches deutsche Wort geht auf das lateinische «Mäuschen» zurück?|Muskel|«Musculus» heisst kleine Maus. Vermutlich erinnerte das Zucken unter der Haut an ein Tierchen.
+Was in unserem Körper trägt den lateinischen Namen für «Mäuschen»?|Muskel|«Musculus» heisst kleine Maus. Vermutlich erinnerte das Zucken unter der Haut an ein Tierchen.
 Von welcher Frau stammen die berühmten HeLa-Zellen, die Labore weltweit nutzen?|Henrietta Lacks|Die Zellen wurden 1951 ohne ihr Wissen entnommen und vermehren sich bis heute.
 Welches Bakterium trank Barry Marshall, um die Ursache von Magengeschwüren zu beweisen?|Helicobacter pylori|Er bekam prompt eine Magenentzündung und 2005 den Nobelpreis.
 Welcher Nerv heisst auf Lateinisch «der Umherschweifende»?|Vagus|Er zieht vom Hirnstamm bis in den Bauch und bremst unter anderem den Herzschlag.
@@ -623,5 +623,5 @@ Wie heisst der kleinste Skelettmuskel des Menschen, der im Ohr sitzt?|Stapedius|
 Welcher Arzt operierte sich 1961 in der Antarktis selbst den Wurmfortsatz heraus?|Leonid Rogosow|Er war der einzige Arzt der sowjetischen Station. Zwei Wochen später arbeitete er wieder.
 Welcher Deutsche schob sich 1929 selbst einen Katheter bis ins Herz?|Werner Forssmann|Mit dem Schlauch im Arm ging er zum Röntgen. 1956 bekam er dafür den Nobelpreis.
 Welches Spurenelement fehlte früher vielen Schweizern, was zu Kröpfen führte?|Jod|1922 begann die Schweiz als eines der ersten Länder, es dem Kochsalz beizumischen.
-Wie hiess das erste Baby, das nach einer künstlichen Befruchtung zur Welt kam?|Louise Brown|Sie wurde 1978 in England geboren und bekam später selbst Kinder, ganz ohne Labor.
+Wie hiess das erste Baby, das nach einer Befruchtung im Reagenzglas zur Welt kam?|Louise Brown|Sie wurde 1978 in England geboren und bekam später selbst Kinder, ganz ohne Labor.
 `);

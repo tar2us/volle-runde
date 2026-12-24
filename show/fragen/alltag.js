@@ -19,7 +19,6 @@ fragen('quiz','alltag',`
 2|Aus welchem Land kommt die Automarke Volvo ursprünglich?|Schweden|Norwegen|Finnland|Deutschland
 2|Aus welchem Land kommt die Automarke Ferrari?|Italien|Spanien|Frankreich|Monaco
 2|Welche Automarke hat vier Ringe im Logo?|Audi|Opel|Toyota|Mazda
-2|Welche Automarke hat einen Stern mit drei Zacken?|Mercedes-Benz|Mitsubishi|Subaru|Chrysler
 2|Welche Automarke hat zwei umgedrehte V im Logo?|Citroën|Renault|Peugeot|Dacia
 2|Welches Tier ist im Logo von Lacoste?|Krokodil|Eidechse|Schlange|Puma
 2|Welches Tier ist im Logo von Lamborghini?|Stier|Pferd|Löwe|Skorpion
@@ -79,7 +78,6 @@ fragen('quiz','alltag',`
 2|Welche Marke hat drei Streifen als Logo?|Adidas|Nike|Puma|Fila
 2|Welche Marke hat eine grüne Meerjungfrau im Logo?|Starbucks|Rolex|Lacoste|Tic Tac
 2|Welches Tier zeigt das Logo von Ferrari?|Pferd|Stier|Löwe|Jaguar
-2|Welche Automarke hat drei Rauten im Logo?|Mitsubishi|Renault|Mazda|Suzuki
 2|Welche Automarke baut den Golf?|Volkswagen|Opel|Ford|Renault
 2|Welche Automarke baut den 911?|Porsche|BMW|Audi|Ferrari
 2|Welche Automarke baut den Mustang?|Ford|Chevrolet|Dodge|Jeep
@@ -98,8 +96,6 @@ fragen('quiz','alltag',`
 2|In welchem Spiel landet man mit dem Schlachtbus auf einer Insel?|Fortnite|Minecraft|Roblox|Among Us
 2|In welchem Spiel sucht man Verräter auf einem Raumschiff?|Among Us|Fortnite|Fall Guys|Portal
 2|Welches Brettspiel dreht sich um einen Mord in einer Villa?|Cluedo|Risiko|Monopoly|Scotland Yard
-2|Welches Spiel dreht sich um die Eroberung der Welt mit Armeen?|Risiko|Cluedo|Halma|Carcassonne
-2|In welchem Spiel jagt man Mister X durch London?|Scotland Yard|Cluedo|Risiko|Das verrückte Labyrinth
 2|Welches Spiel stapelt und zieht Holzklötze aus einem Turm?|Jenga|Domino|Mikado|Halma
 2|Wie heisst das Spiel mit den dünnen Holzstäbchen, bei dem nichts wackeln darf?|Mikado|Jenga|Yatzy|Ludo
 2|Was braucht man für einen «Yatzy»?|Fünf gleiche Würfel|Vier Asse|Eine Strasse|Drei Paare
@@ -115,7 +111,6 @@ fragen('quiz','alltag',`
 2|Welche Farbe trägt man in westlichen Ländern meist an Beerdigungen?|Schwarz|Weiss|Rot|Gelb
 2|Wie viele Karten hat ein Tarot-Deck?|78|52|36|108
 3|Wer entwarf das «kleine Schwarze»?|Coco Chanel|Christian Dior|Elsa Schiaparelli|Hubert de Givenchy
-3|Welche Londoner Designerin machte den Minirock berühmt?|Mary Quant|Vivienne Westwood|Twiggy|Coco Chanel
 3|Wer erfand die Barbie?|Ruth Handler|Margarete Steiff|Käthe Kruse|Barbara Millicent
 3|Nach wem ist der Teddybär benannt?|Theodore Roosevelt|Ted Kennedy|Edward VII.|Teddy Stauffer
 3|In welchem Jahr erschien das erste iPhone?|2007|2005|2009|2003
@@ -151,7 +146,6 @@ fragen('quiz','alltag',`
 2|Welcher Affe wirft Fässer in Nintendos Klassiker?|Donkey Kong|King Kong|Diddy|Caesar
 2|Wie heisst Nintendos tragbare Konsole von 1989?|Game Boy|Game Gear|Switch|Lynx
 2|In welchem Jahrzehnt erschien die erste PlayStation?|1990er|1980er|2000er|1970er
-2|Welche Firma entwickelte «Fortnite»?|Epic Games|Blizzard|Ubisoft|Valve
 2|Welche Firma steckt hinter «FIFA» und den «Sims»?|Electronic Arts|Ubisoft|Activision|Konami
 2|Wie heisst der Messenger mit dem Papierflieger?|Telegram|Signal|Threema|WhatsApp
 2|Welcher Messenger kommt aus der Schweiz?|Threema|Signal|Telegram|Viber
@@ -173,7 +167,6 @@ fragen('quiz','alltag',`
 2|Woher kommt Seide?|Von Raupen|Von Spinnen|Von Schafen|Von Baumwolle
 3|Wie viele Fächer hat ein europäischer Roulettekessel?|37|36|38|40
 3|Wer gründete Apple zusammen mit Steve Jobs?|Steve Wozniak|Bill Gates|Tim Cook|Paul Allen
-2|Welche Heldin mit Zopf erforscht in Videospielen Gräber?|Lara Croft|Samus Aran|Chun-Li|Aloy
 3|Welche Farbe hat das neutrale Feld beim Roulette?|Grün|Rot|Schwarz|Weiss
 3|Welche Pokerhand schlägt eine Strasse?|Flush|Drilling|Zwei Paare|Ein Paar
 1|Welche Farbe haben Autobahnschilder in der Schweiz?|Grün|Blau|Gelb|Weiss
@@ -240,7 +233,6 @@ fragen('quiz','alltag',`
 2|Welcher Tennisstar fragte in einer AOL-Werbung «Bin ich schon drin?»|Boris Becker|Steffi Graf|Michael Stich|Tommy Haas
 2|Wie hiess der erste Freund, den jeder bei MySpace automatisch bekam?|Tom|Bob|Steve|Max
 2|Welcher Bürogegenstand half als Figur in alten Word-Versionen?|Büroklammer|Radiergummi|Locher|Bleistift
-2|Welches Spiel lief auf alten Nokia-Handys und machte einen immer länger?|Snake|Pong|Tetris|Solitaire
 2|Mit welcher Tauschbörse lud man um das Jahr 2000 Musik herunter?|Napster|Spotify|iTunes|Shazam
 2|Welcher Fehlercode bedeutet «Seite nicht gefunden»?|404|500|303|101
 2|Woher hat die Spam-Mail ihren Namen?|Von Dosenfleisch|Von einem Virus|Von einem Hacker|Von einer Insel
@@ -274,7 +266,6 @@ fragen('quiz','alltag',`
 2|Welche Farbe haben die Schweine in «Angry Birds»?|Grün|Rosa|Blau|Braun
 2|Welche Figur schluckt Gegner und übernimmt deren Fähigkeiten?|Kirby|Yoshi|Pac-Man|Sonic
 2|Welcher Stadt ist «Vice City» aus der GTA-Reihe nachempfunden?|Miami|Las Vegas|Los Angeles|New York
-2|Welches Handyspiel trieb 2016 Massen von Menschen auf die Strassen?|Pokémon Go|Candy Crush|Clash of Clans|Quizduell
 2|Auf welches Geflügel schoss man 1999 im Büro am Computer?|Moorhuhn|Truthahn|Wildente|Fasan
 2|Welches Symbol fehlt auf den vier Haupttasten der PlayStation?|Stern|Kreis|Dreieck|Quadrat
 2|Welches Material nähte Levi Strauss mit Nieten zu Arbeitshosen?|Denim|Samt|Leder|Filz
@@ -351,14 +342,12 @@ fragen('quiz','alltag',`
 `);
 fragen('blitz','alltag',`
 2|Wie heisst das Brettspiel, bei dem man Strassen kauft und ins Gefängnis muss?|Monopoly
-2|Bei welchem Brettspiel legt man Buchstaben zu Wörtern?|Scrabble
 2|Welches Online-Lexikon darf jeder bearbeiten?|Wikipedia
 1|Welches Gerät wäscht das Geschirr?|Geschirrspüler
 2|Welches Möbelhaus verkauft das Regal Billy?|Ikea
 2|Welcher dänische Baustein tut an nackten Füssen weh?|Lego
 2|Welche Suchmaschine wurde zum Verb?|Google
 2|Wie heisst die virtuelle Assistentin von Amazon?|Alexa
-2|Wie heisst die Sprachassistentin von Apple?|Siri
 2|Welches Würfelspiel kennt «Grosse Strasse» und «Full House»?|Yatzy
 2|Wie heisst das Kartenlegen gegen sich selbst?|Patience (Solitär)
 2|Welcher Feiertag erinnert in den USA am 4. Juli an die Freiheit?|Unabhängigkeitstag
@@ -366,8 +355,6 @@ fragen('blitz','alltag',`
 1|Welches Kinderspiel braucht nur Stift, Papier und einen Buchstaben, oft auch mit «Beruf» und «Tier»?|Stadt Land Fluss
 1|Welche Kreditkarte zeigt zwei Kreise in Rot und Gelb?|Mastercard
 1|Welche Muschel steht für eine Tankstelle?|Shell
-1|Welches Spiel verlangt «rechte Hand auf Rot»?|Twister
-1|Wie nennt man ein Selbstporträt mit dem Handy?|Selfie
 1|Wie heisst das Zeichen # auf Social Media?|Hashtag
 1|Welche Fee holt ausgefallene Zähne?|Die Zahnfee
 1|Welches Schulfach findet in der Turnhalle statt?|Turnen (Sport)
@@ -390,7 +377,6 @@ fragen('blitz','alltag',`
 3|Welche Firma baute die Spielkonsole Dreamcast?|Sega
 3|Wie heisst die Heldin der Spielreihe «Metroid»?|Samus Aran
 3|Welches Videoformat von Sony verlor in den 80ern gegen VHS?|Betamax
-3|In welcher Stadt spielt der Grossteil von «GTA V»?|Los Santos
 1|Welches Emoji-Tier hält sich Augen, Ohren oder Mund zu?|Der Affe
 1|Welches Kartenspiel hat Karten mit +4 und Farbwahl?|Uno
 1|Welches Spiel lässt Paare umgedrehter Karten finden?|Memory
@@ -405,7 +391,7 @@ fragen('blitz','alltag',`
 3|Wie heisst der böse Doktor bei Sonic?|Dr. Eggman (Robotnik)
 3|Welche Firma brachte das Tamagotchi heraus?|Bandai
 3|Welches Glücksspielgerät nennt man auch «einarmiger Bandit»?|Spielautomat
-2|Was füllt man mit heissem Wasser und nimmt man als Fussheizung mit ins Bett?|Eine Bettflasche
+2|Was füllt man mit heissem Wasser und nimmt es dann als Fussheizung mit ins Bett?|Eine Bettflasche
 3|Wie heisst das Fachwort für jemanden, der Bierdeckel sammelt?|Tegestologe
 2|Welches Tier spielt man, wenn man mit verbundenen Augen die anderen fangen muss?|Die blinde Kuh
 2|Wie heisst der dänische Ausdruck für Gemütlichkeit mit Kerzen und Wollsocken?|Hygge
@@ -415,7 +401,7 @@ fragen('blitz','alltag',`
 1|Wie heisst der Boden, auf dem man bei einem Kinderspiel nicht stehen darf, weil er heiss ist?|Lava
 1|Was legt man sich über die Augen, um im Flugzeug zu schlafen?|Eine Schlafmaske
 1|Was hängt im Bad und zeigt dir jeden Morgen dasselbe Gesicht?|Der Spiegel
-2|Welcher Knoten hält die Schuhbändel zusammen?|Die Schleife
+2|Welcher Knoten hält die Schuhbändel zusammen?|Die Schleife oder Masche
 2|Was stellt man in der Schweiz gebührenpflichtig an den Strassenrand, damit es abgeholt wird?|Den Abfallsack
 2|Was legt man in der blauen Zone hinter die Windschutzscheibe?|Die Parkscheibe
 2|Bei welchem Spiel verrenkt man sich auf einer Matte mit farbigen Punkten?|Twister
@@ -426,7 +412,7 @@ fragen('blitz','alltag',`
 3|Welches Muster aus Schottland zeigt für jeden Clan andere Karos?|Tartan
 3|Wie heisst die Lehre vom Einrichten nach dem Fluss des Chi?|Feng Shui
 3|Wie nennt man Leute, die Briefmarken sammeln?|Philatelisten
-1|Was dreht man im Schloss und sucht man in der Tasche?|Den Schlüssel
+1|Was dreht man im Schloss und sucht ihn ständig in der Tasche?|Den Schlüssel
 1|Welches Haushaltsgerät verschluckt angeblich immer nur eine Socke?|Die Waschmaschine
 1|Welches Möbel hat Beine, eine Lehne und kann trotzdem nicht laufen?|Der Stuhl
 1|Womit misst man im Badezimmer das schlechte Gewissen nach den Festtagen?|Mit der Waage
@@ -443,7 +429,7 @@ fragen('blitz','alltag',`
 2|Welches Videospiel schickte 2016 Millionen Leute auf Monsterjagd in den Stadtpark?|Pokémon Go
 2|Welches Fest feiern die Amerikaner am vierten Donnerstag im November?|Thanksgiving
 3|Welche Taste liegt auf der Schweizer Tastatur zwischen T und U?|Z
-3|Welche Farbe hat die Acht beim Poolbillard?|Schwarz
+1|Welche Farbe hat die Acht beim Poolbillard?|Schwarz
 3|Wie heisst das chinesische Spiel mit 144 Ziegeln?|Mahjong
 `);
 fragen('echt','alltag',`
@@ -451,10 +437,8 @@ n|Die Tastatur QWERTZ ist nach dem Alphabet geordnet.|Die Anordnung stammt von f
 j|Nintendo stellte ursprünglich Spielkarten her.|Die Firma gibt es seit 1889, Videospiele kamen erst viel später.
 j|Der Playmobil-Mann hat keine Nase.|Der Erfinder orientierte sich an Kinderzeichnungen.
 n|Der 24. Dezember ist in der ganzen Schweiz ein gesetzlicher Feiertag.|Feiertag ist der 25. Dezember.
-j|Bubble Tea ist erst seit den 1980er-Jahren bekannt.|Er kommt aus Taiwan, gleich zwei Teehäuser wollen ihn erfunden haben.
 j|QR-Codes wurden für Autoteile erfunden.|Eine Toyota-Tochterfirma entwickelte sie 1994.
 n|Man muss nach dem Essen mindestens eine Stunde warten, sonst ertrinkt man beim Schwimmen.|Dafür gibt es keine Belege, ein voller Bauch ist höchstens unbequem.
-j|Der Hashtag tauchte 2007 zum ersten Mal auf Twitter auf.|Chris Messina schlug ihn vor, die Firma fand ihn zuerst zu nerdig.
 j|Das Smiley-Emoticon :-) wurde 1982 vorgeschlagen.|Informatiker Scott Fahlman wollte damit Witze im Forum kennzeichnen.
 j|Mit einem Zehnräppler von 1879 darf man in der Schweiz heute noch bezahlen.|Der Jahrgang 1879 ist gültig. Es ist die älteste Münze der Welt, die noch im Umlauf ist.
 j|Volvo liess andere Autohersteller den Dreipunktgurt gratis nachbauen.|Das Patent von 1959 gab Volvo frei, weil der Gurt Leben rettet.
@@ -473,7 +457,6 @@ n|Der Valentinstag ist eine Erfindung der Blumenläden.|Als Tag der Liebenden ta
 n|Das Telefon ist älter als das Faxgerät.|Alexander Bain liess schon 1843 einen Vorläufer des Fax patentieren. Das Telefon folgte 1876.
 n|Moderne Handyakkus sollte man vor dem Laden immer ganz leeren.|Das galt für alte Nickel-Cadmium-Akkus. Lithium-Akkus mögen es lieber halb voll.
 j|Der Bildschirmhintergrund mit dem grünen Hügel von Windows XP ist ein echtes Foto.|Charles O’Rear fotografierte ihn in den 90ern in Kalifornien am Strassenrand.
-j|Die Metallspirale Slinky entstand, weil einem Schiffsingenieur eine Feder vom Regal fiel.|Richard James sah 1943, wie sie weiterspazierte. Seine Frau Betty fand den Namen im Wörterbuch.
 j|Twitter lehnte die Idee des Hashtags zuerst als zu nerdig ab.|Chris Messina schlug ihn 2007 vor. Die Nutzer verwendeten ihn dann einfach trotzdem.
 n|Hello Kitty wurde für ein Videospiel erfunden.|Ihr erstes Produkt war in den 70er-Jahren ein kleines Portemonnaie aus Vinyl.
 n|Das Wort «Selfie» wurde von Kim Kardashian erfunden.|Der älteste bekannte Beleg steht in einem australischen Internetforum von 2002.
@@ -482,14 +465,12 @@ j|«Tetris» wurde schon im Weltall gespielt.|Der Kosmonaut Alexander Serebrow n
 j|Bevor es Radiergummis gab, radierte man mit Brot.|Weiche Brotkrume nimmt Graphit auf. Erst um 1770 setzte sich Kautschuk durch.
 j|Die Barbie ist nach der Tochter ihrer Erfinderin benannt.|Ruth Handlers Tochter hiess Barbara, und der Sohn hiess Kenneth. Auch er bekam seine Puppe.
 j|Die Zahl im Namen WD-40 steht für den vierzigsten Versuch.|Das «WD» bedeutet «Water Displacement», also Wasserverdrängung.
-j|Samsung handelte am Anfang mit Lebensmitteln.|1938 verkaufte die Firma unter anderem getrockneten Fisch und Nudeln.
 j|Atari liess unverkaufte Videospiele in der Wüste vergraben.|2014 grub man in New Mexico tatsächlich Module von «E.T.» wieder aus.
 j|Für die erste Version von Mr. Potato Head brauchte man eine echte Kartoffel.|1952 gab es nur Augen, Nasen und Münder zum Hineinstecken. Der Plastikkörper kam 1964.
 n|Laut den offiziellen Monopoly-Regeln bekommt man auf «Frei Parken» das Geld aus der Mitte.|Das ist eine Hausregel. Offiziell passiert auf dem Feld gar nichts.
 n|Bei Uno darf man laut Hersteller eine «+4» mit einer weiteren «+4» weitergeben.|Im klassischen Uno wird nicht gestapelt. Mattel stellte das 2019 auf Twitter klar und erntete Protest.
 n|Die beiden M auf M&M’s stehen für «Milk» und «Magic».|Sie stehen für die Nachnamen Mars und Murrie, die beiden Männer hinter dem Geschäft.
 n|Nutella besteht zum grössten Teil aus Haselnüssen.|Haselnüsse machen nur 13 Prozent aus. Zuvorderst stehen Zucker und Palmöl.
-n|Das Nike-Logo kostete die Firma beim Entwurf eine Million Dollar.|Die Studentin Carolyn Davidson stellte 1971 nur 35 Dollar in Rechnung.
 n|In Japan ist der 25. Dezember ein gesetzlicher Feiertag.|Die meisten arbeiten ganz normal. Beliebt ist an Weihnachten dafür Poulet von KFC.
 n|Die Michelin-Sterne haben mit dem Reifenhersteller Michelin nichts zu tun.|Der Restaurantführer entstand 1900 bei der Reifenfirma, damit die Leute mehr Auto fahren.
 `);
@@ -546,7 +527,7 @@ n|Die 6 Verdächtigen im klassischen deutschen Cluedo|Fräulein Gloria=Fräulein
 n|Die 8 Figuren in «Mario Kart 64»|Mario;Luigi;Peach=Prinzessin Peach;Toad;Yoshi;Donkey Kong=DK;Wario;Bowser|Das Spiel erschien 1996 in Japan für das Nintendo 64.
 n|Die 4 Symbole auf den Aktionstasten der PlayStation|Dreieck;Kreis;Kreuz=X;Quadrat=Viereck|In Japan stand der Kreis lange für Ja und das Kreuz für Nein.
 n|Die 6 deutschen Jugendwörter von 2020 bis 2025|Lost;Cringe;Smash;Goofy;Aura;Das crazy=Crazy|2019 fiel die Wahl aus.
-n|Die 6 Kategorien im klassischen Trivial Pursuit|Geografie=Erdkunde;Unterhaltung;Geschichte;Kunst und Literatur=Literatur=Kunst;Wissenschaft und Technik=Wissenschaft und Natur=Wissenschaft=Natur;Sport und Vergnügen=Sport=Freizeit|Das Spiel erfanden zwei kanadische Journalisten, weil bei ihrem Scrabble Steine fehlten.
+n|Die 6 Kategorien im klassischen Trivial Pursuit|Geografie=Erdkunde;Unterhaltung;Geschichte;Kunst und Literatur=Literatur=Kunst;Wissenschaft und Technik=Wissenschaft und Natur=Wissenschaft=Natur;Sport und Vergnügen=Sport=Freizeit|Das Spiel erfanden zwei kanadische Journalisten, angeblich weil bei ihrem Scrabble Steine fehlten.
 n|Die 4 Ninja Turtles|Leonardo;Raphael=Raffael;Donatello;Michelangelo|Ihr Lehrer ist eine Ratte und heisst Splinter.
 n|Die 7 Tetris-Steine als Buchstaben|I;O;T;S;Z;J;L|Jeder Stein besteht aus genau vier Quadraten.
 n|Die 8 Rentiere vor dem Schlitten im Originalgedicht|Dasher;Dancer;Prancer;Vixen;Comet;Cupid;Donner=Donder=Dunder;Blitzen=Blixem|Rudolph kam erst 1939 dazu, als Werbefigur eines Warenhauses.
@@ -567,7 +548,7 @@ Ding|Büroklammer|Ich wurde in Norwegen im Zweiten Weltkrieg zum Zeichen des Wid
 Ding|Rolltreppe|1896 war ich in Coney Island eine Attraktion für Vergnügungssüchtige.|Mein englischer Name war einmal eine geschützte Marke.|Am Rand habe ich Bürsten.|Rechts stehen, links gehen, so mag man es bei mir.|Man findet mich im Warenhaus und am Bahnhof.|Ich habe Stufen, aber laufen musst du nicht.
 Ding|Gartenzwerg|Meine Wiege steht in Thüringen.|Eine französische Gruppe wollte mich und meine Kollegen «befreien».|Ich reise in «Die fabelhafte Welt der Amélie» um die Welt.|Für manche bin ich der Gipfel des Spiessertums.|Ich habe einen Bart und oft eine Schaufel.|Mit roter Zipfelmütze stehe ich zwischen den Blumen.
 Figur|Garfield|Mein Zeichner Jim Davis wuchs auf einer Farm auf.|1978 erschien ich zum ersten Mal in der Zeitung.|Montage hasse ich.|Mein Mitbewohner heisst Jon und sein Hund Odie.|Ich liebe Lasagne.|Ich bin ein fauler, dicker, orangefarbener Kater.
-Figur|Pingu|Mein Vater hinter der Kamera war der Schweizer Otmar Gutmann.|Meine Sprache klingt wie Unsinn und wird überall verstanden.|Ich bestehe aus Knete.|Meine kleine Schwester heisst Pinga.|Mein Lieblingsgeräusch ist «Nuut nuut».|Ich bin der frechste Vogel in der Antarktis.
+Figur|Pingu|Mein Vater hinter der Kamera hiess Otmar Gutmann.|Meine Sprache klingt wie Unsinn und wird überall verstanden.|Ich bestehe aus Knete.|Meine kleine Schwester heisst Pinga.|Mein Lieblingsgeräusch ist «Nuut nuut».|Ich bin der frechste Vogel in der Antarktis.
 Ding|Seifenblase|Physiker mögen mich, weil ich immer die kleinste Oberfläche suche.|In alten Gemälden stehe ich für die Vergänglichkeit.|Ich schimmere in allen Farben, obwohl ich fast nur aus Wasser bin.|Mein Leben dauert meist nur Sekunden.|Kinder pusten mich durch einen Ring.|Wer mich fangen will, hat danach nur nasse Finger.
 Ding|Spielwürfel|Meine Vorfahren waren Knöchelchen von Schafen.|Cäsar soll von mir gesprochen haben, als er den Rubikon überschritt.|Gegenüberliegende Seiten von mir ergeben zusammen sieben.|Ich habe 21 Augen und sehe trotzdem nichts.|Im Casino gibt es mich oft durchsichtig und rot.|Bei «Eile mit Weile» entscheide ich, wie weit du darfst.
 Ding|Wäscheklammer|In Philadelphia steht vor einem Hochhaus ein riesiges Denkmal von mir.|Claes Oldenburg hat dieses Kunstwerk geschaffen.|Eine Feder gibt mir Kraft.|Manche setzen mich bei Gestank auf die Nase.|Es gibt mich aus Holz und Plastik.|Ich halte deine Socken an der Leine fest.
@@ -585,7 +566,7 @@ Zusammengesetztes Wort|📚🐛|Bücherwurm|Jemand, der am liebsten zwischen Sei
 Zusammengesetztes Wort|🐦😱🌾|Vogelscheuche|Steht den ganzen Tag auf dem Feld und tut nichts.
 Game|🍄👨🔧🏰👸|Super Mario|Ein Klempner auf Rettungsmission.
 Game|🍬💥|Candy Crush|Drei gleiche in eine Reihe, dann knallt es.
-Game|🐍📱🍎|Snake|Lief auf jedem alten Nokia.
+Game|🐍📱🍎|Snake|Je mehr man frisst, desto enger wird es.
 Game|🌱🆚🧟|Pflanzen gegen Zombies|Im Garten wird scharf geschossen, und zwar mit Erbsen.
 Game|🚗⚽🚀|Rocket League|Fussball ohne einen einzigen Fuss.
 Game|🦔💨💍|Sonic|Blau, stachlig und immer in Eile.
@@ -598,16 +579,16 @@ Begriff|🔴🐂🥤|Red Bull|Gesucht ist eine Marke aus Österreich.
 Begriff|🐆👟|Puma|Gesucht ist eine Marke, deren Gründer einen berühmten Bruder hatte.
 Begriff|🍔👑|Burger King|Gesucht ist eine Kette, bei der es Kronen aus Karton gibt.
 Begriff|🐊👕|Lacoste|Gesucht ist eine Marke, die auf einen Tennisspieler zurückgeht.
-Begriff|🟡🧱🖐️🇩🇰|Lego|Gesucht ist eine Marke, auf die man ungern barfuss tritt.
+Begriff|🟡🧱🖐️|Lego|Gesucht ist eine Marke, auf die man ungern barfuss tritt.
 Begriff|🧜‍♀️☕|Starbucks|Gesucht ist eine Kette, die deinen Namen falsch schreibt.
-Begriff|🇸🇪🛋️🔩|Ikea|Gesucht ist ein Geschäft, aus dem niemand nur mit einer Sache kommt.
+Begriff|🟦🟨🛋️🔩|Ikea|Gesucht ist ein Geschäft, aus dem niemand nur mit einer Sache kommt.
 Begriff|🎃👻🍬|Halloween|Ein Fest im Herbst.
 Begriff|🐰🥚🌷|Ostern|Ein Fest, bei dem man im Garten sucht.
 Begriff|🎅👞🥜🍊|Samichlaustag|Ein Datum Anfang Dezember.
 Begriff|👰🤵💍⛪|Hochzeit|Ein Fest, das selten billig wird.
 Begriff|🎂🎈🎁|Geburtstag|Gibt es für jeden einmal im Jahr.
 Begriff|🕛🎆🥂|Silvester|Ein Fest, bei dem alle rückwärts zählen.
-Begriff|🇨🇭🔥🎆🥐|Erster August|Ein Feiertag mit Höhenfeuer.
+Begriff|🏔️🔥🎆🥐|Erster August|Ein Feiertag mit Höhenfeuer.
 Zusammengesetztes Wort|🚿🧢|Duschhaube|Hält die Frisur trocken.
 Zusammengesetztes Wort|🦷🪥🥤|Zahnputzbecher|Steht im Badezimmer.
 Zusammengesetztes Wort|🌧️🌂|Regenschirm|Bleibt gern im Zug liegen.
@@ -744,9 +725,9 @@ Sortiere nach üblichem Tempo|am langsamsten|am schnellsten|Fussgängerin=rund 5
 Sortiere nach Lautstärke|am leisesten|am lautesten|Flüstern=rund 30 dB;Normales Gespräch=rund 60 dB;Rasenmäher=rund 90 dB;Kettensäge=rund 110 dB;Startender Düsenjet=rund 140 dB
 Sortiere diese Erfindungen nach Patent oder Verkaufsstart|am ältesten|am neusten|Sicherheitsnadel=1849;Büroklebeband von Scotch=1930;Klettverschluss=1955;Haftnotiz Post-it=1980;iPhone=2007
 Sortiere diese Alltagsklassiker nach Markteinführung|am ältesten|am neusten|Bialetti-Kaffeekocher=1933;Tupperware=1946;Swatch=1983;iPod=2001;iPad=2010
-Sortiere diese Weihnachtslieder nach Erstveröffentlichung|am ältesten|am neusten|Stille Nacht=1818;Jingle Bells=1857;White Christmas=1942;Last Christmas=1984;All I Want for Christmas Is You=1994
+Sortiere diese Weihnachtslieder nach ihrem Alter|am ältesten|am neusten|Stille Nacht=1818;Jingle Bells=1857;White Christmas=1942;Last Christmas=1984;All I Want for Christmas Is You=1994
 Sortiere diese Game-Figuren nach ihrem ersten Spiel|am ältesten|am neusten|Donkey Kong=1981;Link aus «Zelda»=1986;Sonic=1991;Lara Croft=1996;Die Angry Birds=2009
-Sortiere diese Handy-Momente nach Jahr|am ältesten|am neusten|Erste SMS=1992;«Snake» auf dem Nokia=1997;Nokia 3310=2000;Erstes iPhone=2007;Start von Snapchat=2011
+Sortiere diese Handy-Momente nach Jahr|am ältesten|am neusten|Erste SMS=1992;«Snake» auf dem Nokia=Ende 1997;Nokia 3310=2000;Erstes iPhone=2007;Start von Snapchat=2011
 Sortiere diese Kindersendungen nach ihrem Start|am ältesten|am neusten|Sesamstrasse in den USA=1969;Pingu=1990;Teletubbies=1997;Peppa Wutz=2004;Paw Patrol=2013
 Sortiere diese Figuren nach ihrem ersten Auftritt|am ältesten|am neusten|Micky Maus=1928;Superman=1938;Spider-Man=1962;Garfield=1978;Die Minions=2010
 Sortiere diese Figuren nach Grösse|am kleinsten|am grössten|Lego-Figur=rund 4 cm;Playmobil-Figur=7.5 cm;Barbie=rund 29 cm;Schaufensterpuppe=rund 180 cm;Freiheitsstatue ohne Sockel=rund 46 m
@@ -758,7 +739,7 @@ Welche Firma kürt jedes Jahr die «Farbe des Jahres»?|Pantone|Mit ihren nummer
 In welcher fränkischen Stadt sitzt der Hersteller von Playmobil?|Zirndorf|Die Figuren kamen 1974 auf den Markt, auch weil Kunststoff in der Ölkrise teuer wurde.
 Welcher König im üblichen Pokerblatt trägt keinen Schnauz?|Herzkönig|Vermutlich ging er beim ständigen Kopieren der Druckvorlagen verloren.
 In welchem dänischen Ort steht der Hauptsitz von Lego?|Billund|Der kleine Ort hat dank der Steine den zweitgrössten Flughafen Dänemarks.
-Welcher Zürcher Platz ist das teuerste Feld im klassischen Schweizer Monopoly?|Paradeplatz|Dort sitzen auch in echt die Banken.
+Welcher Zürcher Platz gehört zu den zwei teuersten Feldern im klassischen Schweizer Monopoly?|Paradeplatz|Dort sitzen auch in echt die Banken.
 Wie nannte Rudolf Dassler seine Schuhfirma, bevor sie Puma hiess?|Ruda|Aus Rudolf Dassler wurde Ruda, so wie aus Adi Dassler Adidas.
 Welche Schachfigur geht auf einen Elefanten zurück?|Läufer|Auf Arabisch hiess sie al-fil, der Elefant. Im Spanischen heisst sie noch heute alfil.
 Wie heisst Hello Kitty mit Nachnamen?|White|Laut Hersteller wohnt sie mit Zwillingsschwester Mimmy bei London.
@@ -770,7 +751,7 @@ Aus welcher Stadt stammen die Strassennamen im amerikanischen Original-Monopoly?
 Welcher Surrealist gestaltete das Logo von Chupa Chups?|Salvador Dalí|Seine Idee war, das Logo oben auf die Verpackung zu setzen, damit man es immer ganz sieht.
 Wie hiess der blaue Vogel im Logo von Twitter?|Larry|Er wurde nach dem Basketballstar Larry Bird benannt.
 Welches Tier steckt im niederländischen Wort für das @-Zeichen?|Affe|Es heisst dort apenstaartje, also Affenschwänzchen.
-Wie nennt man das geschwungene Logo von Nike?|Swoosh|Die Studentin Carolyn Davidson bekam 1971 dafür 35 Dollar, später auch Aktien.
+Wie nennt man das geschwungene Logo von Nike?|Swoosh|Das englische Wort steht für ein Rauschen oder Zischen.
 `);
 fragen('wand','alltag',`
 Klötzchenliebe|Klassiker im Kinderzimmer|Welches Auto zum Draufsitzen schiebt man mit den Füssen an?|Bobby-Car|Welche Figuren aus Plastik haben Greifhände und kommen aus Franken?|Playmobil|Wie heisst Barbies Freund?|Ken|Welche schwedische Firma ist für ihre Holzeisenbahn bekannt?|Brio|Welche Firma stellte 1902 in Deutschland den ersten Bären mit beweglichen Gliedern her?|Steiff
@@ -786,7 +767,7 @@ Oh du Fröhliche|Weihnachtsbräuche|Wie viele Kerzen hat ein Adventskranz normal
 Prost Neujahr|Silvester und Jahreswechsel|Welches Getränk knallt um Mitternacht?|Champagner|Welcher Sketch mit Butler James läuft jedes Jahr?|Dinner for One|Wie viele Trauben isst man in Spanien um Mitternacht?|Zwölf|Auf welchem Platz in New York senkt sich der leuchtende Ball?|Times Square|Wie heisst das schottische Silvesterfest?|Hogmanay
 Eiertanz|Ostern und seine Bräuche|Wer bringt in der Schweiz die Eier?|Osterhase|Wie heisst das Spiel, bei dem man Eier gegeneinander schlägt?|Eiertütschen|Mit den Schalen welches Gemüses färbt man Eier braun?|Zwiebel|Wie viele Tage dauert die Fastenzeit ohne Sonntage?|40|Welches Tier bringt in Australien als Alternative die Eier?|Bilby
 Konfettiregen|Fasnacht in der Schweiz|Wie heissen Konfetti in Basel?|Räppli|Wie heisst die Eröffnung der Basler Fasnacht um vier Uhr früh?|Morgestraich|Wie heisst die laute, schräge Blasmusik?|Guggenmusik|Wie heisst die bekannteste Figur der Luzerner Fasnacht?|Fritschi|Wie heisst die Basler Figur mit grosser Nase und Bauernkittel?|Waggis
-Ab in die Trommel|Waschen und putzen|Welches Gerät saugt den Teppich sauber?|Staubsauger|Bei wie viel Grad wäscht man Kochwäsche höchstens?|95|Was hilft im Haushalt gegen Kalk und gehört in den Salat?|Essig|Welches Tier steckt im Namen des WC-Reinigers mit dem gebogenen Hals?|Ente|Wie heisst das Bleichmittel, das nach einem Ort bei Paris benannt ist?|Javelwasser
+Ab in die Trommel|Waschen und putzen|Welches Gerät saugt den Teppich sauber?|Staubsauger|Bei wie viel Grad wäscht man Kochwäsche höchstens?|95|Was hilft im Haushalt gegen Kalk und gehört in den Salat?|Essig|Welches Tier steckt im Namen des WC-Reinigers mit dem gebogenen Hals?|Ente|Wie heisst das Bleichmittel, das nach einem Quartier in Paris benannt ist?|Javelwasser
 Alles getippt|Tastatur und Computer|Wie heisst die längste Taste?|Leertaste|Welches Tier gab dem Zeigegerät den Namen?|Maus|Mit welcher Taste schreibt man dauerhaft gross?|Caps Lock|Welche zwei Buchstabentasten haben kleine Erhebungen zum Ertasten?|F und J|Wie heisst die Tastaturbelegung in Frankreich nach ihren ersten sechs Buchstaben?|Azerty
 Bitte recht freundlich|Fotos und Selfies|Was ruft man auf Englisch, damit alle lächeln?|Cheese|Wie heisst ein Foto, das man von sich selbst macht?|Selfie|Welche Firma machte Sofortbilder berühmt?|Polaroid|Welche Firma prägte den Slogan «Sie drücken den Knopf, wir machen den Rest»?|Kodak|Aus welcher deutschen Stadt kommt die Leica?|Wetzlar
 Hallo, wer da?|Telefon und Handy|Welche Nummer wählt man in der Schweiz für die Polizei?|117|Wie heisst der Sprachassistent von Apple?|Siri|Welches Spiel mit einem Kriechtier war auf alten Nokias?|Snake|Aus welchem Land kommt Nokia?|Finnland|Mit welchem Wort wollte Alexander Graham Bell das Telefon beantworten?|Ahoy

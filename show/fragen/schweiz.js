@@ -477,7 +477,7 @@ j|Vor 1850 prägten viele Schweizer Kantone ihr eigenes Geld.|Erst die Verfassun
 n|Die Donau entspringt in der Schweiz.|Ihre Quellflüsse kommen aus dem Schwarzwald. Der Inn aus dem Engadin fliesst ihr aber zu.
 n|Die Fluggesellschaft Swiss gehört mehrheitlich dem Bund.|Sie gehört zur deutschen Lufthansa. Der Verkauf wurde 2005 beschlossen.
 n|Der Bundesbrief von 1291 erzählt vom Schwur auf dem Rütli.|Weder das Rütli noch Wilhelm Tell kommen darin vor. Die Geschichten tauchen erst im 15. Jahrhundert auf.
-n|Der höchste Punkt der Schweiz liegt im Berner Oberland.|Die Dufourspitze steht im Wallis an der Grenze zu Italien und ist 4’634 Meter hoch.
+n|Der höchste Punkt der Schweiz liegt im Berner Oberland.|Die Dufourspitze steht im Wallis nahe der Grenze zu Italien und ist 4’634 Meter hoch.
 n|Das Zifferblatt von Big Ben ist grösser als jedes Zürcher Zifferblatt.|Die Uhr der Kirche St. Peter hat 8.7 Meter Durchmesser. Big Ben kommt nur auf rund 7 Meter.
 n|Die Autorin von «Heidi» war eine Bündnerin.|Johanna Spyri wuchs in Hirzel im Kanton Zürich auf. Heidis Heimat kannte sie von Besuchen.
 n|Im Zweiten Weltkrieg fielen keine Bomben auf die Schweiz.|1944 bombardierten die Amerikaner irrtümlich Schaffhausen. 40 Menschen starben.
@@ -579,7 +579,7 @@ Jenseits vom Röstigraben|Die Romandie|In welcher Schweizer Stadt hat die UNO ih
 Hosenlupf|Schwingen und Hornussen|Worin landet man beim Schwingen, wenn man verliert?|Sägemehl|Welches Tier bekommt der Sieger am Eidgenössischen traditionell?|Muni|Aus welchem groben Stoff sind Schwingerhosen gemacht?|Zwilch|Womit stoppt man beim Hornussen das fliegende Geschoss?|Schindel|Wie nennt man Schwinger, die am Eidgenössischen einen Kranz geholt haben?|Eidgenossen
 Stutz und Stützli|Schweizer Geld|Wie heisst die Fünffrankenmünze im Volksmund?|Fünfliber|Was ist der Wert der kleinsten Schweizer Münze?|5 Rappen|Was ist der Wert der grössten Schweizer Banknote?|1’000 Franken|Welche Frauenfigur steht auf dem Zweifränkler?|Helvetia|Welcher Bildhauer war auf der alten blauen Hunderternote von 1998?|Alberto Giacometti
 Flimmerkiste|Schweizer Film und Fernsehen|Welche Knetfigur sagt «Noot noot»?|Pingu|Welche Figur spielte Bruno Ganz 2015 im Kinofilm «Heidi»?|Alpöhi|In welcher Komödie von 1978 prüfen zwei Beamte, wer eingebürgert wird?|Die Schweizermacher|Welchen Preis gewann «Reise der Hoffnung» 1991 in Hollywood?|Oscar|Was für einen Laden eröffnet die Witwe in «Die Herbstzeitlosen»?|Dessousladen
-Medaillensegen|Schweizer Sportgrössen|In welcher Sportart wurden Pirmin Zurbriggen und Lara Gut-Behrami berühmt?|Ski alpin|Womit umrundete Bertrand Piccard 1999 die Erde ohne Halt?|Ballon|In welcher Disziplin wurde Werner Günthör dreimal Weltmeister?|Kugelstossen|Welches Schweizer Segelteam gewann 2003 den America’s Cup?|Alinghi|Welchen Gladiatoren-Spitznamen trägt Radprofi Fabian Cancellara?|Spartacus
+Medaillensegen|Schweizer Sportgrössen|In welcher Sportart wurden Pirmin Zurbriggen und Lara Gut-Behrami berühmt?|Ski alpin|Womit umrundete Bertrand Piccard 1999 die Erde ohne Halt?|Ballon|In welcher Disziplin wurde Werner Günthör dreimal Weltmeister?|Kugelstossen|Welches Schweizer Segelteam gewann 2003 den America’s Cup?|Alinghi|Welchen Spitznamen, passend zu einem Gladiator, hatte Radprofi Fabian Cancellara?|Spartacus
 Unter der Kuppel|Politik in der Schweiz|In welcher Stadt steht das Bundeshaus?|Bern|Wie viele Mitglieder hat der Bundesrat?|7|Wie viele Sitze hat der Nationalrat?|200|Wer war die erste Bundesrätin?|Elisabeth Kopp|Wie heisst der Schlüssel, nach dem die Bundesratssitze seit 1959 verteilt werden?|Zauberformel
 Kantönligeist|Wappen der Kantone|Welches Tier zeigt das Berner Wappen?|Bär|Welches Tier trägt im Urner Wappen einen Nasenring?|Stier|Welches Tier springt im Schaffhauser Wappen?|Widder|Wie viele Sterne hat das Walliser Wappen?|13|Welcher Kanton hat einen wandernden Mönch im Wappen?|Glarus
 `);
@@ -605,7 +605,6 @@ Sortiere nach Gewicht|am leichtesten|am schwersten|Fünfliber=13.2 g;Cervelat=ru
 Sortiere diese Schweizer Münzen nach Gewicht|am leichtesten|am schwersten|Halber Franken=2.2 g;Zehnräppler=3 g;Zwanzigräppler=4 g;Zweifränkler=8.8 g;Fünfliber=13.2 g
 Sortiere diese Anlässe nach der ersten Ausgabe|am ältesten|am neusten|Lucerne Festival=1938;Filmfestival Locarno=1946;Jazzfestival Montreux=1967;Street Parade=1992;Zurich Film Festival=2005
 Sortiere diese Hochschulen nach Gründung|am ältesten|am neusten|Universität Basel=1460;Universität Genf=1559;Universität Zürich=1833;ETH Zürich=1855;Tessiner Universität USI=1996
-Sortiere diese Bücher nach Erscheinungsjahr|am ältesten|am neusten|Die schwarze Spinne=1842;Heidi (Band 1)=1880;Schellen-Ursli=1945;Homo faber=1957;Nachtzug nach Lissabon=2004
 `);
 fragen('raus','schweiz',`
 Heidi;Globi;Betty Bossi|Johanna Spyri|Die drei sind erfundene Figuren, Johanna Spyri lebte wirklich.
@@ -614,7 +613,7 @@ Uri;Schwyz;Unterwalden|Zürich|Die drei gelten als Urkantone, Zürich kam erst 1
 Cervelat;Landjäger;Salsiz|Schabziger|Die drei sind Würste, Schabziger ist ein Kräuterkäse.
 Rivella;Elmer Citro;Vivi Kola|Orangina|Die drei sind Schweizer Getränke, Orangina stammt nicht aus der Schweiz.
 Helsana;CSS;Swica|Denner|Die drei sind Krankenversicherer, Denner ist ein Discounter.
-Genf;Lausanne;Montreux|Neuenburg|Die drei liegen am Genfersee, Neuenburg hat einen eigenen See.
+Vevey;Nyon;Montreux|Neuenburg|Die drei liegen am Genfersee, Neuenburg hat einen eigenen See.
 Weggis;Vitznau;Brunnen|Arth|Die drei liegen am Vierwaldstättersee, Arth liegt am Zugersee.
 Rüebli;Härdöpfel;Bölle|Chriesi|Die drei sind Gemüse, Chriesi sind Kirschen.
 Güggel;Büsi;Heugümper|Nuggi|Die drei sind Tiere, der Nuggi ist ein Schnuller.
@@ -642,11 +641,11 @@ Ort|🌧️🏘️|Regensdorf|Zürcher Gemeinde, bei der man den Schirm mitnimmt
 Ort|😈🌉🐐|Teufelsbrücke|In der Schöllenenschlucht, samt geprelltem Baumeister.
 Ort|🔴➕🚉|Rotkreuz|Bahnhof im Kanton Zug, klingt nach Samaritern.
 Begriff|🚆🍒🎂|Zuger Kirschtorte|Süsses mit Schnaps aus der Zentralschweiz.
-Zusammengesetztes Wort|🎒🔪🇨🇭|Sackmesser|Die Armee hat eins, die Pfadi auch.
+Zusammengesetztes Wort|🎒🔪|Sackmesser|Die Armee hat eins, die Pfadi auch.
 Begriff|☕⛰️🥐|Gipfeli|Zum Znüni aus der Bäckerei.
 Zusammengesetztes Wort|🍳🗄️🤏|Chuchichäschtli|Der Zungenbrecher für alle Zugezogenen.
 Zusammengesetztes Wort|🛏️🍪😴|Bettmümpfeli|Der letzte Happen des Tages.
-Begriff|5️⃣🪙🇨🇭|Fünfliber|Der schwerste im Portemonnaie.
+Begriff|5️⃣🪙|Fünfliber|Der schwerste im Portemonnaie.
 Zusammengesetztes Wort|🐄🔔|Kuhglocke|Macht auf der Weide den Lärm.
 Begriff|🏔️🧀🥔🍝|Älplermagronen|Dazu gehört Apfelmus.
 Begriff|🧀🍞🔥🍷|Fondue|Wer das Brot verliert, muss eine Strafe zahlen.

@@ -1,6 +1,6 @@
 // Themen der Fragen. Jede weitere Datei in diesem Ordner füllt ein Thema
 const THEMEN={
- schweiz:{n:'Schweiz',i:'🇨🇭'},welt:{n:'Welt und Reisen',i:'🌍'},geschichte:{n:'Geschichte und Politik',i:'🏛️'},wissen:{n:'Wissenschaft und Technik',i:'🔬'},
+ schweiz:{n:'Schweiz',i:'🏔️'},welt:{n:'Welt und Reisen',i:'🌍'},geschichte:{n:'Geschichte und Politik',i:'🏛️'},wissen:{n:'Wissenschaft und Technik',i:'🔬'},
  natur:{n:'Tiere und Natur',i:'🐾'},koerper:{n:'Körper und Psyche',i:'🧠'},film:{n:'Film und Serien',i:'🎬'},musik:{n:'Musik',i:'🎵'},
  sport:{n:'Sport',i:'⚽'},essen:{n:'Essen und Trinken',i:'🍕'},kunst:{n:'Kunst, Bücher und Sprache',i:'📚'},alltag:{n:'Alltag und Popkultur',i:'📱'}};
 /* Eine Zeile pro Frage, je nach Topf:

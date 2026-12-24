@@ -650,15 +650,15 @@ Zusammengesetztes Wort|🥚🥄🏃|Eierlauf|Ein Klassiker am Kindergeburtstag.
 Zusammengesetztes Wort|🏹🎯|Bogenschiessen|Tell nahm lieber die Armbrust.
 Zusammengesetztes Wort|6️⃣📅🚴|Sechstagerennen|Runde um Runde in der Halle, fast eine Woche lang.
 Zusammengesetztes Wort|🪨💪↗️|Steinstossen|Gehört zum Unspunnenfest.
-Begriff|🚴🇫🇷💛|Tour de France|Drei Wochen im Juli.
-Ort|🍓🎾🇬🇧|Wimbledon|Hier trägt man Weiss.
+Begriff|🚴🗼💛|Tour de France|Drei Wochen im Juli.
+Ort|🍓🎾🌱|Wimbledon|Hier trägt man Weiss.
 Redewendung|♟️👑☠️|Jemanden schachmatt setzen|Danach geht für den Gegner nichts mehr.
 Redewendung|🐴💺💪|Fest im Sattel sitzen|So jemand verliert sein Amt nicht so schnell.
 Redewendung|🎯⚫✅|Ins Schwarze treffen|Genau richtig geraten.
 Redewendung|👇🥋📏|Unter die Gürtellinie gehen|Das ist unfair, nicht nur beim Boxen.
 Redewendung|🪨🩹🥊|Mit harten Bandagen kämpfen|Hier wird niemand geschont.
 Redewendung|⚽⬇️🤲|Den Ball flach halten|Ruhig bleiben und nicht übertreiben.
-Film|🇯🇲🛷❄️|Cool Runnings|Vier Männer aus der Karibik und ein Traum von Olympia.
+Film|🌴🛷❄️|Cool Runnings|Vier Männer aus der Karibik und ein Traum von Olympia.
 Film|🐰🏀👽|Space Jam|Ein Basketballstar hilft den Looney Tunes.
 `);
 fragen('finale','sport',`

@@ -26,7 +26,6 @@ fragen('quiz','film',`
 2|Wonach sind die Decknamen in «Haus des Geldes» gewählt?|Städte|Farben|Planeten|Tiere
 2|Wer spielt Captain Jack Sparrow?|Johnny Depp|Orlando Bloom|Brad Pitt|Hugh Jackman
 2|Wer spielt Frodo in «Der Herr der Ringe»?|Elijah Wood|Daniel Radcliffe|Sean Astin|Tobey Maguire
-2|In welchem Land wurde «Der Herr der Ringe» gedreht?|Neuseeland|Island|Irland|Schottland
 2|Wie nennt Gollum den Ring?|Mein Schatz|Mein Herz|Mein Glanz|Mein Leben
 2|Wer ist der Vater von Luke Skywalker?|Darth Vader|Obi-Wan Kenobi|Han Solo|Yoda
 2|Wie heisst das Schiff von Han Solo?|Millennium Falke|Enterprise|Nostromo|Nautilus
@@ -42,7 +41,6 @@ fragen('quiz','film',`
 2|Welches Tier kocht in «Ratatouille»?|Eine Ratte|Ein Kater|Ein Hase|Ein Waschbär
 2|Welche Fischfreundin von Nemo vergisst ständig alles?|Dorie|Pearl|Arielle|Coral
 2|Welches Gefühl ist in «Alles steht Kopf» rot?|Wut|Angst|Ekel|Kummer
-2|Was für ein Tier ist «Free Willy»?|Ein Orca|Ein Blauwal|Ein Buckelwal|Ein Beluga
 2|Welche Königin steht im Zentrum von «The Crown»?|Elisabeth II.|Victoria|Elisabeth I.|Anne
 2|Wer spielt Barbie im Film von 2023?|Margot Robbie|Emma Stone|Saoirse Ronan|Florence Pugh
 2|Wie heisst der Sheriff in «The Walking Dead»?|Rick Grimes|Daryl Dixon|Shane Walsh|Negan
@@ -54,15 +52,12 @@ fragen('quiz','film',`
 3|Welche Schauspielerin gewann vier Oscars als beste Hauptdarstellerin?|Katharine Hepburn|Meryl Streep|Audrey Hepburn|Ingrid Bergman
 3|Wer führte bei «Psycho» von 1960 Regie?|Alfred Hitchcock|Stanley Kubrick|Orson Welles|Billy Wilder
 3|Wer führte bei «2001: Odyssee im Weltraum» Regie?|Stanley Kubrick|Alfred Hitchcock|Andrei Tarkowski|George Lucas
-3|Wie heisst der Bordcomputer in «2001: Odyssee im Weltraum»?|HAL 9000|Skynet|R2-D2|Deep Thought
 3|Wie lautet das letzte Wort von Charles Foster Kane in «Citizen Kane»?|Rosebud|Xanadu|Mutter|Freiheit
 3|Wer komponierte die Musik zu «Star Wars» und «Der weisse Hai»?|John Williams|Hans Zimmer|Ennio Morricone|Danny Elfman
 3|Wer komponierte die Musik zu «Spiel mir das Lied vom Tod»?|Ennio Morricone|Nino Rota|Maurice Jarre|Hans Zimmer
 3|Wer spielt die Hauptrolle in «Die fabelhafte Welt der Amélie»?|Audrey Tautou|Juliette Binoche|Marion Cotillard|Sophie Marceau
 3|Welches Studio produzierte «Chihiros Reise ins Zauberland»?|Studio Ghibli|Toei Animation|Pixar|Madhouse
 3|Wer spielte im ersten Kinofilm der Reihe James Bond?|Sean Connery|Roger Moore|George Lazenby|David Niven
-3|Welche Schweizerin stieg 1962 in «Dr. No» aus dem Meer?|Ursula Andress|Carole Bouquet|Liselotte Pulver|Marthe Keller
-3|Auf welchem Schweizer Berg spielt «Im Geheimdienst Ihrer Majestät»?|Schilthorn|Pilatus|Säntis|Titlis
 3|Welcher Schweizer spielte Hitler in «Der Untergang»?|Bruno Ganz|Mathias Gnädinger|Maximilian Schell|Anatole Taubman
 3|Welche Schweizer Komödie von 1978 dreht sich ums Einbürgern?|Die Schweizermacher|Bäckerei Zürrer|Das Boot ist voll|Dällebach Kari
 3|Wie heisst das Hotel in «Shining»?|Overlook|Bates|Grand Budapest|Bellevue
@@ -97,7 +92,6 @@ fragen('quiz','film',`
 2|Wie heissen die Geisterjäger von New York?|Ghostbusters|Men in Black|Goonies|Gremlins
 2|Was darf man Gremlins nach Mitternacht nicht geben?|Essen|Wasser|Licht|Musik
 2|Wie heisst der Ausserirdische, der nach Hause telefonieren will?|E.T.|Alf|Spock|Yoda
-2|Was frisst Alf besonders gern?|Katzen|Fische|Hunde|Hamster
 2|Welches Raumschiff kommandiert Captain Kirk?|Enterprise|Galactica|Nostromo|Orville
 2|Wie heisst der Vulkanier mit den spitzen Ohren?|Spock|Scotty|Data|Worf
 2|In welcher Stadt leben die Simpsons?|Springfield|Quahog|South Park|Shelbyville
@@ -107,7 +101,6 @@ fragen('quiz','film',`
 2|Wer verkörpert Mr. Bean?|Rowan Atkinson|John Cleese|Hugh Laurie|Stephen Fry
 2|Wie heisst die deutsche Krimireihe am Sonntagabend mit dem Fadenkreuz?|Tatort|Der Alte|Derrick|Soko
 2|Welche zwei Männer prügeln sich mit Bohnen und Fäusten durch Western?|Bud Spencer und Terence Hill|Stan Laurel und Oliver Hardy|Asterix und Obelix|Pat und Patachon
-3|Wer spielte Vito Corleone in «Der Pate»?|Marlon Brando|Al Pacino|Robert Duvall|James Caan
 3|Wer spielte Michael Corleone?|Al Pacino|Marlon Brando|Robert De Niro|Andy Garcia
 3|Welcher Film enthält die Zeile «You talkin’ to me?»?|Taxi Driver|Der Pate|Goodfellas|Scarface
 3|Wer führte bei «Metropolis» von 1927 Regie?|Fritz Lang|F. W. Murnau|Ernst Lubitsch|Josef von Sternberg
@@ -115,12 +108,10 @@ fragen('quiz','film',`
 3|Wer führte bei «Dune» von 2021 Regie?|Denis Villeneuve|Christopher Nolan|David Lynch|Alfonso Cuarón
 3|Welche Regisseurin gewann 2010 als erste den Regie-Oscar?|Kathryn Bigelow|Sofia Coppola|Greta Gerwig|Jane Campion
 3|Wie heisst die Figur mit Eishockeymaske in «Freitag der 13.»?|Jason|Freddy|Michael Myers|Leatherface
-3|Wie heisst der Clown aus Stephen Kings «Es»?|Pennywise|Krusty|Bozo|Twisty
 3|Wie heisst das Gefängnis in «Die Verurteilten»?|Shawshank|Alcatraz|Azkaban|Green Mile
 3|Welche Hunderasse ist Hachiko im gleichnamigen Film?|Akita|Collie|Husky|Labrador
 1|Welches Tier ist Balu im «Dschungelbuch»?|Ein Bär|Ein Tiger|Ein Panther|Ein Affe
 1|Welches Tier ist Paddington?|Ein Bär|Ein Dachs|Ein Otter|Ein Hund
-2|In welchem Land spielt «Mulan»?|China|Japan|Korea|Mongolei
 2|Welche Farbe hat der Mantel des Mädchens in «Schindlers Liste»?|Rot|Gelb|Blau|Grün
 3|Wer spielte in «Das Schweigen der Lämmer» Hannibal Lecter?|Anthony Hopkins|Jack Nicholson|Kevin Spacey|Gary Oldman
 3|Wer spielte die Agentin in «Das Schweigen der Lämmer»?|Jodie Foster|Julianne Moore|Sigourney Weaver|Demi Moore
@@ -160,7 +151,6 @@ fragen('quiz','film',`
 2|Welcher Film handelt von blauen Wesen auf dem Mond Pandora?|Avatar|Dune|Oblivion|Prometheus
 2|In welchem Film lebt Tom Hanks am Flughafen?|Terminal|Cast Away|Sully|Philadelphia
 2|In welchem Film pflanzt Matt Damon Kartoffeln auf dem Mars?|Der Marsianer|Interstellar|Gravity|Elysium
-2|In welchem Film treibt Sandra Bullock im All?|Gravity|Interstellar|Der Marsianer|Ad Astra
 2|In welchem Film muss ein Bus schneller als 50 Meilen fahren?|Speed|Taxi|Driver|Stirb langsam
 2|In welchem Film spielt Robin Williams ein Kindermädchen?|Mrs. Doubtfire|Jumanji|Hook|Flubber
 2|In welchem Film wird ein Brettspiel zum Dschungel?|Jumanji|Hook|Zathura|Nachts im Museum
@@ -178,9 +168,7 @@ fragen('quiz','film',`
 1|Was sucht das Mammut Manny im ersten «Ice Age» mit Sid und Diego?|Die Familie eines Babys|Einen Schatz|Das warme Meer|Eine verlorene Nuss
 1|Welche Kopfbedeckung trägt Indiana Jones?|Einen Fedora|Einen Zylinder|Eine Melone|Eine Baskenmütze
 1|Womit flieht Forrest Gump als Bub vor seinen Plagegeistern?|Er rennt davon|Mit dem Velo|Mit einem Pferd|Mit einem Ruderboot
-1|Was verliert Cinderella auf der Treppe des Schlosses?|Einen Schuh|Eine Krone|Einen Ring|Einen Handschuh
 1|Was ist SpongeBob von Beruf?|Burgerbrater|Fischer|Taucher|Briefträger
-1|Was für ein Tier ist Flipper aus der gleichnamigen Fernsehserie?|Ein Delfin|Ein Seehund|Ein Orca|Ein Pinguin
 1|Welcher Pirat torkelt durch «Fluch der Karibik»?|Jack Sparrow|Captain Hook|Long John Silver|Der rote Korsar
 1|Welchen Beruf hat Bob aus der Kinderserie mit der gelben Helmfigur?|Baumeister|Feuerwehrmann|Pilot|Bäcker
 1|Womit fangen die «Ghostbusters» Gespenster?|Mit Protonenstrahlen|Mit Knoblauch|Mit Spiegeln|Mit Weihwasser
@@ -195,7 +183,6 @@ fragen('quiz','film',`
 3|Welcher Tyrann lauert in «Ghostbusters II» in einem alten Gemälde?|Vigo|Gozer|Rasputin|Zuul
 1|Welches Auto wird in «Zurück in die Zukunft» zur Zeitmaschine?|DeLorean|Pontiac|Corvette|Mustang
 2|Welche Startnummer trägt Herbie, der tolle Käfer?|53|7|24|99
-2|Wie heisst das sprechende Auto in «Knight Rider»?|K.I.T.T.|H.A.L.|A.L.F.|J.A.R.V.I.S.
 2|Welcher Serienheld entschärft Bomben am liebsten mit Kaugummi und Taschenmesser?|MacGyver|Magnum|Columbo|Kojak
 2|Welche Automarke fährt der Privatdetektiv Magnum auf Hawaii?|Ferrari|Porsche|Lamborghini|Jaguar
 2|Welches Kleidungsstück ist das Markenzeichen von Inspektor Columbo?|Ein Trenchcoat|Eine Lederjacke|Eine Weste|Ein Poncho
@@ -211,8 +198,6 @@ fragen('quiz','film',`
 1|Welcher Hund in den Simpsons hat einen weihnachtlichen Namen?|Knecht Ruprecht|Christkind|Rudolf|Samichlaus
 1|Was lässt Kevin im ersten Film auf dem Kopf der Einbrecher landen?|Farbkübel|Torten|Melonen|Blumentöpfe
 1|Welche Farbe hat der Anzug von Superman hauptsächlich?|Blau|Schwarz|Grün|Weiss
-2|Welches pelzige kleine Volk lebt in «Star Wars» auf dem Waldmond Endor?|Ewoks|Wookiees|Hutten|Gungans
-2|Wie heisst der goldene Roboter in «Star Wars»?|C-3PO|R2-D2|BB-8|K-2SO
 2|Welches Tier frisst in «Jurassic Park» den Anwalt vom WC herunter?|Der T-Rex|Der Raptor|Der Dilophosaurus|Der Triceratops
 2|Worin steckt in «Jurassic Park» das Blut mit der Dino-DNA?|In Mücken in Bernstein|In Fischen im Eis|In Zähnen im Torf|In Muscheln im Kalk
 2|Welche Tasche trägt Mary Poppins, in die sogar eine Stehlampe passt?|Eine Teppichtasche|Einen Rucksack|Einen Seesack|Eine Hutschachtel
@@ -287,7 +272,6 @@ fragen('quiz','film',`
 3|Wie heisst die Erfinderin im Team bei «Chip und Chap: Die Ritter des Rechts»?|Trixi|Daisy|Mimi|Lola
 3|Wer erklärt in «Es war einmal… das Leben» den Körper?|Maestro|Professor Balthazar|Doktor Snuggles|Herr Rossi
 2|Welche Zauberformel ruft Prinz Adam, um He-Man zu werden?|Bei der Macht von Grayskull|Bei allen Mächten der Nacht|Mit dem Zorn von Eternia|Im Namen von Skeletor
-3|Wie nannte Hitchcock ein Ding, das die Handlung antreibt, aber eigentlich egal ist?|MacGuffin|Red Herring|Cliffhanger|Cameo
 3|Was ist der «Wilhelmsschrei», der in Hunderten Filmen vorkommt?|Ein Toneffekt|Ein Kameratrick|Ein Stuntsprung|Ein Tanzschritt
 3|Was steckt hinter dem letzten Wort «Rosebud» in «Citizen Kane»?|Ein Schlitten|Ein Pferd|Ein Schiff|Eine Schule
 3|Wie heisst der Pianist in «Casablanca», der «As Time Goes By» spielt?|Sam|Rick|Louis|Victor
@@ -325,7 +309,6 @@ fragen('quiz','film',`
 3|Wer lehnte 1973 den Oscar für «Der Pate» ab?|Marlon Brando|Al Pacino|James Caan|Robert Duvall
 3|Welcher Trickfilm war als erster überhaupt für den Oscar als bester Film nominiert?|Die Schöne und das Biest|Der König der Löwen|Schneewittchen|Shrek
 3|Welcher Film gewann 1929 den ersten Oscar als bester Film?|Wings|Metropolis|Der Jazzsänger|Nosferatu
-3|Welcher Film wurde 2017 bei den Oscars irrtümlich als bester Film ausgerufen?|La La Land|Moonlight|Arrival|Lion
 3|Welche Firma trennt in «Severance» Arbeit und Privatleben im Gehirn?|Lumon|Dharma|Hooli|Cyberdyne
 3|Welchen englischen Fussballklub trainiert Ted Lasso?|AFC Richmond|Sudbury FC|Harchester United|Melchester Rovers
 2|Was backt Ted Lasso jeden Morgen für seine Chefin?|Biskuits|Muffins|Pancakes|Brownies
@@ -393,7 +376,6 @@ fragen('blitz','film',`
 2|Arme Familie zieht Job für Job in eine reiche Villa ein. Im Keller wohnt schon jemand.|Parasite
 2|Ein Buchhalter kommt unschuldig ins Gefängnis und hängt ein Poster über sein Hobby.|Die Verurteilten
 3|Wie nennt man den grünen oder blauen Hintergrund, den man später durch ein Bild ersetzt?|Greenscreen (Bluescreen)
-3|Welche Filmtechnik fotografiert Puppen Bild für Bild?|Stop-Motion
 3|Wie heisst Bibi Blocksbergs Hexenbesen?|Kartoffelbrei
 2|Wie heisst der Kapitän mit blauem Fell, der Seemannsgarn spinnt?|Käpt’n Blaubär
 1|Wie heisst Freds bester Freund bei der Familie Feuerstein?|Barney Geröllheimer
@@ -438,7 +420,6 @@ fragen('blitz','film',`
 3|In welchem Film treibt Loriot als Frührentner seine Frau in den Wahnsinn?|Pappa ante Portas
 `);
 fragen('echt','film',`
-n|Im Film «Casablanca» sagt jemand «Play it again, Sam».|So wörtlich fällt der Satz nie.
 j|Der Schauspieler Christopher Lee spielte Saruman und kannte Tolkien persönlich.|Er war ihm einmal in einem Pub in Oxford begegnet.
 j|Im Film «Titanic» zeichnete James Cameron das Bild von Rose selbst.|Die Hand, die man zeichnen sieht, ist seine.
 j|Toto, der Hund aus dem «Zauberer von Oz», verdiente mehr als manche Darsteller der Munchkins.|Rund 125 Dollar pro Woche standen laut einem Buch zum Film etwa 50 gegenüber.
@@ -472,7 +453,6 @@ j|Nicolas Cage ist der Neffe von «Der Pate»-Regisseur Francis Ford Coppola.|Er
 n|Der Oscar besteht aus massivem Gold.|Er ist aus Bronze und nur vergoldet.
 j|Für «Schneewittchen» bekam Walt Disney einen grossen und sieben kleine Oscars.|Überreicht hat sie der Kinderstar Shirley Temple.
 j|Harrison Ford arbeitete als Schreiner, bevor er Han Solo wurde.|Er war beim Vorsprechen eigentlich nur da, um anderen die Stichworte zu geben.
-n|«Dinner for One» ist in Grossbritannien ein Silvesterklassiker.|Die bekannte Fassung drehte das deutsche Fernsehen 1963. Den meisten Briten war sie lange völlig unbekannt.
 j|Samuel L. Jackson wünschte sich für «Star Wars» ein violettes Lichtschwert und bekam es.|Er wollte sich in der grossen Schlachtszene selbst wiederfinden.
 j|In «Jurassic Park» von 1993 sieht man nur rund eine Viertelstunde lang Dinosaurier.|Der Film dauert gut zwei Stunden. Den Rest erledigen Wasserglas und Fantasie.
 n|Der Löwe aus dem MGM-Vorspann tötete am Tag nach der Aufnahme seinen Trainer.|Das ist eine erfundene Geschichte. Der Trainer überlebte den Löwen um Jahre.
@@ -482,7 +462,6 @@ n|Tom Hanks bekam für «Cast Away» einen Oscar.|Er war nur nominiert. Gewonnen
 j|Die Stimmen von Micky und Minnie Maus waren im echten Leben verheiratet.|Wayne Allwine und Russi Taylor heirateten 1991.
 n|Für «Der weisse Hai» schwamm Spielberg mit einem dressierten Hai.|Der Star war eine mechanische Attrappe, die ständig kaputtging. Darum sieht man sie so spät.
 j|Sean Connery trug früher in Edinburgh Milch aus.|Danach polierte er unter anderem Särge. Der Rest ist Geheimdienst.
-j|Shrek sollte zuerst mit der Stimme von Chris Farley sprechen.|Der Komiker hatte schon den grössten Teil aufgenommen, als er 1997 starb. Mike Myers übernahm.
 n|Charlie Chaplin bekam in seinem ganzen Leben nie einen Oscar.|Er bekam zwei Ehrenpreise und 1973 noch einen für die Musik zu «Rampenlicht», gut zwanzig Jahre nach dem Dreh.
 `);
 fragen('bluff','film',`
@@ -542,7 +521,7 @@ n|Die 5 Gefühle im ersten «Alles steht Kopf»|Freude;Kummer=Trauer;Wut;Angst;E
 n|Die 4 Mitglieder des «A-Team»|Hannibal=John Smith;Face=Faceman;Murdock;B.A. Baracus=B.A.=Baracus|Sie verschossen Unmengen Munition und trafen fast nie jemanden.
 n|Die 4 Teletubbies|Tinky-Winky=Tinky Winky;Dipsy;Laa-Laa=Laa Laa;Po|Ihre Namen kennt man noch, Gespräche mit ihnen waren eher einsilbig.
 j|Die 6 Filme mit den höchsten Einnahmen weltweit, Stand Ende 2024|Avatar;Avengers: Endgame=Endgame;Avatar: The Way of Water=Avatar 2;Titanic;Star Wars: Das Erwachen der Macht=Star Wars 7;Avengers: Infinity War=Infinity War|Drei der ersten vier drehte James Cameron. Teuerung ist nicht eingerechnet, sonst läge «Vom Winde verweht» vorne.
-n|Nenne alle 6 Hauptdarsteller der offiziellen James-Bond-Filme bis 2021|Sean Connery=Connery;George Lazenby=Lazenby;Roger Moore=Moore;Timothy Dalton=Dalton;Pierce Brosnan=Brosnan;Daniel Craig=Craig|George Lazenby war Model und hatte vor seinem einzigen Bond noch nie eine Filmrolle gespielt.
+n|Nenne alle 6 Hauptdarsteller der offiziellen James-Bond-Filme bis 2021|Sean Connery=Connery;George Lazenby=Lazenby;Roger Moore=Moore;Timothy Dalton=Dalton;Pierce Brosnan=Brosnan;Daniel Craig=Craig|George Lazenby war Model und hatte vor seinem einzigen Bond fast nur Werbung gedreht.
 n|Nenne die 9 Gefährten aus «Der Herr der Ringe»|Frodo;Sam=Samweis;Merry;Pippin;Gandalf;Aragorn=Streicher;Legolas;Gimli;Boromir|Mehrere der Darsteller liessen sich zum Andenken eine elbische Neun tätowieren.
 n|Nenne die 4 Frauen aus den «Golden Girls»|Dorothy;Rose;Blanche;Sophia|Estelle Getty spielte Dorothys Mutter, war aber jünger als ihre Filmtochter Bea Arthur.
 n|Nenne die 4 Daltons aus «Lucky Luke»|Joe;William;Jack;Averell|Die echten Dalton-Brüder waren zuerst Gesetzeshüter und dann Räuber.
@@ -586,7 +565,7 @@ Film|⚡👓🧙|Harry Potter|Der Schüler hat eine Narbe auf der Stirn.
 Film|🦢🩰🖤|Black Swan|Natalie Portman tanzt sich um den Verstand.
 Film|🐺💃💵|Der mit dem Wolf tanzt|Kevin Costner freundet sich mit den Sioux an.
 Film|🐺💰📈|The Wolf of Wall Street|Leonardo DiCaprio verkauft wertlose Aktien.
-Film|🥊🇺🇸🥩|Rocky|Er trainiert auf einer berühmten Treppe in Philadelphia.
+Film|🥊🥩🐔|Rocky|Er trainiert auf einer berühmten Treppe in Philadelphia.
 Film|🍫🏭🎩|Charlie und die Schokoladenfabrik|Fünf goldene Tickets öffnen das Tor.
 Film|🤡🎈🌧️|Es|Im Gully lauert jemand.
 Film|😈👶🍌|Ich – Einfach unverbesserlich|Kleine gelbe Helfer und drei Waisenmädchen.
@@ -605,7 +584,7 @@ Film|🐶🐶🖤🤍|101 Dalmatiner|Eine Pelzliebhaberin hat Böses vor.
 Film|🐘👂🎪|Dumbo|Seine Ohren sind für etwas Besonderes gut.
 Film|🐻🍯🎈🐷|Winnie Puuh|Er bleibt gern im Eingang seines Freundes stecken.
 Film|🧳🐻☔|Paddington|Er kam aus Peru und liebt Orangenkonfitüre.
-Film|💀🎸🇲🇽|Coco|Ein Bub sucht am Totentag nach seinen Ahnen.
+Film|💀🎸🌵|Coco|Ein Bub sucht am Totentag nach seinen Ahnen.
 Serie|💥🤓🔬🛋️|The Big Bang Theory|Auf seinem Platz darf niemand sitzen.
 Serie|🏥💊🦯😠|Dr. House|Der Arzt ist genial, aber unausstehlich.
 Serie|🏖️🏃‍♀️🛟|Baywatch|In Zeitlupe zum Einsatz.
@@ -613,7 +592,7 @@ Serie|⚡🐭🔴⚪|Pokémon|Ash möchte alle fangen.
 Serie|🐝🌼👦|Die Biene Maja|Ihr Freund Willi ist etwas bequem.
 Serie|⛰️👧🐐👴|Heidi|In Frankfurt bekommt sie Heimweh.
 Serie|🐷👢💦|Peppa Wutz|Nichts geht über eine schlammige Pfütze.
-Serie|🎩🎯🇬🇧🔫|Peaky Blinders|Eine Familienbande in Birmingham, stets mit Schiebermütze.
+Serie|🧢🐎🥃🔫|Peaky Blinders|Eine Familienbande in Birmingham, stets mit Schiebermütze.
 Serie|🏴‍☠️👒🍖|One Piece|Der Kapitän ist aus Gummi.
 Film|🍝🍽️🐶🐶|Susi und Strolch|Bei einem Nudelgericht kommen sich zwei näher.
 Film|🌹👧🐻🕯️|Die Schöne und das Biest|Im Schloss reden Kerzenständer und Teekannen.
@@ -628,12 +607,12 @@ Film|☢️💣🎩|Oppenheimer|Ein Physiker bereut, was er gebaut hat.
 Film|🏜️🪱👁️|Dune|Auf Arrakis geht man besser ohne Rhythmus.
 Film|🏐🏝️🧔|Cast Away|Sein einziger Gesprächspartner heisst Wilson.
 Film|🔁⏰🐿️|Und täglich grüsst das Murmeltier|Bill Murray erlebt denselben Morgen immer wieder.
-Film|🇬🇷👰👨👨👨🎶|Mamma Mia!|Drei mögliche Väter, viel ABBA.
+Film|🏝️👰👨👨👨🎶|Mamma Mia!|Drei mögliche Väter, viel ABBA.
 Film|🧚‍♂️👦🐊🪝|Peter Pan|Er weigert sich, erwachsen zu werden.
 Film|🔵👽🌳|Avatar|Auf Pandora sind alle etwas grösser und haben Schwänze.
 Film|💀🎃🎅|Nightmare Before Christmas|Jack Skellington stiehlt einen Feiertag.
 Serie|🚢❤️🌴🍹|Das Traumschiff|An Bord gibt es Liebe, Fernweh und eine Eistorte.
-Serie|⚰️👮🇨🇭|Der Bestatter|Mike Müller ermittelt im Aargau, eigentlich ohne Dienstausweis.
+Serie|⚰️👮🔍|Der Bestatter|Mike Müller ermittelt im Aargau, eigentlich ohne Dienstausweis.
 `);
 fragen('reihe','film',`
 Sortiere Disney-Trickfilme nach Kinostart|am ältesten|am neusten|Schneewittchen=1937;Cinderella=1950;Das Dschungelbuch=1967;Arielle, die Meerjungfrau=1989;Die Eiskönigin=2013

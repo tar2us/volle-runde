@@ -456,7 +456,7 @@ fragen('blitz','welt',`
 2|Welcher Wallfahrtsort in Südfrankreich ist für seine Heilquelle bekannt?|Lourdes
 2|In welche Stadt führt die grosse Pilgerreise der Muslime?|Mekka
 1|Welches Land hat die Internet-Endung .at?|Österreich
-2|Wie nennt man den Stierkämpfer auf Spanisch?|Torero
+2|Wie nennt man den Stierkämpfer auf Spanisch?|Torero (Matador)
 2|Welches Land hat die längste Küste der Welt?|Kanada
 2|Auf welcher griechischen Insel liegt Heraklion?|Kreta
 2|Welche Millionenstadt hat das Flughafenkürzel LAX?|Los Angeles
@@ -690,7 +690,7 @@ Kanada;Singapur;Jamaika|Mexiko|In den drei anderen heisst das Geld Dollar, in Me
 Kreta;Korfu;Rhodos|Sardinien|Die drei anderen gehören zu Griechenland, Sardinien zu Italien.
 Marokko;Ägypten;Irak|Iran|In den drei anderen ist Arabisch Amtssprache, im Iran ist es Persisch.
 Aberdeen;Edinburgh;Glasgow|Cardiff|Die drei anderen liegen in Schottland, Cardiff in Wales.
-Themse;Rhein;Elbe|Donau|Die drei anderen münden in die Nordsee, die Donau ins Schwarze Meer.
+Weser;Rhein;Elbe|Donau|Die drei anderen münden in die Nordsee, die Donau ins Schwarze Meer.
 Namaste;Aloha;Ciao|Merci|Mit den drei anderen begrüsst man sich, mit Merci bedankt man sich.
 Barcelona;Nizza;Genua|Madrid|Die drei anderen liegen am Mittelmeer, Madrid liegt mitten im Land.
 Asien;Afrika;Europa|Arktis|Die drei anderen sind Kontinente, die Arktis ist vor allem gefrorenes Meer.

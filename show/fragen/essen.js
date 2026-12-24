@@ -407,7 +407,6 @@ fragen('blitz','essen',`
 1|Welche Grillspezialität isst man in St. Gallen aus Prinzip ohne Senf?|Bratwurst
 1|Wie heisst die Mahlzeit am Vormittag auf Schweizerdeutsch?|Znüni
 2|Welche gefüllten Teigtaschen sind das Nationalgericht Polens?|Piroggen (Pierogi)
-2|Aus welchem Fleisch macht man Coq au Vin?|Huhn
 2|Welche dicke rote Suppe aus Osteuropa verdankt ihre Farbe den Randen?|Borschtsch
 2|Welche japanische Nudelsuppe schlürft Naruto am liebsten?|Ramen
 2|Welches griechische Gericht schichtet Auberginen und Hackfleisch?|Moussaka
@@ -481,7 +480,7 @@ j|In den USA war geschnittenes Brot einmal verboten.|Im Januar 1943 wollte man i
 n|Im alten Rom gehörten Tomaten zur Alltagsküche.|Sie stammen aus Amerika und kamen erst im 16. Jahrhundert nach Europa. Römische Pasta al pomodoro gab es also nie.
 n|Das Wort «Sushi» bedeutet «roher Fisch».|Es bezieht sich auf den gesäuerten Reis. Sushi gibt es auch ganz ohne Fisch.
 n|In einer Tasse Espresso steckt mehr Koffein als in einer grossen Tasse Filterkaffee.|Pro Deziliter ist der Espresso viel stärker. Aber die Tasse ist winzig, darum gewinnt der Filterkaffee.
-n|Feldmarschall Radetzky brachte das Wiener Schnitzel nachweislich aus Mailand mit.|Die Geschichte ist eine Legende. Panierte Schnitzel kannte man in Wien schon vor ihm.
+n|Das Wiener Schnitzel ist ein Mitbringsel von Feldmarschall Radetzky aus Mailand.|Die Geschichte ist eine Legende. Panierte Schnitzel kannte man in Wien schon vor ihm.
 n|Beim Kochen verdampft der Alkohol im Essen vollständig.|Nach einer halben Stunde Köcheln ist noch rund ein Drittel da, nach zweieinhalb Stunden etwa fünf Prozent.
 n|Truthahn macht müde, weil er aussergewöhnlich viel Tryptophan enthält.|Poulet enthält etwa gleich viel davon. Müde macht am Festtag eher die riesige Portion.
 n|Kaffeebohnen sind botanisch gesehen Bohnen.|Es sind die Samen einer roten Steinfrucht, der Kaffeekirsche.
@@ -550,7 +549,7 @@ n|Die 7 Kräuter der Frankfurter Grünen Sosse|Borretsch;Kerbel;Kresse=Gartenkre
 n|Die 5 Gewürze im klassischen chinesischen Fünf-Gewürze-Pulver|Sternanis;Fenchel=Fenchelsamen;Zimt=Zimtkassie=Cassia;Nelken=Gewürznelken=Nelke;Szechuanpfeffer=Sichuanpfeffer=Szechuan-Pfeffer|Die Mischung würzt zum Beispiel knusprige Ente.
 n|Die 6 Geschmacksrichtungen der Haribo Goldbären aus Deutschland|Erdbeere=Erdbeer;Apfel;Zitrone;Orange;Himbeere=Himbeer;Ananas|Der Apfel kam erst 2007 dazu. Bis dahin schmeckte der grüne Bär nach Erdbeere.
 n|Die 6 Farben der klassischen M&M’s|Rot;Gelb;Grün;Blau;Orange;Braun|Blau kam erst 1995 dazu, nach einer Abstimmung. Es ersetzte Hellbraun.
-j|Die 5 grössten Kaffeeproduzenten der Welt (2022)|Brasilien;Vietnam;Indonesien;Kolumbien;Äthiopien|Brasilien allein erntet fast ein Drittel des Kaffees der Welt.
+j|Die 5 grössten Kaffeeproduzenten der Welt (2022, laut FAO)|Brasilien;Vietnam;Indonesien;Kolumbien;Äthiopien|Brasilien allein erntet fast ein Drittel des Kaffees der Welt.
 n|Die 4 Zutaten einer klassischen Carbonara, ohne Teigwaren und Salz|Guanciale=Speck=Pancetta;Ei=Eigelb=Eier;Pecorino=Parmesan=Käse;Pfeffer=Schwarzer Pfeffer|Rahm gehört in Rom auf keinen Fall hinein.
 n|Die 9 Hauptallergene, die in den USA auf der Packung stehen müssen|Milch;Eier=Ei;Fisch;Krebstiere=Krustentiere=Crevetten;Nüsse=Baumnüsse=Schalenfrüchte;Erdnüsse=Erdnuss;Weizen;Soja=Sojabohnen;Sesam|Sesam kam erst 2023 als neuntes dazu.
 n|Die 5 Zutaten eines klassischen Mojito, ohne Eis|Rum=Weisser Rum;Limette=Limettensaft;Minze=Pfefferminze;Zucker=Rohrzucker;Sodawasser=Soda=Mineralwasser|Der Drink stammt aus Kuba und wird im Glas nur sanft gestampft.
@@ -586,7 +585,7 @@ Brotzeit|Brote aus aller Welt|Welches Land ist die Heimat der Baguette?|Frankrei
 Kein Leben ohne|Kaffee|Welcher Kaffee kommt aus der Siebträgermaschine im winzigen Tässchen?|Espresso|Welche Kaffeesorte ist neben Arabica die zweite grosse und hat mehr Koffein?|Robusta|Welcher Hafen im Jemen gab einem Kaffee mit Schokolade den Namen?|Mokka|Welches Land gilt als Ursprung des Arabica-Kaffees?|Äthiopien|Wie heisst der kleine griechische oder türkische Stielkessel für Mokka auf Türkisch?|Cezve
 Abwarten und …|Tee|Welche Frucht kommt in Schnitzen gern in den Schwarztee?|Zitrone|Wie heisst der knallgrüne japanische Pulvertee?|Matcha|Welcher indische Tee trägt den Namen einer Stadt am Himalaya?|Darjeeling|Wie heisst der halb oxidierte Tee zwischen Grün und Schwarz?|Oolong|Welcher chinesische Tee wird gepresst und reift jahrelang nach?|Pu-Erh
 Im Wein liegt Wahrheit|Rebensaft und Keller|Womit verschliesst man die Weinflasche traditionell?|Korken|Welcher Süsswein ist nach einer Stadt an der Mündung des Douro benannt?|Portwein|Wie heisst der Weinprofi im Restaurant?|Sommelier|Welche Traube steckt im Chianti hauptsächlich?|Sangiovese|Wie heisst der Edelpilz, der Sauternes süss macht?|Botrytis
-Hopfen und Malz|Bier|Wie heisst das Fest in München, an dem Bier in Litern fliesst?|Oktoberfest|Welche irische Biermarke hat eine Harfe im Logo?|Guinness|Welche Stadt gab dem Pils seinen Namen?|Pilsen|In welcher deutschen Stadt trinkt man Kölsch?|Köln|Welches belgische Bier gärt mit wilden Hefen aus der Luft?|Lambic
+Hopfen und Malz|Bier|Wie heisst das Fest in München, an dem Bier in Litern fliesst?|Oktoberfest|Welche irische Biermarke hat eine Harfe im Logo?|Guinness|Welche Stadt gab dem Pils seinen Namen?|Pilsen|In welcher deutschen Stadt ist das Altbier zu Hause?|Düsseldorf|Welches belgische Bier gärt mit wilden Hefen aus der Luft?|Lambic
 Scharf gewürzt|Gewürze und ihre Herkunft|Welches Gewürz bildet mit Salz das klassische Tischpaar?|Pfeffer|Welches Gewürz ist die eingerollte Rinde eines Baums?|Zimt|Welches Gewürz färbt Currymischungen gelb?|Kurkuma|Welches Gewürz ist der getrocknete Samenmantel der Muskatnuss?|Macis|Welches knallrote Gewürz aus dem Nahen Osten schmeckt nach Zitrone?|Sumach
 Schoggiseiten|Schokolade und Kakao|Welche Schoggifigur versteckt man an Ostern im Garten?|Osterhase|Welche Farbe hat die Verpackung von Milka?|Lila|Wie heisst die Creme aus Schokolade und Rahm in Truffes?|Ganache|Welches Land erntet am meisten Kakao?|Elfenbeinküste|Wie heisst die Schoggi-Haselnuss-Masse, die in Turin erfunden wurde?|Gianduja
 Itadakimasu|Essen aus Japan|Wie heisst Fisch auf gesäuertem Reis?|Sushi|Wie heisst die japanische Lunchbox mit Fächern?|Bento|Wie heissen Gemüse und Crevetten im luftigen Ausbackteig?|Tempura|Wie heissen die dicken weissen Weizennudeln?|Udon|Wie heisst die Brühe aus Kombu und Bonitoflocken?|Dashi
@@ -615,7 +614,7 @@ Sortiere die Gerichte nach ihrem Entstehungsjahr|am ältesten|am neusten|Sachert
 Sortiere die Küchenhelfer nach ihrem Alter|am ältesten|am neusten|Konservendose (Patent)=1810;Geschirrspüler von J. Cochrane=1886;Moka-Kanne von Bialetti=1933;Mikrowellenofen=1947;Nespresso=1986
 Sortiere die Eier nach ihrem Gewicht|am leichtesten|am schwersten|Wachtelei=rund 12 g;Hühnerei=rund 60 g;Gänseei=rund 150 g;Emu-Ei=rund 600 g;Straussenei=rund 1’500 g
 Sortiere die Käselaibe nach ihrem Gewicht|am leichtesten|am schwersten|Camembert=rund 250 g;Tête de Moine=rund 850 g;Appenzeller=rund 7 kg;Gruyère=rund 35 kg;Emmentaler=rund 100 kg
-Sortiere die Schweizer Firmen nach dem Gründungsjahr|am ältesten|am neusten|Cailler=1819;Nestlé=1866;Hero=1886;Migros=1925;Betty Bossi=1956
+Sortiere die Schweizer Marken nach ihrem Startjahr|am ältesten|am neusten|Cailler=1819;Nestlé=1866;Hero=1886;Migros=1925;Betty Bossi=1956
 Sortiere nach der üblichen Temperatur|am kältesten|am heissesten|Tiefkühler=−18 °C;Kühlschrank=rund 5 °C;Rotwein im Glas=rund 17 °C;Wasser für Grüntee=rund 75 °C;Öl zum Frittieren=rund 175 °C
 Sortiere nach Vitamin C pro 100 Gramm|am wenigsten|am meisten|Apfel=rund 5 mg;Tomate=rund 14 mg;Zitrone=rund 53 mg;Schwarze Johannisbeere=rund 180 mg;Acerola=rund 1’700 mg
 Sortiere nach dem Wasserverbrauch pro Kilo|am wenigsten|am meisten|Tomaten=rund 210 Liter;Äpfel=rund 820 Liter;Reis=rund 2’500 Liter;Poulet=rund 4’300 Liter;Rindfleisch=rund 15’400 Liter
@@ -626,7 +625,7 @@ fragen('raus','essen',`
 Kirsch;Williams;Pflümli|Absinth|Die drei sind Obstbrände, Absinth verdankt sein Aroma Kräutern.
 Mozzarella;Burrata;Mascarpone|Feta|Die drei kommen aus Italien, Feta aus Griechenland.
 Penne;Rigatoni;Makkaroni|Fettuccine|Die drei sind Röhren, Fettuccine sind flache Bänder.
-Camembert;Brie;Roquefort|Manchego|Die drei sind französische Käse, Manchego ist spanisch.
+Camembert;Brie;Reblochon|Manchego|Die drei sind französische Käse, Manchego ist spanisch.
 Rüebli;Rande;Pastinake|Kartoffel|Die drei sind Wurzelgemüse. Die Kartoffel ist eine Sprossknolle.
 Wodka;Gin;Rum|Prosecco|Die drei werden gebrannt, Prosecco wird nur vergoren.
 Sencha;Matcha;Assam|Rooibos|Die drei stammen von der Teepflanze, Rooibos von einem südafrikanischen Strauch.
@@ -636,7 +635,7 @@ Emmentaler;Sbrinz;Appenzeller|Comté|Die drei sind Schweizer Käse, Comté kommt
 Riesling;Chardonnay;Sauvignon blanc|Merlot|Die drei sind weisse Traubensorten, Merlot ist eine rote.
 Nigiri;Maki;Temaki|Sashimi|Zu den dreien gehört Reis, Sashimi ist nur Fisch.
 Kaffee;Mate;Guaraná|Hagebuttentee|Die drei enthalten von Natur aus Koffein.
-Hollandaise;Béarnaise;Mayonnaise|Béchamel|Die drei werden mit Eigelb gebunden, Béchamel mit Mehl.
+Mayonnaise;Remoulade;Tatarsauce|Ketchup|Die drei bestehen vor allem aus Öl und Eigelb, Ketchup aus Tomaten.
 Paella;Risotto;Biryani|Couscous|Die drei sind Reisgerichte, Couscous ist aus Weizengriess.
 Polenta;Nachos;Popcorn|Bulgur|Die drei sind aus Mais, Bulgur ist aus Weizen.
 Capuns;Maluns;Pizokel|Papet|Die drei sind Bündner Spezialitäten, Papet kommt aus der Waadt.
@@ -649,7 +648,7 @@ Lindt;Cailler;Frey|Ritter Sport|Die drei sind Schweizer Schokoladen, Ritter Spor
 Basilikum;Thymian;Rosmarin|Petersilie|Die drei sind Lippenblütler, Petersilie ist ein Doldenblütler.
 Gazpacho;Vichyssoise;Salmorejo|Minestrone|Die drei isst man kalt, Minestrone klassisch warm.
 Bloody Mary;Moscow Mule;Cosmopolitan|Mojito|In den dreien steckt Wodka, im Mojito Rum.
-Soufflé;Meringue;Pavlova|Panna cotta|Die drei leben vom Eischnee, Panna cotta besteht vor allem aus Rahm.
+Schaumkuss;Meringue;Pavlova|Panna cotta|Die drei leben vom Eischnee, Panna cotta besteht vor allem aus Rahm.
 Tatar;Carpaccio;Ceviche|Vitello tonnato|Die drei kommen ohne Hitze auf den Teller, das Kalbfleisch im Vitello tonnato wird gegart.
 Kalter Hund;Arme Ritter;Bienenstich|Falscher Hase|Die drei sind süss, der falsche Hase ist ein Hackbraten.
 Cervelat;Wienerli;Lyoner|Salami|Die drei sind Brühwürste, Salami ist eine Rohwurst.
@@ -696,11 +695,11 @@ Von welcher Frucht hat das Karat bei Edelsteinen seinen Namen?|Johannisbrot|Grie
 Welche Pflanze heisst botanisch «Speise der Götter»?|Kakao|Theobroma ist Griechisch. Den Namen gab ihr der Schwede Carl von Linné.
 Welcher französische Apotheker machte die Kartoffel in seiner Heimat salonfähig?|Parmentier|In der Pariser Métro-Station mit seinem Namen steht er als Statue und überreicht eine Kartoffel.
 Wie hiess die Würzsauce aus vergorenem Fisch, ohne die im alten Rom kaum gekocht wurde?|Garum|Die Fabriken stanken so sehr, dass sie meist am Rand der Städte lagen.
-Welches Enzym aus einer Tropenfrucht macht zähes Fleisch zart?|Papain|Es steckt im Milchsaft unreifer Papayas. In Mittelamerika wickelte man Fleisch schon früh in Papayablätter.
+Welches Enzym aus dem Milchsaft einer unreifen Tropenfrucht macht zähes Fleisch zart?|Papain|Es stammt aus der Papaya. In Mittelamerika wickelte man Fleisch schon früh in Papayablätter.
 Wie heisst das Eiweiss der Wunderbeere, das Zitronen süss schmecken lässt?|Miraculin|Die Wirkung hält etwa eine halbe Stunde an, manchmal auch länger. Die Beere selbst schmeckt eher fad.
 Aus welchem winzigen Getreide bäckt man das äthiopische Fladenbrot Injera?|Teff|Die Körnchen sind kaum grösser als Mohnsamen. Der Teig gärt mehrere Tage, daher die Löcher und die Säure.
 Welcher Franzose erfand das Haltbarmachen von Essen in luftdicht verschlossenen Gläsern?|Nicolas Appert|Er bekam 1810 vom Staat 12’000 Francs. Warum es klappte, erklärte erst Pasteur Jahrzehnte später.
-In welchem Land wurde der Apfel Granny Smith gezüchtet?|Australien|Maria Ann Smith fand den Sämling in den 1860er-Jahren in ihrem Garten bei Sydney.
+Aus welchem Land stammt der Apfel Granny Smith?|Australien|Maria Ann Smith fand den Sämling in den 1860er-Jahren in ihrem Garten bei Sydney.
 Welche Bananensorte beherrschte den Weltmarkt, bevor die Cavendish sie ablöste?|Gros Michel|Ein Pilz, die Panamakrankheit, ruinierte bis in die 1960er-Jahre ihre Plantagen.
 Aus welchem Insekt gewinnt man den roten Lebensmittelfarbstoff E 120?|Cochenilleschildlaus|Sie lebt auf Kaktusfeigen. Der Farbstoff Karmin färbt Lippenstifte und Süssigkeiten.
 Welche Hafenstadt gab der Tangerine ihren Namen?|Tanger|Von der marokkanischen Stadt aus wurden die Früchte im 19. Jahrhundert verschifft.

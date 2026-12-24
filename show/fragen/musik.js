@@ -551,7 +551,7 @@ n|Andy Warhol entwarf das Zungenlogo der Rolling Stones.|Es stammt vom Studenten
 n|Eine normale LP hat pro Seite Hunderte einzelner Rillen.|Es ist meistens eine einzige, die sich spiralförmig nach innen zieht.
 n|«Born in the U.S.A.» ist als Loblied auf Amerika gedacht.|Bruce Springsteen erzählt von einem Vietnam-Veteranen, den seine Heimat im Stich lässt.
 n|Der Dudelsack wurde in Schottland erfunden.|Sackpfeifen gab es schon in der Antike, und sie sind von Spanien bis zum Balkan verbreitet.
-n|Der Schweizerpsalm ist seit der Gründung des Bundesstaats 1848 die offizielle Hymne.|Definitiv wurde er es erst 1981. Vorher sang man «Rufst du, mein Vaterland» zur Melodie der britischen Hymne.
+n|Der Schweizerpsalm ist seit der Gründung des Bundesstaats 1848 die offizielle Hymne.|Definitiv wurde er es erst 1981. Bis 1961 sang man «Rufst du, mein Vaterland» zur Melodie der britischen Hymne.
 n|Bach und Händel waren eng befreundet.|Beide kamen 1685 zur Welt, nur rund 130 Kilometer voneinander entfernt, trafen sich aber nie.
 `);
 fragen('bust','musik',`
@@ -618,7 +618,7 @@ Ort|Abbey Road|Ihr Zebrastreifen steht seit 2010 unter Denkmalschutz.|Ich liege 
 fragen('wand','musik',`
 Tastenlöwen|Klavier und Verwandte|Welche Farbe haben die kürzeren Tasten eines normalen Klaviers?|Schwarz|Wie nennt man das grosse Klavier mit waagrecht liegenden Saiten?|Flügel|Welcher Jazzpianist trug den Spitznamen «Duke»?|Duke Ellington|Welcher Pole komponierte fast nur fürs Klavier und starb 1849 in Paris?|Frédéric Chopin|Welcher Italiener gilt als Erfinder des Hammerklaviers?|Bartolomeo Cristofori
 Sechs Saiten, ein Plan|Gitarren und Gitarrenhelden|Wie heisst das Plättchen, mit dem man die Saiten anschlägt?|Plektrum|Wer zündete 1967 am Festival in Monterey seine Gitarre an?|Jimi Hendrix|Wie heisst die Klemme am Gitarrenhals, mit der alles höher klingt?|Kapodaster|Welche Firma baut die E-Gitarre «Les Paul»?|Gibson|Welchen Frauennamen gab B. B. King seinen Gitarren?|Lucille
-Vier Pilzköpfe|Die Beatles|Aus welcher Stadt kamen die Beatles?|Liverpool|Wer sass auf den Beatles-Alben meistens am Schlagzeug?|Ringo Starr|Welche Strasse überqueren die Beatles auf einem Albumcover von 1969?|Abbey Road|In welcher deutschen Stadt spielten die Beatles ab 1960 nächtelang in Klubs?|Hamburg|Welcher Schlagzeuger musste 1962 für Ringo Starr gehen?|Pete Best
+Vier Pilzköpfe|Die Beatles|Aus welcher Stadt kamen die Beatles?|Liverpool|Wer sass auf den Beatles-Alben meistens am Schlagzeug?|Ringo Starr|Welche Strasse überqueren die Beatles auf einem Albumcover von 1969?|Abbey Road|In welcher deutschen Stadt spielten die Beatles ab 1960 nächtelang in Klubs?|Hamburg|Welcher Schlagzeuger wurde 1962 kurz vor dem Durchbruch entlassen?|Pete Best
 Glitzer und Plateau|Rund um ABBA|Aus welchem Land kommt ABBA?|Schweden|Um welches Brettspiel geht es in einem Musical der beiden ABBA-Männer?|Schach|Welcher US-Star baute 2005 ein Stück ABBA in den Hit «Hung Up» ein?|Madonna|In welchem Land kam ABBA-Sängerin Frida zur Welt?|Norwegen|In welcher englischen Stadt gewann ABBA 1974 den Eurovision?|Brighton
 Grüezi Hitparade|Schweizer Pop und Rock|Wer landete in den 1990ern mit «Somebody Dance with Me» einen Hit?|DJ Bobo|Nach welchem Alpenpass heisst eine Hardrockband aus dem Tessin?|Gotthard|Welcher Berner sang mit der SchmetterBand «Alperose»?|Polo Hofer|Mit welchem Duo wurde Dieter Meier durch «Oh Yeah» weltbekannt?|Yello|Welche Taschentuchmarke wehrte sich gegen den Namen einer Zürcher Punkband?|Kleenex
 Zwölf Punkte|Eurovision Song Contest|In welcher Schweizer Stadt stieg der Eurovision 2025?|Basel|Welche Kanadierin gewann 1988 für die Schweiz?|Céline Dion|Welches Land gewann 2022 mit dem Kalush Orchestra?|Ukraine|Wer gewann 1956 den allerersten Eurovision?|Lys Assia|Welches Land gewann 2007 gleich bei der ersten Teilnahme als eigener Staat?|Serbien
@@ -628,7 +628,7 @@ Reimemonster|Hip-Hop aus den USA|Welcher Rapper spielt im Film «8 Mile» die Ha
 Pling und Plong|Instrumente aus aller Welt|In welchem Land ist das Didgeridoo zu Hause?|Australien|Welches Land verbindet man mit der dreieckigen Balalaika?|Russland|Welche Flöte aus vielen Rohren gehört zur Musik der Anden?|Panflöte|Unter welchem Namen wurde das afrikanische Daumenklavier weltweit verkauft?|Kalimba|Wie heisst das Gong-Orchester aus Java und Bali?|Gamelan
 Laut und lauter|Rock und Metal|Welche Band hat eine herausgestreckte Zunge als Logo?|The Rolling Stones|Welcher AC/DC-Gitarrist tritt in Schuluniform auf?|Angus Young|Welche Band schrieb «Enter Sandman»?|Metallica|Welcher Sänger biss 1982 auf der Bühne einer Fledermaus den Kopf ab?|Ozzy Osbourne|Wie heisst das gruselige Maskottchen von Iron Maiden?|Eddie
 Alle Jahre wieder|Weihnachtslieder|Welches Rentier wird für seine rote Nase besungen?|Rudolph|Wer singt «All I Want for Christmas Is You»?|Mariah Carey|Welches Popduo nahm «Last Christmas» auf?|Wham!|Wer singt «Driving Home for Christmas»?|Chris Rea|Welcher Amerikaner komponierte «White Christmas»?|Irving Berlin
-Hüftschwung|Tänze aus aller Welt|Aus welchem Land stammt die Samba?|Brasilien|Wie heisst das Tanzen in Reihen, das man mit Cowboystiefeln verbindet?|Line Dance|Welchen Tanz zeigt Neuseelands Rugbyteam vor dem Spiel?|Haka|In welchem Land entstand der Bachata?|Dominikanische Republik|Welcher polnische Tanz im Dreiertakt inspirierte Chopin zu Dutzenden Stücken?|Mazurka
+Hüftschwung|Tänze aus aller Welt|Aus welchem Land stammt die Samba?|Brasilien|Wie heisst das Tanzen in Reihen, das man mit Cowboystiefeln verbindet?|Line Dance|Welchen Tanz zeigt Neuseelands Rugbyteam vor dem Spiel?|Haka|In welchem Land entstand der Bachata?|Dominikanische Republik|Welcher polnische Tanz im Dreiertakt inspirierte Chopin zu mehr als 50 Klavierstücken?|Mazurka
 Notenlage ernst|Noten und Fachwörter|Wie viele Viertel hat ein normaler Walzertakt?|Drei|Welches Vorzeichen erhöht eine Note um einen Halbton?|Kreuz|Was heisst «piano» auf Deutsch, wenn es über den Noten steht?|Leise|Wie heisst das allmähliche Lauterwerden?|Crescendo|Wie heissen drei gleich lange Noten im Zeitraum von zweien?|Triole
 Damenwahl|Grosse Sängerinnen|Welche Britin benannte Alben nach ihrem Alter, etwa «21»?|Adele|Welche Rocksängerin lebte bis zu ihrem Tod 2023 in Küsnacht?|Tina Turner|Wer trug 2010 an einer Preisverleihung ein Kleid aus Fleisch?|Lady Gaga|Welche Isländerin erschien 2001 im Schwanenkleid an den Oscars?|Björk|Welche Kapverdierin nannte man «barfüssige Diva»?|Cesária Évora
 Schulterpolster-Pop|Hits der 80er und 90er|Wer sang «99 Luftballons»?|Nena|Welche Band sang 1997 «Barbie Girl»?|Aqua|Welche Norweger sangen «Take on Me»?|a-ha|Welche schwedische Band sang «The Final Countdown»?|Europe|Wer sang 1993 «What Is Love»?|Haddaway
@@ -673,7 +673,7 @@ Fortissimo;Pianissimo;Mezzoforte|Andante|Die anderen regeln die Lautstärke, And
 Sopran;Mezzosopran;Alt|Bariton|Die anderen sind klassische Frauenstimmlagen, der Bariton ist eine Männerstimme.
 Züri West;Patent Ochsner;Span|Krokus|Die anderen sind Mundartbands aus Bern. Krokus kommt aus Solothurn und singt englisch.
 Waterloo;Satellite;The Code|Volare|Die anderen gewannen den Eurovision. «Volare» wurde 1958 nur Dritter und trotzdem ein Welthit.
-Céline Dion;Nemo;Lys Assia|Luca Hänni|Die anderen gewannen den Eurovision für die Schweiz. Luca Hänni wurde 2019 Vierter.
+Luca Hänni;Gjon’s Tears;Marius Bear|Bligg|Die anderen vertraten die Schweiz am Eurovision. Bligg war dort nie am Start.
 Eric Clapton;Brian May;Keith Richards|Phil Collins|Die anderen sind als Gitarristen berühmt, Phil Collins als Schlagzeuger und Sänger.
 Billie Jean;Beat It;Bad|Purple Rain|Die anderen Hits sind von Michael Jackson, «Purple Rain» ist von Prince.
 Stradivari;Guarneri;Amati|Bechstein|Die anderen waren Geigenbauer aus Cremona, Bechstein baute in Berlin Klaviere.
@@ -726,7 +726,7 @@ Begriff|🛼🪨|Rolling Stones|Diese Band rockt seit 1962.
 Begriff|🔫🌹|Guns N’ Roses|Band mit Axl und Slash.
 Begriff|🔴🔥🌶️|Red Hot Chili Peppers|Scharfe Band aus Kalifornien.
 Begriff|🥶▶️|Coldplay|Britische Band mit leuchtenden Armbändern im Publikum.
-Begriff|🦂🎸🇩🇪|Scorpions|Die Band aus Hannover pfeift gern im Wind.
+Begriff|🦂🦂🎸|Scorpions|Die Band aus Hannover pfeift gern im Wind.
 Begriff|💀👖|Die Toten Hosen|Punkrock aus Düsseldorf.
 Begriff|🧊🐒|Arctic Monkeys|Britische Band mit Tieren aus der Kälte.
 Begriff|🌶️👧👧|Spice Girls|Fünf Britinnen, gut gewürzt.
