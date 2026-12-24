@@ -81,7 +81,7 @@ async function durchspielen(oeffne) {
     for (const id of liste) {
       let r;
       // Virtuelle Handys verhaspeln sich selten. Erst zweimal hintereinander zählt als Fehler
-      for (let v = 0; v < 2; v++) { r = await s.js(`(async()=>(await test(['${id}'],100000))['${id}'])()`); if (r.startsWith('ok')) break; }
+      for (let v = 0; v < 2; v++) { r = await s.js(`(async()=>(await test(['${id}'],100000))['${id}'])()`); if (r.startsWith('ok')) break; if (!v) console.log(`  zweiter Versuch ${ed}, ${n} Handys, «${id}»: ${r.slice(0, 260)}`); }
       if (!r.startsWith('ok')) { schlecht++; console.error(`  FEHLER ${ed}, ${n} Handys, «${id}»: ${r.slice(0, 300)}`); }
     }
     if ((!nur || nur.includes('finale')) && ed === 'normal') {

@@ -14,7 +14,7 @@ Alles braucht nur [Node.js](https://nodejs.org) 22 oder neuer, keine Zusatzpaket
 | `node tests/browser.js --ton` | nimmt am Browser auf, ob Ton herauskommt. Mit `--edge` in Edge | 1 Minute |
 | `node tests/browser.js --tempo` | Bilder pro Sekunde, zum Vergleichen vor und nach einer Änderung | 1 Minute |
 
-Mehrere Browsertests gleichzeitig: jedem einen eigenen `--port` geben, zum Beispiel 8040 und 8050.
+Mehrere Browsertests gleichzeitig: jedem einen eigenen `--port` geben, zum Beispiel 8040 und 8050. Jeder braucht viel Arbeitsspeicher. Ist er voll, bleiben Uhren stehen, und Spiele scheinen zu hängen. Dann einzeln laufen lassen.
 
 ## Von Hand im Browser
 
