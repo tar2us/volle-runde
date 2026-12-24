@@ -172,6 +172,170 @@ fragen('quiz','wissen',`
 3|Was bedeutet «HTTP» am Anfang einer Adresse ungefähr?|Regeln für die Übertragung|Name des Servers|Alter der Seite|Land der Seite
 2|Welche Farbe hat Licht mit der längsten sichtbaren Wellenlänge?|Rot|Violett|Grün|Blau
 2|Wie heisst der Planet mit dem Namen des Meeresgottes?|Neptun|Uranus|Pluto|Merkur
+1|Warum beschlägt der Badezimmerspiegel nach dem Duschen?|Wasserdampf kondensiert daran|Das Glas schwitzt Wasser aus|Seife löst sich in der Luft|Der Spiegel dehnt sich aus
+2|Warum fühlt sich ein Metallgeländer kälter an als Holz mit gleicher Temperatur?|Metall leitet Wärme schneller ab|Metall speichert Kälte|Holz erzeugt eigene Wärme|Metall zieht kalte Luft an
+2|Warum knallt eine Peitsche?|Die Spitze bricht die Schallmauer|Das Leder reisst kurz ein|Die Schnur schlägt auf sich selbst|Der Griff verstärkt das Surren
+2|Warum streut man im Winter Salz auf vereiste Strassen?|Es senkt den Gefrierpunkt|Es erwärmt den Asphalt|Es saugt das Eis auf|Es macht das Eis poröser
+1|Was passiert mit einer vollen Glasflasche Wasser im Tiefkühler?|Sie kann platzen|Sie wird leichter|Sie schrumpft|Sie beginnt zu leuchten
+2|Warum kocht Wasser auf einem hohen Berg schon bei weniger als 100 Grad?|Der Luftdruck ist tiefer|Die Luft ist trockener|Die Schwerkraft ist stärker|Die Sonne ist näher
+1|Was sieht man zuerst, wenn ein Gewitter weit weg ist?|Den Blitz vor dem Donner|Den Donner vor dem Blitz|Beides genau gleichzeitig|Nur den Regenbogen
+2|Wie viele Sekunden zwischen Blitz und Donner bedeuten etwa einen Kilometer Abstand?|3|1|10|30
+2|Warum ist der Himmel tagsüber blau?|Luft streut blaues Licht stärker|Das Meer spiegelt sich darin|Ozon ist blau gefärbt|Das Weltall schimmert durch
+2|Was hält einen Wasserläufer auf dem Teich?|Die Oberflächenspannung|Die Fliehkraft|Der Luftwiderstand|Der Magnetismus
+3|Wie heisst der Effekt, dass Tropfen auf einer sehr heissen Herdplatte tanzen?|Leidenfrost-Effekt|Mpemba-Effekt|Coriolis-Effekt|Magnus-Effekt
+3|Welcher Effekt lässt einen angeschnittenen Fussball um die Mauer fliegen?|Magnus-Effekt|Leidenfrost-Effekt|Tyndall-Effekt|Seebeck-Effekt
+3|Nach wem ist der Mpemba-Effekt benannt, bei dem heisses Wasser schneller gefrieren soll?|Nach einem Schüler aus Tansania|Nach einem Koch aus dem Kongo|Nach einem Gletscher in Kenia|Nach einer Glacefabrik in Ghana
+2|Was bleibt übrig, wenn man rotes, grünes und blaues Licht gleich stark mischt?|Weiss|Schwarz|Braun|Violett
+2|Warum fallen Hammer und Feder auf dem Mond gleich schnell?|Es gibt praktisch keine Luft|Der Mond ist magnetisch|Die Feder wird dort schwerer|Es gibt keine Schwerkraft
+1|Was macht ein Heissluftballon, wenn der Pilot den Brenner aufdreht?|Er steigt|Er sinkt|Er dreht sich im Kreis|Er bremst ab
+3|Wodurch schwebt ein Magnet über einem stark gekühlten Supraleiter?|Durch den Meissner-Effekt|Durch den Doppler-Effekt|Durch den Placebo-Effekt|Durch den Treibhauseffekt
+2|Was dämpft den Schall nach frischem Schneefall?|Die Luft zwischen den Flocken|Das Salz im Schnee|Die Farbe des Schnees|Die elektrische Ladung der Flocken
+3|Wie heisst das Pfeifen oder Singen von Drähten im Wind nach einem griechischen Windgott?|Äolische Töne|Hermetische Töne|Orphische Töne|Dionysische Töne
+2|Weshalb fährt ein Eiskunstläufer bei der Pirouette die Arme ein?|Damit er schneller dreht|Damit er langsamer dreht|Damit er leichter wird|Damit er höher springt
+2|Was treibt eine Lavalampe an?|Wärme|Magnetismus|Schall|Unterdruck
+1|Welches Haushaltsgerät erwärmt Essen vor allem, indem es Wassermoleküle bewegt?|Mikrowelle|Toaster|Raclette-Öfeli|Fonduerechaud
+2|Womit entdeckt ein Rauchmelder in der Wohnung meistens den Rauch?|Mit Licht|Mit einem Geruchssensor|Mit einem Mikrofon|Mit einem Magneten
+2|Welche Säure macht Zitronen sauer?|Zitronensäure|Milchsäure|Essigsäure|Ameisensäure
+1|Was entsteht, wenn Backpulver auf Essig trifft?|Viele Gasblasen|Ein Diamant|Reiner Alkohol|Eine Flamme
+2|Welches Gas macht den Hefeteig luftig?|Kohlendioxid|Sauerstoff|Helium|Stickstoff
+3|Welcher Stoff bringt uns beim Zwiebelschneiden zum Weinen?|Eine schwefelhaltige Verbindung|Ein Eiweiss der Schale|Reines Ammoniak|Verdunstende Zitronensäure
+2|Weshalb gibt man Zitronensaft über geschnittene Äpfel?|Er bremst das Braunwerden|Er macht sie süsser|Er entfernt die Kerne|Er löst die Schale
+2|Welches Eiweiss macht Brotteig elastisch?|Gluten|Kollagen|Keratin|Kasein
+3|Welches Eiweiss gerinnt mit Lab und wird zu Käse?|Kasein|Gluten|Keratin|Hämoglobin
+3|Wieso wird ein Ei beim Kochen fest?|Die Eiweisse verändern ihre Form|Das Wasser verdampft vollständig|Der Kalk wandert ins Innere|Das Fett kristallisiert
+2|Welcher Stoff im Eigelb hält Öl und Wasser in der Mayonnaise zusammen?|Lecithin|Koffein|Pektin|Kapsaicin
+3|Welcher Stoff aus Früchten macht Konfitüre fest?|Pektin|Lecithin|Kasein|Tannin
+2|Was lindert das Brennen von Chili im Mund am besten?|Milch|Wasser|Bier|Schwarztee
+3|Welche Farbe nimmt Blaukraut-Saft an, wenn man viel Essig zugibt?|Rot|Grün|Gelb|Schwarz
+2|Wie heisst die Kochtechnik, bei der Essen vakuumiert im Wasserbad gart?|Sous-vide|Flambieren|Confieren|Blanchieren
+2|Woraus besteht der Kalk im Wasserkocher vor allem?|Kalziumkarbonat|Natriumchlorid|Magnesiumoxid|Eisensulfat
+3|Bei welcher Temperatur beginnt normaler Haushaltszucker ungefähr zu schmelzen und zu karamellisieren?|Bei etwa 160 bis 190 Grad|Bei etwa 40 bis 60 Grad|Bei etwa 90 bis 100 Grad|Bei etwa 400 bis 450 Grad
+2|Welches Gas füllt man meist in Chipstüten, damit die Chips knusprig bleiben?|Stickstoff|Sauerstoff|Helium|Wasserstoff
+3|Welches chemische Element leuchtet in der Flamme kräftig gelb?|Natrium|Kupfer|Lithium|Barium
+2|Welche Farbe gibt eine Kupferverbindung einem Feuerwerk typischerweise?|Blaugrün|Rot|Weiss|Gelb
+3|Welches Element ist neben Quecksilber bei 20 Grad flüssig?|Brom|Jod|Chlor|Gallium
+2|Bei welchem Metall reicht die Wärme der Hand, um es zu schmelzen?|Gallium|Zinn|Blei|Zink
+2|Welcher pH-Wert ist neutral?|7|0|1|14
+2|Welcher Planet dreht sich am schnellsten um sich selbst?|Jupiter|Merkur|Venus|Mars
+2|Welche Farbe hat ein Sonnenuntergang auf dem Mars?|Bläulich|Grün|Pink|Tiefrot
+2|Was ist ein «Weisser Zwerg»?|Der Rest eines Sterns|Ein vereister Mond|Ein junger Komet|Ein Krater auf Merkur
+3|Auf welchem Himmelskörper liegt das «Meer der Ruhe»?|Auf dem Mond|Auf dem Mars|Auf Titan|Auf der Venus
+2|Wer kreiste bei Apollo 11 allein um den Mond, während die anderen zwei landeten?|Michael Collins|Buzz Aldrin|Jim Lovell|Alan Shepard
+3|Mit welchem Raumschiff flog Juri Gagarin 1961 um die Erde?|Wostok 1|Sojus 1|Sputnik 2|Woschod 2
+3|Wie heisst die Grenze in 100 Kilometern Höhe, die oft als Beginn des Weltalls gilt?|Kármán-Linie|Roche-Grenze|Kuipergürtel|Van-Allen-Gürtel
+2|Welches Instrument spielte Astronaut Chris Hadfield zu «Space Oddity» auf der Raumstation?|Eine Gitarre|Eine Violine|Eine Trompete|Ein Akkordeon
+3|Wie heisst das Material aus fast nur Luft, mit dem die Sonde Stardust Kometenstaub einfing?|Aerogel|Styropor|Graphen|Kevlar
+2|Weshalb schweben Astronauten auf der Raumstation?|Sie fallen ständig um die Erde|Die Erde zieht dort nicht mehr|Die Station pumpt Helium hinein|Magnete heben sie an
+2|Wie oft umrundet die Internationale Raumstation die Erde an einem Tag etwa?|16-mal|1-mal|4-mal|48-mal
+2|Was ist ein Lichtjahr?|Eine Strecke|Eine Zeitspanne|Eine Helligkeit|Eine Geschwindigkeit
+3|Wie heisst die Raumsonde, die 2015 als erste an Pluto vorbeiflog?|New Horizons|Juno|Cassini|Galileo
+3|Welcher Stern im Orion gilt als Kandidat für eine Supernova?|Beteigeuze|Sirius|Wega|Polarstern
+2|Wie nennt man eine riesige Sternenexplosion?|Supernova|Sonnenwind|Polarlicht|Sternschnuppe
+3|Zu welchem Planeten gehört der Vulkanmond Io?|Jupiter|Saturn|Uranus|Neptun
+1|Welche Seite des Mondes sehen wir von der Erde aus?|Immer dieselbe|Jeden Monat eine andere|Nur die Nordseite|Im Winter die Rückseite
+3|Was brachte die Sonde Chang’e 6 im Jahr 2024 als erste zur Erde?|Gestein von der Mondrückseite|Eis vom Südpol des Mars|Staub vom Ring des Saturn|Gas aus der Venusatmosphäre
+2|Welche Tiere flogen 1968 mit Zond 5 um den Mond?|Schildkröten|Hunde|Affen|Katzen
+2|Was schoss Astronaut Alan Shepard 1971 auf dem Mond durch die Gegend?|Golfbälle|Tennisbälle|Pingpongbälle|Pfeile
+3|Warum ging die Marssonde «Climate Orbiter» 1999 verloren?|Einheiten wurden verwechselt|Ein Meteorit traf sie|Die Batterie war falsch gepolt|Ein Virus löschte die Software
+2|Wofür steht «URL» im Internet?|Uniform Resource Locator|Universal Router Line|United Remote Login|User Request List
+1|Was bedeutet «Strg» auf der deutschen Tastatur?|Steuerung|Strang|Störung|Strong
+2|Wie heissen kleine Textdateien, mit denen Webseiten Besucher wiedererkennen?|Cookies|Muffins|Crumbs|Chips
+1|Wie heisst Schadsoftware, die Dateien verschlüsselt und Geld verlangt?|Ransomware|Freeware|Shareware|Hardware
+2|Wie nennt man gefälschte Nachrichten, die Passwörter abfischen wollen?|Phishing|Caching|Streaming|Pairing
+3|Wie hiess der Vorläufer des Internets, der 1969 in den USA startete?|Arpanet|Minitel|Telnet|Usenet
+3|Was wurde 1969 als erstes Wort übers Arpanet gesendet, bevor das System abstürzte?|«Lo», vom Wort Login|«Hi», vom Wort Hire|«Te», vom Wort Test|«He», vom Wort Hello
+3|Von welchem König hat die Funktechnik Bluetooth ihren Namen?|Harald Blauzahn|Karl der Kahle|Erik der Rote|Ludwig der Fromme
+2|Was bedeutet das «Q» in QR-Code?|Quick|Quality|Quantum|Query
+3|In welchem Land wurde der QR-Code entwickelt?|Japan|Südkorea|USA|Deutschland
+2|Welches Zeichen steht in jeder Mailadresse?|@|#|&|%
+3|Welche Länderendung nutzen viele KI-Firmen und gehört eigentlich zu Anguilla?|.ai|.io|.tv|.me
+2|Was misst man in Megabit pro Sekunde?|Datenübertragung|Bildschirmgrösse|Stromverbrauch|Lautstärke
+2|Was heisst «Open Source» bei einem Programm?|Der Quellcode ist einsehbar|Es läuft nur im Internet|Es hat keine Passwörter|Es stammt vom Staat
+2|Wie heisst der Speicher, der beim Ausschalten des Computers leer wird?|Arbeitsspeicher|Festplatte|USB-Stick|SSD
+1|Was bedeutet das Wort «Bot» als Kurzform?|Roboter|Bote|Botschaft|Boot
+2|Wie nennt man es, wenn ein KI-Sprachmodell überzeugend Falsches erfindet?|Halluzinieren|Meditieren|Hibernieren|Kompilieren
+2|Wie heisst die Eingabe, die man einem KI-Chatbot gibt?|Prompt|Cookie|Patch|Cache
+2|Was nennt man «Deepfake»?|Täuschend echte KI-Fälschung|Tiefseekamera mit Roboterarm|Gefälschte Tauchuhr|Besonders sicheres Passwort
+3|Welches Spiel gewann das Programm AlphaGo 2016 gegen Lee Sedol?|Go|Schach|Poker|Dame
+3|Wie hiess der Chatbot von Joseph Weizenbaum aus den 1960ern, der eine Therapeutin nachahmte?|Eliza|Siri|Alexa|Cortana
+3|Bei welcher Quizshow gewann der IBM-Computer Watson 2011?|Jeopardy!|Glücksrad|Der Preis ist heiss|Wer wird Millionär?
+2|Wovon sind künstliche neuronale Netze grob abgeschaut?|Vom Gehirn|Vom Spinnennetz|Vom Strassennetz|Vom Bienenstock
+2|Was soll ein Mensch beim Turing-Test herausfinden?|Ob er mit einer Maschine spricht|Ob ein Passwort sicher ist|Ob ein Bild scharf ist|Ob ein Roboter gehen kann
+2|Woran lernt ein KI-Modell vor allem?|An Beispieldaten|An Stromstössen|An Farbcodes|An Bauplänen
+3|Von wem stammen die drei Robotergesetze aus der Science-Fiction?|Isaac Asimov|Arthur C. Clarke|Jules Verne|Philip K. Dick
+1|Wie viele Ecken hat ein Würfel?|8|6|4|12
+2|Was ergibt die Summe aller Zahlen von 1 bis 100?|5050|1000|10’000|4950
+2|Was ergibt 111 mal 111?|12’321|11’111|1’221|111’111
+2|Welche Zahl folgt in der Fibonacci-Reihe auf 5 und 8?|13|11|12|15
+3|Wie heisst das Band, das nur eine einzige Seite hat?|Möbiusband|Penroseband|Eulerband|Escherband
+2|Was kommt im Deutschen nach der Milliarde, wenn man mal tausend rechnet?|Billion|Trillion|Billiarde|Zillion
+3|Wie viele Farben reichen, damit auf jeder flachen Landkarte Nachbarländer verschieden aussehen?|4|3|6|9
+3|Welche Form decken Bienenwaben ab, weil so am wenigsten Wachs nötig ist?|Sechseck|Achteck|Fünfeck|Dreieck
+2|Wie viele verschiedene Reihenfolgen gibt es für fünf Bücher im Regal?|120|25|50|5
+1|Was ist die Hälfte von einem Dutzend?|6|5|8|12
+1|Wie viele Minuten hat ein ganzer Tag?|1440|1200|2400|3600
+2|Wie viel sind 20 Prozent Rabatt auf 20 Prozent Rabatt insgesamt?|36 Prozent|40 Prozent|44 Prozent|400 Prozent
+2|Wie gross ist die Chance auf zweimal Kopf beim zweimaligen Münzwurf?|25 Prozent|50 Prozent|33 Prozent|10 Prozent
+3|Was hatte Grace Hopper beim Vortrag dabei, um eine Nanosekunde zu zeigen?|Drahtstücke von 30 Zentimetern|Eine Eieruhr aus Glas|Eine Stoppuhr ohne Zeiger|Ein Säckchen Reiskörner
+3|Welche Schauspielerin liess ein Frequenzsprungverfahren für Torpedos patentieren?|Hedy Lamarr|Marlene Dietrich|Greta Garbo|Rita Hayworth
+2|Was erfand Mary Anderson, nachdem sie eine Tramfahrt im Schneeregen erlebt hatte?|Den Scheibenwischer|Den Regenschirm|Die Autoheizung|Den Winterreifen
+3|Was erfand die Dresdnerin Melitta Bentz 1908 mit Löschpapier?|Den Kaffeefilter|Den Teebeutel|Das Backpapier|Das Taschentuch
+3|Aus welchem Material von Stephanie Kwolek sind viele schusssichere Westen?|Kevlar|Nylon|Teflon|Gore-Tex
+3|Was erfand der Schweizer Jacques E. Brandenberger, das man heute um Geschenke wickelt?|Cellophan|Alufolie|Klebeband|Luftpolsterfolie
+3|Als was war Luftpolsterfolie ursprünglich gedacht?|Als Tapete|Als Badematte|Als Fensterglas|Als Dachziegel
+2|Welche Erfindung verdanken wir einem schwachen Klebstoff von Spencer Silver?|Post-it|Klettverschluss|Heftpflaster|Briefmarke
+3|Wer erfand den Dreipunktgurt fürs Auto bei Volvo?|Nils Bohlin|Rudolf Diesel|Béla Barényi|Wilhelm Maybach
+2|Was erfand der Ungar László Bíró mit?|Den Kugelschreiber|Den Reissverschluss|Den Dosenöffner|Das Thermometer
+2|Wer fuhr 1888 mit dem Benz-Wagen ohne Wissen ihres Mannes über Land?|Bertha Benz|Mercedes Jellinek|Clara Ford|Maria Daimler
+3|Wo tankte Bertha Benz auf ihrer berühmten Fahrt Treibstoff nach?|In einer Apotheke|In einer Brauerei|Beim Schmied|Auf der Post
+1|Welches Teil am Auto rettet beim Unfall blitzschnell mit einem Kissen?|Airbag|Kotflügel|Auspuff|Stossdämpfer
+1|Womit fährt eine klassische Dampflokomotive?|Mit Kohle und Wasser|Mit Benzin und Öl|Mit Strom und Gas|Mit Holz und Diesel
+2|Was macht ein Katapult auf einem Flugzeugträger?|Es beschleunigt startende Jets|Es fängt landende Jets auf|Es hebt Boote ins Wasser|Es wirft den Anker aus
+2|Welcher Motor kommt ohne Zündkerzen aus?|Dieselmotor|Benzinmotor|Wankelmotor|Zweitakt-Töffmotor
+2|Welche Maschine hat einen Ausleger, eine Laufkatze und ein Gegengewicht?|Kran|Bagger|Mähdrescher|Betonmischer
+2|Was zeigt der Drehzahlmesser im Auto an?|Umdrehungen des Motors|Umdrehungen der Räder|Anzahl der Gänge|Druck in den Reifen
+3|Wie heisst der Strich am Schiffsrumpf, der die erlaubte Beladung zeigt?|Plimsoll-Marke|Beaufort-Marke|Knotenmarke|Mercator-Marke
+3|Wie heisst die Technik, mit der ein Zug beim Bremsen Strom zurückspeist?|Rekuperation|Kondensation|Induktion|Resonanz
+3|Womit blamierte das Turbinenschiff «Turbinia» 1897 die britische Marine?|Es fuhr ihr davon|Es rammte ihr Flaggschiff|Es blockierte den Hafen|Es sank vor der Königin
+1|Was wandelt eine Solarzelle in Strom um?|Licht|Wind|Schall|Regen
+1|Was treibt ein Windrad an?|Bewegte Luft|Warmes Wasser|Sonnenlicht|Erdwärme
+2|Was macht ein Pumpspeicherkraftwerk mit überschüssigem Strom?|Wasser bergauf pumpen|Wasser zum Kochen bringen|Batterien vergraben|Eis herstellen
+2|Was wird auf der Stromrechnung in Kilowattstunden angegeben?|Energie|Spannung|Stromstärke|Widerstand
+3|Welches Element steckt als Brennstoff in den meisten Kernkraftwerken?|Uran|Radium|Polonium|Blei
+3|Was verschmilzt in der Sonne zu Helium?|Wasserstoff|Sauerstoff|Kohlenstoff|Lithium
+1|Welches Gerät braucht zum Betrieb am meisten Leistung?|Wasserkocher|LED-Lampe|Handy-Ladegerät|Radiowecker
+3|Woraus kochte Hennig Brand literweise den Phosphor, als er Gold suchte?|Aus Urin|Aus Rotwein|Aus Ochsenblut|Aus Seewasser
+3|Was wollte William Perkin herstellen, als er 1856 versehentlich violetten Farbstoff bekam?|Chinin|Aspirin|Dynamit|Seife
+2|Was verlor der dänische Astronom Tycho Brahe in einem Duell?|Ein Stück der Nase|Ein Ohr|Den linken Daumen|Einen Fuss
+3|Was tropft in Brisbane seit 1927 so langsam, dass es nur etwa alle zehn Jahre fällt?|Pech|Honig|Glas|Quecksilber
+3|Welcher Süssstoff wurde entdeckt, weil ein Chemiker sich vor dem Essen nicht die Hände wusch?|Saccharin|Stevia|Xylit|Agavensirup
+2|Wie viele Dezibel mehr bedeuten zehnmal so viel Schallleistung?|10|1|100|1000
+2|Was misst man mit einem Hygrometer?|Luftfeuchtigkeit|Blutdruck|Erdbeben|Höhe über Meer
+2|Was gibt die Einheit Karat bei Diamanten an?|Gewicht|Reinheit|Härte|Farbe
+2|Was gibt die Karatzahl bei Gold an?|Reinheit|Gewicht|Alter|Glanz
+3|Wie viele Gramm wiegt ein Karat bei Edelsteinen?|0,2|1|2|10
+2|Wie viele Kilometer pro Stunde schafft ein Schiff mit 10 Knoten ungefähr?|18,5|10|6,2|36
+3|Woran war das Kilogramm bis 2019 festgemacht?|An einem Metallzylinder bei Paris|An einem Wasserkrug in London|An einem Goldbarren in Bern|An einem Felsblock in Rom
+3|Wofür steht die Vorsilbe «Nano»?|Ein Milliardstel|Ein Millionstel|Ein Tausendstel|Ein Billionstel
+2|Welche Vorsilbe steht für eine Million?|Mega|Giga|Kilo|Tera
+2|Wie viele Zentimeter hat ein Zoll?|2,54|1,61|3,05|5,08
+2|Wie viele Zentiliter sind ein Deziliter?|10|100|1|1000
+1|Wie viele Gramm hat ein Pfund, wie man es am Schweizer Marktstand meint?|500|100|250|1000
+1|Mit welcher Einheit gibt man die Bildschirmgrösse eines Fernsehers meistens an?|Zoll|Liter|Watt|Kilogramm
+1|Was braucht ein Feuer neben Brennstoff und Hitze?|Sauerstoff|Stickstoff|Dunkelheit|Wasser
+1|Was macht ein Magnet mit einem Aluminiumlöffel?|Er zieht ihn nicht spürbar an|Er lässt ihn schmelzen|Er färbt ihn schwarz|Er hält ihn bombenfest
+1|Wie heisst das Netz, mit dem sich das Handy über Satelliten orten kann?|GPS|SMS|PDF|DVD
+1|Welches Fahrzeug brachte die Astronauten bei den Apollo-Missionen ins All?|Eine Rakete|Ein Spaceshuttle|Ein Heissluftballon|Ein Segelflugzeug
+1|Womit schreibt man einen Text am Computer klassischerweise?|Mit der Tastatur|Mit dem Drucker|Mit dem Lautsprecher|Mit dem Router
+1|Was passiert mit einem Schoggistängeli im heissen Auto?|Es schmilzt|Es gefriert|Es verdampft|Es wird härter
+1|Was macht eine Wärmepumpe im Haus?|Sie heizt|Sie wäscht|Sie lüftet den Keller aus|Sie filtert Regenwasser
+1|Wie heisst der Beruf, bei dem man Programme für Computer schreibt?|Programmierer|Elektriker|Optiker|Typograf
+1|Was zeigt eine Wasserwaage an?|Ob etwas gerade steht|Wie schwer Wasser ist|Wie tief ein See ist|Ob Wasser sauber ist
+1|Welcher Verkehr fährt auf Schienen?|Das Tram|Die Fähre|Der Trolleybus|Das Postauto
+2|Was hat ein Trolleybus auf dem Dach, das einem normalen Bus fehlt?|Stangen zur Fahrleitung|Einen Kamin|Ein Windrad|Einen Wassertank
+2|Was passiert mit einem Ballon, den man in den Tiefkühler legt?|Er schrumpft|Er wächst|Er platzt sofort|Er wird leitfähig
+3|Wie viele Möglichkeiten hat ein vierstelliger Zahlencode mit den Ziffern 0 bis 9?|10’000|1’000|9’999|40
+3|Welcher Zug schwebt in Schanghai mit Magneten über der Strecke?|Transrapid|Shinkansen|TGV|Eurostar
 `);
 fragen('blitz','wissen',`
 1|Welcher Himmelskörper umkreist die Erde alle rund 27 Tage?|Mond
@@ -188,6 +352,48 @@ fragen('blitz','wissen',`
 3|Welche Kraft hält ein Flugzeug in der Luft?|Auftrieb
 2|Wie heisst das Metall mit dem Zeichen Al?|Aluminium
 2|Wie heisst der Planet zwischen Erde und Jupiter?|Mars
+1|Welches Gerät druckt Gegenstände Schicht für Schicht?|3D-Drucker
+1|Wie heisst der Schutzanzug, den man beim Ausstieg ins All trägt?|Raumanzug
+1|Wie heisst die Rechnungsart, bei der man etwas zusammenzählt?|Addition (Addieren)
+1|Wie nennt man einen Schirm, der Springer sanft zur Erde bringt?|Fallschirm
+1|Welcher Knopf auf dem Computer erzeugt den Abstand zwischen zwei Wörtern?|Leertaste
+3|Wie heisst das Phänomen, wenn eine Brücke im Takt der Schritte immer stärker schwingt?|Resonanz
+1|Welches Gerät macht aus Papierseiten Bilddateien?|Scanner
+1|Welches Teil einer Lokomotive holt den Strom aus der Fahrleitung?|Stromabnehmer (Pantograf)
+1|Welche Zahl ergibt mit jeder anderen multipliziert immer null?|Null
+1|Wie heisst die freie Enzyklopädie im Internet, bei der alle mitschreiben dürfen?|Wikipedia
+2|Wie heisst der Übergang von gasförmig zu flüssig?|Kondensieren (Kondensation)
+2|Wie heisst ein Stoff, der eine Reaktion beschleunigt, ohne selbst verbraucht zu werden?|Katalysator
+2|Wie heisst der Punkt beim Hebel, um den sich alles dreht?|Drehpunkt
+2|Welche Kraft drückt uns im Karussell scheinbar nach aussen?|Fliehkraft (Zentrifugalkraft)
+2|Welches Gerät macht mit Hilfe von Schallwellen die Tiefe unter dem Schiff messbar?|Echolot (Sonar)
+2|Wie heisst ein Fahrzeug, das Benzin- und Elektromotor kombiniert?|Hybrid
+2|Wie heisst der Himmelskörper mit Schweif, der wie ein schmutziger Schneeball aufgebaut ist?|Komet
+2|Wie nennt man ein Loch, das ein Meteorit in den Boden schlägt?|Krater
+2|Wie heisst der Gürtel aus Gesteinsbrocken zwischen Mars und Jupiter?|Asteroidengürtel
+2|Wie heisst eine Rechenvorschrift, die Schritt für Schritt zur Lösung führt?|Algorithmus
+2|Wie heisst der Fachbegriff für die Ziffernsumme einer Zahl?|Quersumme
+2|Wie nennt man eine Zahl, die vorwärts und rückwärts gleich ist, etwa 1331?|Palindrom (Zahlenpalindrom)
+2|Wie heisst das Ergebnis einer Multiplikation?|Produkt
+2|Wie heisst die Zahl unter dem Bruchstrich?|Nenner
+2|Wie heisst ein Winkel von weniger als 90 Grad?|Spitzer Winkel
+2|Wie heisst ein Körper mit quadratischem Boden und vier Dreiecken, die oben zusammenlaufen?|Pyramide
+2|Welches weisse Pulver bindet als Alternative zu Weizenmehl eine Sauce und stammt oft vom Mais?|Stärke (Maizena)
+2|Wie heisst die Raketenfirma, die Jeff Bezos gründete?|Blue Origin
+2|Wie heisst die russische Raumstation, die 2001 kontrolliert abstürzte?|Mir
+2|Wie heisst das Raumfahrtprogramm der NASA, das nach Apolls Zwillingsschwester benannt ist?|Artemis
+3|Wie heisst der Punkt, an dem ein Planet der Sonne am nächsten ist?|Perihel
+3|Wie heisst der Zahlenraum mit der Basis 16, den Informatiker gern nutzen?|Hexadezimalsystem
+3|Welches Element trägt das Symbol Sn?|Zinn
+3|Welche Einheit misst den Lichtstrom einer Lampe?|Lumen
+3|Mit welcher Einheit gibt man den Luftdruck im Wetterbericht meistens an?|Hektopascal
+3|Wie heisst die Einheit für elektrische Ladung?|Coulomb
+3|Wie nennt man eine astronomische Strecke von rund 3,26 Lichtjahren?|Parsec
+3|Wie heisst die Wissenschaft von den tiefen Temperaturen?|Kryotechnik (Kryogenik)
+3|Wie heisst ein Quadrat aus Zahlen, bei dem jede Zeile, Spalte und Diagonale gleich viel ergibt?|Magisches Quadrat
+3|Wie heisst der schwarze Kasten, in dem Flugdaten aufgezeichnet werden und der eigentlich orange ist?|Blackbox (Flugschreiber)
+3|Wie hiess das Überschallflugzeug von Briten und Franzosen?|Concorde
+2|Wie heisst die Bewegungsenergie mit dem Fachwort?|Kinetische Energie
 `);
 fragen('echt','wissen',`
 n|Blitze schlagen nie zweimal am gleichen Ort ein.|Das Empire State Building trifft es rund 20 bis 25 Mal im Jahr.
@@ -201,6 +407,21 @@ n|Wasser leitet Strom nur, wenn es warm ist.|Entscheidend sind gelöste Salze. G
 j|Man kann Diamanten verbrennen.|Sie bestehen aus Kohlenstoff und werden mit genug Hitze und Sauerstoff zu CO₂.
 j|Auf dem Mond sind die Fussspuren von 1969 noch da.|Es gibt weder Wind noch Regen, die sie verwischen.
 n|In der Raumstation ISS gibt es keine Schwerkraft.|Dort wirken noch rund 90 Prozent davon. Die Station fällt ständig um die Erde herum.
+n|Das World Wide Web und das Internet sind dasselbe.|Falsch. Das Web ist nur ein Dienst im Internet und gut zwanzig Jahre jünger als dessen Anfänge.
+n|Essen aus der Mikrowelle wird ein klein wenig radioaktiv.|Falsch. Mikrowellen bringen vor allem Wassermoleküle in Bewegung. Ist das Gerät aus, ist auch die Strahlung weg.
+n|Thomas Edison baute die allererste elektrische Glühlampe.|Falsch. Schon Jahrzehnte vor ihm brachten andere Drähte zum Glühen. Er machte die Lampe alltagstauglich.
+j|Beim Start von Apollo 12 schlug zweimal der Blitz in die Rakete ein.|Stimmt. Die Anzeigen spielten verrückt, geflogen wurde trotzdem, und zwar bis auf den Mond.
+j|Im Januar ist die Erde der Sonne näher als im Juli.|Stimmt, um rund fünf Millionen Kilometer. Kalt ist es bei uns trotzdem, weil die Erdachse schräg steht.
+j|Ein Liter Wasser und ein Liter reiner Alkohol ergeben zusammen weniger als zwei Liter.|Stimmt. Die Teilchen rücken zusammen, am Ende fehlen einige Zentiliter.
+j|Ein gut gemischtes Jasskartenspiel mit 36 Karten lag so vermutlich noch nie in dieser Reihenfolge.|Stimmt. Es gibt eine Zahl mit 42 Stellen an Möglichkeiten. So viel wurde noch nie gejasst.
+j|Könnte man ein Blatt Papier 42-mal falten, reichte der Stapel bis zum Mond.|Stimmt rechnerisch. Bei 0,1 Millimetern Dicke kommen rund 440’000 Kilometer heraus.
+j|Die erste Computermaus steckte in einem Gehäuse aus Holz.|Stimmt. Sie entstand in den 1960ern im Team von Douglas Engelbart und hatte nur einen Knopf.
+j|0,999… mit unendlich vielen Neunen ist genau gleich 1.|Stimmt. Ein Drittel ist 0,333…, und dreimal ein Drittel ist nun mal 1.
+j|Der erste Text, der als SMS verschickt wurde, war ein Weihnachtsgruss.|Stimmt. 1992 schickte Neil Papworth «Merry Christmas» an ein Handy von über zwei Kilo.
+n|Die NASA gab Millionen für einen Weltraumstift aus, während die Sowjets Bleistifte nahmen.|Falsch. Die Firma Fisher entwickelte ihn auf eigene Kosten, und auch die Sowjets kauften ihn.
+n|Naturdiamanten sind einfach stark zusammengepresste Steinkohle.|Falsch. Die meisten entstanden tief im Erdmantel und sind viel älter als die ersten Landpflanzen.
+n|Mit 100 km/h ist der Bremsweg genau doppelt so lang wie mit 50 km/h.|Falsch. Doppeltes Tempo bedeutet bei gleicher Bremsung den vierfachen Bremsweg.
+n|Nach fünfmal Rot beim Roulette ist Schwarz deutlich wahrscheinlicher.|Falsch. Die Kugel hat kein Gedächtnis. Der Irrtum heisst Spielerfehlschluss.
 `);
 fragen('bluff','wissen',`
 Worin entdeckte Alexander Fleming 1928 das Penicillin?|In einer verschimmelten Laborschale|In altem Brot;In einem Mäusekäfig;In einer Suppe;In einem nassen Schuh|Alexander Fleming kam aus den Ferien zurück und fand Schimmel in seinen Kulturen.
@@ -213,6 +434,18 @@ Wonach ist die Programmiersprache Python benannt?|Nach einer Komikertruppe|Nach 
 Was klebte 1947 im Logbuch eines Computers als «erster echter Bug»?|Eine Motte|Eine Spinne;Ein Kaugummi;Ein Käfer;Eine Fliege|Das Wort Bug für Fehler war aber schon älter.
 Was baute Benjamin Franklin neben dem Blitzableiter?|Schwimmflossen für die Hände|Ein U-Boot;Ein Fahrrad;Einen Heissluftballon;Eine Schreibmaschine|Er schwamm schon als Junge für sein Leben gern.
 Womit bekämpft man in Kaliforniens Stauseen Verdunstung und schlechtes Wasser?|Mit schwarzen Plastikbällen|Mit Seerosen;Mit Öl;Mit Segeltüchern;Mit Eisblöcken|2015 rollten in Los Angeles 96 Millionen davon ins Wasser.
+Welches Geräusch schickte die NASA 1977 auf der goldenen Schallplatte der Voyager-Sonden ins All?|Einen Kuss|Einen Rülpser;Ein Schnarchen;Einen Schluckauf;Ein Niesen|Gute Kussgeräusche waren schwer aufzunehmen. Am Ende war es ein Kuss auf die Wange von Ann Druyan.
+Was schmuggelte Astronaut John Young 1965 in der Raumkapsel Gemini 3 ins All?|Ein Sandwich mit Fleisch|Ein Fläschchen mit Whisky;Ein Foto von Elvis;Ein Kartenspiel mit Pin-ups;Ein Glas mit Essiggurken|Es war ein Corned-Beef-Sandwich. Wegen der Brösel gab es danach sogar Ärger in der Politik.
+Womit legte eine 75-jährige Georgierin 2011 das Internet in Armenien lahm?|Mit einem Spaten|Mit einem Drachen;Mit einem Traktor;Mit einem Föhn;Mit einer Ziege|Laut Behörden suchte sie nach Altmetall und kappte dabei ein Glasfaserkabel. Sie bestritt es.
+Was übertrug 2009 in Südafrika Daten schneller als die Internetleitung?|Eine Brieftaube|Ein Windhund;Ein Marathonläufer;Ein Postbote auf dem Velo;Ein Papierflieger|Taube Winston trug einen 4-GB-Speicher rund 80 Kilometer weit. Die Leitung schaffte derweil etwa 4 Prozent.
+Wie versteckte George de Hevesy zwei goldene Nobelpreismedaillen vor den Nazis?|Er löste sie auf|Er backte sie ein;Er verschluckte sie;Er malte sie an;Er vergrub sie|Sie standen als Säurelösung im Regal. Nach dem Krieg wurden aus dem Gold neue Medaillen geprägt.
+Was hielten zwei Forscher zuerst für die Ursache des Rauschens, das vom Urknall stammt?|Taubendreck|Kaffeeflecken;Mäusenester;Kaugummi;Spinnweben|Penzias und Wilson putzten ihre Antenne gründlich. Das Rauschen blieb, dafür gab es 1978 den Nobelpreis.
+Was konnten zwei Pferdegespanne bei Otto von Guericke nicht auseinanderziehen?|Zwei luftleere Halbkugeln|Zwei verleimte Holzbretter;Zwei gefrorene Seile;Zwei verkeilte Kutschen;Zwei magnetische Hufeisen|Der Luftdruck presste sie zusammen. Kaum strömte Luft hinein, fielen sie von selbst auseinander.
+Wen machte der spätere Nobelpreisträger Andre Geim zum Mitautor einer Physikstudie?|Seinen Hamster|Seinen Coiffeur;Seine Kaffeemaschine;Seinen Papagei;Seinen Pizzaboten|Er steht dort als «H.A.M.S. ter Tisha».
+Was meldet der scherzhafte Internet-Fehlercode 418?|Ich bin eine Teekanne|Ich bin gerade schwimmen;Ich habe keine Lust;Ich suche meine Brille;Ich bin ein Toaster|Der Code stammt aus einem Aprilscherz von 1998 über Kaffeemaschinen am Netz.
+Womit zogen Forscher hauchdünnes Graphen von einem Graphitstück ab?|Mit Klebeband|Mit Zahnseide;Mit Kaugummi;Mit einer Pinzette;Mit einem Käsehobel|Andre Geim und Konstantin Novoselov bekamen für ihre Arbeit an Graphen 2010 den Nobelpreis.
+Was wollte die US-Luftwaffe Ende der 1950er im geheimen «Projekt A119» prüfen?|Eine Atombombe auf dem Mond|Eine Kaserne unter dem Meer;Einen Panzer aus Eis;Einen Regenmacher für Moskau;Eine Startbahn auf dem Nordpol|Die Explosion hätte Stärke zeigen sollen. Der Plan wurde nie ausgeführt.
+Wovon war die Steuerung von Hedy Lamarrs Torpedo-Patent abgeschaut?|Vom Selbstspielklavier|Vom Kuckucksuhrwerk;Vom Strickmuster;Vom Karussellmotor;Vom Orgelpfeifenspiel|Mitentwickler George Antheil war Komponist. Das Patent nutzt 88 Frequenzen, so viele wie Klaviertasten.
 `);
 fragen('bust','wissen',`
 Wie viele Kilometer ist der Mond im Schnitt von der Erde entfernt?|384400|Kilometer|1.6|Alle anderen Planeten würden nebeneinander knapp dazwischen passen.
@@ -223,4 +456,31 @@ Wie viele Kilometer Durchmesser hat die Erde am Äquator?|12756|Kilometer|1.5|Vo
 Wie viele Menschen betraten bis 2025 den Mond?|12|Menschen|1.5|Alle zwischen 1969 und 1972.
 Bei wie viel Grad Celsius schmilzt Gold?|1064|Grad|1.6|Eisen braucht rund 1540 Grad.
 Wie viele Minuten braucht die Raumstation ISS für eine Erdumrundung?|92|Minuten|1.7|Die Besatzung sieht darum rund 16 Sonnenaufgänge am Tag.
+Wie viele Meter hoch war die Mondrakete Saturn V?|111|Meter|1.4|Sie war höher als ein Haus mit 30 Stockwerken.
+Wie viele Tonnen wog der Computer ENIAC von 1945 ungefähr?|27|Tonnen|1.8|Er füllte einen ganzen Raum und arbeitete mit rund 18’000 Röhren.
+Wie viele km/h schaffte der Benz Patent-Motorwagen von 1886 ungefähr?|16|km/h|1.5|Auf dem Velo hängt man das erste Auto von Carl Benz also locker ab.
+Wie oft würde die Erde vom Volumen her in die Sonne passen?|1300000|Mal|2|Die Sonne ist im Durchmesser rund 109-mal so gross wie die Erde.
+Bei wie viel Grad Celsius schmilzt Wolfram?|3422|Grad Celsius|1.3|Kein anderes Metall hält so lange durch. Darum steckte es in Glühbirnen.
+Wie viele Kilo wiegt ein Kubikmeter Gold?|19300|Kilogramm|1.6|Schon ein Milchkarton voll Gold wiegt über 19 Kilo.
+Wie viele Gramm wiegt ein Kubikmeter Luft auf Meereshöhe ungefähr?|1200|Gramm|1.8|In einem normalen Wohnzimmer schwebt also mehr Luft, als viele tragen möchten.
+Wie viele Stunden dauert ein Tag auf dem Jupiter ungefähr?|10|Stunden|1.3|Der grösste Planet dreht sich am schnellsten. Er ist deshalb sichtbar abgeplattet.
+Wie viele Mal käme Licht in einer Sekunde rund um die Erde?|7.5|Mal|1.4|Es legt fast 300’000 Kilometer pro Sekunde zurück.
+Wie viele Kilometer pro Sekunde braucht es, um der Erdanziehung ganz zu entkommen?|11.2|km pro Sekunde|1.5|Das sind gut 40’000 km/h. Man nennt es Fluchtgeschwindigkeit.
+Wie viele Watt entsprechen einer Pferdestärke?|735|Watt|1.3|Ein echtes Pferd kann kurzzeitig ein Vielfaches davon leisten.
+In welchem Jahr wurde die erste .com-Adresse registriert?|1985|Jahr|1.003|Es war symbolics.com, Jahre bevor es das World Wide Web gab.
+Wie viele Kilometer fährt ein Auto mit 90 km/h in 10 Minuten?|15|Kilometer|1.2|Pro Minute sind das genau anderthalb Kilometer.
+Man legt 1 Reiskorn aufs erste Schachfeld und verdoppelt immer. Wie viele liegen auf Feld 20?|524288|Körner|2|Auf dem letzten Feld wären es über neun Trillionen.
+`);
+fragen('top','wissen',`
+n|Alle 12 Menschen, die auf dem Mond standen|Neil Armstrong=Armstrong;Buzz Aldrin=Aldrin;Pete Conrad=Conrad;Alan Bean=Bean;Alan Shepard=Shepard;Edgar Mitchell=Mitchell;David Scott=Scott;James Irwin=Irwin;John Young=Young;Charles Duke=Duke;Eugene Cernan=Cernan;Harrison Schmitt=Schmitt|Alle waren zwischen 1969 und 1972 dort. Schmitt war der einzige ausgebildete Geologe.
+n|Die 7 Basiseinheiten des internationalen Einheitensystems|Meter;Kilogramm=Kilo;Sekunde;Ampere;Kelvin;Mol;Candela|Aus diesen sieben lassen sich alle anderen SI-Einheiten ableiten.
+n|Die 5 Space Shuttles, die ins All flogen|Columbia;Challenger;Discovery;Atlantis;Endeavour|Die Enterprise war nur ein Testgerät und kam nie ins All.
+n|Die 6 natürlich vorkommenden Edelgase|Helium;Neon;Argon;Krypton;Xenon;Radon|Edel heissen sie, weil sie kaum mit anderen Stoffen reagieren.
+j|Die 5 häufigsten Elemente der Erdkruste nach Masse|Sauerstoff;Silizium=Silicium;Aluminium;Eisen;Kalzium=Calcium|Fast die Hälfte der Kruste ist Sauerstoff, fest gebunden im Gestein.
+`);
+fragen('werbinich','wissen',`
+Bauwerk|Internationale Raumstation|Seit November 2000 ist sie durchgehend bewohnt.|Mein erstes Modul kam 1998 an seinen Platz.|Meine Aussichtskuppel hat sieben Fenster.|Bei mir geht die Sonne etwa sechzehnmal am Tag auf.|Man sieht mich nachts als hellen Punkt vorbeiziehen.|Astronauten wohnen in mir, rund 400 Kilometer über der Erde.
+Person|Nikola Tesla|Er starb 1943 verarmt in einem New Yorker Hotel.|Ich kam 1856 im heutigen Kroatien zur Welt.|In New York kümmerte ich mich liebevoll um Tauben.|In Colorado Springs liess ich künstliche Blitze zucken.|Ich machte mich für den Wechselstrom stark.|Eine Elektroautomarke trägt meinen Nachnamen.
+Ding|Quecksilber|Das Symbol Hg kommt vom griechisch-lateinischen «hydrargyrum», also flüssiges Silber.|Mein Symbol passt überhaupt nicht zu meinem deutschen Namen.|Eine Eisenkugel schwimmt auf mir.|Auf Englisch heisse ich wie ein Planet.|Ich bin giftig und stand früher im Fieberthermometer.|Ich bin das Metall, das bei Zimmertemperatur flüssig ist.
+Ding|Die Null|In Indien rechnete man schon im 7. Jahrhundert mit ihr nach festen Regeln.|Bei den römischen Zahlen sucht man mich vergeblich.|Ich bin gerade, obwohl viele daran zweifeln.|Durch mich darf man nicht teilen.|Wer mich addiert, hat nachher gleich viel wie vorher.|Beim Countdown komme ich ganz am Schluss.
 `);

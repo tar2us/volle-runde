@@ -205,6 +205,189 @@ fragen('quiz','musik',`
 2|Aus welchem Land kommt der Flamenco?|Spanien|Portugal|Mexiko|Argentinien
 2|Aus welchem Land kommt der Fado?|Portugal|Spanien|Brasilien|Italien
 2|Aus welchem Land kommt der Samba?|Brasilien|Kuba|Argentinien|Kolumbien
+1|Wofür stehen die vier Buchstaben im Namen ABBA?|Für die Vornamen|Für die Heimatorte|Für die Sternzeichen|Für vier Tonarten
+2|Nach wem ist die Band Jethro Tull benannt?|Nach einem Pionier der Landwirtschaft|Nach einem Piraten der Karibik|Nach einem Boxer aus London|Nach einem Kapitän der Titanic
+3|Wer war Leonard Skinner, der Namensgeber von Lynyrd Skynyrd?|Ein Turnlehrer der Musiker|Ein Sheriff in Alabama|Ein Whiskeybrenner|Ein Bluessänger
+2|Was ist ein UB40, nach dem sich die britische Band benannte?|Ein Formular für Arbeitslose|Ein deutsches U-Boot|Eine Londoner Buslinie|Ein Gitarrenverstärker
+2|Woher hat die Band Black Sabbath ihren Namen?|Von einem Horrorfilm|Von einem Bier|Von einer Kirche|Von einem Rennpferd
+3|Nach wem ist Pink Floyd benannt?|Nach zwei Bluesmusikern|Nach zwei Farbtönen|Nach zwei Katzen|Nach zwei Kunstlehrern
+2|Als was bezeichneten Piloten im Zweiten Weltkrieg «Foo Fighters»?|Rätselhafte Lichter am Himmel|Feindliche Fallschirmspringer|Besonders dichte Wolken|Defekte Bordkanonen
+3|Aus welchem Roman von Charles Dickens stammt der Name der Band Uriah Heep?|David Copperfield|Oliver Twist|Grosse Erwartungen|Bleak House
+3|Von welchem Autor stammt das Buch, das The Doors zu ihrem Namen inspirierte?|Aldous Huxley|George Orwell|Jack Kerouac|Ernest Hemingway
+2|Auf welchem Gerät soll die Schwester der Brüder Young das Kürzel AC/DC entdeckt haben?|Nähmaschine|Waschmaschine|Rasenmäher|Toaster
+3|Bei welcher Arbeit entstand der Bandname Nickelback?|Beim Herausgeben von Wechselgeld|Beim Verlegen von Bahnschienen|Beim Polieren von Autofelgen|Beim Sortieren von Altmetall
+3|Aus einem Song welches Musikers haben die Simple Minds ihren Namen?|David Bowie|Bob Dylan|Lou Reed|Iggy Pop
+2|Was war «Dépêche Mode», bevor sich die Synthie-Band so nannte?|Eine französische Modezeitschrift|Ein Pariser Nachtclub|Ein belgischer Eilzug|Ein Parfüm von Chanel
+3|Die Band Duran Duran heisst nach einer Figur aus welchem Film?|Barbarella|Metropolis|Blade Runner|Uhrwerk Orange
+2|Unter welchem Namen begann John Lennons Schulband, aus der die Beatles wurden?|The Quarrymen|The High Numbers|The Detours|The Hollies
+3|Wie hiess die Band von Brian May und Roger Taylor vor Queen?|Smile|Larry Lurex|Mud|Genesis
+3|Wie hiess Tokio Hotel, bevor die Band berühmt wurde?|Devilish|Black Tokyo|Monsun|Panik
+1|Aus welcher Stadt kommt die Band Züri West?|Bern|Zürich|Basel|Winterthur
+2|Was war ein «Patent Ochsner», bevor sich eine Berner Band so nannte?|Ein Kehrichtkübel|Ein Büchsenöffner|Ein Melkstuhl|Ein Taschenmesser
+3|Aus welcher Stadt stammt die Band Hecht mit Sänger Stefan Buck?|Luzern|Chur|Biel|Schaffhausen
+2|Welche Berner Band besang den «Louenesee»?|Span|Stop the Shoppers|Lovebugs|Mash
+3|In welcher Stadt kam der Rapper Stress zur Welt?|Tallinn|Riga|Warschau|Belgrad
+2|Wessen Mundartlied «Hemmige» wurde durch Stephan Eicher auch in Frankreich bekannt?|Mani Matter|Polo Hofer|Endo Anaconda|Büne Huber
+1|Welchen Beruf lernte DJ Bobo, bevor er zum Popstar wurde?|Bäcker-Konditor|Coiffeur|Automechaniker|Schreiner
+2|Nach welchem Lied der Band Mash ist ein Schweizer Mundart-Musical benannt?|Ewigi Liebi|Alperose|Rosalie|Bring en hei
+2|Welches Instrument ist der Star im Eurovisions-Lied «Swiss Lady» von 1977?|Alphorn|Hackbrett|Schwyzerörgeli|Trommel
+3|Was war an den vier Eurovisions-Auftritten von Peter, Sue & Marc einzigartig?|Vier verschiedene Sprachen|Vier Siege in Folge|Vier verschiedene Länder|Vier Lieder ohne Text
+3|Wie hiess die Gruppe, die 1969 mit «Grüezi wohl, Frau Stirnimaa!» berühmt wurde?|Minstrels|Rumpelstilz|Les Sauterelles|Trio Eugster
+2|Wer komponierte «O mein Papa» und die «Zäller Wiehnacht»?|Paul Burkhard|Artur Beul|Othmar Schoeck|Pepe Lienhard
+3|Aus welchem Land stammt Krokus-Sänger Marc Storace?|Malta|Italien|Zypern|Griechenland
+3|In welcher Sprache singt die Schweizer Metalband Eluveitie viele ihrer Lieder?|Gallisch|Latein|Isländisch|Esperanto
+2|Welche Castingshow gewann Beatrice Egli 2013?|Deutschland sucht den Superstar|The Voice of Germany|Popstars|MusicStar
+2|Mit welchem Lied trat Zoë Më 2025 in Basel für die Schweiz am Eurovision an?|Voyage|The Code|Tout l’univers|She Got Me
+2|Welcher Schweizer sang den Fussball-Hit «Bring en hei»?|Baschi|Bligg|Ritschi|Marc Sway
+3|In welcher Stadt wurde das Blechinstrument Hang erfunden?|Bern|Genf|Port of Spain|Freiburg im Breisgau
+2|Wie spielt man das Hackbrett in der Appenzeller Streichmusik?|Mit leichten Schlägeln|Mit einem Bogen|Mit einem Blasebalg|Mit einer Kurbel
+3|Wie heisst der Naturjodel in Appenzell Ausserrhoden?|Zäuerli|Büchel|Schottisch|Ländler
+2|Aus welchem Holz werden Schweizer Alphörner meistens gebaut?|Fichte|Eiche|Buche|Kirschbaum
+1|Wie heisst die absichtlich schräge Blasmusik an der Fasnacht?|Guggenmusik|Ländlermusik|Harmoniemusik|Streichmusik
+2|Welches Instrument gehört am Basler Morgestraich fest zur Trommel?|Piccolo|Trompete|Dudelsack|Klarinette
+2|Wo treffen sich die Fans des OpenAir St. Gallen?|Im Sittertobel|Auf dem Säntis|Im Kybunpark|Auf der Schwägalp
+2|Welche Musikrichtung machte das Openair Frauenfeld gross?|Hip-Hop|Volksmusik|Klassik|Country
+2|Welcher Architekt entwarf das KKL in Luzern mit seinem Konzertsaal?|Jean Nouvel|Mario Botta|Peter Zumthor|Renzo Piano
+3|Welchen Beruf hatte Alberik Zwyssig, der Komponist des Schweizerpsalms?|Mönch|Offizier|Käser|Uhrmacher
+2|Um welche unglücklich Verliebte geht es im Guggisberglied?|Vreneli|Heidi|Trudi|Gritli
+3|An welchen Feldzug erinnert das Beresinalied?|Napoleons Russlandfeldzug|Schlacht bei Marignano|Sonderbundskrieg|Suworows Alpenübergang
+3|Unter welchem Namen wurde Emilie Welti als Sängerin bekannt?|Sophie Hunger|Heidi Happy|Anna Rossinelli|Steff la Cheffe
+1|Welche Zürcher Technoparty zieht jeden Sommer rund ums Seebecken?|Street Parade|Sechseläuten|Knabenschiessen|Züri Fäscht
+3|Warum verlassen in Haydns «Abschiedssinfonie» die Musiker nach und nach die Bühne?|Sie wollten endlich heim|Der Saal brannte|Das Geld war alle|Der König schlief
+2|Wem wollte Beethoven seine Sinfonie «Eroica» zuerst widmen?|Napoleon Bonaparte|Friedrich dem Grossen|Johann Wolfgang von Goethe|Katharina der Grossen
+2|Wer schrieb das Gedicht zu Beethovens «Ode an die Freude»?|Friedrich Schiller|Johann Wolfgang von Goethe|Heinrich Heine|Joseph von Eichendorff
+2|Von wem ist die Sinfonie, die man die «Unvollendete» nennt?|Franz Schubert|Johannes Brahms|Robert Schumann|Felix Mendelssohn
+2|Welchen Fluss vertonte Bedřich Smetana?|Moldau|Donau|Rhein|Wolga
+2|Welches Instrument spielt in «Peter und der Wolf» die Ente?|Oboe|Querflöte|Fagott|Trompete
+2|Welches Instrument schlägt in Ravels «Boléro» stur immer denselben Rhythmus?|Kleine Trommel|Pauke|Triangel|Kastagnetten
+2|In welcher Stadt steht das Festspielhaus, das Richard Wagner für seine Opern bauen liess?|Bayreuth|Salzburg|Leipzig|Dresden
+2|Aus welcher Theatermusik stammt Mendelssohns berühmter Hochzeitsmarsch?|Ein Sommernachtstraum|Romeo und Julia|Der Sturm|Viel Lärm um nichts
+2|Welches Insekt machte Nikolai Rimski-Korsakow musikalisch unsterblich?|Hummel|Grille|Mücke|Libelle
+2|Welchen Beruf hat Papageno in der «Zauberflöte»?|Vogelfänger|Müller|Nachtwächter|Fischer
+2|Was ist Figaro im «Barbier von Sevilla» von Beruf?|Friseur|Schneider|Koch|Gärtner
+3|In was für einer Fabrik arbeitet Carmen in Bizets Oper?|Tabakfabrik|Seifenfabrik|Glasfabrik|Hutfabrik
+3|In welcher Stadt spielt Puccinis Oper «Tosca»?|Rom|Venedig|Neapel|Florenz
+2|Aus welcher Oper stammt die Arie «Nessun dorma»?|Turandot|La Traviata|Rigoletto|Tosca
+2|Zu welchem Anlass sangen die Drei Tenöre 1990 erstmals gemeinsam in Rom?|Fussball-WM|Papstwahl|Olympische Spiele|Weltausstellung
+3|Wer komponierte den «Radetzky-Marsch»?|Johann Strauss (Vater)|Johann Strauss (Sohn)|Richard Strauss|Franz von Suppé
+2|Aus welcher Stadt stammte der Geigenbauer Antonio Stradivari?|Cremona|Verona|Genua|Bologna
+3|Wie hiess Klavierbauer Henry E. Steinway ursprünglich mit Nachnamen?|Steinweg|Steinmann|Steinwald|Steinhaus
+2|Was heisst «pizzicato» bei Streichern?|Gezupft|Gestrichen|Geflüstert|Gedämpft
+2|Was heisst «Allegro»?|Schnell und munter|Langsam und getragen|Sehr leise|Allmählich langsamer
+2|Nach welchem Ton stimmt ein Orchester üblicherweise?|A|C|F|G
+2|Welches Instrument gibt im Orchester üblicherweise den Stimmton an?|Oboe|Triangel|Pauke|Kontrabass
+2|Wie nennt man das Zeichen, bei dem ein Ton länger ausgehalten wird?|Fermate|Synkope|Triole|Vorschlag
+2|Wie heisst das virtuose Solo in einem Konzert, bei dem das Orchester schweigt?|Kadenz|Refrain|Rezitativ|Coda
+3|Welches Tasteninstrument klimpert in Tschaikowskis «Tanz der Zuckerfee»?|Celesta|Cembalo|Akkordeon|Orgel
+3|Welches Musikinstrument erfand Benjamin Franklin?|Glasharmonika|Banjo|Mundharmonika|Xylofon
+2|Welches elektronische Instrument spielt man, ohne es zu berühren?|Theremin|Keytar|Melodica|Hammondorgel
+3|Welche Tiere höhlen das Holz für traditionelle Didgeridoos aus?|Termiten|Spechte|Borkenkäfer|Koalas
+2|Worauf sitzt man beim Spielen eines Cajóns?|Auf dem Instrument|Auf einem Fass|Auf einem Pferdesattel|Auf dem Verstärker
+2|Aus welchem Land stammte Adolphe Sax, der Erfinder des Saxofons?|Belgien|USA|Schweiz|Österreich
+2|Zu welcher Instrumentenfamilie gehört das Saxofon?|Holzblasinstrumente|Blechblasinstrumente|Zupfinstrumente|Schlaginstrumente
+1|An welchem Blasinstrument zieht man einen langen Zug hin und her?|Posaune|Trompete|Waldhorn|Fagott
+3|Aus welchem Land stammt das Bandoneon, das Herz des Tangos?|Deutschland|Argentinien|Spanien|Uruguay
+3|Woraus wurden die ersten Steelpans in Trinidad gebaut?|Aus gebrauchten Metallbehältern|Aus alten Glocken|Aus Autotüren|Aus Schienenstücken
+1|Welche Form hat der Körper einer Balalaika?|Dreieckig|Rund|Sternförmig|Quadratisch
+3|Was bedeutet das hawaiische Wort «Ukulele» nach der bekanntesten Deutung?|Hüpfender Floh|Singende Welle|Kleine Palme|Lachender Vogel
+2|Womit ist ein Geigenbogen traditionell bespannt?|Rosshaar|Schafdarm|Seide|Menschenhaar
+1|Welches Lärminstrument prägte die Fussball-WM 2010 in Südafrika?|Vuvuzela|Kuhglocke|Trillerpfeife|Kazoo
+2|Welche deutsche Firma aus Trossingen wurde mit Mundharmonikas weltbekannt?|Hohner|Steinway|Bechstein|Sennheiser
+1|Wie heissen die kleinen Handklappern im Flamenco?|Kastagnetten|Maracas|Bongos|Zimbeln
+3|Wie heisst der Erfinder der bekanntesten frühen Synthesizer, dessen Name darauf steht?|Robert Moog|Leo Fender|Les Paul|Laurens Hammond
+2|Wie schnell dreht eine normale Langspielplatte?|33⅓-mal pro Minute|45-mal pro Minute|78-mal pro Minute|16-mal pro Minute
+3|Was lieferte den Schellack für alte Grammophonplatten?|Läuse|Muscheln|Kuhhörner|Baumharz
+2|Wo beginnt eine CD zu spielen?|Innen|Aussen|In der Mitte der Spur|An zufälliger Stelle
+2|Welche Firma stellte 1963 die Musikkassette vor?|Philips|Sony|Grundig|Panasonic
+2|In welchem Land wurde das Musikformat MP3 massgeblich entwickelt?|Deutschland|Japan|USA|Südkorea
+3|Welcher Song diente beim Entwickeln von MP3 immer wieder als Testmaterial?|Tom’s Diner|Sultans of Swing|Billie Jean|Sweet Dreams
+3|In welcher Branche arbeitete der Erfinder von Auto-Tune zuvor?|Ölsuche|Raumfahrt|Zahnmedizin|Waffenbau
+2|Welcher Hit machte 1998 den Auto-Tune-Effekt weltberühmt?|Believe|My Heart Will Go On|Baby One More Time|Music
+2|Mit welchem Videoclip startete MTV 1981?|Video Killed the Radio Star|Thriller|Take on Me|Money for Nothing
+1|Aus welchem Land stammt Spotify?|Schweden|USA|Finnland|Niederlande
+3|Wer erfand die flache Schallplatte und das Grammophon dazu?|Emil Berliner|Thomas Edison|Guglielmo Marconi|Alexander Graham Bell
+2|Welches Tier lauscht auf dem Logo von «His Master’s Voice» dem Grammophon?|Hund|Katze|Papagei|Affe
+3|Welche Firma baute den Drumcomputer TR-808?|Roland|Yamaha|Korg|Casio
+1|Welche App erkennt ein laufendes Lied mit dem Handymikrofon?|Shazam|Napster|Bandcamp|Audacity
+2|Welche Tauschbörse brachte ab 1999 die Musikindustrie zur Weissglut?|Napster|iTunes|MySpace|Deezer
+2|Für welchen Film wurde der griechische Tanz Sirtaki erfunden?|Alexis Sorbas|Mamma Mia!|Die Kanonen von Navarone|Der Koloss von Rhodos
+2|Aus welcher Region stammt die Polka?|Böhmen|Schottland|Andalusien|Bayern
+3|Welche Szene ahmt der Paso doble nach?|Einen Stierkampf|Einen Hahnenkampf|Eine Seefahrt|Eine Weinlese
+2|Bei welchen Olympischen Spielen war Breaking im Programm?|Paris 2024|Tokio 2020|Rio 2016|London 2012
+1|Bei welchem Tanz geht es rückwärts gebeugt unter einer Stange durch?|Limbo|Twist|Mambo|Foxtrott
+2|Aus welchem Land kommt der Cha-Cha-Cha?|Kuba|Brasilien|Argentinien|Mexiko
+2|Welcher Tanz ist nach einer Stadt in South Carolina benannt?|Charleston|Boogie-Woogie|Quickstep|Jive
+2|Welcher Sänger löste Anfang der 1960er-Jahre das Twist-Fieber aus?|Chubby Checker|Little Richard|Buddy Holly|Chuck Berry
+1|Wie heisst der Tanzschritt, bei dem Michael Jackson vorwärts zu gehen schien und rückwärts glitt?|Moonwalk|Robot|Shuffle|Spacewalk
+1|Welcher Partytanz des Duos Los del Río eroberte 1996 die Welt?|Macarena|Lambada|Gangnam Style|Ketchup-Song
+2|Wie viele Länder gewannen 1969 gleichzeitig den Eurovision Song Contest?|Vier|Zwei|Drei|Fünf
+1|Welches Land ausserhalb Europas ist seit 2015 am Eurovision dabei?|Australien|Kanada|Japan|Brasilien
+2|In welcher Verkleidung gewann die Band Lordi 2006 den Eurovision?|Als Monster|Als Astronauten|Als Wikinger|Als Clowns
+3|Welche spätere «Grease»-Hauptdarstellerin unterlag 1974 am Eurovision ABBA?|Olivia Newton-John|Stockard Channing|Cher|Bonnie Tyler
+3|Welche Tanzshow entstand aus einer Pausennummer des Eurovision 1994?|Riverdance|Stomp|Lord of the Dance|Blue Man Group
+2|Für welches Land gewann Udo Jürgens 1966 den Eurovision?|Österreich|Deutschland|Schweiz|Liechtenstein
+2|Mit welchem Lied gewann Nicole 1982 den Eurovision?|Ein bisschen Frieden|Theater|Satellite|Wunder gibt es immer wieder
+3|Unter welchem Kurztitel wurde «Nel blu, dipinto di blu» zum Welthit?|Volare|Azzurro|Marina|Ciao Ciao Bambina
+2|Welches Land gewann 2026 in Wien den Eurovision?|Bulgarien|Israel|Rumänien|Finnland
+3|Von wem stammt die Eurovisionsfanfare, ein «Te Deum» aus dem Barock?|Marc-Antoine Charpentier|Jean-Baptiste Lully|Georg Philipp Telemann|Henry Purcell
+3|Auf wessen Gedichten beruht das Musical «Cats»?|T. S. Eliot|Oscar Wilde|William Blake|Lewis Carroll
+1|Worauf sind die Darsteller im Musical «Starlight Express» unterwegs?|Rollschuhen|Stelzen|Skateboards|Einrädern
+2|In welcher Stadt haust das «Phantom der Oper»?|Paris|Wien|London|Mailand
+2|Welches Drama ist die Vorlage für «West Side Story»?|Romeo und Julia|Othello|Hamlet|Cyrano de Bergerac
+2|Was verkauft Eliza Doolittle zu Beginn von «My Fair Lady»?|Blumen|Streichhölzer|Fische|Zeitungen
+2|In welcher Stadt spielt das Musical «Cabaret»?|Berlin|Paris|Chicago|New York
+3|Welche Oper ist das Vorbild für das Musical «Rent»?|La Bohème|Carmen|Tosca|Aida
+2|Welche Kaiserin tanzt im Musical «Elisabeth» mit dem Tod?|Sisi|Maria Theresia|Katharina die Grosse|Eugénie
+3|Was werfen Fans in der Hochzeitsszene der «Rocky Horror Picture Show»?|Reis|Konfetti|Popcorn|Rosen
+3|Wer drehte den Film, auf dem das Musical «Tanz der Vampire» beruht?|Roman Polański|Werner Herzog|Mel Brooks|Miloš Forman
+1|In welchem Stadtteil von New York entstand der Hip-Hop?|Bronx|Manhattan|Staten Island|Queens
+2|Auf welchem Disco-Hit baut «Rapper’s Delight» auf?|Good Times|Le Freak|Stayin’ Alive|I Will Survive
+3|Von wem stammt das Original, auf dem «Gangsta’s Paradise» beruht?|Stevie Wonder|Marvin Gaye|James Brown|Isaac Hayes
+2|Mit welcher Rockband nahm Run-DMC 1986 «Walk This Way» neu auf?|Aerosmith|Van Halen|Kiss|Guns N’ Roses
+3|Welcher Rapper gewann 2018 den Pulitzer-Preis für Musik?|Kendrick Lamar|Jay-Z|Kanye West|Nas
+2|Hinter welcher Tiermaske versteckt sich der Rapper Cro?|Panda|Wolf|Fuchs|Eule
+1|Aus welcher Stadt kommen Die Fantastischen Vier?|Stuttgart|Hamburg|Berlin|Köln
+2|Welcher Comic-Hund brachte Snoop Dogg zu seinem Namen?|Snoopy|Pluto|Scooby-Doo|Idefix
+2|Welcher Rapper brachte mit Jimmy Iovine die Kopfhörer «Beats» heraus?|Dr. Dre|Snoop Dogg|50 Cent|Ice Cube
+2|Welche US-Stadt gilt als Geburtsort des Techno?|Detroit|Miami|Seattle|Las Vegas
+3|Woher hat die House-Musik nach der gängigsten Erklärung ihren Namen?|Von einem Klub in Chicago|Von einer Villa auf Ibiza|Von einem Radiosender in Leeds|Von einem Plattenladen in Köln
+1|Wofür steht die Abkürzung BPM in der Musik?|Beats per minute|Bass per mix|Best party music|Beats per measure
+2|Aus welcher Stadt stammte das Duo Daft Punk?|Paris|Brüssel|Montreal|Lyon
+2|In welchem Land wurde das Elektrofestival Tomorrowland gegründet?|Belgien|Spanien|Deutschland|Dänemark
+3|Aus welchem Land stammt Darude, der Produzent von «Sandstorm»?|Finnland|Estland|Schweden|Norwegen
+3|Welchem Roman verdankt der Musiker Moby seinen Namen?|Moby-Dick|Die Schatzinsel|Robinson Crusoe|20’000 Meilen unter dem Meer
+2|Welches Instrument spielt der Fremde in «Spiel mir das Lied vom Tod»?|Mundharmonika|Panflöte|Maultrommel|Gitarre
+3|Welches Instrument prägt die Musik zum Film «Der dritte Mann»?|Zither|Harfe|Mandoline|Drehorgel
+3|Wer komponierte die Titelmelodie von «The Simpsons»?|Danny Elfman|Randy Newman|Alan Menken|Hans Zimmer
+2|Welches Frühstück stand als Platzhalter im Text, bevor «Yesterday» seinen Titel bekam?|Rührei|Porridge|Toast mit Marmelade|Speck und Bohnen
+2|Wen wollte Paul McCartney mit «Hey Jude» trösten?|John Lennons Sohn|Seinen Bruder|Ringo Starrs Mutter|Seinen Hund
+3|Welches Produkt steckt hinter dem Titel «Smells Like Teen Spirit»?|Ein Deodorant|Ein Kaugummi|Ein Shampoo|Ein Energydrink
+2|Für wen schrieben Elton John und Bernie Taupin «Candle in the Wind» ursprünglich?|Marilyn Monroe|Prinzessin Diana|Grace Kelly|Judy Garland
+3|Welcher Musiker kam bei dem Flugzeugabsturz um, an den «American Pie» erinnert?|Buddy Holly|Otis Redding|Eddie Cochran|John Denver
+3|Mit wem war Pattie Boyd verheiratet, als Eric Clapton für sie «Layla» schrieb?|George Harrison|Mick Jagger|Pete Townshend|Keith Moon
+2|Wer schrieb den Hit «Nothing Compares 2 U», den Sinéad O’Connor sang?|Prince|David Bowie|Stevie Wonder|Bono
+3|Wer sang «Hurt» im Original, lange vor Johnny Cash?|Nine Inch Nails|Soundgarden|Pearl Jam|Tool
+3|Aus welchem Land stammt das Lied hinter «The Lion Sleeps Tonight»?|Südafrika|Jamaika|Kenia|Trinidad
+1|Zu welchem Fest gehört der Dauerhit «Last Christmas»?|Weihnachten|Ostern|Halloween|Valentinstag
+3|Welches Instrument begleitete 1818 die erste Aufführung von «Stille Nacht»?|Gitarre|Orgel|Harfe|Geige
+2|Von wem ist die meistverkaufte Fassung von «White Christmas»?|Bing Crosby|Dean Martin|Nat King Cole|Elvis Presley
+2|Vor welchem Königspaar sang ABBA «Dancing Queen» am Abend vor dessen Hochzeit?|Carl Gustaf und Silvia|Charles und Diana|Harald und Sonja|Beatrix und Claus
+2|Was stiess die Idee zu «99 Luftballons» an?|Ballone an einem Stones-Konzert|Ein Kindergeburtstag in Köln|Ein Zirkus in Hamburg|Ein Heissluftballon über München
+3|Welches neapolitanische Lied steckt hinter dem Elvis-Hit «It’s Now or Never»?|’O sole mio|Funiculì, funiculà|Santa Lucia|Torna a Surriento
+1|Welches Accessoire ist das Markenzeichen von Schlagersänger Heino?|Dunkle Brille|Roter Schal|Weisser Zylinder|Goldene Kette
+2|Was trug Wolfgang Petry früher gleich bündelweise am Arm?|Freundschaftsbänder|Uhren|Goldketten|Schweissbänder
+2|Welcher Schlager enthält schon im Titel einen berühmten Grammatikfehler?|Marmor, Stein und Eisen bricht|Schöne Maid|Griechischer Wein|Tränen lügen nicht
+3|Aus welchem Land stammten die Eltern von Schlagerstar Roberto Blanco?|Kuba|Brasilien|Italien|Portugal
+2|Welche Sängerin mit schwarzer Brille wurde mit «Weisse Rosen aus Athen» bekannt?|Nana Mouskouri|Vicky Leandros|Mireille Mathieu|Milva
+1|Welche Figur aus Tirol besang DJ Ötzi in einem Partyhit?|Anton|Seppi|Toni|Franzl
+1|Wie heisst der Teil eines Lieds, der immer wiederkehrt?|Refrain|Strophe|Bridge|Intro
+1|Wie wird bei einem «Unplugged»-Konzert gespielt?|Mit akustischen Instrumenten|Mit geschlossenen Augen|Mit vertauschten Instrumenten|Mit elektronischen Beats
+1|Welches Instrument quetscht und zieht man beim Spielen?|Akkordeon|Klarinette|Harfe|Cello
+1|Wie viele Linien hat ein normales Notensystem?|Fünf|Vier|Sechs|Sieben
+1|Was setzt ein DJ traditionell auf die Platte, damit sie klingt?|Nadel|Magnet|Laser|Klammer
+1|Wie nennt man eine Melodie, die man nicht mehr aus dem Kopf bekommt?|Ohrwurm|Kopfnuss|Dauerton|Hirnwelle
+1|Welches Metallinstrument mit drei Ecken klingt im Orchester glockenhell?|Triangel|Becken|Gong|Tamburin
+1|Auf was für einem Gelände stieg 1969 das Woodstock-Festival?|Auf einer Farm|In einem Stadion|An einem Strand|Auf einem Flugplatz
 `);
 fragen('blitz','musik',`
 2|Welche Band um Bono spielte «With or Without You»?|U2
@@ -217,6 +400,49 @@ fragen('blitz','musik',`
 2|Welche Schwedin sang «Dancing On My Own»?|Robyn
 2|Wie heisst der Tanz im Dreivierteltakt aus Wien?|Walzer
 2|Welche Stimmlage ist bei Frauen die höchste?|Sopran
+1|Welcher Tanz aus Buenos Aires gilt als besonders leidenschaftlich?|Tango
+1|Wie heisst das Stäbchen, mit dem der Chef des Orchesters winkt?|Taktstock
+1|Welches Zupfinstrument aus Hawaii sieht aus wie eine Mini-Gitarre?|Ukulele
+1|Welches Musical spielt unter Löwen in der afrikanischen Savanne?|Der König der Löwen
+1|Welcher spanische Tanz lebt von Händeklatschen, Gitarre und stampfenden Absätzen?|Flamenco
+1|Welche Musikrichtung verbindet man mit Bob Marley?|Reggae
+1|Wie heisst Gesang, der ständig zwischen Brust- und Kopfstimme kippt?|Jodeln
+1|Wie heisst Musik mit Banjo, Cowboyhut und Hauptstadt Nashville?|Country
+1|Wie nennt man die neu abgemischte Version eines Songs?|Remix
+2|Welche Stimmlage liegt im Chor zwischen Sopran und Tenor?|Alt
+2|Welches indische Saiteninstrument lernte George Harrison bei Ravi Shankar?|Sitar
+2|Wie nennt man das rhythmische Hin- und Herbewegen einer Platte beim DJ?|Scratchen
+2|Welche Plattenfirma aus Detroit machte die Supremes und die Jackson 5 gross?|Motown
+2|Welches Duo mit Roboterhelmen landete 2013 den Hit «Get Lucky»?|Daft Punk
+2|Wie hiess der schwedische DJ hinter «Wake Me Up» von 2013?|Avicii
+2|Welche bärtige Kunstfigur gewann 2014 den Eurovision?|Conchita Wurst
+2|Welche italienische Rockband gewann 2021 den Eurovision?|Måneskin
+2|Wie heisst der wichtigste Musikpreis der USA?|Grammy
+2|Welches Musical enthält «Don’t Cry for Me Argentina»?|Evita
+2|Welches Musical spielt Hits von ABBA auf einer griechischen Insel?|Mamma Mia!
+2|Welche New Yorker Theatermeile ist die Heimat der Musicals?|Broadway
+2|Welche Oper von Mozart dreht sich um einen berüchtigten Frauenhelden?|Don Giovanni
+2|Welches Tasteninstrument zupft die Saiten, statt sie anzuschlagen?|Cembalo
+2|Wie heisst eine Komposition für Verstorbene, wie Mozart sie unvollendet hinterliess?|Requiem
+2|Wie heisst der Kinderlied «Bruder Jakob» auf Französisch?|Frère Jacques
+2|Welche Punkband mit Johnny Rotten sang 1977 «God Save the Queen»?|Sex Pistols
+2|Wie heisst ein Lied, bei dem alle zeitlich versetzt dieselbe Melodie singen?|Kanon
+3|Welche Berner Kultband hatte Endo Anaconda als Sänger?|Stiller Has
+3|Wer singt «She Got Me», den Schweizer Eurovisions-Beitrag von 2019?|Luca Hänni
+3|Wie heisst der kürzer gewundene Verwandte des Alphorns, im Muotatal beliebt?|Büchel
+3|Welcher Schweizer Rapper landete mit «Rosalie» einen Mundart-Hit?|Bligg
+3|Welcher Schweizer Entertainer sang den «Kriminal-Tango»?|Hazy Osterwald
+3|Welcher Komponist schrieb die «Carmina Burana» von 1937?|Carl Orff
+3|Welcher Tscheche schrieb die Sinfonie «Aus der Neuen Welt»?|Antonín Dvořák
+1|Wie nennt man eine Neuaufnahme eines fremden Songs mit einem englischen Wort?|Cover
+3|Welcher US-Musiker nahm mit «Rhapsody in Blue» den Jazz in den Konzertsaal?|George Gershwin
+3|Welcher Ire gewann den Eurovision 1980 und 1987 als Sänger?|Johnny Logan
+3|Welche Schwedin gewann den Eurovision 2012 und 2023?|Loreen
+1|Welcher Tanz mit Federkostümen gehört zum Karneval in Rio?|Samba
+1|Welcher Musikautomat spielte früher in der Beiz gegen Münzeinwurf Platten?|Jukebox
+2|Wie heisst die Stimmlage von Luciano Pavarotti?|Tenor
+2|Welches Benefizkonzert für Äthiopien lief 1985 in London und Philadelphia?|Live Aid
+2|Wie heisst der gesprochene Rhythmusgesang im Hip-Hop?|Rap
 `);
 fragen('bluff','musik',`
 Was steht im Rider von Van Halen, das im Bühnenraum strikt verboten war?|Braune M&M’s|Rote Kerzen;Bananen;Spiegel;Teppiche|So prüfte die Band, ob der Veranstalter den ganzen Vertrag gelesen hatte.
@@ -228,6 +454,20 @@ Was musste für ein Stück von Karlheinz Stockhausen in die Luft?|Ein Streichqua
 Was hatte der Komponist Erik Satie nach seinem Tod dutzendfach in der Wohnung?|Regenschirme|Katzen;Uhren;Zylinder;Zahnbürsten|Dazu zwei Klaviere übereinander, das obere als Ablage.
 Was ist in Halberstadt seit 2001 im Gange und endet 2640?|Ein Orgelstück|Ein Glockenspiel im Dauerlauf;Eine Oper;Ein Trommelwirbel;Ein Schweigekonzert|Es ist ein Werk von John Cage mit dem Titel «So langsam wie möglich».
 Was warf Keith Moon von The Who berüchtigterweise in Hoteltoiletten?|Feuerwerk|Fische;Trommelstöcke;Uhren;Weinflaschen|Mehrere Hotelketten wollten ihn darum nie mehr sehen.
+Womit erzeugte Dolly Parton den Rhythmus, als sie «9 to 5» schrieb?|Mit ihren Fingernägeln|Mit ihren Absätzen;Mit einer Stricknadel;Mit einem Kaffeelöffel;Mit einem Feuerzeug|Die Acrylnägel klapperten wie eine Schreibmaschine. Auf dem Album steht sogar «Nails by Dolly».
+Was fehlte, als man 1820 das Grab von Joseph Haydn öffnete?|Sein Kopf|Sein Ehering;Sein linkes Bein;Sein ganzer Sarg;Sein rechter Arm|Anhänger der Schädellehre hatten ihn gestohlen. Erst 1954 kamen Kopf und Körper wieder zusammen.
+Was verbrannte das Popduo The KLF 1994 auf einer schottischen Insel?|Eine Million Pfund|Tausend Gitarren;Ihre Goldenen Schallplatten;Ein ganzes Tonstudio;Den eigenen Tourbus|Es war ihr eigenes Geld in echten Fünfzigernoten. Mindestens einer der beiden bereute es später.
+Wer steckt hinter dem Titel «Jumpin’ Jack Flash» der Rolling Stones?|Ein Gärtner|Ein Boxer;Ein Zirkusclown;Ein Taxifahrer;Ein Hofhund|Jack Dyer polterte frühmorgens in Stiefeln an Keith Richards’ Fenster vorbei und weckte Mick Jagger.
+Woran starb der Barockkomponist Jean-Baptiste Lully?|An seinem Taktstock|An einer Orgelpfeife;An einer Geigensaite;An einem Theatervorhang;An einem Notenständer|Er rammte sich den schweren Stab beim Dirigieren in den Fuss. Die Wunde entzündete sich tödlich.
+Was vergass der Cellist Yo-Yo Ma 1999 in einem New Yorker Taxi?|Sein Millionen-Cello|Seine Schuhe;Seinen kleinen Hund;Seinen Frack;Seine Schwiegermutter|Das Instrument war rund 2,5 Millionen Dollar wert. Dank der Quittung fand man es noch am selben Tag.
+Welches Bürogerät spielt in einem Stück von Leroy Anderson das Solo?|Eine Schreibmaschine|Ein Locher;Ein Wählscheibentelefon;Eine Rechenmaschine;Ein Bleistiftspitzer|«The Typewriter» von 1950 verlangt sogar das Klingeln am Zeilenende.
+Welche Geräte treten in einer Ouvertüre von Malcolm Arnold als Solisten auf?|Staubsauger|Rasenmäher;Haartrockner;Küchenmixer;Nähmaschinen|Drei Staubsauger und eine Bohnermaschine lärmen mit, bis sie am Schluss mit Gewehren «erschossen» werden.
+Was schlägt in Mahlers 6. Sinfonie das Schicksal ein?|Ein riesiger Holzhammer|Eine alte Kirchentür;Ein eiserner Amboss;Eine Axt im Baumstamm;Ein fallender Sandsack|Oft wird extra eine Holzkiste gebaut, damit der Schlag dumpf und gewaltig klingt.
+Was zählte Beethoven laut seinem Biografen Schindler genau ab?|Kaffeebohnen|Treppenstufen;Zuckerwürfel;Kerzen;Hemdknöpfe|Genau 60 Bohnen pro Tasse sollten es sein, vor allem wenn Gäste da waren.
+Wovon will die Tochter in einer Kantate von Bach nicht lassen?|Vom Kaffee|Vom Kartenspiel;Vom Tabak;Vom Schokoladenkuchen;Vom Bier|In der «Kaffeekantate» droht ihr der Vater sogar mit Hausarrest. Sie trickst ihn aus.
+Woraus besteht das Klangwerk einer Orgel in einer Höhle in Virginia?|Aus Tropfsteinen|Aus Fledermausflügeln;Aus Eiszapfen;Aus Walknochen;Aus Kanonenrohren|Kleine Gummihämmer schlagen in den Luray Caverns echte Stalaktiten an, verteilt über mehr als eine Hektare.
+Woran baute Rod Stewart über zwanzig Jahre lang?|An einer Modelleisenbahn|An einem U-Boot;An einem Labyrinth;An einem Puppentheater;An einer Kirchenorgel|Er nahm die Miniaturhäuser sogar mit auf Tournee und liess sich dafür ein zusätzliches Hotelzimmer geben.
+Für wen veranstaltete Mozart 1787 ein feierliches Begräbnis?|Für seinen Star|Für sein Klavier;Für seine Perücke;Für seinen Hund;Für seinen Papagei|Mozart hielt den Vogel drei Jahre lang. Trauergäste sangen, er selbst trug ein Gedicht vor.
 `);
 fragen('echt','musik',`
 j|Der Song «Happy Birthday» war lange urheberrechtlich geschützt.|Erst 2015 kippte ein US-Gericht den Anspruch.
@@ -238,6 +478,21 @@ j|Elvis Presley trat fast nie ausserhalb Nordamerikas auf.|Nur in Kanada spielte
 n|Das Lied «Stille Nacht» stammt aus Bayern.|Es erklang zum ersten Mal 1818 in Oberndorf bei Salzburg.
 n|Eine Stradivari erkennt in Blindtests jeder Profi sofort.|In Versuchen bevorzugten viele Geiger sogar neue Instrumente.
 j|Das «Star-Spangled Banner» hat die Melodie eines englischen Trinklieds.|Der Song gehörte einem Londoner Herrenclub.
+j|Das langjährige Mitglied von ZZ Top ohne langen Bart hiess ausgerechnet Beard.|Schlagzeuger Frank Beard trug jahrzehntelang höchstens einen Schnauz, seine Kollegen Bärte bis zur Brust.
+j|Dolly Parton verlor einmal einen Dolly-Parton-Doppelgänger-Wettbewerb.|Sie stellte sich anonym zwischen lauter Dragqueens und bekam am wenigsten Applaus, wie sie selbst erzählt.
+j|Queen-Gitarrist Brian May hat einen Doktortitel in Astrophysik.|Er unterbrach die Arbeit für Queen und reichte sie erst 2007 ein, gut dreissig Jahre später.
+j|Der Sänger von Iron Maiden flog als Pilot Passagierflugzeuge.|Bruce Dickinson steuerte auch die Tourneemaschine seiner Band, die «Ed Force One».
+j|In Finnland macht eine Band in Dinosaurierkostümen Heavy Metal für Kinder.|Sie heisst Hevisaurus und hat in Finnland mehrere erfolgreiche Alben veröffentlicht.
+j|Tschaikowski schrieb für seine «Ouvertüre 1812» echte Kanonenschüsse in die Noten.|Im Konzertsaal übernimmt oft eine grosse Trommel oder eine Aufnahme, draussen knallt es richtig.
+n|Phil Collins schrieb «In the Air Tonight» über einen Ertrinkenden, dem niemand half.|Eine hartnäckige Legende. In Wahrheit verarbeitete er die Trennung von seiner ersten Frau.
+n|Antonio Salieri vergiftete nachweislich seinen Rivalen Mozart.|Dafür gibt es keinen Beleg. Salieri unterrichtete später sogar Mozarts Sohn.
+n|Klassische Darmsaiten für Geigen wurden aus Katzendarm gemacht.|Verwendet wurde vor allem Schafdarm, trotz des englischen Worts «catgut».
+n|Beethoven selbst gab der «Mondscheinsonate» ihren Namen.|Der Dichter Ludwig Rellstab verglich sie mit Mondlicht auf dem Vierwaldstättersee, da war Beethoven schon tot.
+n|Elvis Presley gewann nie einen Grammy.|Er gewann drei, aber keinen für Rock ’n’ Roll: Alle gab es für seine Gospelaufnahmen.
+n|Die Sängerin Mama Cass erstickte an einem Schinkensandwich.|Neben ihr lag zwar ein Sandwich, sie starb 1974 aber an Herzversagen und hatte nichts im Hals.
+n|Der Bandname Kiss ist eine offizielle Abkürzung für «Knights in Satan’s Service».|Das ist ein Gerücht besorgter Eltern. Die Band bestritt immer, dass der Name eine Abkürzung sei.
+n|Auf einem Alphorn spielt man die Töne mit kleinen Grifflöchern.|Es hat weder Löcher noch Ventile. Alle Töne entstehen allein mit Lippen und Atem.
+j|Leo Fender, der Vater der Stratocaster, konnte nicht Gitarre spielen.|Er war gelernter Buchhalter und Radiotechniker. Zum Ausprobieren gab er die Gitarren an Musiker.
 `);
 fragen('bust','musik',`
 Wie viele Pfeifen hat die grösste Orgel der Welt in Atlantic City ungefähr?|33000|Pfeifen|2.2|Nur ein Teil davon ist heute spielbar.
@@ -248,4 +503,32 @@ Wie viele Sinfonien schrieb Joseph Haydn ungefähr?|104|Sinfonien|1.9|Beethoven 
 Wie viele Minuten dauert Wagners «Ring des Nibelungen» ungefähr insgesamt?|900|Minuten|1.8|Das sind rund 15 Stunden, verteilt auf vier Abende.
 In welchem Jahr veröffentlichten die Beatles ihr letztes Album «Let It Be»?|1970|Jahr|1.01|Aufgenommen wurde es vor «Abbey Road».
 Wie viele Tasten hat ein Akkordeon mit Klaviatur bei 120 Bässen meistens?|41|Tasten|1.6|Dazu kommen eben die 120 Bassknöpfe.
+Wie viele Kinder hatte Johann Sebastian Bach?|20|Kinder|1.3|Sieben mit der ersten und dreizehn mit der zweiten Frau. Nur zehn wurden erwachsen.
+Wie viele Minuten Musik passten auf die ersten Audio-CDs?|74|Minuten|1.2|Laut einer beliebten Legende sollte Beethovens Neunte ganz draufpassen.
+In welchem Jahr kam der erste Walkman auf den Markt?|1979|Jahr|1.01|Sony fürchtete, niemand wolle ein Gerät ohne Aufnahmefunktion. Es wurde ein Welterfolg.
+Wie lang ist ein übliches Schweizer Alphorn in Fis?|3.5|Meter|1.25|Zum Transport lässt es sich meist in mehrere Teile zerlegen.
+Wie viele Stunden Musik umfasst Wagners ganzer «Ring des Nibelungen»?|15|Stunden|1.35|Je nach Dirigent sind es 14 bis 16 Stunden, verteilt auf vier Abende.
+Wie viele Sekunden dauert «Bohemian Rhapsody» auf dem Album?|355|Sekunden|1.25|Das sind fast sechs Minuten. Viele hielten das Lied fürs Radio für viel zu lang.
+Wie schwer ist ein grosser Konzertflügel von Steinway, Modell D?|480|Kilogramm|1.4|Er ist 2,74 Meter lang und wiegt etwa so viel wie ein Pferd.
+Wie viele Minuten dauert das Video zu Michael Jacksons «Thriller»?|14|Minuten|1.3|Es ist eher ein kleiner Horrorfilm und stammt vom Regisseur John Landis.
+Wie viele Nummer-1-Hits hatten die Beatles in den US-Charts Billboard Hot 100?|20|Hits|1.3|Im April 1964 belegten sie sogar die ersten fünf Plätze auf einmal.
+Wie viele Länder machten 1956 beim ersten Eurovision Song Contest mit?|7|Länder|1.2|Jedes Land durfte zwei Lieder singen, und gewonnen hat die Gastgeberin Schweiz.
+Wie oft lief das «Phantom der Oper» am Broadway bis zum Ende 2023?|13981|Vorstellungen|1.5|Das Musical lief dort 35 Jahre lang, so lange wie kein anderes zuvor.
+Welche Nummer trägt Mozarts Requiem, sein letztes Werk im Köchelverzeichnis?|626|Nummer|1.25|Ludwig von Köchel ordnete die Werke 1862 nach ihrer Entstehungszeit.
+Für wie viele Millionen Dollar wurde 2011 die Stradivari «Lady Blunt» versteigert?|15.9|Millionen Dollar|1.5|Der Erlös ging an die Opfer von Erdbeben und Tsunami in Japan.
+Wie oft soll das Motiv in Erik Saties Klavierstück «Vexations» wiederholt werden?|840|Mal|2|John Cage liess es 1963 aufführen. Mehrere Pianisten wechselten sich über 18 Stunden lang ab.
+`);
+fragen('top','musik',`
+n|Die 7 Teilnehmerländer des ersten Eurovision Song Contest 1956|Schweiz;Deutschland;Frankreich;Italien;Belgien;Niederlande=Holland;Luxemburg|Gesungen wurde in Lugano. Österreich und Dänemark hatten die Anmeldung verpasst.
+n|Die 7 Figuren mit eigener Melodie in «Peter und der Wolf»|Peter;Wolf;Vogel;Ente;Katze;Grossvater=Grosspapa;Jäger=Schützen|Jede Figur hat ihr eigenes Instrument. Der Wolf braucht gleich drei Hörner.
+n|Die 10 Tänze im Tanzsport, Standard und Latein|Langsamer Walzer=English Waltz;Tango;Wiener Walzer;Slowfox=Slow Foxtrott;Quickstep;Samba;Cha-Cha-Cha=Cha-Cha;Rumba;Paso doble;Jive|Salsa gehört nicht dazu, obwohl sie fast jede Tanzschule anbietet.
+n|Die 5 Mitglieder der Supergruppe Traveling Wilburys|Bob Dylan;George Harrison;Tom Petty;Roy Orbison;Jeff Lynne|Auf dem ersten Album traten alle unter falschen Namen als Wilbury-Brüder auf.
+n|Die 4 üblichen Blechblasinstrumente im Sinfonieorchester|Horn=Waldhorn;Trompete;Posaune;Tuba=Basstuba|Saxofon und Querflöte glänzen zwar metallisch, zählen aber zu den Holzbläsern.
+`);
+fragen('werbinich','musik',`
+Ding|Saxofon|Der Belgier Adolphe Sax benannte es nach sich selbst.|Mein Patent stammt aus dem Jahr 1846.|Ich bin aus Metall, zähle aber zu den Holzblasinstrumenten.|Bill Clinton spielte mich 1992 im Fernsehen.|Charlie Parker und John Coltrane machten mich im Jazz unsterblich.|Lisa Simpson spielt mich im Vorspann der «Simpsons».
+Ding|Musikkassette|Philips stellte sie 1963 an der Funkausstellung in Berlin vor.|Mein Inneres ist ein langes, schmales Band.|Ich habe zwei Seiten, und nach der ersten muss man mich wenden.|Verliebte füllten mich Lied für Lied und schrieben die Titel von Hand auf.|Unterwegs steckte ich im Walkman.|Gab es Bandsalat, half ein Bleistift.
+Person|Dolly Parton|Das Klonschaf Dolly wurde nach ihr benannt.|Mein Vater soll meinen Geburtshelfer mit einem Sack Maismehl bezahlt haben.|Ich wuchs mit elf Geschwistern in einer Hütte in Tennessee auf.|Ich habe über hundert Millionen Kinderbücher verschenken lassen.|In meiner Heimat trägt ein Freizeitpark meinen Vornamen.|Ich bin die blonde Country-Königin, die «Jolene» anfleht.
+Person|Mani Matter|Er starb 1972 mit 36 Jahren bei einem Autounfall auf dem Weg zu einem Auftritt.|Mit vollem Namen hiess ich Hans Peter.|Tagsüber arbeitete ich als Jurist für die Stadt Bern.|Ich gehörte zu den Berner Troubadours.|Meine Lieder kommen mit Mundart, Witz und einer Gitarre aus.|Ich besang ein Zündhölzli, das fast die ganze Welt in Brand steckt.
+Ding|Alphorn|Mit seinen Naturtönen gibt es einen Ton, der für viele Ohren leicht schief klingt.|Ich habe weder Klappen noch Löcher noch Ventile.|Ich werde meistens aus Fichtenholz gebaut.|Hirten verständigten sich mit mir über weite Distanzen.|In der Werbung für ein Schweizer Kräuterbonbon bin ich ein Star.|Ich bin über drei Meter lang und liege beim Spielen vorne am Boden auf.
 `);

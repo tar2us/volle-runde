@@ -225,6 +225,158 @@ fragen('quiz','welt',`
 2|Welche Sprache spricht man in Ägypten?|Arabisch|Persisch|Türkisch|Hebräisch
 2|Welche Sprache spricht man in Österreich?|Deutsch|Österreichisch|Ungarisch|Slowenisch
 3|Wie heisst der grösste Regenwald der Erde?|Amazonas-Regenwald|Kongo-Regenwald|Daintree-Regenwald|Tongass
+1|Womit bewerfen sich die Leute bei der «Tomatina» in Spanien?|Mit Tomaten|Mit Orangen|Mit Mehl|Mit Wasserballons
+1|Was zieht man in Japan aus, bevor man eine Wohnung betritt?|Die Schuhe|Die Jacke|Die Handschuhe|Die Armbanduhr
+1|Auf welcher Strassenseite fährt man in Australien?|Links|Rechts|In der Mitte|Je nach Bundesstaat
+1|Welche Farbe trägt man in Irland am St. Patrick’s Day?|Grün|Rot|Blau|Gelb
+1|Was trägt ein traditionsbewusster Schotte zum Fest statt einer Hose?|Einen Kilt|Einen Kimono|Einen Poncho|Einen Sari
+1|Wie begrüsst man sich auf Hawaii?|Aloha|Namaste|Hola|Shalom
+1|Was legt man auf Hawaii Gästen traditionell um den Hals?|Einen Blumenkranz|Eine Goldkette|Einen Wollschal|Eine Krawatte
+1|Welche Farbe haben die klassischen Telefonkabinen in London?|Rot|Gelb|Grün|Blau
+1|Welches Land hat den Euro nicht als Währung?|Dänemark|Finnland|Irland|Portugal
+1|Welches Land ist berühmt für Windmühlen, Tulpen und Holzschuhe?|Niederlande|Dänemark|Polen|Schottland
+1|Was feiert man in Mexiko Anfang November mit Totenköpfen aus Zucker?|Den Tag der Toten|Den Tag der Köche|Das Erntefest|Den Geburtstag des Präsidenten
+1|Welche Farbe haben die typischen Taxis in New York?|Gelb|Schwarz|Rot|Weiss
+1|Welche Farbe haben die Kuppeln auf den Postkarten von Santorini?|Blau|Rot|Gold|Grün
+2|Was wirft man in Dänemark Freunden zu Silvester als Glücksbringer vor die Tür?|Altes Geschirr|Alte Schuhe|Rohe Kartoffeln|Tannenzapfen
+2|Welche Farbe soll in Italien die Unterwäsche an Silvester haben, damit sie Glück bringt?|Rot|Weiss|Grün|Violett
+2|Womit bespritzen sich die Menschen in Thailand beim Neujahrsfest Songkran?|Mit Wasser|Mit Milch|Mit Reiswein|Mit Tinte
+2|Was verbrennt man in Valencia jedes Jahr im März beim Fest «Las Fallas»?|Riesige Figuren|Alte Boote|Weinfässer|Strohhüte
+2|Was tragen Frauen in Schweden am Luciafest auf dem Kopf?|Einen Kerzenkranz|Einen Strohhut|Ein Rentiergeweih|Eine Pelzmütze
+2|Welches Fest feiern Thais mit kleinen, schwimmenden Lichtern auf dem Wasser?|Loy Krathong|Songkran|Vesakh|Pchum Ben
+2|Was bestaunt man in Japan beim «Hanami»?|Die Kirschblüte|Den Vollmond|Das Feuerwerk|Den ersten Schnee
+2|Was sollte man in Japan nie mit den Essstäbchen tun, weil es an Beerdigungen erinnert?|Sie senkrecht in den Reis stecken|Sie nebeneinander hinlegen|Sie mit rechts halten|Sie nach dem Essen ablegen
+2|Mit welcher Hand sollte man in Indien traditionell nicht essen?|Mit der linken|Mit der rechten|Mit beiden ist es verboten|Mit der beringten
+2|Was bedeutet Kopfschütteln in Bulgarien traditionell?|Ja|Nein|Danke|Prost
+2|Welchen Körperteil eines Fremden sollte man in Thailand nicht berühren?|Den Kopf|Den Ellbogen|Die Schulter|Die Hand
+2|Welche Zahl meidet man in China, weil sie ähnlich wie «Tod» klingt?|Vier|Sechs|Acht|Neun
+2|Wie überreicht man in Japan eine Visitenkarte höflich?|Mit beiden Händen|Gefaltet|Mit dem Gesicht nach unten|Hinter dem Rücken
+2|Welche Blumen bringt man in Frankreich besser nicht als Gastgeschenk, weil sie auf Gräber gehören?|Chrysanthemen|Tulpen|Sonnenblumen|Margeriten
+2|Wie weit ist die Uhr in Nepal der Weltzeit UTC voraus?|5 Stunden 45 Minuten|5 Stunden 10 Minuten|4 Stunden 20 Minuten|6 Stunden 5 Minuten
+2|Durch welches Gebäude in Baarle verläuft die belgisch-niederländische Grenze berühmterweise mittendurch?|Ein Wohnhaus mit zwei Hausnummern|Eine Kathedrale mit zwei Türmen|Ein Leuchtturm mit zwei Lampen|Eine Mühle mit zwei Rädern
+2|Welches Land ist nach Fläche das zweitgrösste der Welt?|Kanada|China|USA|Brasilien
+2|Welches dieser Länder grenzt an Nordkorea?|Russland|Japan|Mongolei|Vietnam
+2|Zu welchem Land gehört die Osterinsel?|Chile|Peru|Ecuador|Neuseeland
+2|Zu welchem Land gehören die Galapagosinseln?|Ecuador|Peru|Kolumbien|Chile
+2|Zu welchem Land gehört Sansibar?|Tansania|Kenia|Mosambik|Madagaskar
+2|Welche Insel ist die grösste im Mittelmeer?|Sizilien|Sardinien|Zypern|Kreta
+2|Welche drei Länder teilen sich die Insel Borneo?|Indonesien, Malaysia, Brunei|Indonesien, Philippinen, Osttimor|Malaysia, Thailand, Singapur|Brunei, Vietnam, Philippinen
+2|Welches Tier trägt die Flagge von Sri Lanka?|Einen Löwen|Einen Elefanten|Einen Tiger|Einen Pfau
+2|Welches Fabelwesen ziert die Flagge von Bhutan?|Ein Drache|Ein Einhorn|Ein Greif|Ein Phönix
+2|Was zeigt die Flagge Kambodschas?|Den Tempel Angkor Wat|Einen weissen Elefanten|Eine Lotusblüte|Den Fluss Mekong
+2|Was ist auf der Flagge Südkoreas in der Mitte zu sehen?|Ein Yin-Yang-Kreis|Ein Kranich|Ein roter Stern|Eine Lotusblüte
+2|Welches Land hat eine Flagge mit einem sechszackigen Stern zwischen zwei blauen Streifen?|Israel|Griechenland|Somalia|Honduras
+2|Welche beiden Länder haben fast nicht unterscheidbare Flaggen in Blau, Gelb und Rot?|Rumänien und Tschad|Kolumbien und Belgien|Andorra und Schweden|Moldau und Mali
+2|Welches Land hat praktisch die gleiche Flagge wie Monaco, nur mit anderem Seitenverhältnis?|Indonesien|Polen|Österreich|Singapur
+2|Welche Waffe ist auf der Flagge von Mosambik abgebildet?|Eine Kalaschnikow|Eine Armbrust|Ein Säbel|Eine Kanone
+2|Wie viele Sterne hat die Flagge der Europäischen Union?|Zwölf|Fünfzehn|Zehn|Siebenundzwanzig
+2|Wie viele Streifen hat die Flagge der USA?|Dreizehn|Zwölf|Fünfzehn|Elf
+2|Welche Farbe haben die Sterne auf der chinesischen Flagge?|Gelb|Weiss|Schwarz|Grün
+2|Welche zwei Tiere halten das Wappen Australiens?|Känguru und Emu|Koala und Wombat|Dingo und Schnabeltier|Krokodil und Kakadu
+2|In welcher Sprache sagt man «Köszönöm» für «Danke»?|Ungarisch|Finnisch|Türkisch|Rumänisch
+2|In welcher Sprache sagt man «Kiitos» für «Danke»?|Finnisch|Griechisch|Estnisch|Lettisch
+2|Was sagt man in Italien am Telefon zum Melden?|Pronto|Subito|Basta|Avanti
+2|Was bedeutet «Hakuna Matata» auf Suaheli?|Keine Probleme|Guten Morgen|Schöne Reise|Viel Glück
+2|Welche Sprache wird in Andorra als Amtssprache gesprochen?|Katalanisch|Spanisch|Baskisch|Okzitanisch
+2|Welche Sprache Europas ist mit keiner anderen lebenden Sprache nachweislich verwandt?|Baskisch|Finnisch|Ungarisch|Walisisch
+2|Welches Land hat vier Amtssprachen, darunter Tamil und Malaiisch?|Singapur|Indonesien|Sri Lanka|Philippinen
+2|In welchem dieser Länder fährt man links?|Japan|Südkorea|China|Philippinen
+2|In welchem dieser europäischen Länder fährt man links?|Malta|Portugal|Island|Griechenland
+2|Welches Land stellte 1967 über Nacht vom Links- auf den Rechtsverkehr um?|Schweden|Italien|Finnland|Österreich
+2|Welche Farbe haben Autobahnschilder in Italien?|Grün|Blau|Gelb|Braun
+2|Wie heissen die dreirädrigen Taxis in Thailand?|Tuk-Tuk|Matatu|Jeepney|Vaporetto
+2|Wo fährt man mit dem Jeepney durch die Stadt?|Philippinen|Kenia|Mexiko|Indien
+2|Wie heisst das Wasserbusboot im Linienverkehr von Venedig?|Vaporetto|Traghetto|Motoscafo|Bucintoro
+2|Wie heisst die trockenste Wüste ausserhalb der Polargebiete?|Atacama|Sahara|Gobi|Kalahari
+1|Was hängt man in Mexiko für Kinder auf und schlägt mit einem Stock darauf ein?|Eine Piñata|Eine Pagode|Eine Maraca|Eine Tortilla
+1|Wie verbeugt man sich in Thailand zur Begrüssung?|Mit gefalteten Händen|Mit erhobener Faust|Auf einem Bein|Mit verschränkten Armen
+1|In welchem Land liegt der Badeort Antalya?|Türkei|Griechenland|Ägypten|Spanien
+1|Welche Tiere treibt man in Pamplona durch die Gassen?|Stiere|Pferde|Schafe|Gänse
+1|Wie heisst die typische Kopfbedeckung, die man mit Mexiko verbindet?|Sombrero|Fez|Turban|Béret
+1|Wie heisst das traditionelle Gewand aus Japan mit breitem Gürtel?|Kimono|Sari|Poncho|Kilt
+1|Was sieht man im Norden Norwegens im Winter am Himmel leuchten?|Polarlichter|Regenbögen|Glühwürmchen|Feuerbälle
+1|Was passiert im Sommer am Nordkap wochenlang nicht?|Die Sonne geht nicht unter|Das Meer rauscht nicht|Es wird nicht hell|Es weht kein Wind
+1|Wie heissen die traditionellen Holzschuhe der Niederlande?|Klompen|Pantinas|Mokassins|Espadrilles
+1|Worin schweben in Kappadokien frühmorgens Hunderte Touristen über die Felsen?|In Heissluftballons|In Zeppelinen|In Segelflugzeugen|In Hubschraubern
+1|Welche Farbe trägt die Braut in Indien traditionell oft?|Rot|Schwarz|Grau|Braun
+2|Welche Stadt nennt man «Stadt der hundert Türme»?|Prag|Krakau|Riga|Budapest
+2|Welche Stadt heisst in den USA «Windy City»?|Chicago|Seattle|Boston|Denver
+2|Welche US-Stadt trägt den Beinamen «The Big Easy»?|New Orleans|Miami|Las Vegas|San Diego
+2|Welche indische Stadt nennt man «Pink City»?|Jaipur|Mumbai|Delhi|Kalkutta
+2|Welche marokkanische Stadt ist für ihre blau bemalte Altstadt bekannt?|Chefchaouen|Casablanca|Agadir|Rabat
+2|Welche schottische Stadt heisst wegen des früheren Rauchs «Auld Reekie»?|Edinburgh|Glasgow|Aberdeen|Inverness
+2|Welche Stadt heisst auf Deutsch «Pressburg»?|Bratislava|Breslau|Brünn|Ljubljana
+2|Wie heisst die polnische Stadt Danzig auf Polnisch?|Gdańsk|Gdynia|Wrocław|Szczecin
+2|Wie nennen Italiener die Stadt München?|Monaco di Baviera|Città dei Monaci|Bavaria Grande|Moncalieri
+2|Was macht die Salzwüste Salar de Uyuni nach Regen so berühmt?|Sie wird zum riesigen Spiegel|Sie leuchtet nachts grün|Sie bildet hohe Geysire|Sie färbt sich pink
+2|In welchem Land liegt die Halong-Bucht mit ihren Kalkfelsen?|Vietnam|Thailand|China|Kambodscha
+2|Wofür ist der Giant’s Causeway in Nordirland bekannt?|Eckige Basaltsäulen|Weisse Kreidefelsen|Schwarze Sandstrände|Heisse Quellen
+2|In welchem Land liegen die Plitvicer Seen?|Kroatien|Slowenien|Albanien|Montenegro
+2|Welches Land hat den höchsten Wasserfall der Welt, den Salto Ángel?|Venezuela|Brasilien|Kolumbien|Guyana
+2|Welche drei Länder treffen sich nahe den Iguazú-Fällen?|Brasilien, Argentinien, Paraguay|Brasilien, Bolivien, Peru|Argentinien, Chile, Uruguay|Uruguay, Paraguay, Bolivien
+2|Welches Gewässer ist nach Fläche der grösste See der Welt?|Kaspisches Meer|Viktoriasee|Oberer See|Aralsee
+3|Wie hiess die Hauptstadt Kasachstans von 2019 bis 2022?|Nur-Sultan|Almaty|Zelinograd|Baikonur
+3|Welcher Staat hat das Nationaltier Markhor, eine Ziege mit Schraubenhörnern?|Pakistan|Nepal|Iran|Bangladesch
+3|Welches Land zeigt auf seiner Flagge einen Paradiesvogel?|Papua-Neuguinea|Fidschi|Vanuatu|Salomonen
+3|Welcher Vogel sitzt auf der Flagge von Uganda?|Kronenkranich|Papagei|Fischadler|Strauss
+3|Welcher Vogel ist auf der Flagge von Dominica abgebildet?|Ein Papagei|Ein Pelikan|Ein Flamingo|Ein Kolibri
+3|Welches Land hat eine Flagge in Kastanienbraun mit neun weissen Zacken?|Katar|Lettland|Oman|Kuwait
+3|Was zeigt die Flagge Zyperns neben zwei Olivenzweigen?|Den Umriss der Insel|Einen Leuchtturm|Eine Ziege|Eine Sonne
+3|Welches Land zeigt neben Zypern den eigenen Umriss auf der Flagge?|Kosovo|Montenegro|Nordmazedonien|Island
+3|Welche Insel hat das «Trinacria»-Symbol mit drei Beinen und einem Frauenkopf auf der Flagge?|Sizilien|Korsika|Kreta|Malta
+3|Welche Insel zeigt auf ihrer Flagge einen Kopf mit weissem Stirnband?|Korsika|Sizilien|Menorca|Elba
+3|Wie viele abgebildete Köpfe hat die Flagge Sardiniens?|Vier|Einen|Zwei|Sechs
+3|Zu welchem Land gehört die Exklave Oecusse?|Osttimor|Indonesien|Malaysia|Brunei
+3|Zu welchem Land gehört die Exklave Cabinda?|Angola|Gabun|Kongo|Namibia
+3|Zu welchem Land gehört die Exklave Nachitschewan?|Aserbaidschan|Armenien|Georgien|Türkei
+3|Welche spanische Gemeinde liegt ganz von Frankreich umgeben?|Llívia|Roses|Jaca|Ripoll
+3|Was zeigt die Flagge von Kirgistan in der gelben Sonne?|Das Dach einer Jurte|Einen Adlerkopf|Ein Pferd|Einen Berggipfel
+3|Welche Frucht ist auf der Flagge von Grenada zu sehen?|Muskatnuss|Kakaobohne|Ananas|Banane
+3|Was ziert die Flagge von Turkmenistan am linken Rand?|Teppichmuster|Baumwollblüten|Pferdeköpfe|Schriftzeichen
+3|Welches Land hat eine Kopfbedeckung, den Mokorotlo, auf der Flagge?|Lesotho|Botswana|Sambia|Malawi
+3|Welches Land hatte bis 2011 eine komplett grüne Flagge ohne jedes Symbol?|Libyen|Mauretanien|Algerien|Sudan
+3|Welche Flagge enthält weder Rot noch Weiss noch Blau?|Jamaika|Südafrika|Kenia|Ghana
+3|Welches Werkzeug kreuzt auf der Flagge Angolas ein halbes Zahnrad?|Eine Machete|Ein Hammer|Eine Sichel|Eine Hacke
+3|Was steht auf der Flagge Brasiliens?|Ordnung und Fortschritt|Freiheit oder Tod|Einheit und Stärke|Gott und Vaterland
+3|Welcher Landstrich zwischen Ägypten und Sudan wird von keinem der beiden beansprucht?|Bir Tawil|Hala’ib-Dreieck|Darfur|Sinai
+3|Welche zwei Länder verwalten die Fasaneninsel abwechselnd je ein halbes Jahr?|Spanien und Frankreich|Schweden und Finnland|Belgien und Luxemburg|Kroatien und Slowenien
+3|Was besitzt Bolivien, obwohl es keinen Meereszugang hat?|Eine Marine|Eine Hochseewerft|Einen Atlantikhafen|Ein Seegericht
+3|Welches Land liess 2011 den 30. Dezember komplett ausfallen?|Samoa|Fidschi|Tuvalu|Neuseeland
+3|Welches Land wechselte 2009 vom Rechts- auf den Linksverkehr?|Samoa|Ghana|Island|Myanmar
+3|Wie viele Monate hat der äthiopische Kalender?|Dreizehn|Zehn|Elf|Vierzehn
+3|Auf welcher Insel verständigt man sich über Schluchten mit der Pfeifsprache Silbo?|La Gomera|Madeira|Korsika|Santorini
+3|Welche EU-Amtssprache ist eine semitische Sprache?|Maltesisch|Baskisch|Estnisch|Bulgarisch
+3|Welches Land hat mit über 800 die meisten Sprachen der Welt?|Papua-Neuguinea|Indien|Nigeria|Brasilien
+3|Welches afrikanische Land hat Spanisch als Amtssprache?|Äquatorialguinea|Angola|Senegal|Kap Verde
+3|Was bedeutet der Name der Färöer?|Schafsinseln|Nebelinseln|Walinseln|Sturminseln
+3|Welches Land hiess früher Neue Hebriden?|Vanuatu|Salomonen|Tuvalu|Palau
+3|Wie heisst der südlichste Punkt Afrikas?|Kap Agulhas|Kap der Guten Hoffnung|Kap Hoorn|Kap Verde
+3|In welchem Land liegt der Gaskrater von Derweze, das «Tor zur Hölle»?|Turkmenistan|Aserbaidschan|Iran|Kasachstan
+3|Zu welchem Land gehört Sokotra mit den Drachenblutbäumen?|Jemen|Oman|Somalia|Eritrea
+3|In welchem Land liegt die Richat-Struktur, das «Auge der Sahara»?|Mauretanien|Niger|Algerien|Mali
+3|In welchem Land liegt Son Doong, die grösste bekannte Höhlenpassage?|Vietnam|Mexiko|Slowenien|Malaysia
+3|Nach wem ist Point Nemo benannt, der meerfernste Punkt der Erde?|Nach einer Romanfigur|Nach einem Clownfisch|Nach einem Piraten|Nach einem Forschungsschiff
+3|Wie heisst Balis Tag der Stille, an dem sogar der Flughafen schliesst?|Nyepi|Galungan|Vesakh|Tihar
+3|Welche drei Sportarten prägen das mongolische Naadam-Fest?|Ringen, Reiten, Bogenschiessen|Boxen, Laufen, Speerwerfen|Polo, Fechten, Schwimmen|Ringen, Rudern, Falknerei
+3|Welchen Buchstaben tragen spanische Autos als Länderkennzeichen?|E|S|SP|ESP
+3|Welches Land hat das Autokennzeichen HR?|Kroatien|Ungarn|Rumänien|Honduras
+3|Welches Land ist das grösste der Welt ohne einen dauerhaften Fluss?|Saudi-Arabien|Libyen|Oman|Jemen
+3|Welches ist der flächenmässig grösste Binnenstaat der Welt?|Kasachstan|Mongolei|Tschad|Niger
+3|Welcher Binnenstaat Afrikas hat am meisten Einwohner?|Äthiopien|Uganda|Tschad|Mali
+1|Womit begrüssen sich viele Leute in Frankreich?|Mit Wangenküssen|Mit Nasereiben|Mit Fusstippen|Mit Schulterklopfen
+1|Welche Jahreszeit herrscht in Australien an Weihnachten?|Sommer|Winter|Frühling|Herbst
+1|Was brauchst du, um dein Schweizer Ladegerät in London einzustecken?|Einen Adapter|Eine Taschenlampe|Einen Dosenöffner|Eine Münze
+1|Was ist in amerikanischen Restaurants fast Pflicht?|Trinkgeld geben|Selber abwaschen|Laut singen|Schuhe ausziehen
+1|Welches Land liegt weder am Meer noch in der EU?|Schweiz|Österreich|Norwegen|Tschechien
+1|Welches Verkehrsmittel zieht Touristen in San Francisco die steilen Hügel hoch?|Cable Car|Magnetbahn|Riesenrad|Sessellift
+1|In welchem Land liegt der Loch Ness?|Schottland|Irland|Wales|Island
+1|Welches Dokument braucht man als Schweizer für eine Reise in die USA zwingend?|Den Pass|Die Identitätskarte|Den Impfausweis|Den Führerausweis
+2|Woraus ist die Hotelanlage in Jukkasjärvi, in der man auf Rentierfellen schläft?|Eis und Schnee|Salz|Treibholz|Schiffscontainer
+2|Was werfen Besucher über die Schulter in den Trevi-Brunnen in Rom?|Münzen|Rosen|Schlüssel|Briefe
+2|Was befestigen Verliebte weltweit an Brückengeländern?|Vorhängeschlösser|Schuhbändel|Löffel|Fahrradklingeln
+2|Welcher Blumenstrauss gehört in Russland nur an eine Beerdigung?|Sechs Rosen|Fünf Rosen|Sieben Rosen|Neun Rosen
+2|Was ist auf dem Heiligen Berg Athos seit Jahrhunderten verboten?|Der Zutritt für Frauen|Das Läuten von Glocken|Das Trinken von Wein|Das Tragen von Bärten
+3|Mit welcher Schrift wird Mongolisch in der Mongolei meist geschrieben?|Kyrillisch|Lateinisch|Arabisch|Chinesisch
 `);
 fragen('blitz','welt',`
 1|Welches Land hat die Hauptstadt Athen?|Griechenland
@@ -243,6 +395,60 @@ fragen('blitz','welt',`
 2|Welches Land liegt zwischen Spanien und dem Atlantik?|Portugal
 2|Welche italienische Insel hat den Vulkan Ätna?|Sizilien
 2|Welches Land ist Insel und Kontinent zugleich?|Australien
+1|Wie heisst der traditionelle Tanz aus Hawaii?|Hula
+1|Welche italienische Stadt ist für ihren Karneval mit kunstvollen Masken berühmt?|Venedig
+1|In welcher US-Stadt liegt der Times Square?|New York
+2|Welche Fluggesellschaft hat das Kürzel LX?|Swiss
+2|Welcher Flughafen hat das Kürzel ZRH?|Zürich
+2|Welche Insel liegt vor der Stiefelspitze Italiens?|Sizilien
+2|Auf welcher Mittelmeerinsel verläuft eine Trennlinie zwischen griechischem Süden und türkischem Norden?|Zypern
+2|Welche Hafenstadt nennt man «Tor zur Welt»?|Hamburg
+2|Welche US-Stadt hat den Spitznamen «Sin City»?|Las Vegas
+2|Welcher Wind bläst kalt durchs französische Rhonetal?|Mistral
+2|Welche Wüste liegt vor allem in Botswana?|Kalahari
+2|Welches Land hat eine rote Flagge mit weissem Halbmond und einem einzigen Stern?|Türkei
+2|Wie heisst das hinduistische Lichterfest?|Diwali
+2|Wie heisst das Neujahrsfest in Vietnam?|Tet
+2|Wie heisst die berühmte Strasse von Chicago bis Santa Monica?|Route 66
+2|Welches Land wird «Land der tausend Seen» genannt?|Finnland
+3|Welches Land hat .is als Internet-Endung?|Island
+3|Welches Land hat das Autokennzeichen EST?|Estland
+3|Wie heisst die Währung in Vietnam?|Dong
+3|Welches Volk hütet in Lappland Rentiere?|Samen
+3|Welches Meer ohne Küsten liegt im Atlantik?|Sargassosee
+3|Welche Insel hiess früher Formosa?|Taiwan
+3|Welche Inselgruppe liegt zwischen Schottland und Island und gehört zu Dänemark?|Färöer
+3|Welcher Zwergstaat liegt ganz in Italien, ist aber nicht der Vatikan?|San Marino
+1|Wo schwitzen Finnen und klopfen sich mit Birkenzweigen ab?|Sauna
+1|Welches Raubtier trifft man auf Spitzbergen eher als eine Ampel?|Eisbär
+2|Wie heisst der gedachte Kreis bei null Grad Breite?|Äquator
+2|Durch welchen Londoner Stadtteil läuft der Nullmeridian?|Greenwich
+2|Wie heisst der gemeinsame Reiseraum ohne Grenzkontrollen in Europa?|Schengen-Raum
+2|Welche Ureinwohner-Sprache wird in Peru neben Spanisch am meisten gesprochen?|Quechua
+2|Wie heisst das Kleidungsstück, das Inderinnen aus einer langen Stoffbahn wickeln?|Sari
+2|Wie heisst der Wüstenwind, der Saharastaub bis in die Schweiz trägt?|Scirocco
+2|Welches Fernbus-Unternehmen der USA hat einen Windhund im Logo?|Greyhound
+2|Wie heisst Japans Hochgeschwindigkeitszug?|Shinkansen
+2|Welche Stadt in Nevada nennt sich «grösste kleine Stadt der Welt»?|Reno
+3|Welche Stadt in Australien wohnt wegen der Hitze zum Teil unter der Erde?|Coober Pedy
+3|Wie heisst der Grenzfluss zwischen Deutschland und Polen neben der Oder?|Neisse
+3|Welche Insel teilen sich Frankreich und die Niederlande in der Karibik?|Sankt Martin
+3|Wie heisst Islands Gletschersee-Lagune mit den treibenden Eisbergen?|Jökulsárlón
+3|Welcher Kanal schneidet die Peloponnes vom Festland ab?|Kanal von Korinth
+3|Welche Wüste nimmt den Süden Israels ein?|Negev
+3|Wie heisst die russische Exklave zwischen Polen und Litauen?|Kaliningrad
+3|Welcher See liegt zwischen Peru und Bolivien auf über 3’800 Metern?|Titicacasee
+2|Welche Farbe hat der Pass der Schweiz?|Rot
+3|Wie heisst das Neujahrsfest in Schottland?|Hogmanay
+3|Wie heisst das persische Neujahrsfest zum Frühlingsanfang?|Nouruz
+3|Wie heisst die traditionelle Tracht Koreas?|Hanbok
+1|Auf welchem Kontinent leben Pinguine und Forscher, aber keine Einheimischen?|Antarktis
+1|Wie heisst das Schneehaus der Inuit?|Iglu
+1|Wie heisst das Fahrzeug mit Bett, Küche und vier Rädern für die Ferien?|Wohnmobil
+1|Welches Zelt mit runder Form bewohnen Nomaden in der Mongolei?|Jurte
+1|Wie nennt man die Müdigkeit nach einem Flug über viele Zeitzonen?|Jetlag
+2|Welche Farbe hat der Halbmond auf der Flagge Tunesiens?|Rot
+2|Wie heisst die Währung der Türkei?|Lira
 `);
 fragen('echt','welt',`
 j|Frankreichs längste Landgrenze ist die mit Brasilien.|Über Französisch-Guayana sind es rund 730 Kilometer.
@@ -258,6 +464,24 @@ j|In Bhutan misst der Staat das Glück der Bevölkerung.|Das «Bruttonationalgl�
 n|Der Panamahut kommt aus Panama.|Er stammt aus Ecuador und wurde über Panama verschifft.
 j|In Venedig ist das Füttern der Tauben verboten.|Seit 2008 kostet es auf dem Markusplatz Busse.
 n|Grönland gehört geografisch zu Europa.|Es liegt auf der nordamerikanischen Platte, gehört politisch aber zu Dänemark.
+j|Der Präsident von Frankreich ist zugleich Fürst eines anderen Landes.|Er teilt sich das Amt des Kofürsten von Andorra mit dem Bischof von Urgell.
+n|Grönland gehört zur Europäischen Union.|Es trat 1985 aus, obwohl es zum EU-Land Dänemark gehört.
+j|Der Vatikan hat einen eigenen Bahnhof.|Die Strecke gilt als kürzeste Staatsbahn der Welt, mit ein paar Hundert Metern Gleis.
+n|In Australien hat jede grosse Stadt eine Uhrzeit, die um ganze Stunden von den anderen abweicht.|Adelaide tickt eine halbe Stunde anders als Sydney.
+j|In Nebraska zählte ein Ort bei der Volkszählung 2010 genau eine Einwohnerin.|Elsie Eiler war in Monowi zugleich Bürgermeisterin, Bibliothekarin und Wirtin.
+j|In Thimphu, der Hauptstadt von Bhutan, regeln Polizisten den Verkehr statt Ampeln.|Eine Ampel wurde einmal aufgestellt. Sie wirkte so unpersönlich, dass sie bald wieder verschwand.
+j|Ein Linienflug in Schottland dauert weniger als zwei Minuten in der Luft.|Zwischen Westray und Papa Westray liegen nur rund 2,7 Kilometer. Der Rekord steht bei 53 Sekunden.
+n|Das Tote Meer ist das salzigste Gewässer der Welt.|Der kleine Gaet’ale-Teich in Äthiopien ist noch salziger, mit über 40 Prozent Salzgehalt.
+j|Australien ist breiter als der Mond.|Der Mond misst knapp 3’500 Kilometer im Durchmesser, Australien von West nach Ost rund 4’000.
+n|Venedig hat mehr Brücken als Hamburg.|Venedig kommt auf gut 400, Hamburg auf rund 2’500.
+j|Von allen US-Bundesstaaten liegt Maine am nächsten bei Afrika.|Nicht Florida! Der Leuchtturm Quoddy Head ist der marokkanischen Küste am nächsten.
+n|Los Angeles liegt westlicher als Reno in Nevada.|Umgekehrt: Kaliforniens Küste biegt so stark nach Osten ab, dass Reno weiter westlich liegt.
+j|Brasiliens Norden liegt näher bei Kanada als bei Brasiliens Süden.|Das Land ist von Nord nach Süd rund 4’300 Kilometer lang.
+n|In Japan gehören zehn Prozent Trinkgeld zum guten Ton.|Trinkgeld ist dort unüblich. Manche Kellner laufen einem sogar nach, um das Geld zurückzugeben.
+j|Wer durch den Panamakanal vom Atlantik zum Pazifik fährt, kommt weiter östlich heraus.|Die Landenge liegt quer, darum führt der Weg nach Südosten.
+n|In Island steht in jeder grösseren Stadt ein McDonald’s.|Die letzten Filialen schlossen 2009. Einer der letzten Burger wurde als Museumsstück berühmt.
+n|Auf allen Flaggen der Welt kommt mindestens eine der Farben Rot, Weiss oder Blau vor.|Jamaika tanzt aus der Reihe: Schwarz, Grün und Gold.
+n|New York liegt nördlicher als Rom.|Rom liegt auf knapp 42 Grad Nord, New York auf knapp 41. Nur das Wetter täuscht.
 `);
 fragen('bluff','welt',`
 Was bewerfen die Leute im italienischen Ivrea an der Fasnacht?|Einander mit Orangen|Den Bürgermeister mit Mehl;Die Kirche mit Nudeln;Pferde mit Konfetti;Ein Boot mit Fischen|Die Orangenschlacht erinnert an einen Aufstand gegen einen Tyrannen.
@@ -273,6 +497,17 @@ Was lebt in grosser Zahl auf der japanischen Insel Aoshima?|Katzen|Kaninchen;Fü
 Was trägt das Manneken Pis in Brüssel an vielen Tagen im Jahr?|Ein Kostüm|Eine Krone aus Pralinen;Nasse Socken;Einen Bierkrug;Einen Regenschirm|Die Garderobe umfasst über tausend Stück.
 Was zerschlagen viele Dänen an Silvester vor der Tür von Freunden?|Geschirr|Eier;Kürbisse;Fenster;Bierflaschen|Je grösser der Scherbenhaufen, desto beliebter ist man.
 Was ist in der US-Stadt Kennesaw seit 1982 per Gesetz vorgeschrieben?|Eine Waffe im Haus|Ein Rasen vor dem Haus;Ein Hund pro Familie;Eine Bibel im Auto;Ein Schaukelstuhl|Kontrolliert oder bestraft wird es praktisch nie.
+Was müssen ledige Männer in Bremen am 30. Geburtstag traditionell tun?|Die Domtreppe fegen|Einen Baum fällen;Im Dom singen;Die Stadtmusikanten putzen;Ein Fass rollen|Erlösung bringt erst ein Kuss.
+Welche Figur versteckt man in Katalonien in der Weihnachtskrippe?|Ein kackendes Männchen|Ein schlafender Polizist;Ein betrunkener Engel;Ein tanzender Esel;Ein weinender Koch|Der «Caganer» soll Glück und eine gute Ernte bringen.
+Was machen als Teufel verkleidete Männer im spanischen Castrillo de Murcia?|Über Babys springen|Kirchen anmalen;Mit Ziegen boxen;Auf Dächern schlafen;Brote vergraben|Der Brauch «El Colacho» soll die Kleinen vor Unheil schützen.
+Wer gewinnt meistens beim japanischen Nakizumo-Fest?|Das weinende Baby|Der leichteste Ringer;Die lauteste Oma;Der müdeste Mönch;Das dickste Schwein|Sumoringer halten die Kinder im Arm. Lautes Weinen soll Gesundheit bringen.
+Was hängt man in der Ukraine als Glücksbringer an den Weihnachtsbaum?|Spinnennetze|Kartoffeln;Zahnräder;Hufeisen;Teebeutel|Eine Sage erzählt, wie Spinnweben am Baum einer armen Familie zu Silber wurden.
+Als was verkleidet helfen Leute in La Paz den Fussgängern über die Strasse?|Als Zebras|Als Lamas;Als Ampeln;Als Priester;Als Superhelden|Die Zebras begannen 2001 und sind heute Lieblinge der Stadt.
+Was spielen manche Strassen in Japan, wenn man im richtigen Tempo darüberfährt?|Melodien|Werbesprüche;Tiergeräusche;Wetterberichte;Witze|Rillen im Belag machen die Musik. Wer rast, hört Katzenjammer.
+Was sitzt im japanischen Dorf Nagoro überall anstelle der weggezogenen Leute?|Lebensgrosse Puppen|Steinerne Frösche;Dressierte Affen;Roboterhunde;Schaufensterpuppen aus Paris|Eine Bewohnerin näht sie. Es sind längst viel mehr Puppen als Menschen.
+Wer bringt im Dorf Supai im Grand Canyon die Post?|Maultiere|Falken;Taucher;Bergführer auf Ski;Eine Seilrutsche|Eine Strasse gibt es nicht, der Weg hinunter ist rund 13 Kilometer lang.
+Wo wohnt fast die ganze Stadt Whittier in Alaska?|In einem einzigen Hochhaus|In alten Eisenbahnwagen;Auf einem Schiffswrack;In Iglus aus Beton;Unter einer Kuppel|Schule und Laden erreicht man teils, ohne nach draussen zu gehen.
+Womit klopft man in Wales beim Brauch «Mari Lwyd» an Haustüren?|Mit einem Pferdeschädel|Mit einem Lauch;Mit einem Schafbock;Mit einer Harfe;Mit einem Ruder|Der Schädel ist auf eine Stange gesteckt, und man liefert sich an der Tür ein Reimduell.
 `);
 fragen('bust','welt',`
 Wie hoch ist der Burj Khalifa in Dubai?|828|Meter|1.4|Das sind über 160 Stockwerke.
@@ -286,4 +521,37 @@ Wie hoch ist die Freiheitsstatue mit Sockel ungefähr?|93|Meter|1.6|Die Figur al
 Wie viele Inseln hat Indonesien ungefähr?|17000|Inseln|2.5|Bewohnt sind rund 6000.
 Wie viele Kilometer lang ist der Suezkanal ungefähr?|193|Kilometer|1.7|2021 blockierte ihn das Schiff Ever Given sechs Tage lang.
 Wie viele Meter hoch ist der Kilimandscharo?|5895|Meter|1.4|Er ist der höchste Berg Afrikas.
+Wie viele belgische Gebietsstücke liegen rund um das niederländische Baarle?|22|Stück|1.6|In einigen davon liegen wieder niederländische Stücke.
+Wie viele Buchstaben hat das walisische Dorf Llanfairpwll in seiner langen Namensform?|58|Buchstaben|1.4|Der Name wurde im 19. Jahrhundert verlängert, um Touristen anzulocken.
+Wie viele Buchstaben zählt der volle Zeremonienname von Bangkok laut Guinness?|168|Buchstaben|1.7|Thais sagen einfach Krung Thep, «Stadt der Engel».
+Wie lang ist die Strecke des kürzesten Linienflugs der Welt?|2.7|Kilometer|1.8|Er verbindet zwei schottische Orkney-Inseln.
+Wie viele Sprachen werden in Papua-Neuguinea ungefähr gesprochen?|840|Sprachen|1.8|Kein Land der Welt hat mehr.
+Wie gross ist der Inselstaat Nauru?|21|Quadratkilometer|1.8|Eine Hauptstadt hat er offiziell nicht.
+Wie viele Inseln zählen die Philippinen offiziell?|7641|Inseln|1.8|Bei einer Neuvermessung kamen über 500 dazu.
+Wie weit liegen die Diomedes-Inseln auseinander, eine russisch, eine amerikanisch?|3.8|Kilometer|2|Dazwischen verläuft die Datumsgrenze: Man blickt sozusagen auf morgen.
+Wie lang ist das längste schnurgerade Eisenbahnstück der Welt in Australien?|478|Kilometer|1.7|Es führt durch die baumlose Nullarbor-Ebene.
+Wie hoch liegt der höchste Punkt der Tibet-Bahn?|5072|Meter|1.4|In den Wagen gibt es Sauerstoffanschlüsse für die Fahrgäste.
+Wie gross ist die Salzwüste Salar de Uyuni in Bolivien?|10582|Quadratkilometer|2|Das ist etwa ein Viertel der Schweiz.
+Wie hoch ist der Salto Ángel in Venezuela, der höchste Wasserfall der Welt?|979|Meter|1.5|Er heisst nach dem Piloten Jimmie Angel und nicht nach Engeln.
+Wie lang ist die Grenze zwischen Kanada und den USA?|8891|Kilometer|1.6|Sie ist die längste zwischen zwei Ländern.
+Wie schmal ist der Bosporus an der engsten Stelle?|700|Meter|1.8|Hier trennt nur wenig Wasser Europa von Asien.
+Wie breit ist die Strasse von Gibraltar an der engsten Stelle?|14|Kilometer|1.6|Bei klarer Sicht sieht man problemlos nach Afrika.
+Wie viele Menschen leben auf Pitcairn, der Insel der Bounty-Meuterer, ungefähr?|50|Menschen|2|Viele stammen von den Meuterern ab.
+`);
+fragen('top','welt',`
+n|Die 10 Länder, durch die oder an denen die Donau fliesst|Deutschland;Österreich;Slowakei;Ungarn;Kroatien;Serbien;Rumänien;Bulgarien;Moldau=Moldawien;Ukraine|Kein anderer Fluss der Welt berührt so viele Länder.
+n|Die 5 Länder am Kaspischen Meer|Russland;Kasachstan;Turkmenistan;Iran;Aserbaidschan|Das Kaspische Meer ist eigentlich ein See, der grösste der Welt.
+n|Die 7 Vereinigten Arabischen Emirate|Abu Dhabi;Dubai;Schardscha=Sharjah;Adschman=Ajman;Umm al-Qaiwain=Umm al-Quwain;Ra’s al-Chaima=Ras Al Khaimah;Fudschaira=Fujairah|Abu Dhabi ist mit Abstand das grösste.
+n|Die 7 Länder, deren deutscher Name auf -stan endet|Afghanistan;Kasachstan;Kirgistan;Pakistan;Tadschikistan;Turkmenistan;Usbekistan|Die persische Endung bedeutet etwa «Ort» oder «Land».
+n|Die 6 Länder am Mekong|China;Myanmar=Burma;Laos;Thailand;Kambodscha;Vietnam|Im Mekong leben Riesenwelse von über 200 Kilo.
+j|Die 6 grössten Inseln der Welt nach Fläche|Grönland;Neuguinea;Borneo;Madagaskar;Baffininsel;Sumatra|Australien zählt als Kontinent und fehlt darum.
+n|Die 5 unabhängigen Staaten mit nordischem Kreuz auf der Flagge|Dänemark;Schweden;Norwegen;Finnland;Island|Die dänische Flagge gilt als die älteste noch benutzte Nationalflagge.
+n|Die 7 Länder Zentralamerikas|Belize;Guatemala;Honduras;El Salvador;Nicaragua;Costa Rica;Panama|Nur in Belize ist Englisch Amtssprache.
+`);
+fragen('werbinich','welt',`
+Ort|Osterinsel|Zum nächsten bewohnten Ort, Pitcairn, sind es rund 2’000 Kilometer.|Ich bin dreieckig und aus Vulkanen entstanden.|Ich gehöre zu einem Land, das über 3’500 Kilometer entfernt ist.|Meine Bewohner nennen mich Rapa Nui.|Ein Holländer entdeckte mich 1722 für Europa, an einem Feiertag.|Ich bin berühmt für riesige Steinköpfe.
+Ding|Äquator|An mir ist die Erde rund 40’075 Kilometer lang im Umfang.|Ich bin sehr lang, aber niemand hat mich je gesehen.|Seeleute, die mich zum ersten Mal überqueren, werden getauft.|Ich gebe einem Land in Südamerika den Namen.|Bei mir sind Tag und Nacht fast immer gleich lang.|Ich teile die Erde in Nord und Süd.
+Bauwerk|Suezkanal|2021 blieb das Containerschiff «Ever Given» sechs Tage lang quer stecken.|Ich habe keine einzige Schleuse.|Ich wurde 1869 mit grossem Prunk eröffnet.|Ein Franzose namens Ferdinand de Lesseps trieb meinen Bau voran.|2021 verstopfte mich ein einziges Schiff.|Ich spare Schiffen den Weg um ganz Afrika.
+Ort|Istanbul|Der Name ist seit 1930 auch international amtlich.|Ich liege auf sieben Hügeln, bin aber nicht Rom.|In mir streifen Tausende Katzen frei herum.|Ich hatte schon mehrere Namen, einer davon war Byzanz.|In meinem Grossen Basar kann man sich herrlich verlaufen.|Ich bin die grösste Stadt der Türkei und liege auf zwei Kontinenten.
+Ding|Tuk-Tuk|Der Name ahmt das Motorengeräusch nach.|Meine Vorfahren wurden von Menschen gezogen oder getreten.|Ich habe ein Dach, aber oft keine Türen.|Über meinen Preis verhandelt man besser vor der Fahrt.|Ich heisse nach dem Geräusch meines Motors.|Ich fahre auf drei Rädern Touristen durch Bangkok.
 `);
