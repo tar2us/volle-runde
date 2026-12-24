@@ -781,7 +781,6 @@ Sachen, die man in ein Fondue tunken könnte
 Dinge, die der Hund besser nicht frisst
 Gründe, das Handy auszuschalten
 Sachen in einem Werkzeugkasten
-Dinge, die rund sind
 Sachen, die unter dem Sofa liegen
 Namen für eine Kuh
 Was man am Bahnhof hört
@@ -2596,7 +2595,6 @@ Geräusch|Postauto-Horn
 Geräusch|Ambulanz
 Geräusch|Helikopter
 Geräusch|Rakete beim Start
-Geräusch|Quietschende Tür
 Geräusch|WC-Spülung
 Geräusch|Elektrische Zahnbürste
 Geräusch|Staubsauger

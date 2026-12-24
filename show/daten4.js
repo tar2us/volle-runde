@@ -13,7 +13,6 @@ DATEN.quiz=zeilen(`
 1|Film|Womit reist Marty McFly durch die Zeit?|Mit einem DeLorean|Mit einem Trabi|Mit dem Postauto|Mit einer Telefonkabine
 1|Musik|Wie viele Leute spielen in einem Trio?|Drei|Zwei|Vier|Je nach Laune
 1|Musik|Aus welchem Land kommt die Band AC/DC?|Australien|USA|Schweden|Kanada
-1|Schweiz|Wie viele Kantone hat die Schweiz?|26|23|24|28
 1|Schweiz|Welche Sprache ist KEINE Landessprache der Schweiz?|Englisch|Italienisch|Rätoromanisch|Französisch
 1|Schweiz|Welche Form hat die Schweizer Flagge?|Quadratisch|Rechteckig|Dreieckig|Rund
 1|Schweiz|Was macht man mit einem Chuchichäschtli?|Geschirr versorgen|Tanzen|Skifahren|Den Nachbarn begrüssen
@@ -28,7 +27,6 @@ DATEN.quiz=zeilen(`
 1|Alltag|Wie viele Zentimeter hat ein Meter?|100|10|1000|60
 1|Weihnachten|Wann ist Heiligabend?|24. Dezember|6. Dezember|31. Dezember|1. August
 1|Weihnachten|Was hängt man nach altem Brauch an den Kamin?|Socken|Hosen|Schinken|Den Onkel
-1|Märchen|Wie viele Zwerge wohnen bei Schneewittchen?|Sieben|Fünf|Neun|101
 1|Alltag|Was macht man mit einem Zapfenzieher?|Weinflaschen öffnen|Zähne ziehen|Schrauben lösen|Kühe melken
 1|Tiere|Wie nennt man ein Baby-Känguru auf Englisch?|Joey|Ross|Chandler|Kenny
 2|Tiere|Wie viele Mägen hat eine Kuh?|Vier (genau: einen Magen mit vier Kammern)|Zwei|Drei|Sieben
@@ -47,7 +45,6 @@ DATEN.quiz=zeilen(`
 2|Film|Welcher Schauspieler ist Iron Man?|Robert Downey Jr.|Chris Evans|Tom Cruise|Roger Federer
 2|Film|In welcher Stadt wohnt der Glöckner im Disney-Film?|Paris|London|Köln|Venedig
 2|Film|Wie heisst der Löwe in «Die Chroniken von Narnia»?|Aslan|Simba|Mufasa|Leo
-2|Film|Welche Farbe hat die Pille, die Neo in «Matrix» schluckt?|Rot|Blau|Grün|Gelb
 2|Film|Wie heisst der Drache im Film «Mulan»?|Mushu|Smaug|Elliot|Grisu
 2|Musik|Welches Instrument hat Pedale und eine Seite voller Saiten zum Umarmen?|Harfe|Dudelsack|Tuba|Blockflöte
 2|Musik|Wer sang «I Wanna Dance with Somebody»?|Whitney Houston|Madonna|Tina Turner|Cher

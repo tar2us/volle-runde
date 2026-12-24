@@ -1,27 +1,34 @@
 // Einstellungen, Spielmischungen, Items und Ereignisse als reine Daten. Diese Datei lesen der Fernseher und das Handy des Game Masters
-const OPT0={mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,spurt:0,stufe:1,items:1,istart:2,inach:'letzte',iaus:[],ev:.45,hilfe:1,evaus:[]};
+// Gleich wie in der Datei VERSION, tests/pruefe.js vergleicht
+const STAND='1.3.0';
+const OPT0={mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,spurt:0,stufe:1,items:1,istart:2,inach:'letzte',iaus:[],ev:.45,hilfe:1,evaus:[],fx:'auto',laut:.2};
 // g = Gruppe, k = Schlüssel, v = Auswahl [Wert, Text], h = Hilfe, wenn = nur zeigen, falls die andere Einstellung an ist
 const OPTS=[
  {g:'Ablauf',i:'🎬',l:[
   {k:'folge',n:'Wie kommt das nächste Spiel?',v:[['rad','Glücksrad'],['reihe','Direkt hintereinander']]},
   {k:'auto',n:'Weiterschalten',v:[[0,'Von Hand'],[14,'Von allein, gemütlich'],[7,'Von allein, flott']],h:'Von allein gilt nur für «Weiter» und Ähnliches. Bewertet wird immer von Hand.'},
   {k:'malus',n:'Falsch gebuzzert',v:[[1,'Kostet Punkte'],[0,'Kostet nichts']]},
-  {k:'stufe',n:'Arena',v:[[0,'Locker'],[1,'Schwer'],[2,'Albtraum']]},
+  {k:'stufe',n:'Schwierigkeit der Arena',v:[[0,'Locker'],[1,'Schwer'],[2,'Albtraum']],h:'Die Arena sind Arcade-Spiele mit einer einzigen Taste.'},
   {k:'finale',n:'Finale',v:[['krone','Kampf um die Krone'],['alt','Einsätze setzen'],['aus','Kein Finale']]}]},
  {g:'Joker',i:'🃏',l:[
   {k:'j2',n:'Joker ×2 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']],h:'Vor einem Spiel gesetzt, zählen dort alle Pluspunkte mehrfach.'},
   {k:'j3',n:'Joker ×3 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']]},
   {k:'j5',n:'Joker ×5 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']]},
-  {k:'spurt',n:'Endspurt',v:[[0,'Aus'],[1,'Letztes Spiel ×2'],[2,'Letzte zwei ×2']]}]},
+  {k:'spurt',n:'Endspurt',v:[[0,'Aus'],[1,'Letztes Spiel ×2'],[2,'Letzte zwei ×2']],h:'Am Schluss zählen alle Pluspunkte doppelt.'}]},
  {g:'Items',i:'🎒',l:[
-  {k:'items',n:'Items zum Einsetzen',v:[[1,'An'],[0,'Aus']],h:'Jederzeit vom Handy aus, auch mitten in der Runde.'},
+  {k:'items',n:'Items zum Einsetzen',v:[[1,'An'],[0,'Aus']],h:'Kleine Hilfen und Gemeinheiten. Einsetzen, während ein Spiel läuft: am Handy oder am PC mit einem Klick auf euer Team.'},
   {k:'istart',n:'Items zu Beginn',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3'],[5,'5']],wenn:'items'},
   {k:'inach',n:'Nachschub nach jedem Spiel',v:[['aus','Keiner'],['letzte','Für den letzten Platz'],['alle','Für alle']],wenn:'items'},
   {k:'iaus',n:'Diese Items sind dabei',liste:'ITEMS',wenn:'items'}]},
  {g:'Überraschungen',i:'🎲',l:[
   {k:'ev',n:'Wie oft?',v:[[0,'Nie'],[.2,'Selten'],[.45,'Manchmal'],[.8,'Oft']]},
   {k:'hilfe',n:'Aufholhilfe',v:[[0,'Aus'],[1,'Sanft'],[2,'Stark']],h:'Wer weit hinten liegt, hat öfter Glück und im Finale Rückenwind.'},
-  {k:'evaus',n:'Diese Ereignisse sind dabei',liste:'EREIG',wenn:'ev'}]}];
+  {k:'evaus',n:'Diese Ereignisse sind dabei',liste:'EREIG',wenn:'ev'}]},
+ {g:'Bild und Ton',i:'✨',l:[
+  {k:'fx',n:'Effekte am Fernseher',v:[['auto','Automatisch'],['voll','Volle Pracht'],['spar','Sparsam']],h:'«Sparsam» hält Hintergrund und Schnee still, falls es ruckelt.'},
+  {k:'laut',n:'Musik',v:[[.1,'Leise'],[.2,'Normal'],[.32,'Laut']]}]}];
+// Diese Einstellungen gehören zum PC und nicht zur Show
+const AMGERAET=['fx','laut'];
 const STILE={
  klassisch:{n:'Klassisch',i:'🎩',t:'Nur ihr und euer Können.',o:{j2:1,j3:0,j5:0,spurt:0,items:0,ev:0,hilfe:0,finale:'alt',iaus:[],evaus:[]}},
  party:{n:'Party',i:'🎉',t:'Von allem etwas. Für die meisten Abende richtig.',o:{j2:2,j3:1,j5:0,spurt:0,items:1,istart:2,inach:'letzte',ev:.45,hilfe:1,finale:'krone',iaus:[],evaus:[]}},

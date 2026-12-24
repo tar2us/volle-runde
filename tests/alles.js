@@ -6,9 +6,10 @@ const neu=(f,ms,iv,a)=>{const id=++n;F.set(id,{f,iv,a});w.postMessage({id,ms:Mat
 window.setTimeout=(f,ms,...a)=>neu(f,ms,false,a);window.setInterval=(f,ms,...a)=>neu(f,ms,true,a);window.clearTimeout=window.clearInterval=weg;
 if(document.hidden||window.VERDECKT){window.requestAnimationFrame=f=>neu(()=>f(performance.now()),16,false,[]);window.cancelAnimationFrame=weg}})();
 // lädt beide Testdateien nach
-(async()=>{for(const n of ['bots.js','bots2.js','gmbot.js'])await new Promise((r,j)=>{const s=document.createElement('script');s.src='http://localhost:8094/'+n+'?'+Date.now();s.onload=r;s.onerror=j;document.head.append(s)});
+{const VON=new URL(document.currentScript.src).origin+'/';
+(async()=>{for(const n of ['bots.js','bots2.js','gmbot.js'])await new Promise((r,j)=>{const s=document.createElement('script');s.src=VON+n+'?'+Date.now();s.onload=r;s.onerror=j;document.head.append(s)});
 window.wt=ms=>new Promise(r=>setTimeout(r,ms));
 window.warte=async(s,f)=>{const e=performance.now()+s*1000;while(!f()&&performance.now()<e)await wt(25)};
 // Spielt schnell bis zu einem Moment und hält dann an
 window.bild=async(id,cond,nach=600,{f,sp=6,botsan=true}={})=>{abbruch();await wt(150);$('#ctl').innerHTML='';BOT.halt=0;BOT.an=true;speed=sp;(f?Promise.resolve(aktuell={n:id,r:[]}).then(f):spielen(id)).catch(e=>{if(!e||!e.abbruch)BOT.log.push('X '+(e&&e.stack))});await warte(18,cond);speed=1;BOT.halt=1;BOT.an=botsan;await wt(nach);return{wo:$('#where').textContent,ok:!!cond(),log:BOT.log}};
-window.TESTDA=1})();
+window.TESTDA=1})()}

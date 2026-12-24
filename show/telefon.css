@@ -77,3 +77,8 @@ input:not([type=range]):not([type=checkbox]){font:700 30px Figtree,sans-serif;te
 [data-nurgm]{flex:none!important}
 /* Zwei Spalten ohne Loch: Bleibt eines übrig, nimmt es die ganze Breite */
 :is(.paar,.gross2,.rh.zwei)>:last-child:nth-child(odd){grid-column:1/-1}
+/* Verbindung weg liegt über allem anderen. Knappe Zeit steht oben, ohne etwas zu verschieben */
+#weg{z-index:12}#knapp{position:sticky;top:0;z-index:4;background:var(--gelb);color:var(--ink);text-align:center;font-weight:700;padding:8px}
+.regeln{text-align:left;margin:0;padding-left:1.2em;display:grid;gap:8px;font-size:17px}
+.o,.gross,.q,.sort span,.ver span{overflow-wrap:anywhere;hyphens:auto}.a-sort{gap:8px}.a-sort [data-ab]{position:sticky;bottom:8px;z-index:2}
+@media(max-width:420px){.far{grid-template-columns:repeat(6,1fr)}}

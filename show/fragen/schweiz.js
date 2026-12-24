@@ -587,7 +587,7 @@ fragen('reihe','schweiz',`
 Sortiere diese Schweizer Sendungen nach Start|am ältesten|am neusten|Tagesschau=1953;Kassensturz=1974;10 vor 10=1990;Lüthi und Blanc=1999;Der Bestatter=2013
 Sortiere diese Kantone nach Fläche|am kleinsten|am grössten|Basel-Stadt=37 km²;Genf=282 km²;Zürich=1’729 km²;Wallis=5’225 km²;Graubünden=7’105 km²
 Sortiere nach dem Beitritt zur Eidgenossenschaft|am frühsten|am spätesten|Luzern=1332;Basel=1501;Appenzell=1513;Tessin=1803;Jura=1979
-Sortiere diese Seen nach Fläche|am kleinsten|am grössten|Zugersee=38 km²;Zürichsee=88 km²;Vierwaldstättersee=114 km²;Neuenburgersee=218 km²;Genfersee=580 km²
+Sortiere diese Seen in der Schweiz nach Fläche|am kleinsten|am grössten|Zugersee=38 km²;Zürichsee=88 km²;Vierwaldstättersee=114 km²;Neuenburgersee=218 km²;Genfersee=580 km²
 Sortiere diese Bahntunnel nach Länge|am kürzesten|am längsten|Rickentunnel=8.6 km;Alter Gotthardtunnel=15 km;Simplontunnel=19.8 km;Lötschberg-Basistunnel=34.6 km;Gotthard-Basistunnel=57.1 km
 Sortiere diese Pässe nach Höhe|am tiefsten|am höchsten|Brünig=1’008 m;Jaunpass=1’509 m;Oberalp=2’044 m;Julier=2’284 m;Umbrail=2’501 m
 Sortiere diese Schweizer Produkte nach Alter|am ältesten|am neusten|Toblerone=1908;Nescafé=1938;Rivella=1952;Swatch=1983;Freitag-Tasche=1993

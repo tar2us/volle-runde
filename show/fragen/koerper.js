@@ -533,7 +533,7 @@ Wie viele Knochen stecken darin?|am wenigsten|am meisten|Oberarm=1 Knochen;Unter
 Sortiere nach dem Gewicht bei Erwachsenen|am leichtesten|am schwersten|Augapfel=rund 7 g;Schilddrüse=rund 20 g;Eine Niere=rund 150 g;Herz=rund 300 g;Gehirn=rund 1’400 g
 Sortiere nach der Länge bei Erwachsenen|am kürzesten|am längsten|Luftröhre=rund 11 cm;Speiseröhre=rund 25 cm;Rückenmark=rund 45 cm;Dickdarm=rund 1.5 m;Dünndarm=rund 4 m
 Wie schnell erneuert sich das im Körper?|am schnellsten|am langsamsten|Zellen der Darmschleimhaut=rund 4 Tage;Blutplättchen=rund 9 Tage;Oberhaut=rund 4 Wochen;Rote Blutkörperchen=rund 120 Tage;Skelett=rund 10 Jahre
-Sortiere nach dem pH-Wert|am sauersten|am wenigsten sauer|Magensaft=rund 1.5;Hautoberfläche=rund 5;Speichel=rund 6.7;Blut=rund 7.4;Saft der Bauchspeicheldrüse=rund 8.2
+Sortiere diese Körpersäfte nach dem pH-Wert|am sauersten|am wenigsten sauer|Magensaft=rund 1.5;Hautoberfläche=rund 5;Speichel=rund 6.7;Blut=rund 7.4;Saft der Bauchspeicheldrüse=rund 8.2
 Wann wurde der Erreger entdeckt?|am frühsten|am spätesten|Lepra=1873;Tuberkulose=1882;Pest=1894;Syphilis=1905;Aids=1983
 Sortiere nach der Grösse|am kleinsten|am grössten|Grippevirus=rund 0.0001 mm;Darmbakterium E. coli=rund 0.002 mm;Rotes Blutkörperchen=rund 0.0075 mm;Menschliche Eizelle=rund 0.1 mm;Kopflaus=rund 3 mm
 Wann schafft ein Kind das ungefähr?|am frühsten|am spätesten|Zurücklächeln=rund 6 Wochen;Frei sitzen=rund 7 Monate;Erste freie Schritte=rund 12 Monate;Zwei-Wort-Sätze=rund 2 Jahre;Erster Wackelzahn=rund 6 Jahre

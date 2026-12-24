@@ -28,6 +28,8 @@ VOR DEM START EINSTELLEN
 - Spiele: alles gemischt, nur Mitmachen, nur Quiz, Bild und Ton, nur
   Minispiele oder eine eigene Auswahl. Bei jeder Länge steht, wie lange der
   Abend etwa dauert.
+- Fragen: über 14’000 Fragen und Aufgaben. Bei den Spielen lassen sich die
+  Schwierigkeit wählen und einzelne der zwölf Themen abschalten.
 - Stimmung: Klassisch, Party oder Chaos. Darunter sechs Schalter für das
   Wichtigste. Wer mehr will, öffnet «Alles einzeln einstellen»: Joker ×2, ×3
   und ×5, Endspurt, jedes Item und jede Überraschung, Glücksrad oder Spiele
@@ -84,7 +86,8 @@ DIE NEUEN SPIELE
 - Stille Post: zeichnen, beschreiben, zeichnen. Braucht drei Teams mit Handy.
   Am Schluss hängen alle Bilder und Sätze an der Wand. Antippen macht sie gross.
   Danach stimmt ihr ab, welches Team am besten war.
-- Wer von euch? Haben alle Teams Handys, wird geheim auf dem Handy gewählt.
+- Wer von euch? Haben alle Teams Handys, stimmt jede Person geheim ab. Sonst
+  wählt jedes Team, in welchem Team die gesuchte Person sitzt.
 - Tickende Bombe: Wort sagen, buzzern, weitergeben.
 - Topliste: Wer nennt etwas, das auf der Liste steht?
 - Das grosse Kuhrennen: wetten, dann die eigene Kuh anfeuern.
@@ -93,6 +96,26 @@ DIE NEUEN SPIELE
 - Bildersalat: Fotos, Logos, Flaggen und Emojis, immer doppelt gestört.
 - Arena: neu mit Flatterhuhn, Jeton-Sumo und Schneeballhagel.
 - Spielhölle: sieben neue Minispiele, vom Tresorknacker bis zum Farbecho.
+
+ES RUCKELT?
+- Die Show merkt meist selbst, wenn der PC nicht nachkommt, und hält dann
+  Hintergrund und Schnee still.
+- Von Hand: «Neue Show», «Stimmung», «Alles einzeln einstellen», «Bild und
+  Ton»: Dort die Effekte auf «Sparsam» stellen. Das geht auch in der Regie am
+  Handy und gilt für diesen PC, bis ihr es wieder ändert.
+- Laptop ans Netzteil anschliessen. Im Akkubetrieb bremst Windows.
+
+PROBLEME MIT DEM TON?
+- Steht oben «Für Ton hier klicken»? Einmal klicken. Der Browser spielt
+  erst Ton ab, wenn jemand am PC geklickt hat.
+- Es kommt nichts: In Windows unten rechts auf den Lautsprecher klicken
+  und den Fernseher oder die Box auswählen.
+- Es knackt: Die Show vergrössert ihren Tonpuffer von allein. Danach
+  klingt es ab dem nächsten Musikstück sauber.
+- Auf der Startseite «Kein Ton? Hier testen» anklicken. Der Test sagt
+  euch, ob es am Spiel, am Browser oder an Windows liegt. Mitten in der
+  Show öffnet ihn F8, auf manchen Laptops Fn und F8 zusammen.
+- Steht oben rechts 🔇, ist der Ton im Spiel ausgeschaltet.
 
 SCHALTER OBEN RECHTS
 - «Stimme»: Eine Computerstimme liest die Fragen vor. Sie braucht eine
@@ -128,6 +151,8 @@ HANDY FINDET DIE SHOW NICHT?
 - Notlösung: am PC den mobilen Hotspot einschalten und die Handys damit verbinden.
 
 GUT ZU WISSEN
+- Antworten müsst ihr nie zeigen oder aufschreiben und dann nochmals tippen.
+  Was ihr am PC eingebt, verschwindet gleich wieder.
 - Hat ein Team kein Handy, geht es mit Tastatur und Maus am PC. Nur die
   Stille Post und das Farbecho brauchen für jedes Team ein Handy.
 - Alles bleibt in eurem WLAN, Internet braucht die Show nicht.

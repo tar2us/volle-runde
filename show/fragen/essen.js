@@ -602,8 +602,7 @@ Sortiere die Ketten nach ihrem Gründungsjahr|am ältesten|am neusten|McDonald�
 Sortiere die Getränke nach ihrem Geburtsjahr|am ältesten|am neusten|Schweppes=1783;Coca-Cola=1886;Fanta=1940;Rivella=1952;Red Bull (Österreich)=1987
 Sortiere die Schweizer Süssigkeiten nach dem Marktstart|am ältesten|am neusten|Ovomaltine=1904;Toblerone=1908;Sugus=1931;Ragusa=1942;Kägi fret=1958
 Sortiere die Naschereien nach dem Marktstart|am ältesten|am neusten|Oreo=1912;Snickers=1930;M&M’s=1941;Nutella=1964;Magnum-Glace=1989
-Sortiere nach Kalorien pro 100 Gramm|am wenigsten|am meisten|Gurke=rund 15 kcal;Apfel=rund 52 kcal;Avocado=rund 160 kcal;Mandeln=rund 580 kcal;Olivenöl=rund 880 kcal
-Sortiere nach dem pH-Wert|am sauersten|am wenigsten sauer|Zitronensaft=rund 2,3;Orangensaft=rund 3,7;Schwarzer Kaffee=rund 5;Milch=rund 6,7;Älteres Hühnereiweiss=rund 9
+Sortiere diese Lebensmittel nach dem pH-Wert|am sauersten|am wenigsten sauer|Zitronensaft=rund 2,3;Orangensaft=rund 3,7;Schwarzer Kaffee=rund 5;Milch=rund 6,7;Älteres Hühnereiweiss=rund 9
 Sortiere nach dem Wassergehalt|am trockensten|am wässrigsten|Butter=rund 16 %;Brot=rund 37 %;Pouletbrust, roh=rund 75 %;Apfel=rund 86 %;Gurke=rund 95 %
 Sortiere nach Zucker pro 100 Gramm|am wenigsten|am meisten|Zitrone=rund 2,5 g;Erdbeere=rund 5 g;Apfel=rund 10 g;Traube=rund 16 g;Dattel=rund 65 g
 Sortiere nach dem üblichen Alkoholgehalt|am schwächsten|am stärksten|Lagerbier=rund 5 %;Rotwein=rund 13 %;Portwein=rund 20 %;Wodka=rund 40 %;Absinth=rund 60 %

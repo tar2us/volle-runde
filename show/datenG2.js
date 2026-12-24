@@ -16,7 +16,6 @@ Retro|In welchem Klassiker von 1979 zerschiesst man im All Felsbrocken?|Asteroid
 Retro|Was für ein Fahrzeug steuert man in «Lunar Lander»?|Eine Mondlandefähre
 Konsolen|Welche Firma baut die PlayStation?|Sony
 Konsolen|Wie heisst der erste Game Boy mit farbigem Bildschirm?|Game Boy Color
-Konsolen|Welche vier Buchstaben stehen auf den Knöpfen eines Xbox-Controllers?|A, B, X und Y
 Figuren|Welche Farbe hat Luigis Mütze?|Grün
 Figuren|Wie heisst der Erzfeind von Sonic mit dem grossen Schnauz?|Dr. Eggman (Dr. Robotnik)
 Figuren|Welcher rosarote Ball saugt seine Gegner ein?|Kirby
@@ -169,7 +168,6 @@ Wie hiess der erfolglose Nachfolger der Wii?|Wii U`.trim().split('\n')){if(z[0]=
 DATENG.boss.push(...zeilen(`
 1|Klassiker|Was frisst Pac-Man im Labyrinth?|Punkte|Autos|Mauern|Socken
 1|Klassiker|Was passiert bei «Tetris» mit einer vollen Reihe?|Sie verschwindet|Sie brennt|Sie dreht sich|Sie singt
-1|Klassiker|Was für ein Tier ist Donkey Kong?|Gorilla|Esel|Bär|Löwe
 1|Party|Was macht man beim «Limbo»?|Unter einer Stange durch|Über ein Seil springen|Auf einem Bein hüpfen|Einen Hut fangen
 1|Party|Welches Spiel hat Trumpf, Stich und Wys?|Jass|UNO|Memory|Halma
 1|Minecraft|Woraus baust du in «Minecraft» dein Haus?|Aus Blöcken|Aus Knete|Aus Karten|Aus Nudeln
@@ -189,7 +187,6 @@ DATENG.boss.push(...zeilen(`
 2|Technik|Was heisst «Early Access»?|Spielen, bevor es fertig ist|Früh aufstehen|Gratis spielen|In der ersten Reihe sitzen
 2|Nintendo|Was ist ein «Amiibo»?|Eine Sammelfigur|Ein Pokémon|Ein Kuchen|Eine Zeitschrift
 2|Spieltisch|Worum geht es bei «Dixit»?|Um traumhafte Bilder|Um Holzklötze|Um Autorennen|Um Börsenkurse
-2|Spieltisch|Wie viele Punkte zählt beim Jass das Trumpf-Näll?|14|9|20|11
 2|Spieltisch|Was darf der König beim Schach pro Zug?|Ein Feld weit gehen|Drei Felder weit gehen|Beliebig weit gehen|Nur vorwärts gehen
 2|Kultur|Was macht man beim «Speedcubing»?|Zauberwürfel auf Zeit lösen|Schnell würfeln|Eiswürfel lutschen|Türme stapeln
 2|Kultur|Was ist ein «Let’s Play»?|Ein Video vom Spielen|Eine Einladung|Ein Turnier|Ein Tanz

@@ -20,6 +20,10 @@ Die ganze Anleitung steht in [LIESMICH.txt](LIESMICH.txt).
 
 Mit [Claude Code](https://claude.com/claude-code) geht es am einfachsten: Repository klonen, im Ordner `claude` starten und sagen, was du ändern willst. Claude liest [CLAUDE.md](CLAUDE.md) und kennt damit Aufbau und Regeln des Projekts. Der Ablauf steht in [CONTRIBUTING.md](CONTRIBUTING.md), die Versionen in [CHANGELOG.md](CHANGELOG.md).
 
+- **Fragen, Fotos, Items oder ganze Spiele hinzufügen:** [docs/ERWEITERN.md](docs/ERWEITERN.md)
+- **Verstehen, wie es innen läuft:** [docs/AUFBAU.md](docs/AUFBAU.md)
+- **Testen:** [tests/README.md](tests/README.md)
+
 ## Fremde Inhalte
 
 - Fotos von Wikimedia Commons, Urheber und Lizenzen in [Bildnachweis.txt](Bildnachweis.txt)
