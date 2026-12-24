@@ -92,6 +92,7 @@ class Leitung:
 class Anfrage(BaseHTTPRequestHandler):
     protocol_version = 'HTTP/1.1'
     timeout = STILLE
+    disable_nagle_algorithm = True  # Antworten sofort senden, sonst warten Bilder unnötig
 
     def log_message(self, *a):
         pass

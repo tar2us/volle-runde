@@ -2,7 +2,7 @@
 .g-orange{--g:#f4772e;--g2:#ff9440;--t:#2b0f1e}.g-petrol{--g:#0b5c63;--g2:#0f7079;--t:#fff7ea}.g-pink{--g:#ff9fb8;--g2:#ffb6c9;--t:#2b0f1e}
 .g-gelb{--g:#ffc332;--g2:#ffd45f;--t:#2b0f1e}.g-beere{--g:#8d1b4c;--g2:#a4285c;--t:#fff7ea}.g-nacht{--g:#2b0f1e;--g2:#41182f;--t:#fff7ea}
 *{box-sizing:border-box;min-width:0}html,body{height:100%}[hidden]{display:none!important}
-body{margin:0;background:var(--g);color:var(--t);font:500 max(16px,calc(var(--u)*1.7))/1.4 Figtree,system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden;transition:background .6s}
+body{margin:0;background:var(--g);color:var(--t);font:500 max(16px,calc(var(--u)*1.7))/1.4 Figtree,system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
 #rings{position:fixed;inset:0;z-index:-1;background:repeating-radial-gradient(circle at 108% 112%,var(--g2) 0 calc(var(--u)*7),var(--g) calc(var(--u)*7) calc(var(--u)*14));transition:opacity .4s}
 h1,h2,h3{font-family:var(--f);font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
 h1{font-size:max(40px,calc(var(--u)*9))}h2{font-size:max(28px,calc(var(--u)*5))}h3{font-size:max(20px,calc(var(--u)*2.6))}p{margin:0}

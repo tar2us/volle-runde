@@ -1,5 +1,6 @@
 // Einrichtung: Teams, Spielmischung und Regeln. Jede Änderung läuft durch setze(), egal ob sie vom PC oder vom Game Master kommt
-const opt=k=>{const v=G.opt?.[k];return v===undefined?OPT0[k]:v};
+// Die Effekte gehören zum PC und nicht zur Show, darum liegen sie separat
+const opt=k=>{if(k==='fx')return fxWahl();const v=G.opt?.[k];return v===undefined?OPT0[k]:v};
 /* Jedes Minispiel und jedes Arena-Spiel gibt es auch einzeln */
 const MINIS=[...Object.keys(mini).map(k=>({id:'mi_'+k,mini:1,n:mini[k].n,g:'petrol',f:async()=>{await mini[k].f();await weiter()},r:[mini[k].r,'Platz eins bringt 300 Punkte.'],...(mini[k].h?{handy:2}:{})})),
  ...ARENA.map((a,i)=>({id:'ar_'+i,mini:1,n:a.n,g:'nacht',f:async()=>{await a.f();await weiter()},r:[a.r,'Platz eins bringt 300 Punkte.']}))];
@@ -24,7 +25,7 @@ function setze(k,v){const o=G.opt=G.opt||{};
  else if(k==='weg'){const i=G.teams.findIndex(t=>t.f===v);if(i>=0&&G.teams.length>2)G.teams.splice(i,1)}
  else if(k==='name'){const t=G.teams.find(t=>t.f===v?.f);if(t)t.n=String(v.n||'').replace(/\s+/g,' ').slice(0,18)}
  else if(k==='tab')setupTab=Math.max(0,Math.min(2,v|0));
- else{const d=OPTS.flatMap(g=>g.l).find(x=>x.k===k);if(!d)return;if(d.liste){const l=opt(k);o[k]=l.includes(v)?l.filter(x=>x!==v):[...l,v]}else if(d.v.some(x=>x[0]===v)){o[k]=v;if(k==='stufe'){stufe=v;try{localStorage.setItem('vr_arena',v)}catch{}}}}
+ else{const d=OPTS.flatMap(g=>g.l).find(x=>x.k===k);if(!d)return;if(d.liste){const l=opt(k);o[k]=l.includes(v)?l.filter(x=>x!==v):[...l,v]}else if(k==='fx'){if(d.v.some(x=>x[0]===v)){store.set('fx',v);lahm=false;sparen()}}else if(d.v.some(x=>x[0]===v)){o[k]=v;if(k==='stufe'){stufe=v;try{localStorage.setItem('vr_arena',v)}catch{}}}}
  if(G.phase==='start'){setupMerk();setupMal?.()}else save();H?.neu()}
 /* Darstellung am Fernseher */
 const optZeile=d=>{const w=opt(d.k);if(d.wenn&&!opt(d.wenn))return'';if(d.liste){const L=d.liste==='ITEMS'?ITEMS:EREIG;return`<div class="oz"><b>${d.n}</b><div class="chips">${Object.entries(L).map(([id,x])=>`<button data-ok="${d.k}" data-ov='"${id}"' aria-pressed="${!w.includes(id)}" title="${esc(x.t)}">${x.i} ${x.n}</button>`).join('')}</div></div>`}

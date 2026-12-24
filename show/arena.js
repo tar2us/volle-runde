@@ -7,7 +7,7 @@ const tf=i=>FARBEN[G.teams[i].f][0];
 function schrift(x,t,a,b,g=16,f='#fff',al='center'){x.font=`${g}px "Jersey 10",monospace`;x.textAlign=al;x.fillStyle='#07071a';x.fillText(t,a+2,b+2);x.fillStyle=f;x.fillText(t,a,b)}
 async function los321(x,mal){for(const n of['3','2','1','Los!']){mal();schrift(x,n,AW/2,AH/2+18,60,'#b6ff2e');n==='Los!'?S.start():S.tock();await sleep(n==='Los!'?450:700)}}
 // Spielschleife mit fester Schrittweite, endet wenn schritt() true liefert
-function schleife(dt,schritt,mal,taste){return P((res,off)=>{let raf,l=performance.now(),a=0;off(padDruck(taste));const f=n=>{a+=Math.min(250,(n-l))*speed;l=n;if(offen())a=0;let k=0;while(a>=dt&&k++<60){a-=dt;if(schritt()){mal();res();return}}mal();raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f);off(()=>cancelAnimationFrame(raf))})}
+function schleife(dt,schritt,mal,taste){return P((res,off)=>{let raf,l=performance.now(),a=0;off(padDruck(taste));const f=n=>{a+=Math.min(250,(n-l))*speed;l=n;if(offen())a=0;let k=0;while(a>=dt&&k++<60){a-=dt;if(schritt()){mal();res();return}}if(k)mal();raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f);off(()=>cancelAnimationFrame(raf))})}
 /* Leuchtschlangen: Taste dreht um 90 Grad nach rechts */
 const VX=[1,0,-1,0],VY=[0,1,0,-1];
 async function schlangen(){const T=G.teams.length,W=96,H=54,sieg=G.teams.map(()=>0),runden=3;buehne(`<canvas class="arena" width="${AW}" height="${AH}" role="img" aria-label="Spielfeld Leuchtschlangen"></canvas>${pads()}`,'nacht');

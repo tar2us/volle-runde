@@ -84,6 +84,14 @@ DIE NEUEN SPIELE
 - Arena: neu mit Flatterhuhn, Jeton-Sumo und Schneeballhagel.
 - Spielhölle: sieben neue Minispiele, vom Tresorknacker bis zum Farbecho.
 
+ES RUCKELT?
+- Die Show merkt meist selbst, wenn der PC nicht nachkommt, und hält dann
+  Hintergrund und Schnee still.
+- Von Hand: «Neue Show», «Regeln und Extras», ganz unten bei «Bild» die
+  Effekte auf «Sparsam» stellen. Das geht auch in der Regie am Handy und
+  gilt für diesen PC, bis ihr es wieder ändert.
+- Laptop ans Netzteil anschliessen. Im Akkubetrieb bremst Windows.
+
 SCHALTER OBEN RECHTS
 - «Stimme»: Eine Computerstimme liest die Fragen vor. Sie braucht eine
   deutsche Stimme auf dem PC. Zu Beginn ist sie aus.
