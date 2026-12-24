@@ -122,7 +122,7 @@ fragen('quiz','musik',`
 2|Welche Band spielte «Enter Sandman»?|Metallica|Megadeth|Iron Maiden|Slayer
 2|Welche Band spielte «Highway to Hell»?|AC/DC|Kiss|Van Halen|Motörhead
 2|Welche Band sang «Africa»?|Toto|Asia|Journey|Foreigner
-2|Welche Band sang «Bittersweet Symphony»?|The Verve|Oasis|Pulp|Blur
+2|Welche Band sang «Bitter Sweet Symphony»?|The Verve|Oasis|Pulp|Blur
 2|Welche Band schminkt sich schwarz-weiss und streckt die Zunge heraus?|Kiss|Slipknot|Mötley Crüe|Twisted Sister
 2|Welche deutsche Band sang «Tage wie diese»?|Die Toten Hosen|Die Ärzte|Sportfreunde Stiller|Silbermond
 2|Welche deutsche Band sang «Schrei nach Liebe»?|Die Ärzte|Die Toten Hosen|Tocotronic|Fettes Brot
@@ -133,7 +133,7 @@ fragen('quiz','musik',`
 2|Welches Elektro-Duo aus der Schweiz sang «Oh Yeah»?|Yello|Grauzone|Double|Liliput
 2|Welche Schweizer Band sang «Eisbär»?|Grauzone|Yello|Rumpelstilz|Züri West
 2|Mit welcher Band sang Polo Hofer «Kiosk»?|Rumpelstilz|Span|Schmetterding|Patent Ochsner
-3|Welche Oper spielt zum Teil in Ägypten und stammt von Verdi?|Aida|Nabucco|Tosca|Norma
+3|Welche Oper von Verdi spielt im alten Ägypten?|Aida|Nabucco|Otello|Falstaff
 3|Wer komponierte «Madama Butterfly»?|Giacomo Puccini|Giuseppe Verdi|Georges Bizet|Pietro Mascagni
 3|Wer komponierte «Peter und der Wolf»?|Sergei Prokofjew|Dmitri Schostakowitsch|Pjotr Tschaikowski|Camille Saint-Saëns
 3|Wer komponierte den «Karneval der Tiere»?|Camille Saint-Saëns|Claude Debussy|Maurice Ravel|Erik Satie
@@ -186,7 +186,7 @@ fragen('quiz','musik',`
 2|Welche Band sang «Good Vibrations»?|The Beach Boys|The Monkees|The Byrds|The Turtles
 2|Welche Band sang «Go Your Own Way»?|Fleetwood Mac|Eagles|Heart|Blondie
 2|Welche Band sang «Heart of Glass»?|Blondie|The Pretenders|Talking Heads|Roxy Music
-2|Welche Band sang «Staying Alive»?|Bee Gees|ABBA|Village People|Chic
+2|Welche Band sang «Stayin’ Alive»?|Bee Gees|ABBA|Village People|Chic
 2|Welche Band sang «Y.M.C.A.»?|Village People|Bee Gees|Kool & the Gang|Boney M.
 2|Welche Band sang «Rasputin»?|Boney M.|ABBA|Dschinghis Khan|Baccara
 2|Welche Band sang «Basket Case»?|Green Day|The Offspring|Blink-182|Weezer
@@ -387,7 +387,7 @@ fragen('quiz','musik',`
 1|Was setzt ein DJ traditionell auf die Platte, damit sie klingt?|Nadel|Magnet|Laser|Klammer
 1|Wie nennt man eine Melodie, die man nicht mehr aus dem Kopf bekommt?|Ohrwurm|Kopfnuss|Dauerton|Hirnwelle
 1|Welches Metallinstrument mit drei Ecken klingt im Orchester glockenhell?|Triangel|Becken|Gong|Tamburin
-1|Auf was für einem Gelände stieg 1969 das Woodstock-Festival?|Auf einer Farm|In einem Stadion|An einem Strand|Auf einem Flugplatz
+1|Auf was für einem Gelände stieg das legendäre Woodstock-Festival?|Auf einer Farm|In einem Stadion|An einem Strand|Auf einem Flugplatz
 `);
 fragen('blitz','musik',`
 2|Welche Band um Bono spielte «With or Without You»?|U2
@@ -424,12 +424,12 @@ fragen('blitz','musik',`
 2|Welche Oper von Mozart dreht sich um einen berüchtigten Frauenhelden?|Don Giovanni
 2|Welches Tasteninstrument zupft die Saiten, statt sie anzuschlagen?|Cembalo
 2|Wie heisst eine Komposition für Verstorbene, wie Mozart sie unvollendet hinterliess?|Requiem
-2|Wie heisst der Kinderlied «Bruder Jakob» auf Französisch?|Frère Jacques
+2|Wie heisst das Kinderlied «Bruder Jakob» auf Französisch?|Frère Jacques
 2|Welche Punkband mit Johnny Rotten sang 1977 «God Save the Queen»?|Sex Pistols
 2|Wie heisst ein Lied, bei dem alle zeitlich versetzt dieselbe Melodie singen?|Kanon
 3|Welche Berner Kultband hatte Endo Anaconda als Sänger?|Stiller Has
 3|Wer singt «She Got Me», den Schweizer Eurovisions-Beitrag von 2019?|Luca Hänni
-3|Wie heisst der kürzer gewundene Verwandte des Alphorns, im Muotatal beliebt?|Büchel
+3|Wie heisst der gewundene, handlichere Verwandte des Alphorns, im Muotatal beliebt?|Büchel
 3|Welcher Schweizer Rapper landete mit «Rosalie» einen Mundart-Hit?|Bligg
 3|Welcher Schweizer Entertainer sang den «Kriminal-Tango»?|Hazy Osterwald
 3|Welcher Komponist schrieb die «Carmina Burana» von 1937?|Carl Orff
@@ -445,10 +445,10 @@ fragen('blitz','musik',`
 2|Wie heisst der gesprochene Rhythmusgesang im Hip-Hop?|Rap
 `);
 fragen('bluff','musik',`
-Was steht im Rider von Van Halen, das im Bühnenraum strikt verboten war?|Braune M&M’s|Rote Kerzen;Bananen;Spiegel;Teppiche|So prüfte die Band, ob der Veranstalter den ganzen Vertrag gelesen hatte.
+Was war laut Vertrag von Van Halen hinter der Bühne strikt verboten?|Braune M&M’s|Rote Kerzen;Bananen;Spiegel;Teppiche|So prüfte die Band, ob der Veranstalter den ganzen Vertrag gelesen hatte.
 Was ass Ozzy Osbourne 1982 auf der Bühne an?|Eine Fledermaus|Ein Mikrofon;Eine Rose;Einen Goldfisch;Einen Plastikteller|Er dachte, sie sei aus Gummi, und musste danach zur Tollwutimpfung.
 Woraus besteht das Stück «4’33’’» von John Cage?|Aus Stille|Aus Hustengeräuschen;Aus einem Ton;Aus Vogelgesang;Aus Applaus|Die Musik sind die Geräusche im Saal.
-Welches Haustier-Geräusch komponierte Rossini angeblich als Duett?|Miauende Katzen|Bellende Hunde;Quakende Frösche;Zwitschernde Kanarien;Gackernde Hühner|Das «Katzenduett» ist beliebt, stammt aber wohl nicht direkt von ihm.
+Welche Tierlaute werden in einem Duett gesungen, das oft Rossini zugeschrieben wird?|Miauende Katzen|Bellende Hunde;Quakende Frösche;Zwitschernde Kanarien;Gackernde Hühner|Das «Katzenduett» hat wohl ein anderer zusammengestellt, zum Teil aus Musik von Rossinis Oper «Otello».
 Woraus baut das Wiener «Vegetable Orchestra» seine Instrumente?|Aus Gemüse|Aus Schrott;Aus Eis;Aus alten Büchern;Aus Glas|Nach dem Konzert gibt es für das Publikum oft Suppe.
 Was musste für ein Stück von Karlheinz Stockhausen in die Luft?|Ein Streichquartett in Helikoptern|Ein Chor im Zeppelin;Ein Klavier am Kran;Ein Schlagzeuger im Ballon;Ein Dirigent am Fallschirm|Vier Musiker sassen in vier Helikoptern, der Klang wurde übertragen.
 Was hatte der Komponist Erik Satie nach seinem Tod dutzendfach in der Wohnung?|Regenschirme|Katzen;Uhren;Zylinder;Zahnbürsten|Dazu zwei Klaviere übereinander, das obere als Ablage.
@@ -474,16 +474,16 @@ j|Der Song «Happy Birthday» war lange urheberrechtlich geschützt.|Erst 2015 k
 j|Mozart schrieb einen Kanon mit dem Titel «Leck mich im Arsch».|Er war für lustige Runden mit Freunden gedacht.
 n|Beethoven war von Geburt an taub.|Der Hörverlust begann erst mit etwa 27 Jahren.
 j|Die Beatles konnten keine Noten lesen.|Sie arbeiteten nach Gehör, den Notenteil übernahm oft Produzent George Martin.
-j|Elvis Presley trat fast nie ausserhalb Nordamerikas auf.|Nur in Kanada spielte er 1957 fünf Konzerte. Nach Europa kam er bloss als Soldat.
+j|Elvis Presley gab ausserhalb der USA nur in einem einzigen Land Konzerte.|In Kanada trat er 1957 fünfmal auf. In Deutschland war er bloss als Soldat stationiert.
 n|Das Lied «Stille Nacht» stammt aus Bayern.|Es erklang zum ersten Mal 1818 in Oberndorf bei Salzburg.
 n|Eine Stradivari erkennt in Blindtests jeder Profi sofort.|In Versuchen bevorzugten viele Geiger sogar neue Instrumente.
 j|Das «Star-Spangled Banner» hat die Melodie eines englischen Trinklieds.|Der Song gehörte einem Londoner Herrenclub.
-j|Das langjährige Mitglied von ZZ Top ohne langen Bart hiess ausgerechnet Beard.|Schlagzeuger Frank Beard trug jahrzehntelang höchstens einen Schnauz, seine Kollegen Bärte bis zur Brust.
+j|Das langjährige Mitglied von ZZ Top ohne langen Bart hiess ausgerechnet Beard.|Schlagzeuger Frank Beard trug meistens nur einen Schnauz, seine Kollegen Bärte bis zur Brust.
 j|Dolly Parton verlor einmal einen Dolly-Parton-Doppelgänger-Wettbewerb.|Sie stellte sich anonym zwischen lauter Dragqueens und bekam am wenigsten Applaus, wie sie selbst erzählt.
 j|Queen-Gitarrist Brian May hat einen Doktortitel in Astrophysik.|Er unterbrach die Arbeit für Queen und reichte sie erst 2007 ein, gut dreissig Jahre später.
 j|Der Sänger von Iron Maiden flog als Pilot Passagierflugzeuge.|Bruce Dickinson steuerte auch die Tourneemaschine seiner Band, die «Ed Force One».
 j|In Finnland macht eine Band in Dinosaurierkostümen Heavy Metal für Kinder.|Sie heisst Hevisaurus und hat in Finnland mehrere erfolgreiche Alben veröffentlicht.
-j|Tschaikowski schrieb für seine «Ouvertüre 1812» echte Kanonenschüsse in die Noten.|Im Konzertsaal übernimmt oft eine grosse Trommel oder eine Aufnahme, draussen knallt es richtig.
+j|In den Noten von Tschaikowskis «Ouvertüre 1812» stehen Kanonenschüsse.|Es sind 16 Stück. Im Konzertsaal übernimmt oft eine grosse Trommel oder eine Aufnahme, draussen knallt es richtig.
 n|Phil Collins schrieb «In the Air Tonight» über einen Ertrinkenden, dem niemand half.|Eine hartnäckige Legende. In Wahrheit verarbeitete er die Trennung von seiner ersten Frau.
 n|Antonio Salieri vergiftete nachweislich seinen Rivalen Mozart.|Dafür gibt es keinen Beleg. Salieri unterrichtete später sogar Mozarts Sohn.
 n|Klassische Darmsaiten für Geigen wurden aus Katzendarm gemacht.|Verwendet wurde vor allem Schafdarm, trotz des englischen Worts «catgut».
@@ -500,8 +500,7 @@ Wie alt war Mozart, als er starb?|35|Jahre|1.3|Trotzdem hinterliess er über 600
 Wie viele Wochen war «The Dark Side of the Moon» bis 2026 ungefähr in den US-Albumcharts?|1000|Wochen|2|Als erstes Album überhaupt. Das sind mehr als 19 Jahre.
 Wie viele Saiten hat eine Konzertharfe?|47|Saiten|1.6|Dazu kommen sieben Pedale.
 Wie viele Sinfonien schrieb Joseph Haydn ungefähr?|104|Sinfonien|1.9|Beethoven kam auf neun.
-Wie viele Minuten dauert Wagners «Ring des Nibelungen» ungefähr insgesamt?|900|Minuten|1.8|Das sind rund 15 Stunden, verteilt auf vier Abende.
-In welchem Jahr veröffentlichten die Beatles ihr letztes Album «Let It Be»?|1970|Jahr|1.01|Aufgenommen wurde es vor «Abbey Road».
+In welchem Jahr veröffentlichten die Beatles ihr letztes Album «Let It Be»?|1970|Jahr|1.01|Aufgenommen wurde es grösstenteils vor «Abbey Road».
 Wie viele Tasten hat ein Akkordeon mit Klaviatur bei 120 Bässen meistens?|41|Tasten|1.6|Dazu kommen eben die 120 Bassknöpfe.
 Wie viele Kinder hatte Johann Sebastian Bach?|20|Kinder|1.3|Sieben mit der ersten und dreizehn mit der zweiten Frau. Nur zehn wurden erwachsen.
 Wie viele Minuten Musik passten auf die ersten Audio-CDs?|74|Minuten|1.2|Laut einer beliebten Legende sollte Beethovens Neunte ganz draufpassen.

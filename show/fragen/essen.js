@@ -24,7 +24,7 @@ fragen('quiz','essen',`
 2|Womit wird Gin typischerweise aromatisiert?|Wacholder|Anis|Kümmel|Vanille
 2|Welches Gewürz ist nach Gewicht meist das teuerste?|Safran|Vanille|Kardamom|Zimt
 2|Woraus gewinnt man Zimt?|Aus Baumrinde|Aus Wurzeln|Aus Samen|Aus Blüten
-2|Von welcher Pflanzenart stammt die Vanille?|Orchidee|Lilie|Palme|Rose
+2|Zu welchen Pflanzen gehört die Vanille?|Orchideen|Lilien|Palmen|Rosen
 2|Aus welchem Käse besteht ein Moitié-moitié-Fondue?|Gruyère und Vacherin|Emmentaler und Appenzeller|Sbrinz und Tilsiter|Raclette und Brie
 2|Welche Käsesorte ist für grosse Löcher bekannt?|Emmentaler|Gruyère|Sbrinz|Parmesan
 2|Aus welchem Land kommt Feta?|Griechenland|Türkei|Italien|Bulgarien
@@ -63,7 +63,7 @@ fragen('quiz','essen',`
 3|Was erfand Rodolphe Lindt 1879 für zarte Schokolade?|Das Conchieren|Das Pralinenformen|Die weisse Schokolade|Den Schoggihasen
 3|Aus welcher Traube wird der weisse Wein im Lavaux vor allem gemacht?|Chasselas|Pinot noir|Merlot|Petite Arvine
 3|Welche rote Traube prägt den Tessiner Wein?|Merlot|Gamay|Syrah|Pinot noir
-3|Aus welcher Region muss echter Champagner stammen?|Aus der Champagne|Aus dem Burgund|Aus dem Elsass|Aus der Provence
+3|Wie heissen viele französische Schaumweine, die nicht aus der Champagne stammen?|Crémant|Cava|Prosecco|Lambrusco
 3|Welche drei Zutaten gehören zu gleichen Teilen in einen Negroni?|Gin, Campari, roter Wermut|Gin, Tonic, Limette|Wodka, Kahlúa, Rahm|Whiskey, Bitter, Zucker
 3|Was ist Tempeh?|Fermentierte Sojabohnen|Gebratener Seetang|Getrockneter Fisch|Klebreis
 3|Wie nennt man Gemüse, das in feine Streifen geschnitten ist?|Julienne|Brunoise|Chiffonade|Concassé
@@ -77,7 +77,7 @@ fragen('quiz','essen',`
 2|Aus welchem Land kommen Pierogi?|Polen|Italien|Griechenland|Portugal
 2|Aus welchem Land kommt das Gericht Pad Thai?|Thailand|China|Malaysia|Vietnam
 2|Aus welchem Land kommen Tacos?|Mexiko|Spanien|Kuba|Peru
-2|Aus welchem Land kommt Ouzo?|Griechenland|Türkei|Zypern|Bulgarien
+2|Aus welchem Land kommt Ouzo?|Griechenland|Türkei|Italien|Bulgarien
 2|Zu welchem Land gehört die Whisky-Insel Islay?|Schottland|Irland|Kanada|USA
 2|Aus welcher Stadt kommen die Pastéis de Belém?|Lissabon|Porto|Madrid|Rio de Janeiro
 2|Welches Fleisch gehört ins Original-Wienerschnitzel?|Kalb|Schwein|Poulet|Rind
@@ -92,8 +92,8 @@ fragen('quiz','essen',`
 2|Welches Getränk mixt man aus Wodka, Ingwerbier und Limette?|Moscow Mule|Bloody Mary|Cosmopolitan|Screwdriver
 2|Welcher Drink enthält Tomatensaft und Wodka?|Bloody Mary|Moscow Mule|Caipirinha|Daiquiri
 2|Welche Spirituose gehört in eine Caipirinha?|Cachaça|Tequila|Gin|Whisky
-2|Welcher Drink enthält Rum, Kokos und Ananas?|Piña Colada|Mai Tai|Mojito|Zombie-Tee
-2|Woher hat Bourbon seinen Ursprung?|USA|Frankreich|Irland|Schottland
+2|Welcher Drink enthält Rum, Kokos und Ananas?|Piña Colada|Mai Tai|Mojito|Daiquiri
+2|Aus welchem Land kommt Bourbon?|USA|Frankreich|Irland|Schottland
 2|Welche vier Zutaten nennt das bayerische Reinheitsgebot heute: Wasser, Hopfen, Hefe und?|Malz|Reis|Zucker|Mais
 2|Welche Frucht riecht so stark, dass sie in vielen Hotels in Asien verboten ist?|Durian|Mango|Litschi|Papaya
 2|Welche Frucht wird getrocknet zur Dörrpflaume?|Zwetschge|Traube|Aprikose|Kirsche
@@ -116,7 +116,7 @@ fragen('quiz','essen',`
 1|Welche Farbe hat Spinat?|Grün|Rot|Weiss|Orange
 2|Aus welchem Land kommt die Sachertorte?|Österreich|Deutschland|Ungarn|Schweiz
 2|Welches Gewürz ist gelb und kommt ins Risotto milanese?|Safran|Kurkuma|Curry|Senf
-3|Wie heisst die weisse Alba-Kostbarkeit aus dem Piemont?|Trüffel|Spargel|Ricotta|Artischocke
+3|Welche weisse Kostbarkeit aus dem Piemont ist nach der Stadt Alba benannt?|Trüffel|Spargel|Ricotta|Artischocke
 3|Welches Gewürz stammt von der Muskatnuss-Hülle?|Macis|Piment|Kardamom|Sumach
 3|Was ist Harissa?|Eine scharfe Chilipaste|Ein Fladenbrot|Ein Minztee|Ein Linsengericht
 3|Was ist Za’atar?|Eine Gewürzmischung|Ein Dessert|Ein Schafskäse|Ein Eintopf
@@ -163,7 +163,7 @@ fragen('quiz','essen',`
 2|Welches Gebäck hat ein Loch und kommt aus der jüdischen Küche nach New York?|Bagel|Brezel|Donut|Croissant
 2|Was giesst man klassisch über Pancakes?|Ahornsirup|Senf|Sojasauce|Essig
 2|Welche Zutat gehört NICHT in eine echte Carbonara?|Rahm|Ei|Pecorino|Pfeffer
-3|Wie heisst die Kochkunst, Gemüse in winzige Würfel zu schneiden?|Brunoise|Julienne|Tournieren|Chiffonade
+3|Wie nennt man Gemüse, das in winzige Würfel geschnitten ist?|Brunoise|Julienne|Mirepoix|Chiffonade
 3|Welche Mehlschwitze ist die Basis vieler Saucen?|Roux|Jus|Fond|Farce
 3|Was ist ein Fond in der Küche?|Eine konzentrierte Brühe|Ein Topfdeckel|Ein Teigboden|Eine Glasur
 3|Welcher Käse trägt eine essbare Schicht Pflanzenasche in der Mitte?|Morbier|Brie|Comté|Reblochon
@@ -208,7 +208,7 @@ fragen('quiz','essen',`
 2|Wie isst man einen warmen Vacherin Mont-d’Or am liebsten?|Mit dem Löffel aus der Schachtel|Dünn gehobelt auf Salat|Paniert und frittiert|Gerieben über Teigwaren
 1|Welches Obst macht man in der Schweiz gern zu Wähe und in Deutschland zu Datschi?|Zwetschge|Banane|Melone|Kiwi
 1|Welche Teigwarenform steckt in echten Älplermagronen?|Kurze Röhrchen|Lange Spaghetti|Breite Bänder|Kleine Muscheln
-1|Wie heisst das gelbe Schweizer Streuwürzmittel in der Dose mit dem grünen Deckel?|Aromat|Mirador|Fondor|Vegeta
+1|Wie heisst das bekannte Schweizer Streuwürzmittel in der gelben Dose?|Aromat|Mirador|Fondor|Vegeta
 2|Welche Firma brachte Aromat auf den Schweizer Markt?|Knorr|Maggi|Hero|Thomy
 2|Aus welcher Schweizer Stadt kommt die Hero-Konfitüre?|Lenzburg|Olten|Winterthur|Thun
 2|Wofür steht das «Hari» im Namen Haribo?|Hans Riegel|Harzer Riese|Harte Riegel|Harald Ritter
@@ -220,7 +220,7 @@ fragen('quiz','essen',`
 2|Welche Stadt ist die Heimat der Toblerone?|Bern|Zürich|Vevey|Neuenburg
 2|Welches Kraut nennt man wegen seines Geschmacks auch Maggikraut?|Liebstöckel|Bohnenkraut|Estragon|Majoran
 1|Welche Farben hat das klassische Maggi-Etikett?|Gelb und Rot|Blau und Weiss|Grün und Gold|Schwarz und Silber
-2|Welcher Brotaufstrich aus Hefe ist der Westschweizer Cousin von Marmite?|Cenovis|Le Parfait|Nussella|Bovril
+2|Welcher Schweizer Brotaufstrich aus Hefe ist mit Marmite vergleichbar und vor allem in der Romandie beliebt?|Cenovis|Le Parfait|Nussella|Bovril
 2|Wie hiess der Schweizer Gründer der Suppenmarke Maggi mit Vornamen?|Julius|Henri|Oskar|Philippe
 1|Was heisst «Tiramisu» wörtlich?|Zieh mich hoch|Küss mich|Süsser Traum|Kaffee im Bett
 2|Was heisst «Saltimbocca» wörtlich?|Spring in den Mund|Salz im Mund|Salbei im Wald|Tanz in der Pfanne
@@ -240,7 +240,7 @@ fragen('quiz','essen',`
 2|Woher hat die Pavlova-Torte ihren Namen?|Von einer Ballerina|Von einer Zarin|Von einer Opernfigur|Von einem Vulkan
 2|Nach wem ist der Pfirsich Melba benannt?|Nach einer Opernsängerin|Nach einer Gräfin|Nach einer Tänzerin|Nach einem Schiff
 3|Welcher Koch erfand den Pfirsich Melba?|Auguste Escoffier|Paul Bocuse|Marie-Antoine Carême|Alain Ducasse
-2|Nach welcher Stadt ist die Mayonnaise der bekanntesten Theorie nach benannt?|Mahón auf Menorca|Bayonne in Frankreich|Mainz am Rhein|Maiori bei Neapel
+2|Welche Stadt gab der Mayonnaise laut der bekanntesten Theorie den Namen?|Mahón auf Menorca|Bayonne in Frankreich|Mainz am Rhein|Maiori bei Neapel
 2|Nach wem ist das Carpaccio benannt?|Nach einem Maler|Nach einem Metzger|Nach einem Papst|Nach einem Feldherrn
 3|In welcher Bar wurde das Carpaccio erfunden?|Harry’s Bar in Venedig|Hemingway Bar in Paris|Raffles in Singapur|Café Greco in Rom
 2|Wem ist die Margherita-Pizza der Legende nach gewidmet?|Einer Königin|Einer Blume|Einer Heiligen|Einer Bäckerstochter
@@ -263,8 +263,6 @@ fragen('quiz','essen',`
 2|Was heisst «Omakase» im Sushi-Lokal?|Der Koch entscheidet|Alles inklusive|Zum Mitnehmen|Ohne Wasabi
 1|Wie heisst die Aubergine in den USA?|Eggplant|Zucchini|Beetroot|Cucumber
 3|Womit wird Tempeh fermentiert?|Mit einem Schimmelpilz|Mit Milchsäure und Salz|Mit Bierhefe|Mit Essig
-1|Woraus besteht Tahini?|Sesam|Mandeln|Sonnenblumenkerne|Pinienkerne
-1|Woraus macht man klassische Falafel?|Hülsenfrüchte|Hackfleisch|Kartoffeln|Griess
 2|Wo wachsen Kapern?|Als Knospen an einem Strauch|Als Wurzelknollen im Boden|Als Samen in einer Schote|Als Beeren an einer Rebe
 2|Welchen Teil der Pflanze isst man beim Blumenkohl?|Den Blütenstand|Die Wurzel|Die Samen|Die Frucht
 2|Welchen Teil der Pflanze isst man bei der Artischocke?|Die Blütenknospe|Die Wurzelknolle|Das junge Laub|Die Samenkapsel
@@ -317,8 +315,6 @@ fragen('quiz','essen',`
 2|Welches Fleisch kommt beim isländischen «Hákarl» auf den Tisch?|Hai|Wal|Robbe|Rentier
 3|Wie nennt man eine gefüllte Teigtasche in Georgien, die man mit der Hand am Knoten hält?|Chinkali|Manti|Pelmeni|Pierogi
 3|Was ist Labskaus?|Seemannsgericht mit Pökelfleisch|Rostocker Fischsuppe|Bayrischer Bierkäse|Berliner Krapfen
-1|Was wird in einem Tajine-Topf traditionell gekocht?|Marokkanischer Schmoreintopf|Japanische Nudelsuppe|Schwedische Hackbällchen|Mexikanische Bohnen
-2|Wie heisst der Lehmofen, in dem man Naan bäckt?|Tandoor|Wok|Comal|Hangi
 2|Welcher Reifenhersteller vergibt Sterne an Restaurants?|Michelin|Pirelli|Goodyear|Continental
 1|Wie viele Michelin-Sterne kann ein Restaurant höchstens haben?|Drei|Fünf|Sieben|Vier
 3|Was bedeutet ein «Bib Gourmand» im Guide Michelin?|Gutes Essen zum fairen Preis|Bestes Dessert der Region|Besonders teure Weinkarte|Aussicht ins Grüne
@@ -338,7 +334,6 @@ fragen('quiz','essen',`
 2|Was gehört in einen «Kafi Träsch»?|Obstbranntwein|Zimt|Kondensmilch|Kakaopulver
 2|Was ist ein «Ristretto»?|Ein kurzer Espresso|Ein Espresso mit Rahm|Ein kalter Filterkaffee|Ein doppelter Cappuccino
 1|Was ist in einem «Virgin Mojito» nicht drin?|Rum|Minze|Limette|Eis
-1|Was trinkt man in England traditionell zum Scone?|Tee|Bier|Whisky|Glühwein
 2|Was kommt auf den Scone zum Cream Tea?|Clotted Cream und Konfitüre|Butter und Honig|Frischkäse und Lachs|Rahm und Zimt
 1|Welche Kette hat den «Whopper» erfunden?|Burger King|McDonald’s|KFC|Subway
 1|Welche Kette wirbt mit einem bärtigen Colonel?|KFC|Burger King|Subway|Domino’s
@@ -362,12 +357,11 @@ fragen('blitz','essen',`
 1|Welches Gerät hält das Fonduecaquelon am Tisch warm?|Rechaud
 1|Wie heisst der Schweizer Kuchen vom Blech mit Früchten und Guss?|Wähe
 1|Wie nennt man das geflochtene Schweizer Sonntagsbrot?|Zopf oder Züpfe
-1|Welche Paste aus Senfkörnern gehört zum Cervelat?|Senf
+1|Welche gelbe Paste aus der Tube gehört zum Cervelat?|Senf
 1|Was wird aus Rahm, wenn man ihn zu lange schlägt?|Butter
 1|Wie heisst die Süssigkeit aus gesponnenem Zucker am Stäbchen?|Zuckerwatte
 2|Wie nennt man gegrillte Pouletspiesschen in Japan?|Yakitori
 2|Welche gefüllte Tortillarolle heisst wörtlich «Eselchen»?|Burrito
-2|Welches Brötchen mit Loch wird vor dem Backen in Wasser gekocht?|Bagel
 2|Welche italienische Eisspezialität heisst wörtlich «halb kalt»?|Semifreddo
 2|Welches Dessert aus dem Piemont heisst wörtlich «gekochter Rahm»?|Panna cotta
 2|Welcher Likör aus Zitronenschalen kommt von der Amalfiküste?|Limoncello
@@ -387,7 +381,6 @@ fragen('blitz','essen',`
 1|Welches Süssgebäck in rosa Säcklein trägt ein Verdauungsorgan im Namen?|Magenbrot
 2|Wer dreht im Champagnerkeller regelmässig die Flaschen?|Rüttler oder Remueur
 2|Welches dunkle Schweizer Brot trägt ein AOP-Siegel?|Walliser Roggenbrot
-2|Welches Kraut spielt im Salat Tabbouleh die Hauptrolle?|Petersilie
 2|Welche essbare Knolle verdankt ihren Namen dem italienischen Wort für Trüffel?|Kartoffel
 2|Welche Salatsauce ist nach tausend Inseln benannt?|Thousand-Island-Dressing
 2|Wie heisst die Kruste aus Zucker auf einer Crème brûlée?|Karamell
@@ -413,10 +406,10 @@ n|Scharfes Essen verbrennt die Zunge wirklich.|Capsaicin täuscht nur Hitze vor,
 j|Erdnüsse sind botanisch gesehen keine Nüsse.|Sie gehören wie Bohnen und Erbsen zu den Hülsenfrüchten.
 j|Äpfel schwimmen, Birnen gehen oft unter.|Ein Apfel besteht zu etwa einem Viertel aus Luft.
 n|Alkohol verkocht beim Flambieren vollständig.|Danach sind noch rund drei Viertel davon da.
-j|Käse ist laut Listen das am häufigsten gestohlene Lebensmittel der Welt.|Eine britische Untersuchung kam auf rund vier Prozent der Ware.
+j|Käse kam 2011 in einer Studie auf Platz 1 der meistgestohlenen Lebensmittel.|Das britische Centre for Retail Research befragte Läden in 43 Ländern. Je nach Bericht verschwanden rund drei bis vier Prozent der Ware.
 j|Wasabi in vielen Restaurants ist gefärbter Meerrettich.|Echter Wasabi ist teuer und verliert schnell sein Aroma.
 n|Braune Eier sind gesünder als weisse.|Die Farbe hängt nur von der Hühnerrasse ab.
-j|Die Ananas braucht rund eineinhalb Jahre, bis man sie ernten kann.|Aus jeder Pflanze kommt am Anfang nur eine Frucht.
+j|Die Ananas braucht rund eineinhalb Jahre, bis man sie ernten kann.|Jede Pflanze trägt zuerst nur eine einzige Frucht. Eine zweite wächst später an einem Seitentrieb.
 n|Die Kartoffel stammt aus Irland.|Sie kommt aus den Anden in Südamerika.
 j|Paranüsse sind stärker radioaktiv als die meisten Lebensmittel.|Der Baum zieht Radium aus dem Boden. Ein paar Nüsse sind harmlos.
 j|Ein US-Zollgericht machte den Rhabarber 1947 zur Frucht.|Botanisch ist er ein Gemüse. Weil ihn alle wie Obst zu Kuchen und Kompott machen, zählte er am Zoll als Frucht.
@@ -434,16 +427,16 @@ n|Pilzgerichte darf man auf keinen Fall aufwärmen.|Das stammt aus Zeiten ohne K
 n|Öl im Kochwasser verhindert, dass Teigwaren zusammenkleben.|Das Öl schwimmt obenauf. Viel Wasser und Umrühren am Anfang helfen, und geölte Teigwaren halten die Sauce schlechter.
 n|Der German Chocolate Cake ist ein Rezept aus Deutschland.|Er kommt aus den USA und ist nach Samuel German benannt, der eine Backschokolade entwickelte.
 n|Dijon-Senf muss aus Dijon kommen.|Der Name bezeichnet nur ein Rezept und ist nicht geschützt. Senf dieser Art darf fast überall hergestellt werden.
-n|Zitronen enthalten mehr Vitamin C als rote Peperoni.|Rote Peperoni liefern pro 100 Gramm gut doppelt so viel. Sauer schmecken heisst nicht vitaminreich.
+n|Zitronen enthalten mehr Vitamin C als rote Peperoni.|Rote Peperoni liefern pro 100 Gramm rund 150 Milligramm, Zitronen nur etwa 50. Sauer heisst nicht vitaminreich.
 `);
 fragen('bluff','essen',`
 Womit war der Sandwich-Erfinder der Legende nach beschäftigt?|Mit Kartenspielen|Mit Fechten;Mit Geigespielen;Mit einer Belagerung;Mit Schachspielen|Der Earl of Sandwich wollte den Spieltisch nicht verlassen.
 Was verkaufte Nintendo zeitweise neben Spielkarten?|Instantreis|Regenschirme;Toilettenpapier;Eiscreme;Sojasauce|In den 1960ern probierte die Firma auch Taxis aus.
 Woher stammen die Bohnen des teuren Kaffees Kopi Luwak?|Aus dem Kot von Schleichkatzen|Aus Vulkankratern;Aus Schiffswracks;Aus Affennestern;Aus Klostergärten|Viele Tiere werden dafür leider in Käfigen gehalten.
-Was war Hummer in Neuengland im 17. Jahrhundert?|Ein Armeleuteessen|Ein Heilmittel;Eine Währung;Verboten;Ein Königsgericht|Es gab die Tiere dort im Überfluss, man nahm sie sogar als Dünger.
+Als was galt Hummer in Neuengland im 17. Jahrhundert?|Als Armeleuteessen|Als Heilmittel;Als Währung;Als Unglücksbringer;Als Königsgericht|Es gab die Tiere dort im Überfluss. Dass sich Dienstboten vertraglich gegen zu viel Hummer wehrten, ist aber wohl eine Legende.
 Womit wurde Erdbeerjoghurt früher oft rosa gefärbt?|Mit Läusen|Mit Randensaft;Mit Rost;Mit Hagebutten;Mit Himbeerlack|Der Farbstoff Karmin aus Schildläusen ist bis heute erlaubt.
 Als was benutzten die Azteken Kakaobohnen neben dem Trinken?|Als Geld|Als Spielwürfel;Als Dünger;Als Seife;Als Schminke|Es gab sogar gefälschte Bohnen.
-Was sollten Cornflakes laut John Harvey Kellogg bei Patienten dämpfen?|Die Lust|Den Hunger;Die Angst;Das Schnarchen;Die Kopfschmerzen|Er hielt mildes Essen für moralisch gesund.
+Was sollte fades Essen laut Cornflakes-Miterfinder John Harvey Kellogg dämpfen?|Die Lust|Den Hunger;Die Angst;Das Schnarchen;Die Kopfschmerzen|Er predigte reizarme Kost. Dass die Cornflakes eigens dafür erfunden wurden, ist aber eine Legende.
 Welches Gemüse war ursprünglich meist violett oder gelb statt orange?|Das Rüebli|Die Gurke;Der Kürbis;Die Tomate;Der Rettich|Orange setzte sich erst ab dem 17. Jahrhundert in den Niederlanden durch.
 Welches Tier half früher traditionell beim Pflücken von Kokosnüssen in Thailand?|Der Affe|Der Elefant;Die Fledermaus;Das Eichhörnchen;Der Papagei|Tierschützer kritisieren das heute scharf.
 Was steckt im schwedischen Surströmming, dessen Dosen sich wölben?|Vergorener Hering|Eingelegte Zwiebeln;Saurer Käse;Fermentierter Kohl;Geräucherte Rentierwurst|Mehrere Fluggesellschaften haben die Dosen verboten.
@@ -454,7 +447,7 @@ Was bekam Pepsi 1989 von der Sowjetunion als Bezahlung?|Kriegsschiffe und U-Boot
 Was nimmt eine italienische Bank seit 1953 als Pfand für Kredite?|Parmesanlaibe|Olivenöl;Rohschinken;Trüffel;Weinfässer|Credito Emiliano lagert die Laibe klimatisiert. Zahlt der Käser nicht zurück, verkauft die Bank den Käse.
 Was brannte 2013 tagelang in einem norwegischen Strassentunnel?|Eine Ladung Braunkäse|Eine Ladung Stockfisch;Eine Ladung Marzipan;Eine Ladung Lebertran;Eine Ladung Knäckebrot|Rund 27 Tonnen Brunost standen in Flammen. Mit viel Fett und Zucker brennt er fast wie Benzin.
 Was wurde 2011 und 2012 in Kanada tonnenweise aus einem Lager gestohlen?|Ahornsirup|Lachsfilets;Preiselbeeren;Whisky;Erdnussbutter|Fast 3’000 Tonnen verschwanden aus der Reserve der Produzenten, Wert rund 18 Millionen kanadische Dollar.
-Womit bekämpft ein Bezirk in Wisconsin Glatteis auf den Strassen?|Mit Käselake|Mit Biertreber;Mit Gurkenwasser;Mit Apfelessig;Mit Kaffeesatz|Salzlake aus einer Mozzarella-Käserei gefriert erst bei tieferen Temperaturen als normale Salzlake.
+Womit bekämpfte ein Bezirk in Wisconsin Glatteis auf den Strassen?|Mit Käselake|Mit Biertreber;Mit Gurkenwasser;Mit Apfelessig;Mit Kaffeesatz|Polk County nahm übrig gebliebene Salzlake aus einer Mozzarella-Käserei und sparte damit nach eigener Schätzung im ersten Jahr rund 40’000 Dollar.
 Was wirft man an einer englischen Weltmeisterschaft mit Blutwürsten herunter?|Yorkshire Puddings|Cornish Pasties;Shortbreads;Schottische Eier;Crumpets|In Ramsbottom zielt man auf einen Stapel Yorkshire Puddings auf einem Podest, rund sechs Meter hoch.
 Was ass der Franzose Michel Lotito in rund zwei Jahren auf?|Ein Kleinflugzeug|Eine Kirchenorgel;Ein Segelboot;Einen Traktor;Eine Seilbahnkabine|Die Cessna 150 verspeiste er von 1978 bis 1980 in kleinen Stücken. Bitte nicht nachmachen.
 Was ernteten Tessiner 1957 in einem Aprilscherz der BBC von den Bäumen?|Spaghetti|Schokolade;Wienerli;Käselaibe;Glace|Hunderte riefen danach beim Sender an. Der Rat für Hobbygärtner: einen Spaghettizweig in eine Büchse Tomatensauce stecken.
@@ -465,15 +458,14 @@ Wonach schnüffelten Kriegsveteranen im Auftrag Friedrichs des Grossen?|Nach ger
 Was legen Besucher auf das Grab Friedrichs des Grossen in Potsdam?|Kartoffeln|Brezeln;Zuckerrüben;Bierdeckel;Kohlköpfe|Er soll die Knolle in Preussen bekannt gemacht haben. Dass er sie als Erster ins Land brachte, ist aber eine Legende.
 `);
 fragen('bust','essen',`
-Wie viele Kilo Schokolade isst man in der Schweiz pro Kopf und Jahr ungefähr?|11|Kilogramm|1.6|Das sind mehr als zwei Tafeln pro Woche.
+Wie viele Kilo Schokolade ass man in der Schweiz 2025 pro Kopf?|10.3|Kilogramm|1.6|Das sind knapp zwei Tafeln pro Woche.
 Wie viele Liter Milch braucht es für ein Kilo Hartkäse ungefähr?|12|Liter|1.8|Für Weichkäse genügen etwa acht.
 Wie viele Kaffeebohnen braucht es ungefähr für einen Espresso?|55|Bohnen|1.8|Beethoven soll für seine Tasse genau 60 abgezählt haben.
 Wie viele Kalorien hat eine Tafel Milchschokolade (100 Gramm) ungefähr?|540|Kilokalorien|1.4|Dafür müsste man rund eine Stunde joggen.
 Wie viel Prozent einer Gurke sind Wasser?|96|Prozent|1.15|Bei der Wassermelone sind es rund 92.
-Wie viele Kalorien hat eine Banane ungefähr?|100|Kilokalorien|1.6|Ein Apfel hat etwa halb so viele.
-Wie viele Tage muss ein Gruyère AOP mindestens reifen?|150|Tage|1.8|Das sind fünf Monate.
+Wie viele Kalorien hat eine Banane ungefähr?|100|Kilokalorien|1.6|Pro 100 Gramm hat ein Apfel nur gut halb so viele wie eine Banane.
+Wie viele Monate muss ein Gruyère AOP mindestens reifen?|5|Monate|1.8|So steht es im Pflichtenheft. Gemeint ist das Durchschnittsalter eines Postens.
 Wie viel Scoville hat eine normale Jalapeño ungefähr?|5000|Scoville|2.2|Die schärfsten Chilis kommen auf über zwei Millionen.
-Wie viele Liter Milch braucht es für einen 100 Kilo schweren Emmentaler?|1200|Liter|1.6|Für ein Kilo Käse braucht es rund zwölf Liter Milch.
 Wie viele Kilo wiegt ein Laib Emmentaler AOP im Durchschnitt?|95|Kilo|1.5|Erlaubt sind 75 bis 120 Kilo. So ein Laib misst bis zu einem Meter im Durchmesser.
 Wie viele Liter Milch stecken in einem Laib Parmesan?|550|Liter|1.7|Aus einem Kessel mit rund 1’100 Litern entstehen immer zwei Laibe, die Zwillinge genannt werden.
 Wie viele Kilo Käse ass man in der Schweiz 2024 pro Kopf?|23|Kilo|1.4|Fast zwei Drittel davon stammten aus dem Inland.
@@ -490,7 +482,7 @@ In welchem Jahr kam in den USA das erste maschinell geschnittene Brot in den Ver
 `);
 fragen('top','essen',`
 n|Die 5 Grundgeschmäcker|Süss;Sauer;Salzig;Bitter;Umami=Herzhaft=Würzig|Scharf fehlt mit Absicht: Schärfe ist ein Schmerzreiz und kein Geschmack.
-n|Die 5 klassischen Muttersaucen der französischen Küche|Béchamel;Velouté=Samtsauce=Weisse Grundsauce;Espagnole=Braune Sauce=Spanische Sauce;Hollandaise=Holländische Sauce;Tomatensauce=Tomate|Aus diesen Grundsaucen leitet die klassische Küche Hunderte weiterer Saucen ab.
+n|Die 5 klassischen Muttersaucen der französischen Küche|Béchamel=Weisse Sauce;Velouté=Samtsauce=Helle Grundsauce;Espagnole=Braune Sauce=Spanische Sauce;Hollandaise=Holländische Sauce;Tomatensauce=Tomate|Aus diesen Grundsaucen leitet die klassische Küche Hunderte weiterer Saucen ab.
 n|Die 4 Hauptzutaten von klassischem Bier|Wasser;Malz=Gerstenmalz=Gerste;Hopfen;Hefe|In den alten Vorschriften von 1516 fehlte die Hefe noch, denn man wusste kaum, was sie macht.
 n|Die 7 Zutaten eines klassischen Pesto alla genovese|Basilikum;Pinienkerne=Pinien;Parmesan=Parmigiano;Pecorino;Knoblauch;Olivenöl=Öl;Salz=Meersalz|Echte Fans zerreiben alles im Marmormörser mit einem Holzstössel.
 n|Die 5 Alkoholsorten in einem Long Island Iced Tea|Wodka=Vodka;Gin;Rum=Weisser Rum;Tequila;Triple Sec=Cointreau=Orangenlikör|Eistee ist keiner drin. Ein Schuss Cola sorgt für die Farbe.
@@ -500,5 +492,5 @@ Essen|Ananas|Sie ist keine einzelne Frucht. Sie besteht aus vielen verwachsenen 
 Essen|Safran|Er zählt nach Gewicht zu den teuersten Gewürzen der Welt.|Ich werde fast überall von Hand gepflückt.|Jede meiner Blüten liefert nur drei brauchbare Fäden.|Meine Pflanze ist ein Krokus und blüht im Herbst violett.|In der Schweiz ist das Walliser Dorf Mund für mich bekannt.|Ich mache Risotto alla milanese gelb.
 Essen|Toblerone|Sie kam 1908 in Bern auf den Markt.|In meinem Namen steckt ein italienisches Wort für Nougat.|2016 ärgerten sich die Briten über grössere Lücken zwischen meinen Zacken.|Im Flughafenshop bin ich ein Dauerbrenner.|Auf meiner alten Packung war das Matterhorn zu sehen.|Ich bin eine Schoggi aus lauter Dreiecken.
 Essen|Absinth|Er war in der Schweiz von 1910 bis 2005 verboten.|Meine Wiege steht im Val de Travers im Jura.|Pariser Künstler um 1900 waren verrückt nach mir.|Mein Bitterkraut heisst Wermut.|Zu mir gehören kaltes Wasser, oft Zucker und ein gelochter Löffel.|Man nennt mich die grüne Fee.
-Essen|Cervelat|Als die EU 2006 den Import brasilianischer Rinderdärme stoppte, fürchtete die Schweiz um ihre Nationalwurst.|Mein Name geht auf das Hirn zurück, das früher in mir steckte.|Meine Hülle stammte lange von Zebus aus Brasilien.|Nach mir benennt man Promis aus der zweiten Reihe.|Mit Käse, Zwiebeln und Essiggurken lande ich im Salat.|Am 1. August schneidet man mir die Enden ein und hält mich übers Feuer.
+Essen|Cervelat|Als die EU 2006 den Import brasilianischer Rinderdärme stoppte, fürchtete die Schweiz um ihre Nationalwurst.|Mein Name geht auf das Hirn zurück, das früher in mir steckte.|Meine Hülle stammt oft von Zebus aus Brasilien.|Nach mir benennt man Promis aus der zweiten Reihe.|Mit Käse, Zwiebeln und Essiggurken lande ich im Salat.|Am 1. August schneidet man mir die Enden ein und hält mich übers Feuer.
 `);

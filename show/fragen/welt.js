@@ -165,17 +165,16 @@ fragen('quiz','welt',`
 1|Auf welchem Kontinent liegt China?|Asien|Afrika|Europa|Südamerika
 2|In welcher Stadt steht der Big Ben?|London|Edinburgh|Dublin|Manchester
 2|In welcher Stadt findet das Oktoberfest statt?|München|Berlin|Stuttgart|Nürnberg
-3|Welche Stadt war bis 1960 vor Brasília Hauptstadt Brasiliens?|Rio de Janeiro|São Paulo|Salvador|Recife
-1|In welchem Land steht der Tempel von Abu Simbel?|Ägypten|Griechenland|Marokko|Irak
+3|Welche Stadt war vor Brasília bis 1960 die Hauptstadt Brasiliens?|Rio de Janeiro|São Paulo|Salvador|Recife
+2|In welchem Land steht der Tempel von Abu Simbel?|Ägypten|Griechenland|Marokko|Irak
 1|Welche Sprache spricht man in Mexiko?|Spanisch|Portugiesisch|Mexikanisch|Englisch
 1|Auf welchem Kontinent liegt Brasilien?|Südamerika|Afrika|Nordamerika|Asien
-3|Welches Land in Südamerika zeigt auf den zwei Seiten seiner Flagge verschiedene Wappen?|Paraguay|Uruguay|Bolivien|Kuba
-3|Welches Land hat ein Maschinengewehr auf der Flagge?|Mosambik|Angola|Simbabwe|Eritrea
-3|In welchem Land leben die Maori?|Neuseeland|Australien|Fidschi|Samoa
+3|Welches Land in Südamerika zeigt auf den zwei Seiten seiner Flagge verschiedene Wappen?|Paraguay|Uruguay|Bolivien|Peru
+2|In welchem Land leben die Maori?|Neuseeland|Australien|Fidschi|Samoa
 3|Wie heisst die Meerenge zwischen Europa und Asien bei Istanbul?|Bosporus|Dardanellen|Öresund|Kattegat
 3|Welche Meerenge trennt Dänemark und Schweden?|Öresund|Bosporus|Belt|Skagerrak
-3|Welcher Staat liegt auf 33 Inseln beiderseits von Äquator und Datumsgrenze?|Kiribati|Tuvalu|Nauru|Palau
-3|Welcher ist der flächenmässig kleinste Inselstaat der Welt?|Nauru|Tuvalu|Malta|Malediven
+3|Welcher Staat liegt auf 33 Inseln beiderseits von Äquator und 180. Längengrad?|Kiribati|Tuvalu|Nauru|Palau
+3|Welches ist der flächenmässig kleinste Inselstaat der Welt?|Nauru|Tuvalu|Malta|Malediven
 3|In welchem Land liegt der Vulkan Cotopaxi?|Ecuador|Peru|Chile|Kolumbien
 3|In welchem Land liegt der Vulkan Popocatépetl?|Mexiko|Guatemala|Costa Rica|Bolivien
 3|In welchem Land liegen die Felsenkirchen von Lalibela?|Äthiopien|Eritrea|Sudan|Jemen
@@ -194,11 +193,11 @@ fragen('quiz','welt',`
 2|In welcher Stadt stehen die Petronas Towers?|Kuala Lumpur|Singapur|Jakarta|Bangkok
 2|In welcher Stadt findet man das Hotel Marina Bay Sands?|Singapur|Dubai|Macau|Sydney
 2|Auf welcher Insel stehen die Moai-Figuren?|Osterinsel|Tahiti|Hawaii|Galápagos
-2|Welches Land hat am meisten Pyramiden?|Sudan|Ägypten|Mexiko|Peru
+3|Welches Land hat mehr antike Pyramiden als Ägypten?|Sudan|Jordanien|Marokko|Irak
 2|Zu welchem Land gehören die Lofoten?|Norwegen|Schweden|Island|Schottland
 2|Zu welchem Land gehört die Insel Phuket?|Thailand|Vietnam|Malaysia|Indonesien
 2|Welche Sprache spricht man in Israel vor allem?|Hebräisch|Arabisch|Jiddisch|Griechisch
-2|Welche Stadt nennt man «Stadt der Liebe»?|Paris|Venedig|Verona|Wien
+2|Welche Stadt nennt man «Stadt der Liebe»?|Paris|London|Berlin|Wien
 2|Welche Stadt nennt man «Ewige Stadt»?|Rom|Jerusalem|Athen|Kairo
 3|Wie heisst die Steppe in Argentinien?|Pampa|Savanne|Prärie|Puszta
 3|Wie heisst die Steppe in Ungarn?|Puszta|Pampa|Tundra|Taiga
@@ -238,7 +237,6 @@ fragen('quiz','welt',`
 1|Was feiert man in Mexiko Anfang November mit Totenköpfen aus Zucker?|Den Tag der Toten|Den Tag der Köche|Das Erntefest|Den Geburtstag des Präsidenten
 1|Welche Farbe haben die typischen Taxis in New York?|Gelb|Schwarz|Rot|Weiss
 1|Welche Farbe haben die Kuppeln auf den Postkarten von Santorini?|Blau|Rot|Gold|Grün
-2|Was wirft man in Dänemark Freunden zu Silvester als Glücksbringer vor die Tür?|Altes Geschirr|Alte Schuhe|Rohe Kartoffeln|Tannenzapfen
 2|Welche Farbe soll in Italien die Unterwäsche an Silvester haben, damit sie Glück bringt?|Rot|Weiss|Grün|Violett
 2|Womit bespritzen sich die Menschen in Thailand beim Neujahrsfest Songkran?|Mit Wasser|Mit Milch|Mit Reiswein|Mit Tinte
 2|Was verbrennt man in Valencia jedes Jahr im März beim Fest «Las Fallas»?|Riesige Figuren|Alte Boote|Weinfässer|Strohhüte
@@ -253,7 +251,7 @@ fragen('quiz','welt',`
 2|Wie überreicht man in Japan eine Visitenkarte höflich?|Mit beiden Händen|Gefaltet|Mit dem Gesicht nach unten|Hinter dem Rücken
 2|Welche Blumen bringt man in Frankreich besser nicht als Gastgeschenk, weil sie auf Gräber gehören?|Chrysanthemen|Tulpen|Sonnenblumen|Margeriten
 2|Wie weit ist die Uhr in Nepal der Weltzeit UTC voraus?|5 Stunden 45 Minuten|5 Stunden 10 Minuten|4 Stunden 20 Minuten|6 Stunden 5 Minuten
-2|Durch welches Gebäude in Baarle verläuft die belgisch-niederländische Grenze berühmterweise mittendurch?|Ein Wohnhaus mit zwei Hausnummern|Eine Kathedrale mit zwei Türmen|Ein Leuchtturm mit zwei Lampen|Eine Mühle mit zwei Rädern
+2|Was steht in Baarle mitten auf der belgisch-niederländischen Grenze?|Ein Wohnhaus mit zwei Hausnummern|Eine Kathedrale mit zwei Türmen|Ein Leuchtturm mit zwei Lampen|Eine Mühle mit zwei Rädern
 2|Welches Land ist nach Fläche das zweitgrösste der Welt?|Kanada|China|USA|Brasilien
 2|Welches dieser Länder grenzt an Nordkorea?|Russland|Japan|Mongolei|Vietnam
 2|Zu welchem Land gehört die Osterinsel?|Chile|Peru|Ecuador|Neuseeland
@@ -295,12 +293,11 @@ fragen('quiz','welt',`
 1|Wie heisst die typische Kopfbedeckung, die man mit Mexiko verbindet?|Sombrero|Fez|Turban|Béret
 1|Wie heisst das traditionelle Gewand aus Japan mit breitem Gürtel?|Kimono|Sari|Poncho|Kilt
 1|Was sieht man im Norden Norwegens im Winter am Himmel leuchten?|Polarlichter|Regenbögen|Glühwürmchen|Feuerbälle
-1|Was passiert im Sommer am Nordkap wochenlang nicht?|Die Sonne geht nicht unter|Das Meer rauscht nicht|Es wird nicht hell|Es weht kein Wind
+1|Was ist im Sommer am Nordkap wochenlang besonders?|Die Sonne geht nicht unter|Das Meer ist zugefroren|Es wird nie hell|Es weht kein Wind
 1|Wie heissen die traditionellen Holzschuhe der Niederlande?|Klompen|Pantinas|Mokassins|Espadrilles
 1|Worin schweben in Kappadokien frühmorgens Hunderte Touristen über die Felsen?|In Heissluftballons|In Zeppelinen|In Segelflugzeugen|In Hubschraubern
 1|Welche Farbe trägt die Braut in Indien traditionell oft?|Rot|Schwarz|Grau|Braun
 2|Welche Stadt nennt man «Stadt der hundert Türme»?|Prag|Krakau|Riga|Budapest
-2|Welche Stadt heisst in den USA «Windy City»?|Chicago|Seattle|Boston|Denver
 2|Welche US-Stadt trägt den Beinamen «The Big Easy»?|New Orleans|Miami|Las Vegas|San Diego
 2|Welche indische Stadt nennt man «Pink City»?|Jaipur|Mumbai|Delhi|Kalkutta
 2|Welche marokkanische Stadt ist für ihre blau bemalte Altstadt bekannt?|Chefchaouen|Casablanca|Agadir|Rabat
@@ -335,7 +332,6 @@ fragen('quiz','welt',`
 3|Was ziert die Flagge von Turkmenistan am linken Rand?|Teppichmuster|Baumwollblüten|Pferdeköpfe|Schriftzeichen
 3|Welches Land hat eine Kopfbedeckung, den Mokorotlo, auf der Flagge?|Lesotho|Botswana|Sambia|Malawi
 3|Welches Land hatte bis 2011 eine komplett grüne Flagge ohne jedes Symbol?|Libyen|Mauretanien|Algerien|Sudan
-3|Welche Flagge enthält weder Rot noch Weiss noch Blau?|Jamaika|Südafrika|Kenia|Ghana
 3|Welches Werkzeug kreuzt auf der Flagge Angolas ein halbes Zahnrad?|Eine Machete|Ein Hammer|Eine Sichel|Eine Hacke
 3|Was steht auf der Flagge Brasiliens?|Ordnung und Fortschritt|Freiheit oder Tod|Einheit und Stärke|Gott und Vaterland
 3|Welcher Landstrich zwischen Ägypten und Sudan wird von keinem der beiden beansprucht?|Bir Tawil|Hala’ib-Dreieck|Darfur|Sinai
@@ -346,7 +342,7 @@ fragen('quiz','welt',`
 3|Wie viele Monate hat der äthiopische Kalender?|Dreizehn|Zehn|Elf|Vierzehn
 3|Auf welcher Insel verständigt man sich über Schluchten mit der Pfeifsprache Silbo?|La Gomera|Madeira|Korsika|Santorini
 3|Welche EU-Amtssprache ist eine semitische Sprache?|Maltesisch|Baskisch|Estnisch|Bulgarisch
-3|Welches Land hat mit über 800 die meisten Sprachen der Welt?|Papua-Neuguinea|Indien|Nigeria|Brasilien
+3|Welches Land hat die meisten Sprachen der Welt?|Papua-Neuguinea|Indien|Nigeria|Brasilien
 3|Welches afrikanische Land hat Spanisch als Amtssprache?|Äquatorialguinea|Angola|Senegal|Kap Verde
 3|Was bedeutet der Name der Färöer?|Schafsinseln|Nebelinseln|Walinseln|Sturminseln
 3|Welches Land hiess früher Neue Hebriden?|Vanuatu|Salomonen|Tuvalu|Palau
@@ -385,8 +381,8 @@ fragen('blitz','welt',`
 2|Welcher Fluss fliesst durch London?|Themse
 2|Welcher Fluss fliesst durch Rom?|Tiber
 2|In welchem Land liegen die Städte Porto und Faro?|Portugal
-3|Wie heisst die Hauptstadt von Norwegen?|Oslo
-3|Wie heisst die Hauptstadt der Ukraine?|Kiew
+2|Wie heisst die Hauptstadt von Norwegen?|Oslo
+2|Wie heisst die Hauptstadt der Ukraine?|Kiew
 3|Wie heisst die Hauptstadt von Peru?|Lima
 3|Welche Meerenge trennt Spanien und Marokko?|Strasse von Gibraltar
 2|Welche spanische Insel ist für Partys und weisse Häuser bekannt?|Ibiza
@@ -458,16 +454,16 @@ j|Russland und die USA liegen an einer Stelle weniger als vier Kilometer auseina
 j|In Italien gibt es zwei eigenständige Staaten, die ganz vom Land umschlossen sind.|San Marino und die Vatikanstadt.
 j|In Island gibt es keine McDonald’s-Filiale mehr.|Die letzten schlossen 2009. Ein letzter Burger wurde sogar ausgestellt.
 j|In China gilt im ganzen Land dieselbe Uhrzeit.|Geografisch wären es rund fünf Zeitzonen.
-n|Der Sahara-Sand bedeckt die ganze Wüste.|Nur rund ein Viertel ist Sandwüste, der Rest vor allem Geröll und Fels.
-j|Vatikanstadt hat pro Kopf den höchsten Weinkonsum oder zumindest einen der höchsten der Welt.|Messwein und wenige Einwohner treiben die Statistik hoch.
+n|Die Sahara besteht zum grössten Teil aus Sanddünen.|Nur rund ein Viertel ist Sandwüste, der Rest vor allem Geröll und Fels.
+j|Vatikanstadt lag in Statistiken zum Weinkonsum pro Kopf schon auf Platz eins der Welt.|Bei nur ein paar Hundert Einwohnern treibt schon wenig Wein die Statistik hoch.
 j|In Bhutan misst der Staat das Glück der Bevölkerung.|Das «Bruttonationalglück» steht seit 2008 in der Verfassung.
 n|Der Panamahut kommt aus Panama.|Er stammt aus Ecuador und wurde über Panama verschifft.
-j|In Venedig ist das Füttern der Tauben verboten.|Seit 2008 kostet es auf dem Markusplatz Busse.
+j|In Venedig ist das Füttern der Tauben verboten.|Seit 2008 gilt das auch auf dem Markusplatz. Wer trotzdem füttert, zahlt eine Busse.
 n|Grönland gehört geografisch zu Europa.|Es liegt auf der nordamerikanischen Platte, gehört politisch aber zu Dänemark.
 j|Der Präsident von Frankreich ist zugleich Fürst eines anderen Landes.|Er teilt sich das Amt des Kofürsten von Andorra mit dem Bischof von Urgell.
 n|Grönland gehört zur Europäischen Union.|Es trat 1985 aus, obwohl es zum EU-Land Dänemark gehört.
-j|Der Vatikan hat einen eigenen Bahnhof.|Die Strecke gilt als kürzeste Staatsbahn der Welt, mit ein paar Hundert Metern Gleis.
-n|In Australien hat jede grosse Stadt eine Uhrzeit, die um ganze Stunden von den anderen abweicht.|Adelaide tickt eine halbe Stunde anders als Sydney.
+j|Der Vatikan hat einen eigenen Bahnhof.|Die Strecke gilt als eine der kürzesten Staatsbahnen der Welt, mit ein paar Hundert Metern Gleis.
+n|In Australien unterscheiden sich die Uhrzeiten der grossen Städte immer um ganze Stunden.|Adelaide tickt eine halbe Stunde anders als Sydney.
 j|In Nebraska zählte ein Ort bei der Volkszählung 2010 genau eine Einwohnerin.|Elsie Eiler war in Monowi zugleich Bürgermeisterin, Bibliothekarin und Wirtin.
 j|In Thimphu, der Hauptstadt von Bhutan, regeln Polizisten den Verkehr statt Ampeln.|Eine Ampel wurde einmal aufgestellt. Sie wirkte so unpersönlich, dass sie bald wieder verschwand.
 j|Ein Linienflug in Schottland dauert weniger als zwei Minuten in der Luft.|Zwischen Westray und Papa Westray liegen nur rund 2,7 Kilometer. Der Rekord steht bei 53 Sekunden.
@@ -479,7 +475,6 @@ n|Los Angeles liegt westlicher als Reno in Nevada.|Umgekehrt: Kaliforniens Küst
 j|Brasiliens Norden liegt näher bei Kanada als bei Brasiliens Süden.|Das Land ist von Nord nach Süd rund 4’300 Kilometer lang.
 n|In Japan gehören zehn Prozent Trinkgeld zum guten Ton.|Trinkgeld ist dort unüblich. Manche Kellner laufen einem sogar nach, um das Geld zurückzugeben.
 j|Wer durch den Panamakanal vom Atlantik zum Pazifik fährt, kommt weiter östlich heraus.|Die Landenge liegt quer, darum führt der Weg nach Südosten.
-n|In Island steht in jeder grösseren Stadt ein McDonald’s.|Die letzten Filialen schlossen 2009. Einer der letzten Burger wurde als Museumsstück berühmt.
 n|Auf allen Flaggen der Welt kommt mindestens eine der Farben Rot, Weiss oder Blau vor.|Jamaika tanzt aus der Reihe: Schwarz, Grün und Gold.
 n|New York liegt nördlicher als Rom.|Rom liegt auf knapp 42 Grad Nord, New York auf knapp 41. Nur das Wetter täuscht.
 `);
@@ -493,21 +488,20 @@ Was darf man in Norwegen im Ort Longyearbyen kaum, weil der Boden gefroren ist?|
 Welches Haustier war in Reykjavík jahrzehntelang verboten?|Hunde|Katzen;Hamster;Papageien;Goldfische|Das Verbot galt ab 1924 und wurde erst ab 1984 gelockert.
 Woraus besteht das Hotel Palacio de Sal in Bolivien grösstenteils?|Aus Salz|Aus Bambus;Aus Kakteen;Aus Lamawolle;Aus Glasflaschen|Es steht am Rand des Salar de Uyuni. Gäste sollen nicht an den Wänden lecken.
 Was lebt in grosser Zahl auf der japanischen Insel Ōkunoshima?|Kaninchen|Waschbären;Pfauen;Schildkröten;Igel|Früher wurde dort heimlich Giftgas hergestellt.
-Was lebt in grosser Zahl auf der japanischen Insel Aoshima?|Katzen|Kaninchen;Füchse;Affen;Hirsche|Dort gab es viel mehr Katzen als Menschen.
+Was lebt in grosser Zahl auf der japanischen Insel Aoshima?|Katzen|Kaninchen;Füchse;Affen;Hirsche|Dort leben viel mehr Katzen als Menschen. Weil alle kastriert sind, werden es aber immer weniger.
 Was trägt das Manneken Pis in Brüssel an vielen Tagen im Jahr?|Ein Kostüm|Eine Krone aus Pralinen;Nasse Socken;Einen Bierkrug;Einen Regenschirm|Die Garderobe umfasst über tausend Stück.
 Was zerschlagen viele Dänen an Silvester vor der Tür von Freunden?|Geschirr|Eier;Kürbisse;Fenster;Bierflaschen|Je grösser der Scherbenhaufen, desto beliebter ist man.
 Was ist in der US-Stadt Kennesaw seit 1982 per Gesetz vorgeschrieben?|Eine Waffe im Haus|Ein Rasen vor dem Haus;Ein Hund pro Familie;Eine Bibel im Auto;Ein Schaukelstuhl|Kontrolliert oder bestraft wird es praktisch nie.
 Was müssen ledige Männer in Bremen am 30. Geburtstag traditionell tun?|Die Domtreppe fegen|Einen Baum fällen;Im Dom singen;Die Stadtmusikanten putzen;Ein Fass rollen|Erlösung bringt erst ein Kuss.
 Welche Figur versteckt man in Katalonien in der Weihnachtskrippe?|Ein kackendes Männchen|Ein schlafender Polizist;Ein betrunkener Engel;Ein tanzender Esel;Ein weinender Koch|Der «Caganer» soll Glück und eine gute Ernte bringen.
 Was machen als Teufel verkleidete Männer im spanischen Castrillo de Murcia?|Über Babys springen|Kirchen anmalen;Mit Ziegen boxen;Auf Dächern schlafen;Brote vergraben|Der Brauch «El Colacho» soll die Kleinen vor Unheil schützen.
-Wer gewinnt meistens beim japanischen Nakizumo-Fest?|Das weinende Baby|Der leichteste Ringer;Die lauteste Oma;Der müdeste Mönch;Das dickste Schwein|Sumoringer halten die Kinder im Arm. Lautes Weinen soll Gesundheit bringen.
+Wer gewinnt meistens beim japanischen Nakizumo-Fest?|Das weinende Baby|Der leichteste Ringer;Die lauteste Oma;Der müdeste Mönch;Das dickste Schwein|Sumoringer halten die Kinder im Arm. Je nach Ort gewinnt, wer zuerst oder wer am lautesten weint. Das soll Gesundheit bringen.
 Was hängt man in der Ukraine als Glücksbringer an den Weihnachtsbaum?|Spinnennetze|Kartoffeln;Zahnräder;Hufeisen;Teebeutel|Eine Sage erzählt, wie Spinnweben am Baum einer armen Familie zu Silber wurden.
-Als was verkleidet helfen Leute in La Paz den Fussgängern über die Strasse?|Als Zebras|Als Lamas;Als Ampeln;Als Priester;Als Superhelden|Die Zebras begannen 2001 und sind heute Lieblinge der Stadt.
 Was spielen manche Strassen in Japan, wenn man im richtigen Tempo darüberfährt?|Melodien|Werbesprüche;Tiergeräusche;Wetterberichte;Witze|Rillen im Belag machen die Musik. Wer rast, hört Katzenjammer.
-Was sitzt im japanischen Dorf Nagoro überall anstelle der weggezogenen Leute?|Lebensgrosse Puppen|Steinerne Frösche;Dressierte Affen;Roboterhunde;Schaufensterpuppen aus Paris|Eine Bewohnerin näht sie. Es sind längst viel mehr Puppen als Menschen.
+Was sitzt im japanischen Dorf Nagoro überall anstelle der weggezogenen Leute?|Lebensgrosse Puppen|Steinerne Frösche;Dressierte Affen;Roboterhunde;Bunte Gartenzwerge|Eine Bewohnerin näht sie. Es sind längst viel mehr Puppen als Menschen.
 Wer bringt im Dorf Supai im Grand Canyon die Post?|Maultiere|Falken;Taucher;Bergführer auf Ski;Eine Seilrutsche|Eine Strasse gibt es nicht, der Weg hinunter ist rund 13 Kilometer lang.
 Wo wohnt fast die ganze Stadt Whittier in Alaska?|In einem einzigen Hochhaus|In alten Eisenbahnwagen;Auf einem Schiffswrack;In Iglus aus Beton;Unter einer Kuppel|Schule und Laden erreicht man teils, ohne nach draussen zu gehen.
-Womit klopft man in Wales beim Brauch «Mari Lwyd» an Haustüren?|Mit einem Pferdeschädel|Mit einem Lauch;Mit einem Schafbock;Mit einer Harfe;Mit einem Ruder|Der Schädel ist auf eine Stange gesteckt, und man liefert sich an der Tür ein Reimduell.
+Was trägt man in Wales beim Winterbrauch «Mari Lwyd» von Haustür zu Haustür?|Einen Pferdeschädel|Einen Riesenlauch;Einen Schafbock;Eine Harfe;Ein Ruderboot|Der Schädel ist auf eine Stange gesteckt, und man liefert sich an der Tür ein Reimduell.
 `);
 fragen('bust','welt',`
 Wie hoch ist der Burj Khalifa in Dubai?|828|Meter|1.4|Das sind über 160 Stockwerke.
@@ -518,17 +512,15 @@ Wie viele Zeitzonen durchquert die Transsibirische Eisenbahn ungefähr?|8|Zeitzo
 Wie viele Kilometer lang ist die Transsibirische Eisenbahn ungefähr?|9288|Kilometer|1.6|Die Fahrt dauert rund eine Woche.
 Wie viele Kilometer lang ist der Amazonas ungefähr?|6400|Kilometer|1.6|Je nach Messung ist er sogar länger als der Nil.
 Wie hoch ist die Freiheitsstatue mit Sockel ungefähr?|93|Meter|1.6|Die Figur allein misst nur 46 Meter.
-Wie viele Inseln hat Indonesien ungefähr?|17000|Inseln|2.5|Bewohnt sind rund 6000.
+Wie viele Inseln hat Indonesien ungefähr?|17000|Inseln|2.5|Bewohnt sind rund 6’000.
 Wie viele Kilometer lang ist der Suezkanal ungefähr?|193|Kilometer|1.7|2021 blockierte ihn das Schiff Ever Given sechs Tage lang.
 Wie viele Meter hoch ist der Kilimandscharo?|5895|Meter|1.4|Er ist der höchste Berg Afrikas.
 Wie viele belgische Gebietsstücke liegen rund um das niederländische Baarle?|22|Stück|1.6|In einigen davon liegen wieder niederländische Stücke.
 Wie viele Buchstaben hat das walisische Dorf Llanfairpwll in seiner langen Namensform?|58|Buchstaben|1.4|Der Name wurde im 19. Jahrhundert verlängert, um Touristen anzulocken.
 Wie viele Buchstaben zählt der volle Zeremonienname von Bangkok laut Guinness?|168|Buchstaben|1.7|Thais sagen einfach Krung Thep, «Stadt der Engel».
-Wie lang ist die Strecke des kürzesten Linienflugs der Welt?|2.7|Kilometer|1.8|Er verbindet zwei schottische Orkney-Inseln.
 Wie viele Sprachen werden in Papua-Neuguinea ungefähr gesprochen?|840|Sprachen|1.8|Kein Land der Welt hat mehr.
 Wie gross ist der Inselstaat Nauru?|21|Quadratkilometer|1.8|Eine Hauptstadt hat er offiziell nicht.
 Wie viele Inseln zählen die Philippinen offiziell?|7641|Inseln|1.8|Bei einer Neuvermessung kamen über 500 dazu.
-Wie weit liegen die Diomedes-Inseln auseinander, eine russisch, eine amerikanisch?|3.8|Kilometer|2|Dazwischen verläuft die Datumsgrenze: Man blickt sozusagen auf morgen.
 Wie lang ist das längste schnurgerade Eisenbahnstück der Welt in Australien?|478|Kilometer|1.7|Es führt durch die baumlose Nullarbor-Ebene.
 Wie hoch liegt der höchste Punkt der Tibet-Bahn?|5072|Meter|1.4|In den Wagen gibt es Sauerstoffanschlüsse für die Fahrgäste.
 Wie gross ist die Salzwüste Salar de Uyuni in Bolivien?|10582|Quadratkilometer|2|Das ist etwa ein Viertel der Schweiz.
@@ -536,22 +528,22 @@ Wie hoch ist der Salto Ángel in Venezuela, der höchste Wasserfall der Welt?|97
 Wie lang ist die Grenze zwischen Kanada und den USA?|8891|Kilometer|1.6|Sie ist die längste zwischen zwei Ländern.
 Wie schmal ist der Bosporus an der engsten Stelle?|700|Meter|1.8|Hier trennt nur wenig Wasser Europa von Asien.
 Wie breit ist die Strasse von Gibraltar an der engsten Stelle?|14|Kilometer|1.6|Bei klarer Sicht sieht man problemlos nach Afrika.
-Wie viele Menschen leben auf Pitcairn, der Insel der Bounty-Meuterer, ungefähr?|50|Menschen|2|Viele stammen von den Meuterern ab.
+Wie viele Menschen leben auf Pitcairn, der Insel der Bounty-Meuterer, ungefähr?|50|Menschen|2|Je nach Zählung sind es 35 bis 50. Viele stammen von den Meuterern ab.
 `);
 fragen('top','welt',`
-n|Die 10 Länder, durch die oder an denen die Donau fliesst|Deutschland;Österreich;Slowakei;Ungarn;Kroatien;Serbien;Rumänien;Bulgarien;Moldau=Moldawien;Ukraine|Kein anderer Fluss der Welt berührt so viele Länder.
+n|Die 10 Länder, durch die oder an denen die Donau fliesst|Deutschland;Österreich;Slowakei;Ungarn;Kroatien;Serbien;Rumänien;Bulgarien;Moldau=Moldawien=Republik Moldau;Ukraine|Kein anderer Fluss der Welt berührt so viele Länder.
 n|Die 5 Länder am Kaspischen Meer|Russland;Kasachstan;Turkmenistan;Iran;Aserbaidschan|Das Kaspische Meer ist eigentlich ein See, der grösste der Welt.
 n|Die 7 Vereinigten Arabischen Emirate|Abu Dhabi;Dubai;Schardscha=Sharjah;Adschman=Ajman;Umm al-Qaiwain=Umm al-Quwain;Ra’s al-Chaima=Ras Al Khaimah;Fudschaira=Fujairah|Abu Dhabi ist mit Abstand das grösste.
-n|Die 7 Länder, deren deutscher Name auf -stan endet|Afghanistan;Kasachstan;Kirgistan;Pakistan;Tadschikistan;Turkmenistan;Usbekistan|Die persische Endung bedeutet etwa «Ort» oder «Land».
-n|Die 6 Länder am Mekong|China;Myanmar=Burma;Laos;Thailand;Kambodscha;Vietnam|Im Mekong leben Riesenwelse von über 200 Kilo.
-j|Die 6 grössten Inseln der Welt nach Fläche|Grönland;Neuguinea;Borneo;Madagaskar;Baffininsel;Sumatra|Australien zählt als Kontinent und fehlt darum.
+n|Die 7 Länder, deren deutscher Name auf -stan endet|Afghanistan;Kasachstan;Kirgistan=Kirgisistan;Pakistan;Tadschikistan;Turkmenistan;Usbekistan|Die persische Endung bedeutet etwa «Ort» oder «Land».
+n|Die 6 Länder am Mekong|China;Myanmar=Burma=Birma;Laos;Thailand;Kambodscha;Vietnam|Im Mekong leben Riesenwelse von über 200 Kilo.
+j|Die 6 grössten Inseln der Welt nach Fläche|Grönland;Neuguinea;Borneo;Madagaskar;Baffininsel=Baffin Island=Baffinland;Sumatra|Australien zählt als Kontinent und fehlt darum.
 n|Die 5 unabhängigen Staaten mit nordischem Kreuz auf der Flagge|Dänemark;Schweden;Norwegen;Finnland;Island|Die dänische Flagge gilt als die älteste noch benutzte Nationalflagge.
 n|Die 7 Länder Zentralamerikas|Belize;Guatemala;Honduras;El Salvador;Nicaragua;Costa Rica;Panama|Nur in Belize ist Englisch Amtssprache.
 `);
 fragen('werbinich','welt',`
-Ort|Osterinsel|Zum nächsten bewohnten Ort, Pitcairn, sind es rund 2’000 Kilometer.|Ich bin dreieckig und aus Vulkanen entstanden.|Ich gehöre zu einem Land, das über 3’500 Kilometer entfernt ist.|Meine Bewohner nennen mich Rapa Nui.|Ein Holländer entdeckte mich 1722 für Europa, an einem Feiertag.|Ich bin berühmt für riesige Steinköpfe.
-Ding|Äquator|An mir ist die Erde rund 40’075 Kilometer lang im Umfang.|Ich bin sehr lang, aber niemand hat mich je gesehen.|Seeleute, die mich zum ersten Mal überqueren, werden getauft.|Ich gebe einem Land in Südamerika den Namen.|Bei mir sind Tag und Nacht fast immer gleich lang.|Ich teile die Erde in Nord und Süd.
-Bauwerk|Suezkanal|2021 blieb das Containerschiff «Ever Given» sechs Tage lang quer stecken.|Ich habe keine einzige Schleuse.|Ich wurde 1869 mit grossem Prunk eröffnet.|Ein Franzose namens Ferdinand de Lesseps trieb meinen Bau voran.|2021 verstopfte mich ein einziges Schiff.|Ich spare Schiffen den Weg um ganz Afrika.
+Ort|Osterinsel|Zum nächsten bewohnten Ort, Pitcairn, sind es rund 2’000 Kilometer.|Ich bin dreieckig und aus Vulkanen entstanden.|Ich gehöre zu einem Land, das über 3’500 Kilometer entfernt ist.|Ein Holländer entdeckte mich 1722 für Europa, an einem Feiertag.|Meine Bewohner nennen mich Rapa Nui.|Ich bin berühmt für riesige Steinköpfe.
+Ding|Äquator|Am Äquator misst der Erdumfang rund 40’075 Kilometer.|Ich bin sehr lang, aber niemand hat mich je gesehen.|Seeleute, die mich zum ersten Mal überqueren, werden getauft.|Ich gebe einem Land in Südamerika den Namen.|Bei mir sind Tag und Nacht fast immer gleich lang.|Ich teile die Erde in Nord und Süd.
+Bauwerk|Suezkanal|Er verbindet das Mittelmeer mit dem Roten Meer.|Ich habe keine einzige Schleuse.|Ich wurde 1869 mit grossem Prunk eröffnet.|Ein Franzose namens Ferdinand de Lesseps trieb meinen Bau voran.|2021 verstopfte mich ein einziges Schiff sechs Tage lang.|Ich spare Schiffen den Weg um ganz Afrika.
 Ort|Istanbul|Der Name ist seit 1930 auch international amtlich.|Ich liege auf sieben Hügeln, bin aber nicht Rom.|In mir streifen Tausende Katzen frei herum.|Ich hatte schon mehrere Namen, einer davon war Byzanz.|In meinem Grossen Basar kann man sich herrlich verlaufen.|Ich bin die grösste Stadt der Türkei und liege auf zwei Kontinenten.
-Ding|Tuk-Tuk|Der Name ahmt das Motorengeräusch nach.|Meine Vorfahren wurden von Menschen gezogen oder getreten.|Ich habe ein Dach, aber oft keine Türen.|Über meinen Preis verhandelt man besser vor der Fahrt.|Ich heisse nach dem Geräusch meines Motors.|Ich fahre auf drei Rädern Touristen durch Bangkok.
+Ding|Tuk-Tuk|Als Vorbild vieler Tuk-Tuks gilt ein japanisches Dreirad, der Daihatsu Midget.|Meine Vorfahren wurden von Menschen gezogen oder getreten.|Ich habe ein Dach, aber oft keine Türen.|Über meinen Preis verhandelt man besser vor der Fahrt.|Ich heisse nach dem Geräusch meines Motors.|Ich fahre auf drei Rädern Touristen durch Bangkok.
 `);
