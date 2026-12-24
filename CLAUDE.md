@@ -8,6 +8,8 @@ Quizshow für den Spieleabend. Der PC zeigt `show/index.html` am Fernseher, die 
 - Prüfen: `node tests/pruefe.js`, nach jeder Änderung
 - Fertiges Programm (PyInstaller): baut `.github/workflows/programm.yml` bei jedem Tag `v*`, geprüft mit `tests/programm.py`. Python bleibt für die Entwicklung.
 - Mit virtuellen Handys durchspielen: siehe `tests/README.md`
+- Punkteverteilung nachrechnen: `node tests/balance.js [Teams]`. Wer Punkte im Spiel ändert, ändert sie auch dort. Der Vorsprung des besten Teams soll überall ähnlich gross sein (0.5 bis 1.5)
+- Alle Handyansichten auf einen Blick: `tests/ansichten.html`
 
 ## Regeln, die nicht brechen dürfen
 
@@ -32,6 +34,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | `gaming.js`, `heiss.js`, `modus.js` | Editionen Gaming und 18+, Umschalten |
 | `vorgaben.js` | Einstellungen, Items und Ereignisse als Daten, auch vom Handy gelesen |
 | `optionen.js`, `chaos.js`, `krone.js` | Einrichtung, Items und Ereignisse, Finale |
+| `probe.js` | Probebühne: Items und Ereignisse ansehen, mit einem virtuellen Handy im iframe (`handy.html?probe`) |
 | `handy.js` | PC-Seite der Handys: bestimmt mit `roh()`, was ein Team sieht, nimmt Eingaben an, Game Master |
 | `telefon.js`, `telefon.css` | Handyseite |
 | `figuren.js` | Figuren, für PC und Handy |
@@ -44,6 +47,8 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 - Eigene Wartestellen immer mit `P((res, off) => …)` bauen und in `off()` aufräumen. Nur so funktioniert «Spiel beenden». Dabei wird `ABBR` geworfen: nie verschlucken.
 - Punkte nur über `punkte(team, zahl)`, sonst wirken Joker, Items und Ereignisse nicht.
 - Buzzer: `buzzer()` und `antwortRunde()`. Eingaben am Handy: `handyRunde()` in `neu.js`.
+- Zwei bis zehn Teams (`MAXT`). Ist jedes Team einzeln dran, die Rundenzahl mit `jeTeam()` bestimmen. Neue Spiele auch in `DAUER` in `optionen.js` eintragen.
+- Angriffe am Handy: `effekt()` in `telefon.js`. Ein neuer muss Buzzern, Auswählen, Tippen und Zeichnen schwerer machen.
 - Zeiten durch `speed` teilen, damit die Tests schnell laufen.
 - Text aus Daten oder von Handys immer mit `esc()` ins HTML setzen.
 - Fragen mit `zieh(topf, anzahl)` holen, das vermeidet Wiederholungen.

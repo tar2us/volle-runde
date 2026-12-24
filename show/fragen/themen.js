@@ -28,3 +28,4 @@ for(const t of Object.values(THEMEN))t.t='Quiz-, Blitz-, Schätz- und Flunkerfra
 // Zwei Einstellungen mehr: Schwierigkeit und Themen. Diese Datei lesen der Fernseher und das Handy des Game Masters
 Object.assign(OPT0,{fstufe:'mix',themaus:[]});
 OPTS.unshift({g:'Fragen',i:'❓',l:[{k:'fstufe',n:'Schwierigkeit',v:[['leicht','Leicht'],['mix','Gemischt'],['schwer','Schwer']]},{k:'themaus',n:'Diese Themen sind dabei',liste:'THEMEN'}]});
+const fragenStand=w=>`${{leicht:'leicht',mix:'gemischt schwer',schwer:'schwer'}[w('fstufe')]}, ${w('themaus').length?`${Object.keys(THEMEN).length-w('themaus').length} von ${Object.keys(THEMEN).length} Themen`:'alle Themen'}`;
