@@ -8,7 +8,7 @@ const OPTS=[
   {k:'malus',n:'Falsch gebuzzert',v:[[1,'Kostet Punkte'],[0,'Kostet nichts']]},
   {k:'stufe',n:'Arena',v:[[0,'Locker'],[1,'Schwer'],[2,'Albtraum']]},
   {k:'finale',n:'Finale',v:[['krone','Kampf um die Krone'],['alt','Einsätze setzen'],['aus','Kein Finale']]}]},
- {g:'Multiplikatoren',i:'✖️',l:[
+ {g:'Joker',i:'🃏',l:[
   {k:'j2',n:'Joker ×2 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']],h:'Vor einem Spiel gesetzt, zählen dort alle Pluspunkte mehrfach.'},
   {k:'j3',n:'Joker ×3 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']]},
   {k:'j5',n:'Joker ×5 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']]},
@@ -18,14 +18,14 @@ const OPTS=[
   {k:'istart',n:'Items zu Beginn',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3'],[5,'5']],wenn:'items'},
   {k:'inach',n:'Nachschub nach jedem Spiel',v:[['aus','Keiner'],['letzte','Für den letzten Platz'],['alle','Für alle']],wenn:'items'},
   {k:'iaus',n:'Diese Items sind dabei',liste:'ITEMS',wenn:'items'}]},
- {g:'Zufallsereignisse',i:'🎲',l:[
+ {g:'Überraschungen',i:'🎲',l:[
   {k:'ev',n:'Wie oft?',v:[[0,'Nie'],[.2,'Selten'],[.45,'Manchmal'],[.8,'Oft']]},
   {k:'hilfe',n:'Aufholhilfe',v:[[0,'Aus'],[1,'Sanft'],[2,'Stark']],h:'Wer weit hinten liegt, hat öfter Glück und im Finale Rückenwind.'},
   {k:'evaus',n:'Diese Ereignisse sind dabei',liste:'EREIG',wenn:'ev'}]}];
 const STILE={
- klassisch:{n:'Klassisch',i:'🎩',t:'Nur ihr und euer Können. Keine Items, keine Zufälle.',o:{j2:1,j3:0,j5:0,spurt:0,items:0,ev:0,hilfe:0,finale:'alt',iaus:[],evaus:[]}},
- party:{n:'Party',i:'🎉',t:'Items, Überraschungen und ein Finale mit Krone.',o:{j2:2,j3:1,j5:0,spurt:0,items:1,istart:2,inach:'letzte',ev:.45,hilfe:1,finale:'krone',iaus:[],evaus:[]}},
- chaos:{n:'Chaos',i:'🌪️',t:'Alles auf Anschlag. Freundschaften auf eigene Gefahr.',o:{j2:2,j3:2,j5:1,spurt:2,items:1,istart:3,inach:'alle',ev:.8,hilfe:2,finale:'krone',iaus:[],evaus:[]}}};
+ klassisch:{n:'Klassisch',i:'🎩',t:'Nur ihr und euer Können.',o:{j2:1,j3:0,j5:0,spurt:0,items:0,ev:0,hilfe:0,finale:'alt',iaus:[],evaus:[]}},
+ party:{n:'Party',i:'🎉',t:'Von allem etwas. Für die meisten Abende richtig.',o:{j2:2,j3:1,j5:0,spurt:0,items:1,istart:2,inach:'letzte',ev:.45,hilfe:1,finale:'krone',iaus:[],evaus:[]}},
+ chaos:{n:'Chaos',i:'🌪️',t:'Alles auf Anschlag. Auf eigene Gefahr.',o:{j2:2,j3:2,j5:1,spurt:2,items:1,istart:3,inach:'alle',ev:.8,hilfe:2,finale:'krone',iaus:[],evaus:[]}}};
 const MIXE={
  bunt:{n:'Alles gemischt',i:'🎡',t:'Von allem das Beste'},
  mitmach:{n:'Mitmachen',i:'🎭',t:'Zeichnen, vorspielen, flunkern'},
@@ -33,21 +33,32 @@ const MIXE={
  bild:{n:'Bild und Ton',i:'🖼️',t:'Fotos, Logos, Flaggen, Musik'},
  mini:{n:'Nur Minispiele',i:'🕹️',t:'Eines nach dem anderen'},
  eigen:{n:'Eigene Auswahl',i:'✋',t:'Unten antippen, was ihr wollt'}};
-const LAENGEN=[['kurz','Kurz, rund 1 Std.'],['normal','Normal, rund 2 Std.'],['omega','Omega, ganzer Abend']];
+// Länge des Abends: Kennung, Name, Ziel in Minuten
+const LAENGEN=[['kurz','Kurz',55],['normal','Normal',110],['omega','Omega',230]];
+const zeitText=m=>m<80?`etwa ${Math.max(10,Math.round(m/5)*5)} Min.`:`etwa ${String(Math.round(m/30)/2).replace('.5','½')} Std.`;
+// Die wichtigsten Schalter. Alles andere steckt hinter «Alles einzeln einstellen»
+const SCHALT={
+ items:{n:'Items',i:'🎒',t:'Angriffe und Hilfen direkt vom Handy',an:{items:1},aus:{items:0}},
+ ev:{n:'Überraschungen',i:'🎲',t:'Vor manchen Spielen passiert etwas Verrücktes',an:{ev:.45},aus:{ev:0}},
+ joker:{n:'Joker',i:'🃏',t:'Verdoppelt eure Punkte im Spiel eurer Wahl',an:{j2:2,j3:1},aus:{j2:0,j3:0,j5:0}},
+ finale:{n:'Grosses Finale',i:'👑',t:'Die Krone entscheidet. Aus: nur die Punkte',an:{finale:'krone'},aus:{finale:'aus'}},
+ hilfe:{n:'Aufholhilfe',i:'💨',t:'Wer weit hinten liegt, hat öfter Glück',an:{hilfe:1},aus:{hilfe:0}},
+ malus:{n:'Strafpunkte',i:'🙊',t:'Falsch buzzern kostet Punkte',an:{malus:1},aus:{malus:0}}};
+const schaltAn=(k,o)=>Object.entries(SCHALT[k].aus).some(([x,v])=>o(x)!==v);
 // art: ich = hilft dem eigenen Team, du = trifft ein anderes Team. fin = geht auch im Finale
 const ITEMS={
  schild:{n:'Schutzschild',i:'🛡️',art:'ich',fin:1,t:'Der nächste Angriff oder Punkteverlust prallt ab.'},
- turbo:{n:'Turbo',i:'🚀',art:'ich',t:'Eure nächsten Pluspunkte zählen doppelt.'},
+ turbo:{n:'Turbo',i:'🚀',art:'ich',t:'Eure nächsten Pluspunkte zählen doppelt, höchstens 300 extra.'},
  zeit:{n:'Extrazeit',i:'⏱️',art:'ich',fin:1,t:'Zehn Sekunden mehr auf der laufenden Uhr.'},
  spick:{n:'Spickzettel',i:'📝',art:'ich',fin:1,t:'Streicht falsche Antworten oder grenzt eine Schätzung ein.'},
  spion:{n:'Spion',i:'🕵️',art:'du',fin:1,t:'Ihr seht, was ein anderes Team gerade antwortet.'},
  los:{n:'Glückslos',i:'🎟️',art:'ich',t:'Sofort bis zu 400 Punkte. Oder eine Niete.'},
  eis:{n:'Eiswürfel',i:'🧊',art:'du',fin:1,t:'Friert die Handys eines Teams sechs Sekunden ein.'},
- kopf:{n:'Kopfstand',i:'🙃',art:'du',fin:1,t:'Stellt die Handys eines Teams 15 Sekunden auf den Kopf.'},
- tinte:{n:'Tintenfisch',i:'🦑',art:'du',fin:1,t:'Spritzt die Handys voll. Sie müssen erst wischen.'},
- schrumpf:{n:'Schrumpfstrahl',i:'🔬',art:'du',fin:1,t:'Macht alles auf ihren Handys 15 Sekunden winzig.'},
- salat:{n:'Buchstabensalat',i:'🔀',art:'du',fin:1,t:'Verwürfelt 15 Sekunden lang die Wörter auf ihren Handys.'},
- blut:{n:'Taschendieb',i:'🧤',art:'du',t:'Die Hälfte ihrer nächsten Pluspunkte landet bei euch.'},
+ kopf:{n:'Kopfstand',i:'🙃',art:'du',fin:1,t:'Zwölf Sekunden kopfüber: Der Buzzer kreist, Wörter stehen verkehrt, Tippen geht rückwärts.'},
+ tinte:{n:'Tintenfisch',i:'🦑',art:'du',fin:1,t:'Spritzt die Handys voll. Erst wischen, dann antworten.'},
+ schrumpf:{n:'Schrumpfstrahl',i:'🔬',art:'du',fin:1,t:'Zwölf Sekunden lang ist alles winzig und huscht davon.'},
+ salat:{n:'Buchstabensalat',i:'🔀',art:'du',fin:1,t:'Zwölf Sekunden verwürfelte Wörter. Beim Buzzern stimmt nur einer von sechs Knöpfen.'},
+ blut:{n:'Taschendieb',i:'🧤',art:'du',t:'Die Hälfte ihrer nächsten Pluspunkte landet bei euch, höchstens 200.'},
  fluch:{n:'Fluch',i:'🤡',art:'du',t:'Bis zum Ende des Spiels müssen sie etwas Albernes tun.'}};
 const EREIG={
  gold:{n:'Goldene Runde',i:'🌟',t:'Alle Pluspunkte zählen in diesem Spiel doppelt.'},
@@ -60,8 +71,8 @@ const EREIG={
  regen:{n:'Itemregen',i:'🎁',t:'Alle Teams bekommen ein Item, der letzte Platz zwei.'},
  paeckli:{n:'Überraschungspäckli',i:'🎀',t:'Der letzte Platz bekommt Punkte geschenkt.'},
  steuer:{n:'Steuerrechnung',i:'🧾',t:'Der erste Platz zahlt zehn Prozent an alle anderen.'},
- jackpot:{n:'Jackpot-Frage',i:'💰',t:'Eine einzige Buzzer-Frage für 400 Punkte.'},
+ jackpot:{n:'Jackpot-Frage',i:'💰',t:'Eine einzige Buzzer-Frage für 300 Punkte.'},
  muh:{n:'Muh-Alarm',i:'🐮',t:'Gleich taucht eine Kuh auf. Wer zuerst buzzert, fängt sie.'},
- mut:{n:'Mutprobe',i:'🔥',t:'Eine Person muss sich trauen, dafür gibt es 200 Punkte.'},
+ mut:{n:'Mutprobe',i:'🔥',t:'Eine Person muss sich trauen, dafür gibt es 150 Punkte.'},
  tausch:{n:'Taschentausch',i:'🔄',t:'Alle Teams geben ihre Items eins weiter.'},
- nachschub:{n:'Joker-Nachschub',i:'🃏',t:'Alle ausser dem ersten Platz bekommen einen ×2-Joker.'}};
+ nachschub:{n:'Joker-Nachschub',i:'🃏',t:'Die hintere Hälfte der Tabelle bekommt einen ×2-Joker.'}};

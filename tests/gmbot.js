@@ -5,6 +5,6 @@ setInterval(()=>{if(!s?.fern||BOT.gmhalt||performance.now()<t0)return;const F=s.
  if(g('dialog').length)x=z(g('dialog'));
  else{const we=g('wert'),off=[...new Set(we.map(x=>x.t))].filter(t=>!we.some(x=>x.t===t&&x.c==='an'));if(off.length)x=z(we.filter(x=>x.t===off[0]));
   else if(g('wahl').length&&!g('wahl').some(x=>x.c==='an')&&Math.random()<.5)x=z(g('wahl'));
-  else{const h=g('haupt');if(!h.length)return;const l=h[0].l;let p=1;if(/Auflösen|Genug|Türen auf|ohne die Letzten|schliessen|geschrieben|geschätzt|Einsätze|Angriff|Abstimmen/.test(l))p=.01;else if(/Niemand|Zu schwer|Mehr hören|Nächster Hinweis|Keine Ahnung|zählt nicht|Fertig sortiert|beenden/.test(l))p=.03;if(Math.random()>p)return;x=z(h.filter(q=>!/Direkt|Neue Show|Kunst|Zwischenspiel/.test(q.l)));if(/Revanche/.test(x?.l||''))return BOT.gmende=1}}
+  else{const h=g('haupt');if(!h.length)return;const l=h[0].l;let p=1;if(/Auflösen|Genug|Türen auf|ohne die Letzten|schliessen|geschrieben|geschätzt|Einsätze|Angriff!|Abstimmen/.test(l))p=.01;else if(/Niemand|Zu schwer|Mehr hören|Nächster Hinweis|Keine Ahnung|zählt nicht|Fertig sortiert|beenden/.test(l))p=.03;if(Math.random()>p)return;x=z(h.filter(q=>!/Direkt|Neue Show|Kunst|Zwischenspiel/.test(q.l)));if(/Revanche/.test(x?.l||''))return BOT.gmende=1}}
  if(!x)return;t0=performance.now()+260/speed;BOT.gmlog[x.l.replace(/[+\d’]+/g,'#')]=(BOT.gmlog[x.l.replace(/[+\d’]+/g,'#')]||0)+1;send({t:'f',n:x.n,l:x.l})},40);
 window.gmsend=send};

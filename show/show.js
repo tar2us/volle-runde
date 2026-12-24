@@ -3,8 +3,16 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const num=n=>{const[a,b]=String(Math.abs(n)).split('.');return(n<0?'−':'')+a.replace(/\B(?=(\d{3})+(?!\d))/g,'’')+(b?'.'+b:'')};
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
-const S=Ton.S,FARBEN=[['#ef3e42','#fff'],['#3b82f6','#fff'],['#35b36b','#10291b'],['#ffd23f','#2b0f1e'],['#a86be0','#fff'],['#ff8fb1','#2b0f1e']],TASTEN=['A','L','F','J','Q','P'];
-const NAMEN=['Die Besserwisser','Team Bauchgefühl','Die Joker','Halbwissen AG','Die Glückspilze','Letzte Reihe'];
+const S=Ton.S,FARBEN=[['#ef3e42','#fff'],['#3b82f6','#fff'],['#35b36b','#10291b'],['#ffd23f','#2b0f1e'],['#a86be0','#fff'],['#ff8fb1','#2b0f1e'],['#ff8a1f','#2b0f1e'],['#2ed3dc','#0c2b30'],['#9a5b2e','#fff'],['#dfe4ee','#2b0f1e']],MAXT=FARBEN.length;
+const NAMEN=['Die Besserwisser','Team Intuition','Die Joker','Halbwissen AG','Die Glückspilze','Letzte Reihe','Fondue-Fraktion','Die Chaoten','Sofa-Profis','Team Kanapee'];
+// Jedes Team bekommt einen Buchstaben aus seinem Namen. Er steht in den Spielen über der Figur und ist ohne Handy die Buzzertaste
+const FUELL=/^(DER|DIE|DAS|DEN|TEAM|THE|LES|LA|LE|EL|UND|VOM|VON|ZUM|ZUR|EIN|EINE|DE|DU)$/;
+function tasten(l=G.teams){const W=n=>{const w=String(n).toUpperCase().normalize('NFD').replace(/[^A-Z0-9]+/g,x=>/^[\u0300-\u036f]+$/.test(x)?'':' ').trim().split(' ').filter(Boolean),g=w.filter(x=>!FUELL.test(x));return g.length?g:w},weg=new Set(l.filter(t=>t.kf&&t.k).map(t=>t.k)),frei=l.filter(t=>!(t.kf&&t.k)),nimm=(t,k)=>{t.k=k;weg.add(k)};
+ // Zuerst alle Anfangsbuchstaben verteilen, dann bekommen die übrigen den nächsten freien aus ihrem Namen
+ const rest=frei.filter(t=>{const k=W(t.n)[0]?.[0];if(!k||weg.has(k))return true;nimm(t,k)});for(const t of rest){const w=W(t.n);nimm(t,[...w.map(x=>x[0]),...w.join(''),...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].find(k=>!weg.has(k)))}}
+// Viele Teams: Reihum-Spiele werden kürzer, damit niemand ewig wartet
+const viele=()=>G.teams.length>6,jeTeam=(a,b,c)=>(viele()?1:N(a,b,c))*G.teams.length;
+const legende=()=>`<p class="lgd">${G.teams.map((t,i)=>`<span ${st(i)}><b>${esc(t.k)}</b>${esc(t.n)}</span>`).join('')}</p>`;
 let G={teams:[],laenge:'normal',modi:[],fertig:[],insider:'',phase:'start'};
 let heiss=false,gam=false,modus='normal';// heiss = Look; ih() = Inhalt, der beim Start eines Spiels eingefroren wird
 let spielM=null;const im=()=>spielM??modus,ih=()=>im()==='heiss',ig=()=>im()==='gaming',tx=(a,b,c)=>ih()?b:ig()&&c!==undefined?c:a;
@@ -13,7 +21,8 @@ let H=null;const DR=new Set(),mitH=()=>!!H?.alle(),hDa=i=>!!H?.da(i);
 let speed=1; // für Testläufe
 /* Speicher */
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('vr_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('vr_'+k,JSON.stringify(v))}catch(e){}}};
-let used=store.get('used',{});const save=()=>store.set('g',G);
+let used=store.get('used',{});let probe=false;// Probebühne: nichts davon wird gespeichert
+const save=()=>{if(!probe)store.set('g',G)};
 // Zieht n unbenutzte Einträge; ist der Topf leer, beginnt er von vorne
 function zieh(k,n,filter){const H=ih()?DATEN18[k]:ig()?DATENG[k]:null,all=H||DATEN[k];if(ih())k='h_'+k;else if(ig())k='g_'+k;let u=new Set(used[k]||[]);let idx=mix(all.map((_,i)=>i).filter(i=>!u.has(i)&&(!filter||filter(all[i]))));if(idx.length<n){const rest=mix(all.map((_,i)=>i).filter(i=>u.has(i)&&(!filter||filter(all[i]))));u=new Set([...u].filter(i=>!rest.includes(i)));idx=idx.concat(rest)}idx=idx.slice(0,n);used[k]=[...u,...idx];store.set('used',used);return idx.map(i=>all[i])}
 /* Abbrechbare Versprechen: jede Wartestelle endet, wenn ein Spiel beendet wird */
@@ -24,21 +33,22 @@ const sleep=ms=>P((r,off)=>{const t=setTimeout(r,ms/speed);off(()=>clearTimeout(
 /* Tasten */
 const keyH=new Set();addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;const inp=/INPUT|TEXTAREA/.test(e.target.tagName)&&e.target.type!=='range'||e.key===' '&&!!e.target.closest?.('.step');if(!$('#over').hidden&&e.key==='Escape'){zu();e.preventDefault();return}if(!$('#over').hidden)return;for(const h of[...keyH])h(e,inp)});
 const onKey=h=>{keyH.add(h);return()=>keyH.delete(h)};
-/* Maskottchen: sechs Jetons mit Charakter */
-function chip(i,mood='ok'){if(heiss)return chip18(i,mood);if(gam)return chipG(i,mood);const[c]=FARBEN[i%6],D='#2b0f1e';const eyes=mood==='sad'?`<path d="M32 46l12 4M68 46l-12 4" stroke="${D}" stroke-width="4" stroke-linecap="round"/><circle cx="39" cy="55" r="4" fill="${D}"/><circle cx="61" cy="55" r="4" fill="${D}"/>`:mood==='yes'?`<path d="M31 53q7-10 14 0M55 53q7-10 14 0" fill="none" stroke="${D}" stroke-width="5" stroke-linecap="round"/>`:`<ellipse cx="39" cy="50" rx="6" ry="8" fill="#fff"/><ellipse cx="61" cy="50" rx="6" ry="8" fill="#fff"/><circle cx="40" cy="51" r="3.6" fill="${D}"/><circle cx="60" cy="51" r="3.6" fill="${D}"/>`;
+/* Maskottchen: zehn Jetons mit Charakter. Die letzten vier leihen sich einen Hut aus figuren.js */
+const HUT=n=>FIGT.kopf.find(x=>x[0]===n)[1],HUETE=['Kochmütze','Propeller','Wikinger','Zylinder'].map(HUT);
+function chip(i,mood='ok'){if(heiss)return chip18(i,mood);if(gam)return chipG(i,mood);i%=MAXT;const[c]=FARBEN[i],D='#2b0f1e';const eyes=mood==='sad'?`<path d="M32 46l12 4M68 46l-12 4" stroke="${D}" stroke-width="4" stroke-linecap="round"/><circle cx="39" cy="55" r="4" fill="${D}"/><circle cx="61" cy="55" r="4" fill="${D}"/>`:mood==='yes'?`<path d="M31 53q7-10 14 0M55 53q7-10 14 0" fill="none" stroke="${D}" stroke-width="5" stroke-linecap="round"/>`:`<ellipse cx="39" cy="50" rx="6" ry="8" fill="#fff"/><ellipse cx="61" cy="50" rx="6" ry="8" fill="#fff"/><circle cx="40" cy="51" r="3.6" fill="${D}"/><circle cx="60" cy="51" r="3.6" fill="${D}"/>`;
  const mouth=mood==='sad'?`<path d="M40 70q10-8 20 0" fill="none" stroke="${D}" stroke-width="4" stroke-linecap="round"/>`:mood==='yes'?`<path d="M35 61h30q-3 16-15 16t-15-16z" fill="${D}"/><path d="M42 72q8-6 16 0-3 5-8 5t-8-5z" fill="#ff6b81"/>`:`<path d="M41 65q9 8 18 0" fill="none" stroke="${D}" stroke-width="4" stroke-linecap="round"/>`;
  const ex=[`<path d="M27 43h20v8q-2 8-10 8t-10-8zM53 43h20v8q-2 8-10 8t-10-8zM45 45h10" fill="${D}" stroke="${D}" stroke-width="3"/><path d="M31 47l5 0M57 47l5 0" stroke="#fff" stroke-width="3" stroke-linecap="round"/>`,
  `<path d="M22 24q28-30 56 0" fill="none" stroke="${D}" stroke-width="6"/><rect x="8" y="38" width="13" height="26" rx="6" fill="${D}"/><rect x="79" y="38" width="13" height="26" rx="6" fill="${D}"/><path d="M12 34q10-34 38-34t38 34" fill="none" stroke="${D}" stroke-width="5"/>`,
  `<path d="M50 12L38-10M50 12L62-10" stroke="${D}" stroke-width="4"/><circle cx="38" cy="-11" r="6" fill="#ffd23f" stroke="${D}" stroke-width="3"/><circle cx="62" cy="-11" r="6" fill="#ffd23f" stroke="${D}" stroke-width="3"/>`,
  `<path d="M50 62q-6-7-15-2-4 4-8 1 3 9 12 8 7 0 11-4 4 4 11 4 9 1 12-8-4 3-8-1-9-5-15 2z" fill="${D}"/>`,
  `<path d="M26 14l-3-22 14 11L50-12l13 15 14-11-3 22z" fill="#ffd23f" stroke="${D}" stroke-width="3" stroke-linejoin="round"/>`,
- `<path d="M50 6L28-8q-7 12 0 24zM50 6L72-8q7 12 0 24z" fill="#8d1b4c" stroke="${D}" stroke-width="3" stroke-linejoin="round"/><circle cx="50" cy="6" r="6" fill="#ff5c8a" stroke="${D}" stroke-width="3"/>`][i%6];
- return `<svg viewBox="0 0 100 100" aria-hidden="true" data-chip="${i}|${mood}"><circle cx="50" cy="54" r="44" fill="${D}"/><circle cx="50" cy="50" r="44" fill="${c}"/><circle cx="50" cy="50" r="38.5" fill="none" stroke="#fff7ea" stroke-width="9" stroke-dasharray="20.16 20.16"/><circle cx="50" cy="50" r="33" fill="${c}"/><circle cx="50" cy="50" r="33" fill="#fff" opacity=".22"/>${i%6===0&&mood!=='sad'?'':eyes}${i%6===3?'':mouth}${ex}</svg>`}
+ `<path d="M50 6L28-8q-7 12 0 24zM50 6L72-8q7 12 0 24z" fill="#8d1b4c" stroke="${D}" stroke-width="3" stroke-linejoin="round"/><circle cx="50" cy="6" r="6" fill="#ff5c8a" stroke="${D}" stroke-width="3"/>`,...HUETE][i];
+ return `<svg viewBox="0 0 100 100" aria-hidden="true" data-chip="${i}|${mood}"><circle cx="50" cy="54" r="44" fill="${D}"/><circle cx="50" cy="50" r="44" fill="${c}"/><circle cx="50" cy="50" r="38.5" fill="none" stroke="#fff7ea" stroke-width="9" stroke-dasharray="20.16 20.16"/><circle cx="50" cy="50" r="33" fill="${c}"/><circle cx="50" cy="50" r="33" fill="#fff" opacity=".22"/>${i===0&&mood!=='sad'?'':eyes}${i===3?'':mouth}${ex}</svg>`}
 const st=i=>`style="--c:${FARBEN[G.teams[i].f][0]};--ci:${FARBEN[G.teams[i].f][1]}"`,av=(i,m='ok')=>{const t=G.teams[i],a=`data-av="${i}|${m}"`;return t.fig?.length?figGruppe(t.fig,FARBEN[t.f][0],m,a):chip(t.f,m).replace('<svg ','<svg '+a+' ')};
 // Neue Figuren überall dort einsetzen, wo das Team schon zu sehen ist
 function avNeu(i){for(const e of $$('[data-av]')){const[j,m]=e.dataset.av.split('|');if(i!==undefined&&+j!==i||!G.teams[j])continue;const t=document.createElement('template');t.innerHTML=av(+j,m);const n=t.content.firstChild;for(const a of['x','y','width','height'])if(e.hasAttribute(a))n.setAttribute(a,e.getAttribute(a));e.replaceWith(n)}}
 /* Bühne */
-let grund='orange';function boden(g){document.body.className='g-'+g+(heiss?' heiss':gam?' gaming':'')+(regel.dunkel?' dunkel':'');grund=g}
+let grund='orange';function boden(g){document.body.className='g-'+g+(heiss?' heiss':gam?' gaming':'')+(regel.dunkel?' dunkel':'')+(probe?' probe':'');grund=g}
 function buehne(html,g){if(g&&g!==grund){blende(getComputedStyle(document.body).getPropertyValue('--g').trim());boden(g)}else if(g)boden(g);const s=$('#stage');s.classList.remove('zensur');s.innerHTML=html;s.scrollTop=0;return s}
 function add(html,sel='#stage'){const t=document.createElement('template');t.innerHTML=html.trim();const e=t.content.firstElementChild;$(sel).append(e);e.scrollIntoView?.({block:'nearest'});return e}
 // Passt jede Szene in den Bildschirm ein, damit am Fernseher niemand scrollen muss
@@ -53,15 +63,16 @@ const AUTOL=/^(Weiter$|Los gehts$|Nächste|Fertig$|Zurück ins Studio$|Weiter zu
 const weiter=(l='Weiter',s=AUTOL.test(l)?opt('auto'):0)=>{const w=wahl([{v:1,l,c:'p',k:' '}]);if(s)vonAllein(s);return w};
 function vonAllein(s){const b=$('#ctl .p');if(!b)return;b.classList.add('auto');b.style.setProperty('--s',s/speed+'s');let r=s*1000/speed,l=performance.now();const iv=setInterval(()=>{const j=performance.now();if(!b.isConnected)return clearInterval(iv);b.classList.toggle('halt',offen());if(!offen())r-=j-l;l=j;if(r<=0){clearInterval(iv);if(!b.disabled)b.click()}},100)}
 /* Teamleiste */
-function hud(){const h=$('#hud');h.hidden=!G.teams.length||G.phase==='start';if(h.hidden)return;h.innerHTML=G.teams.map((t,i)=>`<button class="tm" ${st(i)} data-t="${i}" aria-label="${esc(t.n)}, ${t.p} Punkte${faktor[i]?`, Pluspunkte zählen ${1+faktor[i]}-fach`:''}, Punkte korrigieren">${av(i)}<span><b>${esc(t.n)}</b><span class="sc">${num(t.p)}</span>${faktor[i]?`<span class="dj">${1+faktor[i]}×</span>`:''}</span><span class="key">${esc(t.k)}</span></button>`).join('');badges()}
+function hud(){const h=$('#hud');h.hidden=!G.teams.length||G.phase==='start';if(h.hidden)return;h.classList.toggle('viel',viele());h.innerHTML=G.teams.map((t,i)=>`<button class="tm" ${st(i)} data-t="${i}" aria-label="${esc(t.n)}, ${t.p} Punkte${faktor[i]?`, Pluspunkte zählen ${1+faktor[i]}-fach`:''}, Punkte korrigieren">${av(i)}<span><b>${esc(t.n)}</b><span class="sc">${num(t.p)}</span>${faktor[i]?`<span class="dj">${1+faktor[i]}×</span>`:''}</span><span class="key">${esc(t.k)}</span></button>`).join('');badges()}
 $('#hud').onclick=e=>{const b=e.target.closest('.tm');if(schluck){schluck=false;return}if(b&&!buzzLive)korrektur(+b.dataset.t)};
 const tm=i=>$(`.tm[data-t="${i}"]`);
 let faktor={};// Joker und Goldene Runde geben je einmal den Wert dazu
-const mitJ=(i,p)=>p>0?p*(1+(faktor[i]||0))*(G.teams[i].fx?.turbo?2:1):p;
+// Der Turbo verdoppelt, bringt aber höchstens 300 extra. Sonst entscheidet er mit Jokern zusammen den ganzen Abend
+const mitJ=(i,p)=>{if(p<=0)return p;const b=p*(1+(faktor[i]||0));return G.teams[i].fx?.turbo?b+Math.min(b,300):b};
 function punkte(i,p,{still,ohneJ}={}){if(!p)return 0;const fx=G.teams[i].fx||{};if(!ohneJ){if(p>0){p=mitJ(i,p);if(fx.turbo){delete fx.turbo;badges()}
   // Robin Hood und Taschendieb: Ein Teil der Pluspunkte landet bei einem anderen Team
   const ab=(z,x)=>{x=Math.round(x/10)*10;if(x>0&&z>=0&&z!==i){p-=x;setTimeout(()=>{if(G.teams[z])punkte(z,x,{still:1,ohneJ:1})},700/speed)}return x};
-  if(regel.robin?.[0]===i)regel.beute=(regel.beute||0)+ab(regel.robin[1],p/3);if(fx.blut!=null){const z=G.teams.findIndex(t=>t.f===fx.blut);delete fx.blut;const x=ab(z,p/2);if(z>=0){toast(`${G.teams[z].n} klaut ${G.teams[i].n} ${x} Punkte!`);badges()}}}
+  if(regel.robin?.[0]===i)regel.beute=(regel.beute||0)+ab(regel.robin[1],p/3);if(fx.blut!=null){const z=G.teams.findIndex(t=>t.f===fx.blut);delete fx.blut;const x=ab(z,Math.min(p/2,200));if(z>=0){toast(`${G.teams[z].n} klaut ${G.teams[i].n} ${x} Punkte!`);badges()}}}
  else{if(regel.minus)p*=regel.minus;if(fx.schild){delete fx.schild;badges();toast(`Schutzschild! ${G.teams[i].n} verliert nichts.`);S.ding();return 0}}}
  const t=G.teams[i],a=t.p;t.p+=p;t.verlauf=t.verlauf||[];save();const el=tm(i);if(el){const sc=$('.sc',el),t0=performance.now();(function f(n){const k=Math.min(1,(n-t0)/700);sc.textContent=num(Math.round(a+(t.p-a)*k));if(k<1)requestAnimationFrame(f);else sc.textContent=num(t.p)})(t0);const fl=document.createElement('span');fl.className='fl'+(p<0?' neg':'');fl.textContent=(p>0?'+':'')+num(p);el.append(fl);setTimeout(()=>fl.remove(),1700);laune(i,p>0?'yes':'sad');if(p>0)fxPunkte(i,p)}if(!still)(p>0?S.muenze():0);return p}
 function laune(i,m){const el=tm(i);if(!el)return;$('svg',el).outerHTML=av(i,m);el.classList.remove('jump','shake');void el.offsetWidth;el.classList.add(m==='yes'?'jump':'shake');setTimeout(()=>{if(el.isConnected){el.classList.remove('jump','shake');$('svg',el).outerHTML=av(i)}},2200)}

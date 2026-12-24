@@ -1,9 +1,10 @@
 // Zeitgeber über einen Worker, damit Tests auch bei verdecktem Fenster in normalem Tempo laufen
+// Ist das Browserfenster verdeckt, ohne dass die Seite es merkt: vorher VERDECKT=1 setzen
 (()=>{const w=new Worker(URL.createObjectURL(new Blob([`const t={};onmessage=e=>{const{id,ms,iv,x}=e.data;if(x){clearTimeout(t[id]);clearInterval(t[id]);delete t[id];return}t[id]=iv?setInterval(()=>postMessage(id),ms):setTimeout(()=>{delete t[id];postMessage(id)},ms)}`])));
 const F=new Map();let n=1e6;w.onmessage=e=>{const q=F.get(e.data);if(!q)return;if(!q.iv)F.delete(e.data);q.f(...q.a)};
 const neu=(f,ms,iv,a)=>{const id=++n;F.set(id,{f,iv,a});w.postMessage({id,ms:Math.max(iv?4:0,+ms||0),iv});return id},weg=id=>{if(F.delete(id))w.postMessage({id,x:1})};
 window.setTimeout=(f,ms,...a)=>neu(f,ms,false,a);window.setInterval=(f,ms,...a)=>neu(f,ms,true,a);window.clearTimeout=window.clearInterval=weg;
-if(document.hidden){window.requestAnimationFrame=f=>neu(()=>f(performance.now()),16,false,[]);window.cancelAnimationFrame=weg}})();
+if(document.hidden||window.VERDECKT){window.requestAnimationFrame=f=>neu(()=>f(performance.now()),16,false,[]);window.cancelAnimationFrame=weg}})();
 // lädt beide Testdateien nach
 (async()=>{for(const n of ['bots.js','bots2.js','gmbot.js'])await new Promise((r,j)=>{const s=document.createElement('script');s.src='http://localhost:8094/'+n+'?'+Date.now();s.onload=r;s.onerror=j;document.head.append(s)});
 window.wt=ms=>new Promise(r=>setTimeout(r,ms));

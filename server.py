@@ -155,7 +155,7 @@ class Anfrage(BaseHTTPRequestHandler):
                 for i in handys:
                     l.senden({'id': i, 'ev': 'da'})
             else:
-                if len(handys) >= 40:
+                if len(handys) >= 60:
                     return
                 zaehler += 1
                 ich = zaehler

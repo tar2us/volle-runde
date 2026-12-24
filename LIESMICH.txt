@@ -17,26 +17,35 @@ GAME MASTER
   Master darf ganz normal mitspielen oder ohne Team nur moderieren.
 - In der Regie: Teams, Spiele und Regeln einstellen, Show starten, Rad drehen,
   weiterschalten, Antworten bewerten, Punkte anpassen, Spiel beenden, Ton,
-  Ereignisse bestellen und Items verschenken.
+  Überraschungen bestellen und Items verschenken.
 - Für Teams ohne Handy kann der Game Master mittippen.
 - Es gibt immer nur einen. Über «Menü» übernimmt ein anderes Handy.
 
 VOR DEM START EINSTELLEN
+- Teams: zwei bis zehn. Jedes bekommt einen Buchstaben aus seinem Namen.
+  Er steht in den Minispielen über der Figur und ist ohne Handy die
+  Buzzertaste. Antippen und eine Taste drücken ändert ihn.
 - Spiele: alles gemischt, nur Mitmachen, nur Quiz, Bild und Ton, nur
-  Minispiele oder eine eigene Auswahl. Dazu die Länge.
-- Spielstil: Klassisch (ohne Items und Zufall), Party oder Chaos. Darunter
-  lässt sich alles einzeln ein- und ausschalten: Joker ×2, ×3 und ×5,
-  Endspurt, Items, Zufallsereignisse, Aufholhilfe, Finale, Glücksrad oder
-  Spiele direkt hintereinander, Weiterschalten von allein.
+  Minispiele oder eine eigene Auswahl. Bei jeder Länge steht, wie lange der
+  Abend etwa dauert.
+- Stimmung: Klassisch, Party oder Chaos. Darunter sechs Schalter für das
+  Wichtigste. Wer mehr will, öffnet «Alles einzeln einstellen»: Joker ×2, ×3
+  und ×5, Endspurt, jedes Item und jede Überraschung, Glücksrad oder Spiele
+  direkt hintereinander, Weiterschalten von allein.
+- Probebühne: «Items ansehen» auf der Startseite zeigt jedes Item und jede
+  Überraschung, mit einem Handy zum Ausprobieren. Gezählt wird dort nichts.
 - Die Einstellungen merkt sich die Show fürs nächste Mal.
 
 SO LÄUFT DER ABEND
 - Figur: Jede Person bastelt sich am Handy eine eigene. Ändern geht
   jederzeit über «Menü».
 - Joker: vor einem Spiel setzen, dann zählen dort alle Pluspunkte mehrfach.
-- Items: Der gelbe Rucksack oben am Handy. Damit helft ihr euch selbst oder
-  ärgert ein anderes Team, auch mitten in der Runde.
-- Zufallsereignisse können vor einem Spiel auftauchen. Liegt ein Team weit
+- Items: Der gelbe Rucksack oben am Handy. Zieht ein Item auf ein Team und
+  lasst es dort los, auch mitten in der Runde. Antippen geht auch.
+- Angriffe erschweren, was das andere Team gerade tut: Der Buzzer rennt
+  davon, Wörter sind verwürfelt, Tippen geht rückwärts. Hat es gerade nichts
+  zu tun, wartet der Angriff auf die nächste Aufgabe.
+- Überraschungen können vor einem Spiel auftauchen. Liegt ein Team weit
   zurück, kommen eher solche, die den Abstand verkleinern.
 - Im Studio dreht ihr das Rad oder tippt ein Spiel direkt an.
 - Finale «Kampf um die Krone»: Eure Punkte geben Vorsprung auf der Treppe.
@@ -52,7 +61,7 @@ SO LÄUFT DER ABEND
 
 MEHRERE HANDYS PRO TEAM
 - Mehrere Handys dürfen ins gleiche Team, am besten mit Namen.
-  Insgesamt gehen bis zu 40 Handys.
+  Insgesamt gehen bis zu 60 Handys.
 - Fragen mit Auswahl: Tippt an, was ihr denkt. Euer Name erscheint sofort
   auf den anderen Handys im Team. Seid ihr euch einig, wird eingeloggt.
   Sonst wechselt jemand, oder ihr drückt «Für unser Team einloggen».
@@ -74,6 +83,7 @@ DIE NEUEN SPIELE
 - Krakelmeister: Auf dem Handy zeichnen, am Fernseher raten. Mit Radierer.
 - Stille Post: zeichnen, beschreiben, zeichnen. Braucht drei Teams mit Handy.
   Am Schluss hängen alle Bilder und Sätze an der Wand. Antippen macht sie gross.
+  Danach stimmt ihr ab, welches Team am besten war.
 - Wer von euch? Haben alle Teams Handys, wird geheim auf dem Handy gewählt.
 - Tickende Bombe: Wort sagen, buzzern, weitergeben.
 - Topliste: Wer nennt etwas, das auf der Liste steht?
