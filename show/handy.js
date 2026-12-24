@@ -37,6 +37,7 @@ function feld0(i,id){const g=roh(i,id);if(!g||th(i).length<2)return g;const f=G.
  g.wir=g.v>=0?g.art==='wette'?'Eure Wette steht. Einigt ihr euch neu, wechselt sie.':g.art==='wahl'?'Euer Team hat eingeloggt. Ihr könnt noch wechseln.':'Euer Team hat eingeloggt!':!l.length?'Tipp an, was du denkst. Dein Team sieht es sofort.':!t.m.has(id)?`${und(andere)} ${andere.length>1?'haben':'hat'} schon einen Tipp. Und du?`:rest?`Dein Tipp ist da. ${rest} ${rest.includes(' und ')?'überlegen':'überlegt'} noch.`:'Ihr seid euch noch nicht einig!';return g}
 const halt=new Set();let haltK='';// Handys, die das Spiel beenden wollen
 const noetig=()=>Math.floor([...HD.values()].filter(d=>team(d.f)>=0).length/2)+1;
+let hdZahl=0,haltAb=0;
 function beenden(){halt.clear();if(offen())zu();abbruch()}
 const RG={echt:['Ihr seht eine Behauptung und beratet euch leise.','Tippt auf dem Handy, ob sie stimmt.','Pro Treffer 100 Punkte, ab drei in Folge gibt es Extrapunkte.'],boss:['Alle gemeinsam gegen einen Boss. Jede richtige Antwort macht Schaden.','Wählt auf dem Handy 1 bis 4. Richtig bringt 50, 100 oder 150 Punkte.','Fällt der Boss, bevor die Runden um sind, bekommen alle 200 Punkte extra.'],hoelle:['Schnelle Minispiele, alle gleichzeitig.','Pro Team spielt ein Handy. Habt ihr mehrere, wechselt ihr euch ab.','Platz eins bringt 300 Punkte, dahinter gibt es je nach Teamzahl 200 und 100.'],arena:['Alle Teams spielen live gegeneinander, jedes mit einem einzigen Knopf. Mehrere Handys im Team wechseln sich ab.','Mehrere verschiedene Spiele, die Regeln kommen jeweils davor.','Platz eins bringt 300 Punkte. Schaut auf den Fernseher, der Daumen bleibt auf dem Handy.'],
 tempo:['Vier Antworten, eine stimmt. Tippt sie auf dem Handy an.','Je schneller, desto mehr Punkte: von 150 bis 50. Habt ihr mehrere Handys, zeigt euch gegenseitig eure Tipps und werdet euch schnell einig.','Ab drei in Folge gibt es 50 extra. Die letzte Frage zählt doppelt.'],
@@ -112,7 +113,9 @@ function neu(){if(!timer)timer=setTimeout(schub,25)}
 const sende=(an,m)=>ws?.readyState===1&&ws.send(JSON.stringify({an,m}));
 function schub(){timer=0;
  figNeu();G.teams.forEach((t,i)=>{if(solo[t.f]&&!braucht(i))solo[t.f].an=false});
- const sk=$('#bSkip').hidden?'':aktuell.n;if(sk!==haltK){haltK=sk;halt.clear()}for(const x of halt)if(!HD.has(x))halt.delete(x);if(sk&&halt.size&&halt.size>=noetig())beenden();
+ const sk=$('#bSkip').hidden?'':aktuell.n;if(sk!==haltK){haltK=sk;halt.clear()}for(const x of halt)if(!HD.has(x))halt.delete(x);
+ // Ist ein Handy weg, reichen vielleicht die Stimmen der anderen. Zehn Sekunden Geduld, falls nur kurz das WLAN hustet
+ if(HD.size<hdZahl)haltAb=performance.now()+10000;hdZahl=HD.size;if(haltAb&&performance.now()>haltAb){haltAb=0;if(sk&&halt.size&&halt.size>=noetig()){toast('Die Mehrheit will weiter');beenden()}}
  // Neue Eingaberunde: Häkchen löschen
  const e=H.text?'t'+H.text.k:(()=>{const v=letztes('.vote:not([data-nurhost])'),s=letztes('.est'),x=v||s;return x?kid(x):null})();if(e!==abK){abK=e;ab.clear();abVon.clear();entw.clear();clearTimeout(autoT);autoT=0}
  const zeichen=(el,i)=>{const h=ab.has(G.teams[i]?.f);if(el&&el.classList.contains('ab')!==h)el.classList.toggle('ab',h)};

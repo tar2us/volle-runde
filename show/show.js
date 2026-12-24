@@ -46,7 +46,7 @@ const sw=$('#sw'),stg=$('#stage');let fitR=0;function fit(){fitR=0;stg.style.zoo
 const fitS=()=>{if(!fitR)fitR=requestAnimationFrame(fit)};
 // Laufende Zahlen und getippter Text ändern die Höhe nicht. Ohne diese Ausnahme würde die ganze Szene bis zu 60-mal pro Sekunde neu vermessen
 const TICKER='#clock,#tx,#gh,#bz,.rk .sc',nurText=m=>![...m.addedNodes,...m.removedNodes].some(n=>n.nodeType===1);
-new MutationObserver(l=>{if(l.some(m=>!nurText(m)||!m.target.closest(TICKER)))fitS()}).observe(stg,{childList:true,subtree:true});addEventListener('resize',fitS);stg.addEventListener('transitionend',e=>{if(/height|width/.test(e.propertyName))fitS()});new ResizeObserver(fitS).observe(sw);document.fonts?.ready.then(fitS);
+new MutationObserver(l=>{if(l.some(m=>!nurText(m)||!m.target.closest(TICKER)))fitS()}).observe(stg,{childList:true,subtree:true});addEventListener('resize',fitS);stg.addEventListener('transitionend',e=>{if(/^(height|width)$/.test(e.propertyName)&&e.target.matches('.mal,.stb,.flg'))fitS()});new ResizeObserver(fitS).observe(sw);document.fonts?.ready.then(fitS);
 function wo(t){$('#where').textContent=t||''}
 /* Bedienleiste: [{v,l,c,k}] */
 const KN={' ':'Leertaste',ArrowRight:'→',ArrowLeft:'←',ArrowUp:'↑',ArrowDown:'↓',Enter:'Enter'};
@@ -95,6 +95,8 @@ async function antwortRunde(b,{pts,ans,fact='',malus=pts/2,andere=50,zeigen}={})
 function alleWaehlen(opts,l='Auflösen',{sicht}={}){const w=G.teams.map(()=>null);const el=add(`<div class="vote pop">${G.teams.map((t,i)=>`<div class="vt" ${st(i)}>${av(i)}<b>${esc(t.n)}</b><div class="seg">${opts.map((o,j)=>`<button data-t="${i}" data-o="${j}" aria-pressed="false">${esc(o)}</button>`).join('')}</div></div>`).join('')}</div>`);el.onclick=e=>{const b=e.target.closest('[data-o]');if(!b)return;w[b.dataset.t]=+b.dataset.o;$$(`[data-t="${b.dataset.t}"]`,el).forEach(x=>x.setAttribute('aria-pressed',x===b));if(!sicht)b.closest('.vt').classList.add('verdeckt','da');S.klick();if(!w.includes(null))$('#ctl button').disabled=false};const tip=!sicht&&!mitH()?add('<p class="fact">Beratet euch leise und tippt hier eure Antwort an. Sie verschwindet sofort wieder.</p>'):null;const war=weiter(l);$('#ctl button').disabled=true;return war.then(()=>{el.remove();tip?.remove();return w})}
 // Schätzungen am PC: Sobald das nächste Team tippt, ist die Zahl des letzten nicht mehr zu sehen
 function verdecktTippen(el){el.addEventListener('focusout',e=>{const x=e.target,l=x.parentNode&&$('.les',x.parentNode);if(x.tagName!=='INPUT'||!x.value.trim()||/^(Keine|Bitte)/.test(l?.textContent||''))return;x.dataset.pc=1;x.classList.add('geheim');if(l)l.textContent='Abgegeben'});el.addEventListener('focusin',e=>{if(e.target.dataset?.pc)e.target.classList.remove('geheim')})}
+// Nach dem Auflösen dürfen alle sehen, was getippt wurde
+const zeigEingaben=()=>$$('#stage .est input').forEach(x=>{x.classList.remove('geheim');delete x.dataset.pc;x.readOnly=true});
 // Ist die Zeit um, geht es weiter wie mit dem Hauptknopf. Teams ohne Handy tippen nacheinander am PC und bekommen darum mehr Zeit
 const zeitUm=()=>$('#ctl .p')?.click(),mitPC=sek=>sek+15*G.teams.filter((_,i)=>!hDa(i)).length;
 // Wie setTimeout, aber die Zeit steht still, solange ein Fenster offen ist. Gibt die Aufräumfunktion zurück
