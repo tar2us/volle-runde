@@ -19,6 +19,10 @@ jobs:
           - { system: macos-15-intel, name: Mac-Intel, datei: 'Volle Runde' }
     runs-on: ${{ matrix.system }}
     timeout-minutes: 20
+    # Intel-Rechner sind bei GitHub rar, ihr Ausfall zählt nicht als Fehler
+    continue-on-error: ${{ matrix.name == 'Mac-Intel' }}
+    permissions:
+      contents: write
     defaults:
       run:
         shell: bash
@@ -40,16 +44,15 @@ jobs:
           name: Volle-Runde-${{ matrix.name }}
           path: Volle-Runde-*.zip
           if-no-files-found: error
-  veroeffentlichen:
-    if: startsWith(github.ref, 'refs/tags/v')
-    needs: bauen
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          merge-multiple: true
-      - run: gh release create "$GITHUB_REF_NAME" *.zip --repo "$GITHUB_REPOSITORY" --title "Volle Runde ${GITHUB_REF_NAME#v}" --notes "Zip für euer System herunterladen, ganz entpacken und «Volle Runde» doppelklicken. Python braucht ihr nicht. Was neu ist, steht in CHANGELOG.md."
+      # Jedes Programm kommt für sich ins Release. Fehlt ein Rechner bei GitHub, hält das die anderen nicht auf
+      - if: startsWith(github.ref, 'refs/tags/v')
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --verify-tag --title "Volle Runde ${GITHUB_REF_NAME#v}" --notes "Zip für euer System herunterladen, ganz entpacken und «Volle Runde» doppelklicken. Python braucht ihr nicht. Fehlt ein System, wird es noch gebaut. Was neu ist, steht in CHANGELOG.md." || echo "Release gibt es schon"
+          for i in 1 2 3 4 5; do
+            gh release upload "$GITHUB_REF_NAME" "Volle-Runde-${{ matrix.name }}.zip" --clobber && exit 0
+            sleep 5
+          done
+          exit 1
