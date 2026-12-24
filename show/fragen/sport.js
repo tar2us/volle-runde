@@ -43,7 +43,6 @@ fragen('quiz','sport',`
 2|In welcher Reihenfolge läuft ein Triathlon ab?|Schwimmen, Rad, Laufen|Laufen, Rad, Schwimmen|Rad, Schwimmen, Laufen|Schwimmen, Laufen, Rad
 2|Aus welchem Land stammt Judo?|Japan|China|Südkorea|Thailand
 2|Aus welchem Land stammt Taekwondo?|Korea|Japan|China|Vietnam
-2|Welche Gürtelfarbe tragen Judo-Neulinge?|Weiss|Gelb|Grün|Braun
 2|Welches Trikot trägt der beste Bergfahrer der Tour de France?|Weiss mit roten Punkten|Grün|Gelb|Ganz weiss
 2|Wie heisst die grosse Radrundfahrt durch Italien?|Giro|Vuelta|Tour|Strade
 2|Wie nennt man beim Golf einen Schlag unter Par?|Birdie|Bogey|Eagle|Albatros
@@ -54,7 +53,7 @@ fragen('quiz','sport',`
 2|Welche Farbe hat die Zehn in der Mitte der olympischen Bogenscheibe?|Gelb|Rot|Schwarz|Blau
 3|Welche Stadt richtete 1896 die ersten Olympischen Spiele der Neuzeit aus?|Athen|Paris|London|Rom
 3|Welcher Baron begründete die Olympischen Spiele der Neuzeit?|Pierre de Coubertin|Juan Samaranch|Avery Brundage|Jules Rimet
-3|Welche Schweizer Stadt war 1928 und 1948 Austragungsort Olympischer Winterspiele?|St. Moritz|Davos|Lausanne|Zermatt
+3|Welcher Schweizer Ort war 1928 und 1948 Austragungsort Olympischer Winterspiele?|St. Moritz|Davos|Lausanne|Zermatt
 3|Wo fanden die Olympischen Winterspiele 1994 statt?|Lillehammer|Albertville|Nagano|Calgary
 3|Welches Land wurde 1930 erster Fussballweltmeister?|Uruguay|Argentinien|Brasilien|Italien
 3|In welchem Stadion geschah 1954 das «Wunder von Bern»?|Wankdorf|Letzigrund|St. Jakob|Hardturm
@@ -63,7 +62,7 @@ fragen('quiz','sport',`
 3|Welcher Schweizer Radprofi hiess «Spartacus»?|Fabian Cancellara|Tony Rominger|Alex Zülle|Ferdy Kübler
 3|Welche Schweizerin war die jüngste Nummer 1 im Tennis?|Martina Hingis|Belinda Bencic|Patty Schnyder|Timea Bacsinszky
 3|Welche Turnerin erhielt 1976 als erste bei Olympia eine Zehn?|Nadia Comăneci|Olga Korbut|Larissa Latynina|Mary Lou Retton
-3|Welcher Hochspringer sprang als Erster erfolgreich rückwärts über die Latte?|Dick Fosbury|Javier Sotomayor|Bob Beamon|Carl Lewis
+3|Welcher Hochspringer machte 1968 den Sprung rücklings über die Latte berühmt?|Dick Fosbury|Javier Sotomayor|Bob Beamon|Carl Lewis
 3|Welche Disziplin beendet den Zehnkampf der Männer?|1500 Meter|Speerwurf|400 Meter|Stabhochsprung
 3|Wie heisst der Siegerpokal der NHL?|Stanley Cup|Grey Cup|Vince Lombardi Trophy|Ryder Cup
 3|Um welchen Pokal kämpfen Segelteams seit 1851?|America’s Cup|Davis Cup|Ashes|Webb Ellis Cup
@@ -76,8 +75,7 @@ fragen('quiz','sport',`
 1|Welche Form hat ein American Football?|Eiförmig|Rund|Flach|Eckig
 1|Wo schwimmt man um die Wette?|Im Becken|Auf dem Rasen|In der Halle ohne Wasser|Im Sandkasten
 1|Wer leitet ein Fussballspiel?|Schiedsrichter|Platzwart|Trainer|Fahnenträgerin
-1|Was trägt man beim Skifahren an den Füssen unter den Ski?|Skischuhe|Finken|Sandalen|Rollschuhe
-1|Welcher Schwimmstil ist nach einem Falter benannt?|Schmetterling|Kraul|Brust|Rücken
+1|Was trägt man beim Skifahren an den Füssen?|Skischuhe|Finken|Sandalen|Rollschuhe
 1|Welche Medaille ist die wertvollste?|Gold|Silber|Bronze|Blech
 2|Welcher Fussballclub spielt im Camp Nou?|FC Barcelona|Real Madrid|Valencia|Atlético Madrid
 2|Welcher Fussballclub spielt an der Anfield Road?|FC Liverpool|Everton|Manchester City|Arsenal
@@ -110,7 +108,7 @@ fragen('quiz','sport',`
 2|Welcher Schweizer Eishockeyclub heisst EVZ?|EV Zug|EHC Zürich|EV Zermatt|EHC Zofingen
 2|Was macht ein Libero im Volleyball vor allem?|Annehmen und verteidigen|Aufschlagen|Blocken am Netz|Schmettern
 2|Wie heisst der Sprung im Eiskunstlauf mit eineinhalb Drehungen, benannt nach einem Norweger?|Axel|Lutz|Salchow|Rittberger
-2|Welche Schweizerin wurde 1981 Weltmeisterin im Eiskunstlauf und für Pirouetten berühmt?|Denise Biellmann|Sarah Meier|Stéphane Lambiel|Nathalie Krieg
+2|Welche Schweizerin wurde 1981 Weltmeisterin im Eiskunstlauf und für Pirouetten berühmt?|Denise Biellmann|Sarah Meier|Lucinda Ruh|Nathalie Krieg
 2|Welche Rennstrecke in St. Moritz ist eine Natureisbahn für Skeleton?|Cresta Run|Streif|Corviglia|Lauberhorn
 2|Wie viele Sekunden hat ein Boxer nach dem Niederschlag Zeit?|Zehn|Fünf|Acht|Zwanzig
 2|Welcher Boxer biss Evander Holyfield ins Ohr?|Mike Tyson|George Foreman|Lennox Lewis|Joe Frazier
@@ -131,7 +129,7 @@ fragen('quiz','sport',`
 3|In welcher Sportart startet Jamaika im Film «Cool Runnings»?|Bob|Rodeln|Curling|Skispringen
 3|Welche Schweizerin gewann 1987 in Crans-Montana zweimal WM-Gold in Abfahrt und Super-G?|Maria Walliser|Erika Hess|Michela Figini|Vreni Schneider
 3|Welche Skifahrerin aus Elm gewann drei olympische Goldmedaillen?|Vreni Schneider|Erika Hess|Lise-Marie Morerod|Sonja Nef
-2|In welcher Sportart ist Lewis Hamilton Weltmeister?|Formel 1|MotoGP|Rallye|Radsport
+2|In welcher Sportart wurde Lewis Hamilton mehrfach Weltmeister?|Formel 1|MotoGP|Rallye|Radsport
 2|Aus welchem Land kommt Max Verstappen?|Niederlande|Belgien|Deutschland|Österreich
 2|In welcher Sportart ist Tiger Woods berühmt?|Golf|Tennis|Baseball|Boxen
 2|In welcher Sportart ist LeBron James ein Star?|Basketball|Football|Baseball|Eishockey
@@ -139,7 +137,7 @@ fragen('quiz','sport',`
 3|Welche Nation wurde an der ersten Fussball-WM-Endrunde der Frauen 1991 Weltmeister?|USA|Norwegen|China|Deutschland
 3|Welcher Kletterer bestieg 2017 El Capitan ohne Seil?|Alex Honnold|Tommy Caldwell|Adam Ondra|Ueli Steck
 3|Welcher Schweizer hiess wegen seines Tempos an der Eigernordwand «Swiss Machine»?|Ueli Steck|Dani Arnold|Stephan Siegrist|Erhard Loretan
-3|Wer bestieg als Erster alle 14 Achttausender?|Reinhold Messner|Jerzy Kukuczka|Edmund Hillary|Erhard Loretan
+3|Wer gilt als erster Mensch, der auf allen 14 Achttausendern stand?|Reinhold Messner|Jerzy Kukuczka|Edmund Hillary|Erhard Loretan
 3|Welcher Schachspieler verlor 1997 gegen den Computer Deep Blue?|Garri Kasparow|Bobby Fischer|Anatoli Karpow|Magnus Carlsen
 3|Aus welchem Land kommt Schachstar Magnus Carlsen?|Norwegen|Schweden|Dänemark|Island
 3|Gegen wen gewann Ali 1974 den «Rumble in the Jungle»?|George Foreman|Joe Frazier|Sonny Liston|Ken Norton
@@ -150,7 +148,7 @@ fragen('quiz','sport',`
 2|Wie viele Minuten dauert ein olympischer Judokampf regulär?|Vier|Zwei|Sechs|Zehn
 2|Wie viele Punkte braucht man für einen Satz im Tischtennis?|Elf|21|15|25
 2|Wie viele Punkte braucht man für einen Satz im Volleyball normalerweise?|25|21|15|30
-2|Wie viele Punkte braucht man für einen Satz im Badminton?|21|11|15|25
+2|Wie viele Punkte brauchte man an Badminton-Turnieren bis Ende 2026 für einen Satz?|21|11|15|25
 2|Wie zählt man im Tennis nach 15 und 30?|40|45|50|35
 2|Wie viele Punkte bringt ein Korb von weit aussen im Basketball?|Drei|Zwei|Vier|Einen
 2|Wie viele Spieler hat ein Eishockeyteam auf dem Eis, Goalie mitgezählt?|Sechs|Fünf|Sieben|Acht
@@ -206,7 +204,7 @@ fragen('quiz','sport',`
 2|Welches dieser Wörter bezeichnet einen Schwung im Schwingen?|Brienzer|Berner|Basler|Bieler
 2|Wie schwer ist der originale Unspunnenstein, der in Interlaken gestossen wird?|83,5 Kilo|23,5 Kilo|43,5 Kilo|143,5 Kilo
 2|Wie heisst die berüchtigte Skiabfahrt von Kitzbühel?|Streif|Stelvio|Saslong|Kandahar
-2|Welcher Eishockeyclub spielt in der Bossard Arena?|EV Zug|SC Bern|HC Lugano|ZSC Lions
+2|Welcher Eishockeyclub spielt in der OYM Hall, früher Bossard Arena?|EV Zug|SC Bern|HC Lugano|ZSC Lions
 2|Welcher Club trägt seine Heimspiele im Joggeli aus?|FC Basel|FC Zürich|Young Boys|FC Luzern
 2|Welche Farben haben die Trikots der Young Boys Bern?|Gelb und Schwarz|Rot und Blau|Blau und Weiss|Grün und Weiss
 2|Wie viele Disziplinen hat ein Zehnkampf der Männer am ersten Tag?|Fünf|Vier|Sechs|Sieben
@@ -254,7 +252,6 @@ fragen('quiz','sport',`
 1|Wer jemandem eine «Steilvorlage» gibt, der…|liefert eine perfekte Gelegenheit|stellt eine Falle|verlangt viel zu viel|gibt eine freche Antwort
 1|Was bedeutet «ein Eigentor schiessen» im Alltag?|Sich selber schaden|Sich zu früh freuen|Etwas allein schaffen|Zu spät kommen
 2|Wer ist «sattelfest»?|Wer sich in etwas gut auskennt|Wer lange sitzen bleibt|Wer nie betrunken wird|Wer stur bei seiner Meinung bleibt
-2|Was passiert beim «Fosbury-Flop»?|Man springt rücklings über die Latte|Man fällt absichtlich hin|Man wirft den Ball rückwärts|Man taucht mit den Füssen voran
 2|Welche Olympia-Disziplin gab es von 1900 bis 1920?|Tauziehen|Sackhüpfen|Armdrücken|Seilspringen
 3|Wofür gab es an Olympia von 1912 bis 1948 ebenfalls Medaillen?|Für Kunst|Fürs Kochen|Für Schach|Für Erfindungen
 2|Womit wird im griechischen Olympia die olympische Flamme entzündet?|Mit Sonne und Hohlspiegel|Mit Feuerstein und Stahl|Mit einem Streichholz|Mit einer Öllampe
@@ -278,7 +275,6 @@ fragen('quiz','sport',`
 3|Welche damals verbotene Figur zeigte Surya Bonaly an Olympia 1998 auf dem Eis?|Einen Rückwärtssalto|Einen Handstand|Einen Kopfstand|Ein Rad
 2|Was trägt man beim «Eukonkanto», der finnischen Kultsportart, über die Strecke?|Eine Frau|Einen Baumstamm|Ein Rentier|Ein Bierfass
 2|Was rollt man beim berühmten Rennen am Cooper’s Hill in England den Hang hinunter?|Einen Käse|Ein Fass|Einen Pneu|Einen Kürbis
-2|Wo schwimmt man beim «Bog Snorkelling» in Wales?|Durch einen Moorgraben|Durch einen Schlosskeller|Durch eine Kläranlage|Durch ein Bierfass
 2|In welchem Land findet die Weltmeisterschaft im Luftgitarrespielen statt?|Finnland|Schweden|USA|Schottland
 3|Womit spielt man beim zentralasiatischen Reiterspiel Buzkashi traditionell?|Mit einem Ziegenkadaver|Mit einem Lederball|Mit einem Holzrad|Mit einem Turban
 3|Was darf man beim südostasiatischen Sepak Takraw nicht benutzen?|Die Hände|Den Kopf|Die Knie|Die Brust
@@ -294,8 +290,6 @@ fragen('quiz','sport',`
 2|Was reiben sich Kunstturnerinnen und Kletterer an die Hände?|Magnesia|Harz|Kernseife|Backpulver
 2|Was klebt man unter die Ski, um damit bergauf zu laufen?|Felle|Schwämme|Klettband|Korken
 3|Woraus bestanden Billardkugeln, bevor es Kunststoff gab?|Aus Elfenbein|Aus Porzellan|Aus Marmor|Aus Walnussholz
-2|Wo hängt der Basketballkorb für die Profis?|Auf 3,05 Metern|Auf 2,55 Metern|Auf 3,55 Metern|Auf 4,05 Metern
-2|Mit wie vielen Pins spielt man Bowling?|Zehn|Acht|Neun|Zwölf
 3|Wie viele Punkte bringt der klassische Maximalbreak im Snooker?|147|100|180|501
 2|Wie viele Punkte schafft man beim Darts höchstens mit drei Pfeilen?|180|150|200|301
 2|Wer bestieg 1865 als Erster das Matterhorn?|Edward Whymper|Reinhold Messner|Edmund Hillary|Horace de Saussure
@@ -310,7 +304,7 @@ fragen('quiz','sport',`
 3|In welcher Stadt spielten Fischer und Spasski 1972 um den WM-Titel im Schach?|Reykjavik|Moskau|Zürich|Havanna
 2|Unter welchem Namen kennt man den koreanischen E-Sport-Star Lee Sang-hyeok?|Faker|Ninja|Ghost|Dragon
 2|Worum geht es beim «Speedrun» eines Games?|Es möglichst schnell durchzuspielen|Möglichst viele Autos zu überholen|Ohne Pause 24 Stunden zu spielen|Beim Spielen auf dem Laufband zu rennen
-3|Nach welchem Unglück verbot die Schweiz in den 1950ern Rundstreckenrennen?|Le Mans 1955|Monza 1961|Bern 1948|Monaco 1955
+3|Welches Unglück führte in der Schweiz zum Verbot von Rundstreckenrennen, das erst 2026 fiel?|Le Mans 1955|Monza 1961|Bern 1948|Monaco 1955
 2|In welcher Zürcher Gemeinde gründete Peter Sauber sein Rennteam?|Hinwil|Dübendorf|Kloten|Uster
 1|Was zeigt die schwarz-weiss karierte Flagge im Autorennen an?|Das Ende des Rennens|Öl auf der Strecke|Einen Fehlstart|Freie Boxengasse
 3|Wie lange dauerte das längste Tennismatch, Isner gegen Mahut 2010, an reiner Spielzeit?|Rund 11 Stunden|Rund 5 Stunden|Rund 7 Stunden|Rund 16 Stunden
@@ -347,7 +341,7 @@ fragen('quiz','sport',`
 `);
 fragen('blitz','sport',`
 1|Wie heisst der gelbe Filzball-Sport mit Aufschlag und Netz?|Tennis
-2|In welchem Sport gibt es Ippon und Tatami?|Judo
+2|In welcher japanischen Kampfsportart gewinnt ein perfekter Wurf sofort, mit Ippon?|Judo
 2|Bei welchem Schweizer Sport fängt man den Nouss mit Schindeln ab?|Hornussen
 3|Welche Stadt richtete die Olympischen Sommerspiele 2016 aus?|Rio de Janeiro
 1|Wie heisst der Sport mit Brett auf dem Schnee, bei dem man seitlich steht?|Snowboard
@@ -370,7 +364,7 @@ fragen('blitz','sport',`
 2|Wie heisst der Halt zum Reifenwechsel in der Formel 1?|Boxenstopp
 2|Wie heisst der beste Startplatz in der Formel 1?|Pole-Position
 2|Welche Gangart kommt beim Pferd zwischen Schritt und Galopp?|Trab
-2|Wie heisst Reiten nach Musik mit Piaffe und Pirouette?|Dressur
+2|In welcher Disziplin des Reitsports zeigt das Pferd Piaffe und Pirouette?|Dressur
 2|Welche Sportart spielt man mit Käscher am Stock?|Lacrosse
 2|Wie heisst Hockey in der Halle mit gelochtem Plastikball?|Unihockey
 2|Was schreit man beim Schiessen auf Tontauben, damit die Scheibe fliegt?|Pull
@@ -416,16 +410,16 @@ j|Ein Goalie stand 1937 noch im Tor, als das Spiel wegen Nebels längst abgebroc
 j|1904 gewann ein Turner mit einem Holzbein sechs olympische Medaillen.|George Eyser holte in St. Louis dreimal Gold, zweimal Silber und einmal Bronze, sogar im Sprung.
 j|Ein einziger Ballwechsel im Tischtennis dauerte einmal über zwei Stunden.|An der WM 1936 in Prag spielten Ehrlich und Paneth rund 2 Stunden und 12 Minuten um einen Punkt.
 j|Ein olympischer Ringkampf dauerte über elf Stunden.|1912 rangen Martin Klein und Alfred Asikainen 11 Stunden und 40 Minuten. Klein siegte, war danach aber zu müde für den Final.
-j|Am Eidgenössischen Schwingfest kann es passieren, dass niemand Schwingerkönig wird.|Am Jubiläumsfest in Bern 1945 endete der Schlussgang unentschieden, und der Titel wurde nicht vergeben.
+j|Am Eidgenössischen Schwingfest kann es passieren, dass niemand Schwingerkönig wird.|1945 in Bern und 1950 in Grenchen wurde nach einem gestellten Schlussgang kein König gekürt.
 j|In den USA war der Dunk im College-Basketball fast zehn Jahre lang verboten.|Das Verbot galt von 1967 bis 1976. Es hiess im Volksmund nach dem Riesentalent Lew Alcindor, später Kareem Abdul-Jabbar.
 j|Beim Ruderduell Oxford gegen Cambridge gingen 1912 beide Boote unter.|Bei Wind und Wellen liefen beide voll Wasser. Das Rennen wurde wenige Tage später wiederholt, Oxford gewann.
-n|Direkt aus einem Einwurf darf man im Fussball ein Tor erzielen.|Berührt den Ball nach dem Einwurf niemand mehr, zählt das Tor nicht. Es gibt Abstoss.
+n|Direkt aus einem Einwurf darf man im Fussball ein Tor schiessen, ohne dass noch jemand den Ball berührt.|Fliegt der Einwurf direkt ins gegnerische Tor, zählt das nicht. Es gibt Abstoss.
 n|Indien verpasste die Fussball-WM 1950, weil die FIFA das Spielen barfuss verbot.|Das ist eine beliebte Legende. Eher zählten Kosten, Reise und dass Olympia als wichtiger galt.
 n|Ein Golfplatz hat 18 Löcher, weil eine Flasche Whisky 18 Gläschen füllt.|Schöne Legende. In St Andrews legte man 1764 kurze Löcher zusammen, aus 22 wurden 18, und andere Plätze machten es nach.
 n|Beim Stabhochsprung darf der Stab höchstens fünf Meter lang sein.|Länge und Material sind frei. Der Stab darf so lang sein, wie man ihn noch tragen und beherrschen kann.
 n|Als Binnenland hat die Schweiz den America’s Cup im Segeln nie gewonnen.|Doch, sogar zweimal: Alinghi siegte 2003 und verteidigte den Pokal 2007.
 n|Im Schach darf man höchstens eine Dame gleichzeitig auf dem Brett haben.|Jeder Bauer, der die letzte Reihe erreicht, darf zur Dame werden. Theoretisch sind neun Damen pro Seite möglich.
-n|Beim Boxen in der Antike trug man gepolsterte Handschuhe.|Die Griechen wickelten sich harte Lederriemen um die Hände. Die schützten vor allem die eigene Faust.
+n|Bei den Boxkämpfen im antiken Olympia trug man gepolsterte Handschuhe.|Die Griechen wickelten sich harte Lederriemen um die Hände. Die schützten vor allem die eigene Faust.
 n|In Wimbledon spielte man von Anfang an mit gelben Bällen.|Bis 1985 waren sie weiss. Zum Wechsel beigetragen hat auch der Naturfilmer David Attenborough, weil man Gelb am Fernseher besser sah.
 `);
 fragen('bluff','sport',`
@@ -434,8 +428,7 @@ Was benutzte man beim ersten Basketballspiel als Körbe?|Pfirsichkörbe|Waschzub
 Was gewann man bei den ersten Olympischen Spielen 1896 als Sieger statt Gold?|Eine Silbermedaille|Einen Esel;Ein Fass Olivenöl;Ein Schwert;Eine Goldmünze|Gold für Platz eins gibt es erst seit 1904.
 Was war 1900 in Paris bei Olympia ein Wettkampf mit echten Tieren?|Taubenschiessen|Hahnenkampf;Schweinereiten;Froschhüpfen;Eselpolo|Danach nahm man lieber Tontauben.
 Was stahl 1966 in England ein Dieb, und ein Hund fand es wieder?|Den WM-Pokal|Den Wimbledon-Rasen;Die Kronjuwelen;Den Ryder Cup;Das Tor von Wembley|Der Hund hiess Pickles und lag dabei goldrichtig unter einer Hecke.
-Warum wechselte Tennis in den 1970ern von weissen zu gelben Bällen?|Wegen des Farbfernsehens|Wegen Farbmangel;Wegen einer Wette;Wegen der Vögel;Wegen der Sonne|Wimbledon stellte erst 1986 um.
-Womit läuft man beim traditionellen Pancake Race in Olney um die Wette?|Mit Pfanne und Omelette|Mit einem Ei im Mund;Mit einer Teekanne auf dem Kopf;Mit einem Schaf;Mit einem Kinderwagen voll Mehl|Der Lauf am Faschingsdienstag geht laut Überlieferung auf 1445 zurück.
+Womit laufen Frauen im englischen Olney jedes Jahr um die Wette?|Mit Pfanne und Omelette|Mit einem Ei im Mund;Mit einer Teekanne auf dem Kopf;Mit einem Schaf;Mit einem Kinderwagen voll Mehl|Der Lauf am Fasnachtsdienstag geht laut Überlieferung auf 1445 zurück.
 Worin schnorcheln Leute bei der WM im walisischen Llanwrtyd Wells?|In einem Moorgraben|In Milch;In Bier;In Schokolade;In Seifenwasser|Schwimmzüge mit den Armen sind verboten.
 Was werfen Finnen bei einer ironischen Weltmeisterschaft möglichst weit?|Handys|Kühlschränke;Kaffeetassen;Rentiergeweihe;Gummistiefel voll Schnee|Der Rekord liegt bei über hundert Metern.
 Was zieht man beim «Fingerhakeln» in Bayern über den Tisch?|Den Gegner|Einen Bierkrug;Ein Seil aus Wurst;Eine Kuh;Einen Amboss|Beide haken einen Finger in denselben Lederriemen.
@@ -457,7 +450,6 @@ Was war 1900 in Paris eine Schwimmdisziplin an den Spielen?|Hindernisschwimmen|R
 `);
 fragen('bust','sport',`
 Wie hoch hängt ein Basketballkorb?|305|Zentimeter|1.2|Genau sind es zehn Fuss.
-Wie breit ist ein Fussballtor?|732|Zentimeter|1.3|Das sind acht Yards.
 Wie schwer ist ein Curlingstein ungefähr?|19|Kilogramm|1.5|Viele stammen von der schottischen Insel Ailsa Craig.
 Wie weit sprang Mike Powell 1991 beim Weltrekord im Weitsprung?|895|Zentimeter|1.2|Er überbot Bob Beamons Rekord von 1968 um fünf Zentimeter.
 Wie hoch ist der Hochsprung-Weltrekord von Javier Sotomayor?|245|Zentimeter|1.15|Er steht seit 1993.
@@ -470,25 +462,25 @@ Wie viele Sekunden brauchte Ronnie O’Sullivan 1997 für den perfekten Snooker-
 In wie vielen Minuten kletterte Ueli Steck 2015 allein durch die Eigernordwand?|143|Minuten|1.4|2 Stunden, 22 Minuten und 50 Sekunden. Die Erstbesteiger brauchten 1938 mehrere Tage.
 Wie viele Games spielten Isner und Mahut 2010 in Wimbledon in einem einzigen Match?|183|Games|1.4|Der fünfte Satz endete 70 zu 68. Das Match verteilte sich auf drei Tage.
 Wie viele Sportler nahmen etwa an den ersten Olympischen Spielen der Neuzeit 1896 teil?|241|Sportler|1.5|Es waren nur Männer, aus rund 14 Ländern.
-Wie viele Meter lang ist der Cresta Run in St. Moritz vom obersten Start?|1214|Meter|1.4|Man fährt ihn bäuchlings auf dem Schlitten, mit dem Kopf voran.
-Wie viele Kilo wog «Zibu», der Siegermuni am Eidgenössischen 2025, etwa?|1000|Kilogramm|1.35|Die meisten Sieger nehmen statt des Tiers lieber den Gegenwert in Geld.
+Wie viele Meter lang ist der Cresta Run in St. Moritz vom obersten Start?|1212|Meter|1.4|Man fährt ihn bäuchlings auf dem Schlitten, mit dem Kopf voran.
+Wie viele Kilo sollte «Zibu», der Siegermuni am Eidgenössischen 2025, bis zum Fest etwa erreichen?|1000|Kilogramm|1.35|Die meisten Sieger nehmen statt des Tiers lieber den Gegenwert in Geld.
 Wie breit ist ein Fussballtor zwischen den Pfosten?|7.32|Meter|1.2|Das sind acht englische Yards. Hoch ist es 2,44 Meter, also acht Fuss.
-Wie viele Gramm wiegt ein Tischtennisball?|2.7|Gramm|1.6|Er ist hohl und hat einen Durchmesser von 40 Millimetern.
+Wie viele Gramm wiegt ein Tischtennisball?|2.7|Gramm|1.6|Er ist hohl und hat einen Durchmesser von gut 40 Millimetern.
 Wie breit ist der Ärmelkanal an der schmalsten Stelle, wo man ihn durchschwimmt?|33|Kilometer|1.3|Wegen der Strömung schwimmen die meisten deutlich weiter.
 Wie viele Meter lang ist die Olympia-Bobbahn von St. Moritz nach Celerina?|1722|Meter|1.4|Sie wird jeden Winter neu aus Schnee und Wasser gebaut, ganz ohne künstliche Kühlung.
-Wie schwer ist die Kugel der Männer beim Kugelstossen?|7.26|Kilogramm|1.3|Das sind genau 16 englische Pfund. Die Frauen stossen 4 Kilo.
+Wie schwer ist die Kugel der Männer beim Kugelstossen?|7.26|Kilogramm|1.3|Das sind 16 englische Pfund. Die Frauen stossen 4 Kilo.
 `);
 fragen('top','sport',`
-n|Die 6 Turngeräte der Männer im Kunstturnen|Boden;Pauschenpferd;Ringe;Sprung;Barren;Reck|Die Frauen turnen an vier Geräten.
-n|Die 7 Disziplinen im Siebenkampf der Frauen|100 Meter Hürden=Hürdenlauf;Hochsprung;Kugelstossen;200 Meter=200-Meter-Lauf;Weitsprung;Speerwurf=Speer;800 Meter=800-Meter-Lauf|Vier am ersten Tag, drei am zweiten.
-n|Die 5 klassischen Positionen im Basketball|Point Guard=Aufbauspieler;Shooting Guard;Small Forward;Power Forward;Center|Sie werden oft von 1 bis 5 durchnummeriert.
-n|Die 4 Schwimmstile im Lagenschwimmen|Delfin=Schmetterling;Rücken=Rückenschwimmen;Brust=Brustschwimmen;Freistil=Crawl|Im Einzel beginnt man mit Delfin, in der Staffel mit Rücken, weil man dort im Wasser startet.
+n|Die 6 Turngeräte der Männer im Kunstturnen|Boden=Bodenturnen;Pauschenpferd=Pferd=Seitpferd=Pferdpauschen;Ringe;Sprung=Pferdsprung=Sprungtisch;Barren;Reck|Die Frauen turnen an vier Geräten.
+n|Die 7 Disziplinen im Siebenkampf der Frauen|100 Meter Hürden=Hürdenlauf=Hürden;Hochsprung=Hoch;Kugelstossen=Kugel;200 Meter=200-Meter-Lauf;Weitsprung=Weit;Speerwurf=Speer;800 Meter=800-Meter-Lauf|Vier am ersten Tag, drei am zweiten.
+n|Die 5 klassischen Positionen im Basketball|Point Guard=Aufbauspieler=Playmaker=Aufbau;Shooting Guard;Small Forward;Power Forward;Center=Centre|Sie werden oft von 1 bis 5 durchnummeriert.
+n|Die 4 Schwimmstile im Lagenschwimmen|Delfin=Schmetterling=Butterfly;Rücken=Rückenschwimmen;Brust=Brustschwimmen;Freistil=Crawl=Kraul=Kraulen|Im Einzel beginnt man mit Delfin, in der Staffel mit Rücken, weil man dort im Wasser startet.
 n|Die 5 Sportarten im modernen Fünfkampf bis zu den Spielen 2024|Fechten;Schwimmen;Reiten=Springreiten;Schiessen=Pistolenschiessen;Laufen=Geländelauf|Nach den Spielen von Paris ersetzte ein Hindernisparcours das Reiten.
 `);
 fragen('werbinich','sport',`
 Person|Muhammad Ali|Weil ich den Kriegsdienst in Vietnam verweigerte, verlor ich 1967 meinen Titel.|Mir wurde als Bub das Velo gestohlen, das brachte mich zum Sport.|1960 holte ich in Rom Olympiagold, da hiess ich noch anders.|1996 entzündete ich in Atlanta das olympische Feuer.|1974 besiegte ich George Foreman in Zaire.|Ich schwebte im Ring wie ein Schmetterling und stach wie eine Biene.
 Ding|Curlingstein|Der Granit für Olympia stammt von der schottischen Insel Ailsa Craig.|Mein Material kommt oft von einer kleinen Vogelinsel.|Ich wiege fast 20 Kilo und habe trotzdem nur einen Griff.|Ich drehe mich unterwegs und mache einen Bogen.|Mein Ziel nennt man Haus.|Vor mir wird hektisch mit Besen gewischt.
 Ding|Golfball|Die Dellen verringern den Luftwiderstand, darum fliegt er viel weiter als eine glatte Kugel.|Früher stopfte man mich mit Federn.|1971 blieben zwei von mir auf dem Mond liegen.|Ich habe Hunderte kleiner Dellen.|Ich lande oft im Teich oder im Sandbunker.|Am Ende soll ich auf dem Green in ein Loch rollen.
-Person|Eddie the Eagle|2016 kam sein Leben mit Taron Egerton und Hugh Jackman ins Kino.|Von Beruf war ich Gipser, und Geld hatte ich kaum.|Ich sah schlecht und trug eine dicke Brille.|Ich war der erste olympische Skispringer Grossbritanniens.|1988 wurde ich in Calgary zweimal Letzter und trotzdem zum Star.|Mein Spitzname ist ein grosser Greifvogel.
+Person|Eddie the Eagle|2016 kam sein Leben mit Taron Egerton und Hugh Jackman ins Kino.|Von Beruf war ich Gipser, und Geld hatte ich kaum.|Ich sah schlecht und trug eine dicke Brille.|Ich war an Olympia der einzige Skispringer Grossbritanniens.|1988 wurde ich in Calgary zweimal Letzter und trotzdem zum Star.|Mein Spitzname ist ein grosser Greifvogel.
 Ding|Schachbrett|Die Weizenkorn-Legende führt zu einer Zahl mit 20 Stellen.|Der Sage nach verlangte ein Weiser auf mir Weizenkörner, immer doppelt so viele.|Mich gibt es aus Holz, Marmor oder nur auf dem Bildschirm.|Ich habe acht Reihen und acht Linien.|Auf mir stehen sich zwei Armeen gegenüber.|Auf mir wird am Ende ein König mattgesetzt.
 `);

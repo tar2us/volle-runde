@@ -7,10 +7,9 @@ fragen('quiz','geschichte',`
 1|Welche Mauer fiel 1989?|Die Berliner Mauer|Die Chinesische Mauer|Der Hadrianswall|Die Klagemauer
 1|Wer trug im Mittelalter eine Rüstung und kämpfte zu Pferd?|Ritter|Mönche|Barden|Müller
 1|Aus welcher Gegend kamen die Wikinger?|Skandinavien|Griechenland|Arabien|Spanien
-1|Wen erreichte Kolumbus 1492, als er Indien suchte?|Amerika|Australien|China|Südafrika
+1|Welchen Kontinent erreichte Kolumbus 1492, als er nach Asien wollte?|Amerika|Australien|Afrika|Antarktika
 1|In welchem Gebäude arbeitet der Präsident der USA?|Im Weissen Haus|Im Buckingham-Palast|Im Kreml|Im Élysée-Palast
 1|Wer war lange Zeit Königin und feierte 2022 ihr 70. Thronjubiläum?|Elisabeth II.|Victoria|Margrethe II.|Beatrix
-1|Wie heisst der kopierte Kunstgriff, mit dem die Griechen nach Troja kamen?|Trojanisches Pferd|Trojanischer Esel|Trojanischer Tunnel|Trojanisches Schiff
 2|In welchem Jahr begann der Erste Weltkrieg?|1914|1905|1918|1939
 2|In welchem Jahr begann der Zweite Weltkrieg in Europa?|1939|1933|1941|1945
 2|In welchem Jahr sank die Titanic?|1912|1898|1905|1923
@@ -24,7 +23,7 @@ fragen('quiz','geschichte',`
 2|Wer schlug der Überlieferung nach 1517 Thesen an eine Kirchentür?|Martin Luther|Huldrych Zwingli|Johannes Calvin|Jan Hus
 2|Welcher Reformator wirkte in Zürich?|Huldrych Zwingli|Johannes Calvin|Martin Luther|Thomas Müntzer
 2|Wer überquerte mit Elefanten die Alpen?|Hannibal|Cäsar|Alexander der Grosse|Attila
-2|Was soll Cäsar beim Überschreiten des Rubikon gesagt haben?|Der Würfel ist gefallen|Ich kam, sah und siegte|Auch du, Brutus|Alle Wege führen nach Rom
+2|Was soll Cäsar gesagt haben, als er 49 vor Christus mit seinem Heer den Grenzfluss nach Italien überschritt?|Der Würfel ist gefallen|Ich kam, sah und siegte|Auch du, Brutus|Alle Wege führen nach Rom
 2|Welche Stadt wurde im Jahr 79 vom Vesuv verschüttet?|Pompeji|Karthago|Syrakus|Ostia
 2|Auf welcher Insel starb Napoleon?|St. Helena|Elba|Korsika|Sardinien
 2|Wo erlitt Napoleon 1815 seine letzte Niederlage?|Waterloo|Austerlitz|Leipzig|Trafalgar
@@ -32,7 +31,7 @@ fragen('quiz','geschichte',`
 2|Welche französische Königin starb 1793 unter der Guillotine?|Marie Antoinette|Katharina von Medici|Joséphine|Maria Stuart
 2|Welche französische Nationalheldin wurde 1431 verbrannt?|Jeanne d’Arc|Marie Curie|Madame Pompadour|Charlotte Corday
 2|Welcher englische König hatte sechs Ehefrauen?|Heinrich VIII.|Richard Löwenherz|Karl I.|Georg III.
-2|Wer nannte sich Sonnenkönig?|Ludwig XIV.|Ludwig XVI.|Karl der Grosse|Franz I.
+2|Welchen französischen König nennt man den Sonnenkönig?|Ludwig XIV.|Ludwig XVI.|Karl der Grosse|Franz I.
 2|Welche Kaiserin war mit Franz Joseph I. verheiratet?|Sisi|Maria Theresia|Katharina die Grosse|Eugénie
 2|In welcher Stadt wurde Sisi 1898 ermordet?|Genf|Wien|Budapest|Triest
 2|Wessen Ermordung löste 1914 die Krise aus, die zum Weltkrieg führte?|Franz Ferdinand|Franz Joseph|Wilhelm II.|Nikolaus II.
@@ -74,8 +73,6 @@ fragen('quiz','geschichte',`
 3|Wer war der Lehrer von Alexander dem Grossen?|Aristoteles|Platon|Sokrates|Pythagoras
 3|Welches Gesetzbuch aus Babylon ist fast 4000 Jahre alt?|Codex Hammurabi|Zwölftafelgesetz|Sachsenspiegel|Code civil
 1|Womit schrieben Mönche im Mittelalter?|Mit Federn|Mit Kugelschreibern|Mit Kreide|Mit Schreibmaschinen
-1|Wer lebte in der Steinzeit oft in Höhlen?|Steinzeitmenschen|Ritter|Piraten|Pharaonen
-1|Welche Flagge hissten Piraten der Legende nach?|Totenkopf|Regenbogen|Lilie|Halbmond
 2|In welchem Jahr landeten Menschen erstmals auf dem Mond?|1969|1959|1965|1972
 2|In welchem Jahr wurde die Berliner Mauer gebaut?|1961|1949|1953|1968
 2|In welchem Jahr endete der Zweite Weltkrieg?|1945|1939|1943|1948
@@ -102,10 +99,8 @@ fragen('quiz','geschichte',`
 2|Wer überflog 1927 allein nonstop den Atlantik?|Charles Lindbergh|Amelia Earhart|Louis Blériot|Howard Hughes
 2|Welche Fliegerin verschwand 1937 über dem Pazifik?|Amelia Earhart|Bessie Coleman|Elly Beinhorn|Harriet Quimby
 2|Welches Pferd ritt Alexander der Grosse?|Bukephalos|Pegasus|Marengo|Rosinante
-2|Wie hiess der geteilte deutsche Oststaat?|DDR|BRD|UdSSR|EWG
 2|Wer war «Mutter Teresa»?|Eine Ordensfrau in Indien|Eine Königin von Spanien|Eine Fliegerin|Eine Dichterin
 2|Welche Königin regierte im 19. Jahrhundert Grossbritannien 63 Jahre lang?|Victoria|Elisabeth I.|Anne|Maria II.
-3|Welcher Aufstand gegen ausländische Mächte in China endete 1901?|Boxeraufstand|Opiumkrieg|Langer Marsch|Taiping-Aufstand
 3|Wer stieg in China auf dem Langen Marsch zum Anführer auf?|Mao Zedong|Chiang Kai-shek|Deng Xiaoping|Sun Yat-sen
 3|Wer war Begründer der modernen Türkei?|Mustafa Kemal Atatürk|Süleyman der Prächtige|Enver Pascha|İsmet İnönü
 3|Welche Stadt belagerten die Osmanen 1529 und 1683 erfolglos?|Wien|Budapest|Belgrad|Venedig
@@ -114,15 +109,14 @@ fragen('quiz','geschichte',`
 3|Welche Familie regierte in Florenz und förderte Künstler?|Medici|Borgia|Sforza|Visconti
 3|Welcher Vertrag beendete 1919 den Krieg mit Deutschland?|Versailler Vertrag|Vertrag von Trianon|Wiener Vertrag|Vertrag von Tordesillas
 3|Welche Stadt galt als Königin der Hanse?|Lübeck|Hamburg|Bremen|Danzig
-3|Wie hiess der erste künstliche Satellit?|Sputnik 1|Explorer 1|Vostok 1|Luna 2
+3|Wie hiess der erste künstliche Satellit?|Sputnik 1|Explorer 1|Wostok 1|Luna 2
 3|Wer war die erste Frau im Weltall?|Walentina Tereschkowa|Sally Ride|Swetlana Sawizkaja|Mae Jemison
 3|Welches System der Rassentrennung endete 1994 in Südafrika?|Apartheid|Prohibition|Kulturrevolution|Perestroika
-3|Welches Verbot galt in den USA von 1920 bis 1933?|Alkoholverbot|Tanzverbot|Rauchverbot|Streikverbot
 3|Welcher Gangster kam 1931 wegen Steuerhinterziehung in Haft?|Al Capone|John Dillinger|Lucky Luciano|Bugsy Siegel
 3|Wie hiess das Bündnis der kommunistischen Staaten als Gegenstück zur NATO?|Warschauer Pakt|Komintern|Entente|Dreibund
 3|In welcher Stadt sass der Völkerbund?|Genf|Den Haag|Paris|New York
 1|Was stand oft oben auf einem Hügel und schützte Ritter?|Burg|Mühle|Kloster|Scheune
-1|Was war ein Schatz der Piraten?|Gold|Bananen|Bücher|Kohle
+1|Was steckt in Piratengeschichten meistens in der Schatztruhe?|Gold|Bananen|Bücher|Kohle
 1|Welche Waffe benutzten Ritter?|Schwert|Pistole|Bumerang|Harpune
 3|Welche Seuche kostete 1918 bis 1920 mehr Leben als der Erste Weltkrieg?|Spanische Grippe|Pest|Cholera|Typhus
 3|Welcher Philosoph lebte der Legende nach in einem Fass?|Diogenes|Sokrates|Epikur|Zenon
@@ -142,8 +136,7 @@ fragen('quiz','geschichte',`
 2|Welcher Staat zerfiel 1991 in 15 Länder?|Die Sowjetunion|Jugoslawien|Die Tschechoslowakei|Österreich-Ungarn
 2|Welcher Staat teilte sich 1993 friedlich in zwei?|Die Tschechoslowakei|Jugoslawien|Die Sowjetunion|Der Sudan
 2|Welches Land trat 2020 aus der EU aus?|Grossbritannien|Norwegen|Griechenland|Island
-2|Welche deutsche Stadt war bis 1990 Regierungssitz der BRD?|Bonn|Frankfurt|München|Hamburg
-2|Wie hiess der berühmte Grenzübergang in Berlin?|Checkpoint Charlie|Checkpoint Bravo|Gate Berlin|Tor Zehn
+2|Welche Stadt war Hauptstadt der BRD, bevor es 1990 Berlin wurde?|Bonn|Frankfurt|München|Hamburg
 2|Wie nannte man die Versorgung Westberlins aus der Luft?|Luftbrücke|Luftpost|Luftschloss|Himmelsleiter
 3|Welche Königin von Schottland wurde 1587 hingerichtet?|Maria Stuart|Maria Tudor|Lady Jane Grey|Margaret Tudor
 3|Welcher König unterlag 1485 bei Bosworth und wurde unter einem Parkplatz gefunden?|Richard III.|Heinrich VI.|Eduard IV.|Karl I.
@@ -166,10 +159,10 @@ fragen('quiz','geschichte',`
 1|Welche Stadt war zwischen 1961 und 1989 durch eine Mauer geteilt?|Berlin|Wien|Prag|Budapest
 1|Welches Tier brachte im Krieg Botschaften durch die Luft?|Brieftaube|Papagei|Falke|Fledermaus
 1|Mit welchem Fahrzeug zogen Siedler im 19. Jahrhundert in den Wilden Westen?|Planwagen|Rikscha|Sänfte|Dampfwalze
-2|Womit bleichten und reinigten römische Wäscher Kleider?|Mit Urin|Mit Olivenöl|Mit Meersalz|Mit Honig
+2|Womit reinigten römische Wäscher Kleider?|Mit Urin|Mit Olivenöl|Mit Meersalz|Mit Honig
 2|Was war im alten Rom ein Vomitorium?|Ein Ausgang im Amphitheater|Ein Raum zum Erbrechen|Ein Vorrat für Wein|Ein Bad für Soldaten
 2|Welche Farbe war in Rom besonders teuer, weil sie aus Meeresschnecken stammte?|Purpur|Türkis|Gold|Smaragdgrün
-2|Welchen Fluss überschritt Caesar, um den Bürgerkrieg zu beginnen?|Rubikon|Tiber|Rhone|Arno
+2|Welchen Fluss überschritt Cäsar, um den Bürgerkrieg zu beginnen?|Rubikon|Tiber|Rhone|Arno
 2|Welche keltische Königin führte in Britannien einen Aufstand gegen Rom an?|Boudicca|Zenobia|Theodora|Guinevere
 2|Welche Stadt war Hannibals Heimat?|Karthago|Alexandria|Athen|Troja
 2|Wie stimmten die Athener über die Verbannung von Bürgern ab?|Mit Tonscherben|Mit Bohnenkernen|Mit Olivenzweigen|Mit Muschelgeld
@@ -181,7 +174,6 @@ fragen('quiz','geschichte',`
 2|Wo wurde James Cook 1779 getötet?|Auf Hawaii|In Australien|Auf Tahiti|In Neuseeland
 2|Welche Krankheit bekämpften Seefahrer mit Zitrusfrüchten?|Skorbut|Malaria|Pocken|Cholera
 2|Wie hiess Shackletons Schiff, das im antarktischen Eis zerdrückt wurde?|Endurance|Discovery|Terra Nova|Fram
-2|Gegen welchen Kapitän meuterte 1789 die Mannschaft der «Bounty»?|William Bligh|Horatio Nelson|Francis Drake|Henry Morgan
 3|Wie hiess der junge Seemann, den Kolumbus um die Belohnung für die erste Landsicht brachte?|Rodrigo de Triana|Juan Sebastián Elcano|Martín Pinzón|Juan de la Cosa
 3|Wer brachte nach Magellans Tod die erste Weltumsegelung zu Ende?|Juan Sebastián Elcano|Vasco Núñez de Balboa|Bartolomeu Dias|Pedro Álvares Cabral
 3|Wie hiess das einzige Schiff Magellans, das die Welt ganz umrundete?|Victoria|Trinidad|Concepción|Santiago
@@ -197,9 +189,7 @@ fragen('quiz','geschichte',`
 1|Welche zwei Supermächte standen sich im Kalten Krieg gegenüber?|USA und Sowjetunion|China und Japan|Frankreich und Deutschland|Indien und Pakistan
 1|Welches Auto aus der DDR hatte eine lange Wartezeit?|Trabant|Käfer|Mini|Cinquecento
 1|Wie nennt man das Parlament der Schweiz mit National- und Ständerat?|Bundesversammlung|Landsgemeinde|Bundesgericht|Tagsatzung
-1|Welche Organisation hat ihren Hauptsitz in New York am East River?|UNO|NATO|EU|FIFA
 2|Wozu diente ein Aborterker an der Burgmauer?|Als Toilette|Als Weinkeller|Als Küche|Als Kapelle
-2|Womit verdiente ein «Knocker-up» in englischen Industriestädten sein Geld?|Leute wecken|Türen reparieren|Schulden eintreiben|Laternen löschen
 2|Welcher Beruf hiess im Mittelalter «Bader»?|Betreiber einer Badestube|Verkäufer von Fischen|Fährmann am See|Hersteller von Fässern
 2|Was wollten Alchemisten vor allem aus unedlen Metallen herstellen?|Gold|Diamanten|Glas|Schiesspulver
 2|Welches Gewürz steckt im alten Spottnamen für reiche Kaufleute, die «…säcke»?|Pfeffer|Zimt|Muskat|Safran
@@ -211,7 +201,7 @@ fragen('quiz','geschichte',`
 2|Wen ermordete Charlotte Corday 1793 in der Badewanne?|Jean-Paul Marat|Robespierre|Georges Danton|Ludwig XVI.
 2|Wie nannten die französischen Revolutionäre ihren neuen Kalendermonat im Hochsommer?|Thermidor|Vendôme|Solaris|Gironde
 2|Welcher Wanderprediger war ein Vertrauter der letzten Zarenfamilie?|Rasputin|Trotzki|Puschkin|Bakunin
-2|Welcher Zar arbeitete unerkannt auf holländischen Werften?|Peter der Grosse|Iwan der Schreckliche|Nikolaus II.|Alexander I.
+2|Welcher Zar arbeitete unter falschem Namen auf holländischen Werften?|Peter der Grosse|Iwan der Schreckliche|Nikolaus II.|Alexander I.
 2|Welche Kaiserin hatte 16 Kinder und regierte in Wien?|Maria Theresia|Sisi|Zita|Katharina II.
 2|Wie heisst das Königshaus Grossbritanniens seit 1917?|Windsor|Tudor|Stuart|York
 2|Welche Dynastie regiert Monaco?|Grimaldi|Bourbon|Savoyen|Medici
@@ -271,8 +261,6 @@ fragen('quiz','geschichte',`
 1|Welche Stadt soll der Sage nach von Romulus gegründet worden sein?|Rom|Remagen|Rimini|Ravenna
 1|Wie nannte man in den USA der 1920er das Verbot von Alkohol?|Prohibition|Inflation|Depression|Rezession
 1|Welches Fluggerät machten die Brüder Montgolfier bekannt?|Heissluftballon|Helikopter|Fallschirm|Zeppelin
-2|Welche drei Tiere reisten 1783 im Ballon der Montgolfiers mit?|Schaf, Ente und Hahn|Hund, Katze und Maus|Ziege, Huhn und Gans|Schwein, Taube und Igel
-2|Was geschah 1937 mit dem Luftschiff «Hindenburg» in Lakehurst?|Es ging in Flammen auf|Es stiess mit einem Turm zusammen|Es flog leer davon|Es landete im Meer
 2|Wie hiessen illegale Bars während der US-Prohibition?|Speakeasy|Saloon|Diner|Honky Tonk
 2|Welche Insel war Al Capones berühmtestes Gefängnis?|Alcatraz|Rikers Island|Elba|Robben Island
 2|Wofür verlieh man dem Physiker Einstein 1922 den Nobelpreis für 1921?|Für den Fotoeffekt|Für die Relativitätstheorie|Für die Atombombe|Für die Röntgenstrahlen
@@ -299,7 +287,6 @@ fragen('quiz','geschichte',`
 2|Welche Vögel liess Mao ab 1958 als Schädlinge jagen, was böse endete?|Spatzen|Krähen|Tauben|Schwalben
 2|Welches Tier steckt im Namen der Bucht, in der 1961 eine Invasion auf Kuba scheiterte?|Schwein|Hund|Krokodil|Papagei
 2|In welchem Gebäude in Washington wurde 1972 bei den Demokraten eingebrochen?|Watergate|Pentagon|Kapitol|Smithsonian
-2|Welches Unglück passierte am 26. April 1986?|Reaktorunfall in Tschernobyl|Brand in Schweizerhalle|Explosion der Challenger|Untergang der Estonia
 3|Wie viele Tage dauerte die Kubakrise ungefähr?|13|3|40|100
 3|Welche Königin von Hawaii wurde 1893 gestürzt?|Liliuokalani|Pōmare IV.|Ranavalona III.|Sālote Tupou III.
 3|Welcher Papst rief 1095 zum ersten Kreuzzug auf?|Urban II.|Gregor VII.|Innozenz III.|Leo X.
@@ -321,7 +308,7 @@ fragen('quiz','geschichte',`
 2|Wo hat der Internationale Gerichtshof der UNO seinen Sitz?|Den Haag|Genf|Strassburg|Luxemburg
 2|In welcher Stadt sitzt der Europarat?|Strassburg|Brüssel|Luxemburg|Genf
 2|Wo stimmen Bürger in Glarus im Freien per Handheben ab?|An der Landsgemeinde|Am Sechseläuten|An der Tagsatzung|Am Alpabzug
-2|Wie heisst die Kammer des britischen Parlaments mit Adligen und Bischöfen?|Oberhaus|Unterhaus|Kronrat|Tafelrunde
+2|Wie heisst die Kammer des britischen Parlaments, deren Mitglieder nicht vom Volk gewählt werden?|Oberhaus|Unterhaus|Kronrat|Tafelrunde
 2|Wie heisst das Parlament Islands, eines der ältesten der Welt?|Althing|Folketing|Knesset|Storting
 2|Wie heisst das Parlament Israels?|Knesset|Sejm|Duma|Althing
 2|Wie heisst die grosse Kammer des polnischen Parlaments?|Sejm|Duma|Riksdag|Cortes
@@ -330,12 +317,12 @@ fragen('quiz','geschichte',`
 `);
 fragen('blitz','geschichte',`
 2|Welcher Feldherr sagte «Veni, vidi, vici»?|Julius Cäsar
-2|Welcher griechische König und Feldherr zerschlug den Gordischen Knoten?|Alexander der Grosse
+2|Welcher makedonische König zerschlug laut Legende den Gordischen Knoten?|Alexander der Grosse
 2|Welches Volk plünderte mit Drachenschiffen halb Europa?|Wikinger
 3|Wie hiess der Geheimdienst der DDR kurz?|Stasi
 3|Welcher US-Präsident schaffte im Bürgerkrieg die Sklaverei ab?|Abraham Lincoln
 2|Welche ägyptische Königin wurde durch ihre Büste in Berlin berühmt?|Nofretete
-2|Welches Rennen fuhren Römer mit Pferd und Zweirad im Circus Maximus?|Wagenrennen
+2|Welche Rennen mit Pferden und zweirädrigen Gespannen schauten sich die Römer im Circus Maximus an?|Wagenrennen
 2|Welcher Prophet teilte laut Bibel das Meer?|Mose
 3|Welcher Venezianer reiste im 13. Jahrhundert bis nach China?|Marco Polo
 3|Welcher mongolische Herrscher war der Enkel von Dschingis Khan und traf Marco Polo?|Kublai Khan
@@ -344,7 +331,7 @@ fragen('blitz','geschichte',`
 1|Welches Fest feierten die alten Griechen alle vier Jahre zu Ehren von Zeus mit Sport?|Olympische Spiele
 1|Wie heisst die einbalsamierte, eingewickelte Leiche aus Ägypten?|Mumie
 1|Wie heisst das deutsche Märchenschloss von König Ludwig II.?|Neuschwanstein
-1|Welcher römische Feldherr wurde an den Iden des März erstochen?|(Julius) Caesar
+1|Welcher römische Feldherr wurde an den Iden des März erstochen?|(Julius) Cäsar
 1|Wie nennt man den tiefsten Kerker einer Burg?|Verlies
 2|Welche Schlacht von 490 vor Christus gab einem Langstreckenlauf den Namen?|Marathon
 2|Wie heisst der Wall, den ein römischer Kaiser quer durch Nordengland baute?|Hadrianswall
@@ -373,7 +360,7 @@ fragen('blitz','geschichte',`
 1|Wie nennt man die Statue mit Menschenkopf und Löwenkörper bei den Pyramiden von Gizeh?|Sphinx
 1|Wie heisst der hölzerne Ausguck eines Segelschiffs oben am Mast, benannt nach einem Vogel?|Krähennest
 1|Wie nennt man Waren, die heimlich am Zoll vorbei über die Grenze gebracht werden?|Schmuggelware
-1|Wie nannte man die Goldsucher-Welle von 1848 in Kalifornien?|Goldrausch
+1|Wie nennt man den Ansturm von Glücksrittern auf Kalifornien ab 1848?|Goldrausch
 1|Welches Metall gab der Zeit nach der Bronzezeit den Namen?|Eisen
 2|Wie nennt man einen eingeschleusten Agenten beim Gegner, benannt nach einem grabenden Tier?|Maulwurf
 2|Wie heisst die Kunst, geheime Botschaften zu verschlüsseln?|Kryptografie
@@ -393,7 +380,6 @@ fragen('blitz','geschichte',`
 2|Welche Stadt war Schauplatz der Prozesse gegen NS-Hauptkriegsverbrecher ab 1945?|Nürnberg
 2|Unter welchem Decknamen bauten die USA im Zweiten Weltkrieg die Atombombe?|Manhattan-Projekt
 3|Welcher Kaiser Äthiopiens wurde von den Rastafari verehrt?|Haile Selassie
-3|Welcher türkische Politiker wurde 1923 erster Präsident der Republik?|(Kemal) Atatürk
 3|Welche Halbinsel eroberten die Mauren ab 711 grösstenteils?|Iberische Halbinsel
 3|Wie hiess das Volk, das um 1200 vor Christus die Purpurstädte Tyros und Sidon bewohnte?|Phönizier
 `);
@@ -401,7 +387,6 @@ fragen('echt','geschichte',`
 n|Marie Antoinette sagte nachweislich: «Dann sollen sie doch Kuchen essen.»|Der Satz steht schon bei Rousseau, als sie noch ein Kind war.
 j|In Strassburg tanzten 1518 Menschen tagelang, ohne aufhören zu können.|Die «Tanzwut» ist gut belegt, die Ursache nicht.
 j|Der letzte Einsatz der Guillotine in Frankreich war 1977.|Im gleichen Jahr kam der erste «Star Wars»-Film ins Kino.
-n|Im Mittelalter glaubten die meisten Gelehrten, die Erde sei flach.|Die Kugelform war seit der Antike bekannt.
 n|Die Pyramiden von Gizeh wurden nachweislich von Sklaven gebaut.|Funde sprechen für bezahlte und verpflegte Arbeiter.
 j|Während des Ersten Weltkriegs spielten Soldaten an Weihnachten 1914 vereinzelt mit dem Feind Fussball.|Der Weihnachtsfriede ist durch Briefe belegt.
 j|Ein japanischer Soldat kämpfte bis 1974 weiter, weil er das Kriegsende nicht glaubte.|Hiroo Onoda lebte fast dreissig Jahre im Dschungel der Philippinen.
@@ -428,32 +413,31 @@ j|In England war das Weihnachtsfest im 17. Jahrhundert einige Jahre lang verbote
 n|Gelehrte im Mittelalter hielten die Erde meistens für eine Scheibe.|Dass sie eine Kugel ist, wusste man seit der Antike. Das Märchen verbreitete sich vor allem im 19. Jahrhundert.
 `);
 fragen('bluff','geschichte',`
-Womit kämpfte Australien 1932 erfolglos im sogenannten Grossen Krieg?|Mit Emus|Mit Kängurus;Mit Kaninchen;Mit Kakadus;Mit Termiten|Die Armee setzte Maschinengewehre ein und zog trotzdem wieder ab.
+Gegen wen schickte Australien 1932 erfolglos Soldaten mit Maschinengewehren los?|Gegen Emus|Gegen Kängurus;Gegen Kaninchen;Gegen Kakadus;Gegen Termiten|Im sogenannten Emu-Krieg waren die Laufvögel zu schnell und zu schlau. Die Armee zog wieder ab.
 Was überflutete 1814 mehrere Strassen in London?|Bier|Milch;Tinte;Gin;Essig|In einer Brauerei platzten riesige Bottiche. Mindestens acht Menschen starben.
-Welches Tier war bei der polnischen Armee im Zweiten Weltkrieg als Soldat eingetragen?|Ein Bär|Ein Esel;Ein Wolf;Ein Storch;Ein Wildschwein|Wojtek trug in der Schlacht um Monte Cassino Munitionskisten.
+Welches Tier war bei der polnischen Armee im Zweiten Weltkrieg als Soldat eingetragen?|Ein Bär|Ein Esel;Ein Wolf;Ein Storch;Ein Wildschwein|Wojtek soll in der Schlacht um Monte Cassino sogar Munitionskisten getragen haben.
 Welches Tier flog 1783 mit Schaf und Hahn im Heissluftballon der Brüder Montgolfier?|Eine Ente|Eine Katze;Ein Pudel;Eine Ziege;Ein Hase|Alle drei landeten nach rund acht Minuten lebendig.
-Womit putzten sich viele Römer die Zähne oder wuschen Kleider?|Mit Urin|Mit Olivenkernen;Mit Meersand;Mit Eselsmilch;Mit Wein|Das Ammoniak darin reinigt. Kaiser Vespasian besteuerte Urin sogar.
 Worum ging es 1859 beim Streit zwischen den USA und Grossbritannien auf San Juan Island?|Um ein erschossenes Schwein|Um ein gestohlenes Boot;Um ein Fass Whisky;Um einen Kirschbaum;Um eine verlorene Wette|Der «Schweinekrieg» endete ohne menschliche Tote.
-Wen erklärte Kaiser Caligula laut antiken Autoren beinahe zum Konsul?|Sein Pferd|Seinen Koch;Einen Löwen;Eine Statue;Seinen Barbier|Es hiess Incitatus und soll in einem Marmorstall gelebt haben.
-Was durften Frauen in Paris bis 2013 auf dem Papier nur mit Bewilligung tragen?|Hosen|Hüte;Uhren;Stiefel;Handtaschen|Die Verordnung von 1800 war längst vergessen, aber nie offiziell aufgehoben.
+Wen wollte Kaiser Caligula laut antiken Autoren zum Konsul machen?|Sein Pferd|Seinen Koch;Einen Löwen;Eine Statue;Seinen Barbier|Es hiess Incitatus und soll in einem Marmorstall gelebt haben.
+Was durften Frauen in Paris bis 2013 auf dem Papier nur mit Bewilligung tragen?|Hosen|Hüte;Uhren;Stiefel;Handtaschen|Die Verordnung von 1800 wandte längst niemand mehr an. Erst 2013 stellte die Regierung klar, dass sie nicht mehr gilt.
 Was verlangte Zar Peter der Grosse von Männern mit Bart?|Eine Steuer|Einen Eid;Ein Fass Wodka;Einen Hut;Einen Monat Dienst|Wer bezahlte, bekam eine Münze als Quittung.
-Womit wurden in England lange Zeit auch Fenster belegt, sodass viele zugemauert wurden?|Mit einer Steuer|Mit einem Fluch;Mit Teer;Mit einem Lichtverbot;Mit Eisengittern|Die Fenstersteuer galt von 1696 bis 1851.
+Weshalb mauerten in England früher viele Leute ihre Fenster zu?|Wegen einer Steuer|Aus Angst vor Hexen;Wegen der Pest;Wegen des Kohlenrauchs;Aus Angst vor Einbrechern|Die Fenstersteuer galt von 1696 bis 1851. Wer weniger Fenster hatte, zahlte weniger.
 Wie viele Tage gab es in Grossbritannien im September 1752 wegen der Kalenderreform nicht?|Elf|Drei;Sieben;Fünfzehn;Einundzwanzig|Auf den 2. folgte direkt der 14. September.
-Was war in den Niederlanden um 1637 zeitweise so teuer wie ein Haus?|Tulpenzwiebeln|Käselaibe;Holzschuhe;Windmühlenflügel;Heringe|Die Tulpenmanie gilt als eine der ersten Spekulationsblasen.
+Was war in den Niederlanden um 1637 zeitweise so teuer wie ein Haus?|Tulpenzwiebeln|Käselaibe;Holzschuhe;Windmühlenflügel;Heringe|Solche Preise galten nur für einzelne seltene Sorten. Die Tulpenmanie gilt als eine der ersten Spekulationsblasen.
 Was benutzten Leute vor dem Radiergummi, um Bleistift wegzumachen?|Brot|Käse;Speck;Seife;Wachs|Weiches Brot nimmt das Grafit erstaunlich gut auf.
 Wer weckte in englischen Industriestädten früher die Arbeiter?|Leute mit langen Stangen|Dressierte Hähne;Der Pfarrer mit der Orgel;Kanonen am Hafen;Rennende Kinder mit Hunden|Die «Knocker-ups» klopften an die Fenster, manche schossen mit Erbsen.
 Wen liess Papst Stephan VI. im Jahr 897 vor Gericht stellen?|Einen toten Papst|Einen betrunkenen Esel;Einen stummen Mönch;Einen bissigen Hund;Einen blinden König|Bei der «Leichensynode» wurde Papst Formosus ausgegraben, angekleidet auf einen Thron gesetzt und verurteilt.
 Was liess Perserkönig Xerxes laut Herodot mit 300 Hieben bestrafen?|Das Meer|Den Wind;Die Sonne;Einen Berg;Einen Olivenbaum|Ein Sturm hatte seine Brücke über den Hellespont zerstört. Zur Strafe gab es Peitschenhiebe fürs Wasser.
 Wer wurde Ende des 14. Jahrhunderts in Falaise nach einem Prozess gehängt?|Ein Schwein|Ein Wolf;Ein Ziegenbock;Ein Hahn;Ein Rabe|Das Tier hatte ein Kind getötet. Tierprozesse gab es im Mittelalter in Frankreich mehrfach.
 Woran starb der zahme Elch des Astronomen Tycho Brahe laut seinem Biografen?|An Bier und einer Treppe|An Käse und einem Hund;An Tinte und einem Buch;An Schnee und einem Schlitten;An Honig und einem Bären|Er soll bei einem Besuch auf Schloss Landskrona viel Bier getrunken haben und die Treppe hinuntergefallen sein.
-Welches Tier hielt Lord Byron als Student in Cambridge?|Einen Bären|Einen Tiger;Einen Esel;Einen Pinguin;Einen Adler|Hunde waren am Trinity College verboten, also kam er 1807 mit einem zahmen Bären.
+Welches Tier hielt Lord Byron als Student in Cambridge?|Einen Bären|Einen Tiger;Einen Esel;Einen Pinguin;Einen Adler|Hunde waren am Trinity College verboten. Darum soll er sich 1807 aus Trotz einen zahmen Bären zugelegt haben.
 Wer sollte im Zweiten Weltkrieg in den USA eine Bombe ins Ziel lenken?|Trainierte Tauben|Trainierte Katzen;Trainierte Ratten;Trainierte Bienen;Trainierte Affen|Der Psychologe B. F. Skinner brachte ihnen bei, auf ein Bild des Ziels zu picken. Eingesetzt wurden sie nie.
-Was verkaufte der Betrüger Victor Lustig 1925 an einen Schrotthändler?|Den Eiffelturm|Die Freiheitsstatue;Den Big Ben;Die Golden Gate Bridge;Das Riesenrad in Wien|Er gab sich als Beamter aus. Das Opfer schämte sich so sehr, dass es nicht zur Polizei ging.
+Was verkaufte der Betrüger Victor Lustig 1925 an einen Schrotthändler?|Den Eiffelturm|Die Freiheitsstatue;Den Big Ben;Die Brooklyn Bridge;Das Riesenrad in Wien|Er gab sich als Beamter aus. Das Opfer schämte sich so sehr, dass es nicht zur Polizei ging.
 Worauf erhob Kaiser Vespasian in Rom eine Steuer?|Auf Urin|Auf Bärte;Auf Schatten;Auf Lachen;Auf Sandalen|Gerber und Wäscher brauchten ihn. Daher stammt der Spruch, dass Geld nicht stinke.
 Womit erklärte die britische Propaganda im Krieg die guten Nachtpiloten?|Mit vielen Rüebli|Mit starkem Kaffee;Mit kalten Duschen;Mit rohem Fisch;Mit langem Schlaf|So lenkte man davon ab, dass die Flugzeuge Radar an Bord hatten.
 Was hinterliessen dänische und kanadische Soldaten im Streit um die Hans-Insel füreinander?|Schnaps und Whisky|Käse und Ahornsirup;Socken und Handschuhe;Schachbretter und Karten;Fischkonserven und Kekse|Beide Länder hissten abwechselnd ihre Flagge. 2022 teilten sie die Insel friedlich auf.
 Was erklärte Kanada 1943 für eine niederländische Prinzessin zum Gebiet ausserhalb Kanadas?|Eine Geburtsstation|Ein Hallenbad;Eine Eisbahn;Eine Bahnhofshalle;Eine Tennisanlage|So kam Margriet in Ottawa zur Welt, ohne durch den Geburtsort Kanadierin zu werden.
-Was tauschte die Sowjetunion 1989 unter anderem gegen Pepsi?|Alte Kriegsschiffe|Alte Weltraumanzüge;Alte Lokomotiven;Alte Zirkuszelte;Alte Traktoren|Der Rubel war im Ausland kaum etwas wert. Die ausgemusterten U-Boote und Schiffe wurden verschrottet.
+Was wollte die Sowjetunion laut Berichten von 1989 unter anderem gegen Pepsi tauschen?|Alte Kriegsschiffe|Alte Weltraumanzüge;Alte Lokomotiven;Alte Zirkuszelte;Alte Traktoren|Der Rubel war im Ausland kaum etwas wert. Die U-Boote und Schiffe waren als Schrott gedacht. Ob der Handel je ganz zustande kam, ist umstritten.
 `);
 fragen('bust','geschichte',`
 In welchem Jahr begann der Bau des Schiefen Turms von Pisa?|1173|Jahr|1.15|Schief wurde er schon während des Baus.
@@ -465,12 +449,12 @@ In welchem Jahr wurde die erste Briefmarke der Welt verkauft?|1840|Jahr|1.05|Die
 Wie viele Jahre stand die Berliner Mauer ungefähr?|28|Jahre|1.4|Vom August 1961 bis November 1989.
 Wie viele Meter hoch war die Cheops-Pyramide ursprünglich ungefähr?|146|Meter|1.6|Fast 4000 Jahre lang war sie das höchste Bauwerk der Welt.
 Wie viele Sekunden dauerte der erste Motorflug der Brüder Wright?|12|Sekunden|2|Geflogen wurden dabei nur 37 Meter.
-Wie viele Räume hat das Schloss Versailles ungefähr?|2300|Räume|2|Rund 2’300 Räume verteilen sich auf mehr als 60’000 Quadratmeter.
+Wie viele Räume hat das Schloss Versailles ungefähr?|2300|Räume|2|Sie verteilen sich auf mehr als 60’000 Quadratmeter.
 Wie viele Jahre war Ludwig XIV. König von Frankreich?|72|Jahre|1.25|Er wurde mit vier Jahren König und blieb es von 1643 bis 1715.
-Wie viele Minuten dauerte der Raumflug von Juri Gagarin 1961?|108|Minuten|1.6|Er umrundete die Erde einmal und landete getrennt von der Kapsel am Fallschirm.
+Wie viele Minuten dauerte der Raumflug von Juri Gagarin 1961 ungefähr?|108|Minuten|1.6|Neuere Quellen sprechen von 106 Minuten. Er umrundete die Erde einmal und landete getrennt von der Kapsel am Fallschirm.
 Wie viele Männer kehrten 1522 mit der «Victoria» von Magellans Weltumsegelung zurück?|18|Männer|2|Gestartet waren 1519 rund 240 Mann auf fünf Schiffen. Magellan selbst kam unterwegs um.
 Wie viele Meter lang ist der Teppich von Bayeux?|68|Meter|1.6|Er ist gestickt und nicht gewebt, streng genommen also gar kein Teppich.
-Wie viele Flüge brachten Hilfsgüter über die Luftbrücke nach Westberlin?|277000|Flüge|2|Am Spitzentag im April 1949 waren es knapp 1’400 Flüge in 24 Stunden.
+Wie viele Flüge brachten Hilfsgüter über die Luftbrücke nach Westberlin ungefähr?|278000|Flüge|2|Am Spitzentag im April 1949 waren es knapp 1’400 Flüge in 24 Stunden.
 Wie viele hauptamtliche Mitarbeiter hatte die Stasi im Herbst 1989?|91000|Personen|2|Dazu kamen rund 189’000 inoffizielle Mitarbeiter.
 Wie viele Kinder hatte Königin Victoria?|9|Kinder|1.35|Über sie wurde Victoria zur «Grossmutter Europas».
 Wie viele Millionen Dollar zahlten die USA 1867 für Alaska?|7.2|Millionen Dollar|2|Das waren etwa zwei Cent pro Acre. Spötter nannten den Kauf «Sewards Torheit».
@@ -478,7 +462,7 @@ Wie viele alliierte Soldaten landeten am D-Day 1944 ungefähr in der Normandie?|
 Wie viele Kilometer lang war der Hadrianswall?|117|Kilometer|1.6|Er reichte von Küste zu Küste und wurde ab dem Jahr 122 gebaut.
 Wie viele Tage fielen 1582 bei der Umstellung auf den gregorianischen Kalender aus?|10|Tage|1.4|In Rom folgte auf den 4. Oktober direkt der 15. Oktober.
 Wie viele Kilogramm wog der Satellit Sputnik 1?|84|Kilogramm|1.7|Er war eine Kugel von 58 Zentimetern Durchmesser mit vier Antennen.
-Wie viele Kisten Tee warfen Kolonisten 1773 in den Hafen von Boston?|342|Kisten|2|Ein Teil der Männer war dabei als Mohawk verkleidet.
+Wie viele Kisten Tee warfen Kolonisten 1773 in den Hafen von Boston?|342|Kisten|2|Manche Quellen zählen nur 340. Ein Teil der Männer war dabei als Mohawk verkleidet.
 `);
 fragen('top','geschichte',`
 n|Die 12 Gründungsmitglieder der NATO von 1949|USA=Vereinigte Staaten;Kanada;Grossbritannien=Vereinigtes Königreich;Frankreich;Italien;Belgien;Niederlande=Holland;Luxemburg;Dänemark;Norwegen;Island;Portugal|Island ist dabei, obwohl es kein eigenes Heer hat.
