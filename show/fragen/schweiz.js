@@ -1,4 +1,4 @@
-quizPaket('schweiz',`
+fragen('quiz','schweiz',`
 1|Was wird am 1. August gefeiert?|Der Nationalfeiertag|Der Samichlaus|Das Ende der Fasnacht|Der Muttertag
 1|Wer schoss der Sage nach seinem Sohn einen Apfel vom Kopf?|Wilhelm Tell|Winkelried|Bruder Klaus|General Guisan
 1|Wie heisst die Währung der Schweiz?|Franken|Euro|Krone|Gulden
@@ -90,4 +90,125 @@ quizPaket('schweiz',`
 3|Woher stammt der Käse Tête de Moine?|Aus dem Jura|Aus dem Tessin|Aus dem Emmental|Aus dem Engadin
 3|Womit wird Tête de Moine traditionell zu Rosetten geschabt?|Mit der Girolle|Mit der Raffel|Mit dem Racletteofen|Mit dem Sparschäler
 3|Welches Tal gilt als Wiege des Absinths?|Val-de-Travers|Emmental|Verzascatal|Toggenburg
+1|Wie viele Landessprachen hat die Schweiz?|Vier|Drei|Zwei|Fünf
+1|Welcher Grossverteiler hat ein grosses oranges M als Zeichen?|Migros|Coop|Denner|Volg
+1|Welche Wurst gilt als Nationalwurst der Schweiz?|Cervelat|Weisswurst|Merguez|Chipolata
+1|Wie heisst der freche Papagei mit der Baskenmütze?|Globi|Papa Moll|Pingu|Titeuf
+1|Wie heisst der tollpatschige Schweizer Comic-Vater mit einem Haar?|Papa Moll|Globi|Pingu|Schellen-Ursli
+1|Welches Tier ist Pingu?|Ein Pinguin|Ein Papagei|Ein Seehund|Ein Eisbär
+1|Was läutet Schellen-Ursli?|Eine Glocke|Ein Alphorn|Eine Trompete|Eine Trommel
+1|Was wirft man an der Fasnacht?|Räppli oder Konfetti|Reis|Schneebälle|Blumenerde
+2|Wie heissen die Umhängeglocken der Kühe auch?|Treicheln|Hellebarden|Tschäppel|Trotten
+2|Welcher Ort im Berner Oberland ist für Holzschnitzerei berühmt?|Brienz|Zermatt|Gstaad|Davos
+2|Wie heisst der Zahnradberg, auf den ab 1871 die erste Bergbahn Europas fuhr?|Rigi|Pilatus|Jungfrau|Gornergrat
+2|Welche Zahnradbahn gilt als steilste der Welt?|Pilatusbahn|Rigibahn|Jungfraubahn|Gornergratbahn
+2|Wie heisst der langsame Panoramazug zwischen Zermatt und St. Moritz?|Glacier Express|Bernina Express|Golden Pass|Voralpen-Express
+2|Welcher Zug fährt über den Berninapass nach Tirano?|Bernina Express|Glacier Express|Trans-Europ-Express|Arlberg Express
+2|Wie heisst der berühmte Viadukt der Rhätischen Bahn bei Filisur?|Landwasserviadukt|Sitterviadukt|Grandfey-Viadukt|Kreisviadukt
+2|Welche Schlucht nennt man «Swiss Grand Canyon»?|Rheinschlucht|Aareschlucht|Viamala|Taminaschlucht
+2|In welchem Kanton liegt der Creux du Van zum Teil, eine riesige Felsarena?|Neuenburg|Wallis|Uri|Glarus
+2|Welche Stadt heisst auf Französisch «Bienne»?|Biel|Bern|Brig|Basel
+2|Welche Stadt heisst auf Französisch «Fribourg»?|Freiburg|Frauenfeld|Frutigen|Flawil
+2|Welcher Kanton heisst auf Französisch «Argovie»?|Aargau|Appenzell|Uri|Zug
+2|Welcher Kanton trägt das Kürzel TG?|Thurgau|Tessin|Glarus|Zug
+2|Wie nennt man den Trommelauftakt der Basler Fasnacht um vier Uhr früh?|Morgestraich|Schnitzelbank|Cortège|Sechseläuten
+2|Wie heissen die Spottverse an der Basler Fasnacht?|Schnitzelbänke|Büttenreden|Moritaten|Gstanzl
+2|Mit welchem Fest vertreibt Zürich im April den Winter?|Sechseläuten|Knabenschiessen|Zibelemärit|Fête de l’Escalade
+2|Was wird am Berner Zibelemärit verkauft?|Zwiebeln|Zitronen|Zicklein|Ziegelsteine
+2|Womit wird an der Genfer Escalade ein Topf gefüllt?|Marzipangemüse|Goldmünzen|Zwiebelsuppe|Kerzen
+2|Was isst man bei der «Metzgete»?|Blut- und Leberwurst|Fischknusperli|Käseschnitten|Wildpfeffer
+2|Woraus besteht Bündnerfleisch?|Rindfleisch|Schweinefleisch|Lammfleisch|Hirschfleisch
+2|Wie heisst der Bündner Eintopf mit Mangoldwickeln?|Capuns|Maluns|Pizokel|Plain in Pigna
+2|Welche Biscuits kommen aus Basel und duften nach Gewürz und Kirsch?|Läckerli|Willisauer Ringli|Tirggel|Brunsli
+2|Welche harten Ringe aus dem Luzernischen sind ein Guetzli?|Willisauer Ringli|Läckerli|Kägi fret|Mailänderli
+2|Aus welchem Material ist die Hülle eines echten Cervelats traditionell?|Rinderdarm|Schafsdarm|Bienenwachs|Kunststoff
+2|Welche Bonbons fragen «Wer hat’s erfunden?»?|Ricola|Sugus|Läkerol|Halter
+2|Welche Schweizer Firma machte Kaubonbons wie Sugus gross?|Suchard|Nestlé|Kambly|Wander
+2|Wie hiess die nationale Fluggesellschaft vor der Swiss?|Swissair|Crossair|Helvetic|Balair
+2|Welches Schweizer Kloster hat eine weltberühmte Stiftsbibliothek?|St. Gallen|Einsiedeln|Disentis|Engelberg
+2|Welche Madonna verehren Pilger in Einsiedeln?|Die Schwarze Madonna|Die Weisse Madonna|Die Silberne Madonna|Die Lachende Madonna
+2|Wie heisst der Schweizer Marroni-Dessert in Spaghettiform?|Vermicelles|Meringue|Birewegge|Totebeinli
+2|Welche Farbe hat die Tausendernote?|Violett|Grün|Blau|Rot
+2|Welcher Wind bläst kalt aus Nordosten über das Mittelland?|Bise|Föhn|Mistral|Bora
+2|Was versteht man unter «Vernehmlassung»?|Anhörung zu einem Gesetzesentwurf|Verhör durch die Polizei|Kündigung einer Wohnung|Ende einer Sitzung
+2|Wie viele Unterschriften braucht ein fakultatives Referendum auf Bundesebene?|50’000|10’000|100’000|200’000
+2|Wie viele Unterschriften braucht eine eidgenössische Volksinitiative?|100’000|50’000|75’000|150’000
+2|Wer wählt den Bundesrat?|Die Bundesversammlung|Das Volk|Die Kantone|Das Bundesgericht
+3|Wo hat das Bundesstrafgericht seinen Sitz?|Bellinzona|Lausanne|Bern|Chur
+3|In welchen zwei Orten gibt es heute noch eine kantonale Landsgemeinde?|Glarus und Appenzell|Stans und Sarnen|Schwyz und Altdorf|Trogen und Hundwil
+3|Welche drei Kantone gelten als Urkantone?|Uri, Schwyz, Unterwalden|Uri, Zug, Luzern|Bern, Schwyz, Glarus|Zürich, Uri, Schwyz
+3|Welcher Held soll 1386 bei Sempach die Lanzen auf sich gezogen haben?|Winkelried|Tell|Stauffacher|Waldmann
+3|Welcher Einsiedler vermittelte 1481 am Tag zu Stans?|Niklaus von Flüe|Meinrad|Ulrich Zwingli|Thomas Platter
+3|Welcher General führte die Tagsatzungstruppen im Sonderbundskrieg?|Guillaume-Henri Dufour|Henri Guisan|Ulrich Ochsenbein|Hans Herzog
+3|Welcher Herzog verlor laut Merkvers bei Grandson das Gut und bei Murten den Mut?|Karl der Kühne|Leopold III.|Philipp der Gute|Sigismund
+3|Welcher Zürcher trieb die Gotthardbahn voran und gründete die Kreditanstalt?|Alfred Escher|Louis Favre|Gottfried Semper|Henri Nestlé
+3|Welcher Genfer Philosoph schrieb «Vom Gesellschaftsvertrag»?|Jean-Jacques Rousseau|Voltaire|Jean Calvin|Benjamin Constant
+3|Welcher Basler Mathematiker zierte früher die Zehnernote?|Leonhard Euler|Jakob Bernoulli|Jakob Steiner|Daniel Bernoulli
+3|Welcher Schweizer flog 1999 mit Brian Jones im Ballon nonstop um die Welt?|Bertrand Piccard|Auguste Piccard|Jacques Piccard|André Borschberg
+3|Wer tauchte 1960 mit der «Trieste» zum tiefsten Punkt des Meeres?|Jacques Piccard|Auguste Piccard|Hannes Keller|Jacques Cousteau
+3|Wie heisst der erste Schweizer im Weltall?|Claude Nicollier|Marco Sieber|Bertrand Piccard|Ulf Merbold
+2|In welchem Kanton liegt der Schweizerische Nationalpark?|Graubünden|Wallis|Uri|Tessin
+2|Welche Stadt heisst auf Französisch «Lucerne»?|Luzern|Lausanne|Langenthal|Lugano
+2|Welcher Kanton trägt das Kürzel SH?|Schaffhausen|Schwyz|Solothurn|St. Gallen
+2|Welcher Kanton trägt das Kürzel NW?|Nidwalden|Neuenburg|Wallis|Nordwestschweiz
+2|Wie lange ist man Bundespräsidentin oder Bundespräsident?|Ein Jahr|Zwei Jahre|Vier Jahre|Sieben Jahre
+3|Wo ist der Hauptsitz des Bundesgerichts?|Lausanne|Bern|Luzern|St. Gallen
+1|An welchem See liegt Zürich?|Zürichsee|Genfersee|Bodensee|Thunersee
+1|Welche Sprache spricht man in Genf vor allem?|Französisch|Italienisch|Deutsch|Rätoromanisch
+1|Welche Sprache spricht man in Lugano vor allem?|Italienisch|Französisch|Deutsch|Rätoromanisch
+1|Was heisst «Grüezi»?|Guten Tag|Gute Nacht|Danke|Prost
+1|Was ist ein «Chäschüechli»?|Ein Käsetörtchen|Ein Hühnchen|Eine Käserei|Ein Kuchenteller
+1|Was trinkt man als «Schale»?|Milchkaffee|Bier|Suppe|Wein
+1|Welches Nachbarland der Schweiz ist das kleinste?|Liechtenstein|Österreich|Italien|Frankreich
+3|Welcher Kanton stimmte 1959 als erster dem Frauenstimmrecht zu?|Waadt|Genf|Neuenburg|Basel-Stadt
+3|Welcher Schweizer Physiker flog 1931 im Ballon bis in die Stratosphäre?|Auguste Piccard|Bertrand Piccard|Paul Scherrer|Felix Bloch
+3|Welcher Schweizer entdeckte 1943 die Wirkung von LSD?|Albert Hofmann|Paul Müller|Leopold Ruzicka|Tadeus Reichstein
+3|Wer gründete 1925 die Migros?|Gottlieb Duttweiler|Alfred Escher|Karl Schweri|Emil Frey
+3|Welche Schweizerin war die erste Ärztin des Landes und gründete eine Pflegerinnenschule?|Marie Heim-Vögtlin|Emilie Kempin-Spyri|Iris von Roten|Gertrud Kurz
+3|Welche Schrift entwarf Max Miedinger 1957?|Helvetica|Arial|Times|Frutiger
+3|Wer entwarf die Bahnhofsuhr der SBB?|Hans Hilfiker|Max Bill|Adrian Frutiger|Willy Guhl
+3|In welchem Ort liess Gessler laut Sage seinen Hut auf eine Stange hängen?|Altdorf|Schwyz|Stans|Brunnen
+3|Wie heisst die Gasse, in der Gessler laut Sage erschossen wurde?|Hohle Gasse|Enge Gasse|Tellgasse|Steile Gasse
+`);
+fragen('blitz','schweiz',`
+1|Wie heisst der Vorname des Mädchens, das beim Alpöhi wohnt?|Heidi
+2|Welcher Berg im Berner Oberland bildet mit Mönch und Jungfrau ein berühmtes Trio?|Eiger
+2|Welches braune Schweizer Getränkepulver rührt man in die Milch und nennt es liebevoll Ovi?|Ovomaltine
+2|Welches rote Taschenwerkzeug kommt von Victorinox aus Ibach?|Sackmesser
+3|In welcher Schweizer Stadt treffen sich die Grenzen zu Deutschland und Frankreich?|Basel
+3|Welcher See ist der grösste, der ganz in der Schweiz liegt?|Neuenburgersee
+3|Welcher Schweizer Kanton ist der einzige offiziell dreisprachige?|Graubünden
+2|In welcher Stadt treffen sich Leute am World Economic Forum?|Davos
+2|Welches Schweizer Getränk aus Milchserum hat eine rote Etikette?|Rivella
+1|Wie sagt man auf Schweizerdeutsch zum kleinen Abendbrot-Teller mit Fleisch und Käse?|Plättli
+2|Welcher Pass verbindet Uri und Wallis und war Drehort von «Goldfinger»?|Furkapass
+2|Welche Blume mit weissen, filzigen Sternen ist ein Alpensymbol?|Edelweiss
+2|Welches Alpentier mit gebogenen Hörnern ziert das Bündner Wappen?|Steinbock
+`);
+fragen('echt','schweiz',`
+n|Bern steht als Hauptstadt in der Bundesverfassung.|Dort steht keine Hauptstadt. Bern ist Bundesstadt und Sitz der Behörden.
+j|Beim Bau des Gotthard-Basistunnels trafen sich die Röhren auf wenige Zentimeter genau.|Beim Durchschlag 2010 betrug die Abweichung seitlich rund acht Zentimeter.
+j|In der Schweiz gibt es mehr Schutzraumplätze als Einwohner.|Rund neun Millionen Plätze stehen für die Bevölkerung bereit.
+j|Das Rote Kreuz hat als Zeichen die umgekehrte Schweizer Fahne.|Rot auf Weiss statt Weiss auf Rot, zu Ehren der Schweiz.
+j|Die Schweizer Hymne ist der «Schweizerpsalm» und erst seit 1981 definitiv offiziell.|Vorher galt sie zwanzig Jahre lang nur provisorisch.
+n|Der Rütlischwur ist durch einen Vertrag mit Tells Unterschrift belegt.|Tell ist eine Sagengestalt, einen Beleg gibt es nicht.
+n|In der Schweiz sind alle vier Landessprachen etwa gleich verbreitet.|Rätoromanisch ist Hauptsprache von weniger als einem Prozent.
+`);
+fragen('bluff','schweiz',`
+Womit ist der Kopf des Zürcher Bööggs gefüllt?|Mit Knallkörpern|Mit Konfetti;Mit Holzwolle und Mehl;Mit Popcorn;Mit alten Steuerrechnungen|Je schneller er explodiert, desto schöner soll der Sommer werden.
+Welche Tiere kämpfen im Wallis um den Titel der Königin?|Eringerkühe|Schwarznasenschafe;Murmeltiere;Geissen;Maultiere|Die Kühe klären die Rangordnung von sich aus, verletzt wird dabei selten eine.
+Was müssen Gemeinden laut altem Schweizer Zivilschutzrecht fast allen Einwohnern bieten können?|Einen Platz im Schutzraum|Einen Parkplatz;Einen Gemüsegarten;Ein Velo;Ein Brennholzlager|In der Schweiz gibt es rechnerisch mehr Schutzplätze als Menschen.
+Was hortet die Schweiz unter anderem als Pflichtlager für Krisen?|Kaffee|Schokolade;Fonduegabeln;Wein;Kerzen|Dazu kommen etwa Getreide, Zucker, Speiseöl und Medikamente.
+Was wird in Bern beim «Zibelemärit» neben Zwiebeln geworfen?|Konfetti|Kartoffeln;Knoblauch;Münzen;Nüsse|Am Nachmittag gibt es eine grosse Konfettischlacht.
+Was wurde 1939 an der Landesausstellung zur Sensation, weil man damit über den Zürichsee schwebte?|Eine Seilbahn|Ein Zeppelin;Ein Riesenballon;Eine Rutschbahn;Ein Glasboot|Die Schwebebahn hing an zwei hohen Türmen.
+`);
+fragen('bust','schweiz',`
+Wie tief ist der Genfersee an der tiefsten Stelle?|310|Meter|1.8|Damit ist er tiefer als der Bodensee mit rund 250 Metern.
+Wie lang ist der Aletschgletscher ungefähr?|20|Kilometer|1.8|Er wird jedes Jahr kürzer.
+Auf wie vielen Metern über Meer liegt der Bahnhof Jungfraujoch?|3454|Meter|1.4|Er ist der höchstgelegene Bahnhof Europas.
+Wie viele Gemeinden hatte die Schweiz Anfang 2024?|2131|Gemeinden|1.6|Durch Fusionen werden es fast jedes Jahr weniger.
+Wie viele Kilometer lang ist die Schweiz von West nach Ost etwa?|350|Kilometer|1.5|Von Norden nach Süden sind es rund 220.
+Wie viele Meter über Meer liegt der Zürichsee?|406|Meter|1.6|Der Lago Maggiore liegt mit 193 Metern am tiefsten.
+Wie viele Kilometer Wanderwege sind in der Schweiz ungefähr markiert?|65000|Kilometer|2|Das reicht mehr als anderthalbmal um die Erde.
+In welchem Jahr wurde die ETH Zürich gegründet?|1855|Jahr|1.05|Damals hiess sie Eidgenössisches Polytechnikum.
 `);

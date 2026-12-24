@@ -15,4 +15,5 @@ jobs:
           node-version: 20
       - run: node tests/pruefe.js
       - run: node tests/fragen.js
+      - run: node werkzeuge/fragen.js eichen
       - run: python3 -m py_compile server.py

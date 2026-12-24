@@ -1,4 +1,4 @@
-quizPaket('natur',`
+fragen('quiz','natur',`
 1|Welches ist das grösste Tier der Welt?|Blauwal|Elefant|Walhai|Riesenkalmar
 1|Welches ist das schnellste Landtier?|Gepard|Löwe|Strauss|Windhund
 1|Welches Tier baut Dämme?|Biber|Otter|Dachs|Murmeltier
@@ -61,7 +61,7 @@ quizPaket('natur',`
 2|Was tritt bei einem Vulkanausbruch aus, solange es noch unter der Erde ist?|Magma|Lava|Basalt|Bims
 3|Welches Tier hat würfelförmigen Kot?|Wombat|Kapybara|Alpaka|Erdferkel
 3|Welches Tier kann sein Leben neu beginnen und gilt als biologisch unsterblich?|Eine Qualle|Ein Seestern|Eine Schildkröte|Ein Hummer
-3|Welche Wirbeltierart lebt am längsten, teils mehrere Hundert Jahre?|Grönlandhai|Riesenschildkröte|Grönlandwal|Blauwal
+3|Welches Wirbeltier wird wohl am ältesten, teils mehrere Hundert Jahre?|Grönlandhai|Riesenschildkröte|Grönlandwal|Blauwal
 3|Wie viele Halswirbel hat eine Giraffe?|Sieben|Vierzehn|Zwölf|Einundzwanzig
 3|Welches ist das grösste Nagetier der Welt?|Wasserschwein|Biber|Stachelschwein|Nutria
 3|Welches ist der grösste lebende Fisch?|Walhai|Weisser Hai|Riesenmanta|Mondfisch
@@ -81,4 +81,114 @@ quizPaket('natur',`
 3|Welches Mineral ist auf der Mohs-Skala das härteste?|Diamant|Topas|Quarz|Korund
 3|Wie heisst der Urkontinent, in dem einst alle Landmassen vereint waren?|Pangäa|Gondwana|Laurasia|Atlantis
 3|In welchem Erdzeitalter starben die grossen Dinosaurier aus?|Am Ende der Kreidezeit|Am Ende des Juras|Am Ende der Trias|Im Perm
+1|Welches Tier sagt «Muh»?|Kuh|Schaf|Pferd|Ente
+1|Welches Tier hat einen Rüssel?|Elefant|Nilpferd|Giraffe|Büffel
+1|Welches Tier ist für seine Langsamkeit bekannt?|Faultier|Gepard|Antilope|Windhund
+1|Was legen Hühner?|Eier|Kokons|Laich|Perlen
+1|Welches Tier jagt in Trickfilmen die Maus?|Katze|Hund|Fuchs|Eule
+1|In welcher Jahreszeit fallen bei uns die Blätter?|Herbst|Frühling|Sommer|Winter
+1|Welche Pflanze hat Stacheln und wächst in der Wüste?|Kaktus|Farn|Seerose|Efeu
+2|Welche Farbe hat der Löwenzahn, wenn er blüht?|Gelb|Blau|Weiss|Violett
+2|Wie nennt man einen männlichen Fuchs?|Rüde|Kater|Eber|Bock
+2|Wie nennt man ein junges Wildschwein?|Frischling|Ferkel|Kitz|Lamm
+2|Wie nennt man ein kastriertes männliches Pferd?|Wallach|Hengst|Ochse|Hammel
+2|Wie heisst der Bau eines Bibers?|Burg|Horst|Kobel|Kessel
+2|Wie heisst das Nest eines Eichhörnchens?|Kobel|Horst|Burg|Bau
+2|Wie heisst das Nest eines Adlers?|Horst|Kobel|Kessel|Napf
+2|Welcher Vogel ahmt Stimmen besonders gut nach?|Papagei|Taube|Storch|Schwan
+2|Welcher Vogel bringt im Märchen die Babys?|Storch|Reiher|Kranich|Schwan
+2|Welche Schlange ist die längste der Welt?|Netzpython|Anakonda|Königskobra|Boa constrictor
+2|Womit erzeugt eine Grille ihr Zirpen?|Mit den Flügeln|Mit dem Maul|Mit den Fühlern|Mit dem Bauch
+2|Welches Meerestier läuft seitwärts?|Krabbe|Hummer|Seestern|Garnele
+2|Welches Meerestier hat meist fünf Arme?|Seestern|Seeigel|Qualle|Tintenfisch
+2|Welches Tier produziert Perlen?|Auster|Seepferdchen|Krake|Koralle
+2|Welcher Fisch wandert zum Laichen flussaufwärts?|Lachs|Hering|Hecht|Thunfisch
+2|Welche Farbe haben Eierschwämmli?|Gelborange|Weiss|Rot|Grau
+2|Welcher rote Pilz mit weissen Punkten ist giftig?|Fliegenpilz|Steinpilz|Pfifferling|Maronenröhrling
+2|Welcher Baum trägt Kastanien, die man essen kann?|Edelkastanie|Rosskastanie|Rotbuche|Platane
+2|Welcher Baum liefert den Saft für kanadischen Sirup?|Ahorn|Birke|Buche|Kiefer
+2|Welche Pflanze fängt Insekten mit zuklappenden Blättern?|Venusfliegenfalle|Brennnessel|Distel|Mimose
+2|Wie heisst eine extrem hohe Welle nach einem Seebeben?|Tsunami|Taifun|Monsun|Strudel
+2|Womit misst man die Stärke eines Erdbebens auf der bekanntesten Skala?|Richterskala|Beaufortskala|Mohsskala|Celsiusskala
+2|Wie heisst ein Wirbelsturm im Atlantik?|Hurrikan|Taifun|Zyklon|Monsun
+2|Wie heisst ein Wirbelsturm im Nordwestpazifik?|Taifun|Hurrikan|Tornado|Passat
+2|Wie heissen die Lichter am Himmel im hohen Norden?|Polarlichter|Irrlichter|Elmsfeuer|Glühwürmchen
+3|Welcher ist der kleinste Vogel der Welt?|Bienenelfe|Wintergoldhähnchen|Zaunkönig|Zebrafink
+3|Welches ist das kleinste Raubtier der Welt?|Mauswiesel|Hermelin|Zwergmungo|Fennek
+3|Welche Ameisen betreiben Pilzzucht?|Blattschneiderameisen|Waldameisen|Feuerameisen|Rossameisen
+3|Welche Tiere sind die nächsten lebenden Verwandten des Menschen?|Schimpanse und Bonobo|Gorilla und Orang-Utan|Pavian und Makake|Gibbon und Lemur
+3|Auf welcher Insel leben Lemuren in freier Wildbahn?|Madagaskar|Sri Lanka|Borneo|Tasmanien
+3|Auf welcher Insel lebte der Dodo?|Mauritius|Madagaskar|Neuseeland|Réunion
+3|Wie viele Mal schlägt ein Kolibri etwa mit den Flügeln pro Sekunde?|50|5|500|2
+3|Was heisst Tyrannosaurus rex?|König der Tyrannenechsen|Schreckliche Königsechse|Räuber der Nacht|Grosse Donnerechse
+3|Welcher Dinosaurier hatte drei Hörner?|Triceratops|Stegosaurus|Brachiosaurus|Ankylosaurus
+3|Aus welcher Schicht der Atmosphäre kommt unser Wetter?|Troposphäre|Stratosphäre|Mesosphäre|Thermosphäre
+1|Welches Tier gilt als König der Tiere?|Löwe|Elefant|Adler|Bär
+2|Welche Tiere machen einen «Schwänzeltanz»?|Bienen|Ameisen|Libellen|Grillen
+3|Welcher Wal hat das grösste Gehirn aller Tiere?|Pottwal|Blauwal|Orca|Buckelwal
+3|Welche Zugvögel fliegen in V-Formation über uns weg?|Wildgänse|Schwalben|Spatzen|Mauersegler
+3|Welcher Vogel kann monatelang fliegen, ohne zu landen?|Mauersegler|Schwan|Uhu|Rotkehlchen
+3|Welches Tier hält Winterruhe statt Winterschlaf?|Eichhörnchen|Igel|Siebenschläfer|Murmeltier
+3|Zu welcher Tiergruppe gehört die Kellerassel?|Krebstiere|Insekten|Spinnentiere|Würmer
+3|Zu welcher Tiergruppe gehören Tintenfische?|Weichtiere|Fische|Krebstiere|Stachelhäuter
+3|Wie heisst die Umwandlung von Raupe zu Schmetterling?|Metamorphose|Mutation|Osmose|Symbiose
+3|Wie heisst das Zusammenleben zweier Arten zum beiderseitigen Nutzen?|Symbiose|Parasitismus|Mimikry|Konkurrenz
+3|Wie heisst es, wenn harmlose Tiere gefährliche nachahmen?|Mimikry|Symbiose|Balz|Mauser
+3|Wie heisst der Gefiederwechsel der Vögel?|Mauser|Balz|Brut|Häutung
+3|Aus welcher Pflanze stammt der Wirkstoff von Digitalis?|Fingerhut|Tollkirsche|Schierling|Mohn
+3|Welcher Baum kann mit rund 5000 Jahren am ältesten werden?|Grannenkiefer|Eiche|Linde|Mammutbaum
+3|Welches Tier hat den höchsten Blutdruck unter den Landsäugetieren?|Giraffe|Elefant|Gepard|Nashorn
+3|Zu welcher Tiergruppe gehören Skorpione?|Spinnentiere|Insekten|Krebse|Tausendfüsser
+`);
+fragen('blitz','natur',`
+1|Welcher Vogel klopft mit dem Schnabel Löcher in Bäume?|Specht
+2|Welches Tier wechselt die Hautfarbe und schaut mit jedem Auge woanders hin?|Chamäleon
+2|Welches Tier sprüht bei Gefahr eine stinkende Flüssigkeit?|Stinktier
+2|Welches stachelige Tier rollt sich bei Gefahr zur Kugel und lebt in unseren Gärten?|Igel
+2|Welcher Hai hat einen Kopf wie ein Werkzeug?|Hammerhai
+3|Welches Tier baut Türme aus Erde, frisst Holz und hat eine Königin?|Termite
+1|Welches Tier bellt und wedelt mit dem Schwanz?|Hund
+2|Welches Tier stellt sich bei Gefahr am bekanntesten tot, in Amerika?|Opossum
+2|Welches Tier hat schwarze Augenflecken und plündert Abfallkübel?|Waschbär
+2|Welche Blume steckt in Holland in riesigen Feldern?|Tulpe
+2|Wie heisst der grösste lebende Affe?|Gorilla
+2|Welches Reptil weint sprichwörtlich falsche Tränen?|Krokodil
+1|Welches Tier schnurrt?|Katze
+`);
+fragen('echt','natur',`
+j|Seeotter halten sich beim Schlafen manchmal an den Pfoten.|So treiben sie nicht auseinander. Oft wickeln sie sich auch in Seetang.
+n|Lemminge stürzen sich absichtlich massenhaft von Klippen.|Den Mythos machte ein Disney-Film von 1958 berühmt, die Szenen waren gestellt.
+j|Nacktmulle können ohne Sauerstoff viele Minuten überleben.|In einem Versuch waren es rund 18 Minuten.
+j|Haie gab es schon vor den ersten Bäumen.|Die Vorfahren der Haie sind über 400 Millionen Jahre alt, Bäume rund 385 Millionen.
+j|Krähen können sich menschliche Gesichter merken.|Forschende mit Masken wurden noch Jahre später beschimpft.
+j|Kühe haben beste Freundinnen und sind mit ihnen entspannter.|Eine britische Forscherin mass dabei tiefere Pulswerte.
+n|Mäuse lieben Käse über alles.|Körner und Süsses mögen sie meistens lieber.
+n|Bienen sterben bei jedem Stich, auch wenn sie andere Insekten stechen.|Nur in elastischer Haut wie unserer bleibt der Stachel stecken.
+j|Es gibt eine Qualle, die sich in ihr Jugendstadium zurückverwandeln kann.|Turritopsis dohrnii gilt darum als biologisch unsterblich.
+n|Ein Tausendfüssler hat immer genau tausend Beine.|Die meisten haben unter 400. Den Rekord hält eine Art mit 1306.
+j|Eukalyptusblätter sind giftig, aber Koalas vertragen sie.|Ihre Leber und lange Därme machen es möglich.
+`);
+fragen('bluff','natur',`
+Welche Form hat der Kot von Wombats?|Würfel|Spiralen;Sterne;Ringe;Perlenketten|So rollt er nicht weg, wenn sie damit ihr Revier markieren.
+Was schenken manche Pinguinmännchen ihrer Angebeteten?|Einen Stein|Eine Feder;Einen Fischkopf;Eine Muschel;Etwas Eis|Adéliepinguine bauen ihre Nester aus Kieseln.
+Wie nennt man auf Englisch eine Gruppe Flamingos?|A flamboyance|A ballet;A blush;A cocktail;A legion|Flamboyance bedeutet so viel wie Extravaganz.
+Wie nennt man auf Englisch eine Gruppe Krähen?|A murder|A funeral;A gossip;A shadow;A court|Der Ausdruck stammt aus alten Jagdbüchern.
+Womit verteidigt sich die Texas-Krötenechse gegen Kojoten?|Sie spritzt Blut aus den Augen|Sie wirft den Kopf ab;Sie rülpst Feuerameisen aus;Sie bellt;Sie klebt sich am Boden fest|Das Blut schmeckt Hunden und Kojoten widerlich.
+Womit atmen einige Schildkröten unter Wasser zusätzlich?|Mit dem Hintern|Mit dem Panzer;Mit den Krallen;Mit den Ohren;Mit den Augen|Sie nehmen über die Kloake Sauerstoff auf, das hilft etwa im Winter.
+Was tun Delfine manchmal mit Kugelfischen?|Sie reichen sie herum|Sie tragen sie als Hut;Sie putzen sich damit;Sie verstecken sie im Sand;Sie schenken sie Haien|Forschende vermuten, dass das Gift sie leicht berauscht.
+Was sammelt der männliche Seidenlaubenvogel für seine Balz?|Blaue Gegenstände|Goldene Käfer;Runde Kiesel;Rote Beeren;Schneckenhäuser|Er nimmt auch Flaschendeckel und Trinkhalme.
+Was macht ein Regenbogenlori gern, wenn er vergorene Früchte frisst?|Er torkelt betrunken|Er fängt an zu bellen;Er wechselt die Farbe;Er schläft kopfüber;Er baut zwei Nester|Betrunkene Papageien landen in Australien regelmässig in Pflegestationen.
+Wie schlafen Pottwale?|Senkrecht im Wasser|Auf dem Meeresgrund;Im Kreis schwimmend;Kopfüber am Eis;Auf der Seite im Tang|Sie stehen dabei wie Säulen, oft nur kurz.
+`);
+fragen('bust','natur',`
+Wie viele Tage ist eine Elefantenkuh ungefähr schwanger?|660|Tage|1.5|Das sind rund 22 Monate.
+Wie lang kann die Zunge einer Giraffe etwa werden?|50|Zentimeter|1.6|Sie ist dunkel gefärbt, vermutlich als Sonnenschutz.
+Wie schnell sprintet ein Strauss höchstens ungefähr?|70|Stundenkilometer|1.4|Er ist der schnellste Vogel zu Fuss.
+Wie hoch ist der höchste bekannte Baum der Welt, ein Küstenmammutbaum?|116|Meter|1.4|Er heisst Hyperion. Sein Standort wird geheim gehalten.
+Wie viele Bienen leben im Sommer ungefähr in einem Bienenstock?|50000|Bienen|2.2|Im Winter sind es nur etwa 10’000.
+Wie viele Stacheln hat ein ausgewachsener Igel ungefähr?|7000|Stacheln|2|Bei der Geburt sind es erst rund 100.
+Wie viele Kilogramm Bambus frisst ein Panda pro Tag ungefähr?|20|Kilogramm|2|Er verdaut nur einen kleinen Teil davon.
+Wie viele Tage dauert die Schwangerschaft bei einer Katze ungefähr?|65|Tage|1.6|Ein Hund braucht ähnlich lang.
+Wie viele Kilometer fliegt die Küstenseeschwalbe pro Jahr etwa im Schnitt?|70000|Kilometer|2|Sie pendelt zwischen Arktis und Antarktis.
+Wie viele Jahre alt wurde die Riesenschildkröte Jonathan bis 2022 mindestens?|190|Jahre|1.5|Er lebt auf St. Helena und schlüpfte vermutlich um 1832.
 `);

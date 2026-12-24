@@ -1,4 +1,4 @@
-quizPaket('film',`
+fragen('quiz','film',`
 1|Welche Haarfarbe hat Pippi Langstrumpf?|Rot|Blond|Schwarz|Braun
 1|Wie heisst der Schneemann in «Die Eiskönigin»?|Olaf|Sven|Kristoff|Hans
 1|Welches Tier ist Simba?|Ein Löwe|Ein Tiger|Ein Bär|Ein Erdmännchen
@@ -71,4 +71,98 @@ quizPaket('film',`
 3|Wie heisst die Papierfirma in der US-Serie «The Office»?|Dunder Mifflin|Initech|Paper Street|Wernham Hogg
 3|Welche Serie spielt in der Werbebranche der 1960er-Jahre?|Mad Men|Suits|Boardwalk Empire|Billions
 3|In welcher Stadt spielt «Peaky Blinders» vor allem?|Birmingham|Manchester|Liverpool|Glasgow
+1|Welches Tier ist Mickey?|Maus|Ratte|Hamster|Biber
+1|Wie heisst die Freundin von Mickey Maus?|Minnie|Daisy|Klarabella|Molly
+1|Womit kämpfen Jedi-Ritter?|Mit Lichtschwertern|Mit Bögen|Mit Hämmern|Mit Zauberstäben
+1|Wer lebt in einer Ananas unter dem Meer?|SpongeBob|Patrick|Thaddäus|Nemo
+1|Aus welcher Sendung kommen Ernie und Bert?|Sesamstrasse|Teletubbies|Muppet Show|Löwenzahn
+1|Was für ein Hund ist Scooby-Doo?|Eine Dogge|Ein Pudel|Ein Dackel|Ein Mops
+1|Welche Prinzessin schläft hundert Jahre?|Dornröschen|Schneewittchen|Rapunzel|Belle
+2|Wie heisst der Bösewicht im «König der Löwen»?|Scar|Mufasa|Zazu|Shenzi
+2|Welche zwei Freunde singen Simba «Hakuna Matata» vor?|Timon und Pumbaa|Zazu und Rafiki|Shenzi und Banzai|Nala und Sarabi
+2|In welchem Land spielt der Disney-Film «Coco»?|Mexiko|Spanien|Kolumbien|Kuba
+2|Wie heisst der kleine Aufräumroboter von Pixar?|WALL·E|EVE|R2-D2|Baymax
+2|Wie heisst der Zauberer mit dem grauen Hut in «Der Herr der Ringe»?|Gandalf|Saruman|Radagast|Merlin
+2|Wer spielt Hermine in den «Harry Potter»-Filmen?|Emma Watson|Emma Stone|Keira Knightley|Bonnie Wright
+2|Wie heisst der Schulleiter von Hogwarts mit dem langen Bart?|Albus Dumbledore|Severus Snape|Rubeus Hagrid|Remus Lupin
+2|Welchen Decknamen nutzt man für Voldemort oft?|Du-weisst-schon-wer|Der Dunkle Ritter|Lord Schatten|Der Namenlose König
+2|Welcher Avenger kommt aus Asgard?|Thor|Hawkeye|Ant-Man|Falcon
+2|Welcher Superheld heisst Clark Kent?|Superman|Batman|Flash|Aquaman
+2|Welcher Held nutzt ein Schild mit Stern?|Captain America|Iron Man|Thor|Hulk
+2|Wer spielt John Wick und Neo?|Keanu Reeves|Tom Cruise|Matt Damon|Nicolas Cage
+2|Wer spielt Ethan Hunt in «Mission: Impossible»?|Tom Cruise|Matt Damon|Daniel Craig|Jason Statham
+2|Wer spielte James Bond in «Casino Royale» von 2006?|Daniel Craig|Pierce Brosnan|Timothy Dalton|Roger Moore
+2|Wie heisst der Bösewicht mit der weissen Katze bei James Bond?|Blofeld|Goldfinger|Scaramanga|Le Chiffre
+2|Wer spielt Indiana Jones?|Harrison Ford|Mel Gibson|Tom Selleck|Kurt Russell
+2|Wovor hat Indiana Jones Angst?|Vor Schlangen|Vor Spinnen|Vor Höhe|Vor Ratten
+2|Wie heissen die Geisterjäger von New York?|Ghostbusters|Men in Black|Goonies|Gremlins
+2|Was darf man Gremlins nach Mitternacht nicht geben?|Essen|Wasser|Licht|Musik
+2|Wie heisst der Ausserirdische, der nach Hause telefonieren will?|E.T.|Alf|Spock|Yoda
+2|Was frisst Alf besonders gern?|Katzen|Fische|Hunde|Hamster
+2|Welches Raumschiff kommandiert Captain Kirk?|Enterprise|Galactica|Nostromo|Orville
+2|Wie heisst der Vulkanier mit den spitzen Ohren?|Spock|Scotty|Data|Worf
+2|In welcher Stadt leben die Simpsons?|Springfield|Quahog|South Park|Shelbyville
+2|Wer stirbt in «South Park» ständig?|Kenny|Cartman|Kyle|Stan
+2|Wie heisst der Chefarzt mit Stock und schlechter Laune?|Dr. House|Dr. Cox|Dr. Shepherd|Dr. Kildare
+2|Wie heisst die Familie im Zentrum von «Succession»?|Roy|Soprano|Pearson|Ewing
+2|Wer verkörpert Mr. Bean?|Rowan Atkinson|John Cleese|Hugh Laurie|Stephen Fry
+2|Wie heisst die deutsche Krimireihe am Sonntagabend mit dem Fadenkreuz?|Tatort|Der Alte|Derrick|Soko
+2|Welche zwei Männer prügeln sich mit Bohnen und Fäusten durch Western?|Bud Spencer und Terence Hill|Stan Laurel und Oliver Hardy|Asterix und Obelix|Pat und Patachon
+3|Wer spielte Vito Corleone in «Der Pate»?|Marlon Brando|Al Pacino|Robert Duvall|James Caan
+3|Wer spielte Michael Corleone?|Al Pacino|Marlon Brando|Robert De Niro|Andy Garcia
+3|Welcher Film enthält die Zeile «You talkin’ to me?»?|Taxi Driver|Der Pate|Goodfellas|Scarface
+3|Wer führte bei «Metropolis» von 1927 Regie?|Fritz Lang|F. W. Murnau|Ernst Lubitsch|Josef von Sternberg
+3|Wer führte bei «Alien» und «Blade Runner» Regie?|Ridley Scott|James Cameron|John Carpenter|Tim Burton
+3|Wer führte bei «Dune» von 2021 Regie?|Denis Villeneuve|Christopher Nolan|David Lynch|Alfonso Cuarón
+3|Welche Regisseurin gewann 2010 als erste den Regie-Oscar?|Kathryn Bigelow|Sofia Coppola|Greta Gerwig|Jane Campion
+3|Wie heisst die Figur mit Eishockeymaske in «Freitag der 13.»?|Jason|Freddy|Michael Myers|Leatherface
+3|Wie heisst der Clown aus Stephen Kings «Es»?|Pennywise|Krusty|Bozo|Twisty
+3|Wie heisst das Gefängnis in «Die Verurteilten»?|Shawshank|Alcatraz|Azkaban|Green Mile
+3|Welche Hunderasse ist Hachiko im gleichnamigen Film?|Akita|Collie|Husky|Labrador
+1|Welches Tier ist Balu im «Dschungelbuch»?|Ein Bär|Ein Tiger|Ein Panther|Ein Affe
+1|Welches Tier ist Paddington?|Ein Bär|Ein Dachs|Ein Otter|Ein Hund
+2|In welchem Land spielt «Mulan»?|China|Japan|Korea|Mongolei
+2|Welche Farbe hat der Mantel des Mädchens in «Schindlers Liste»?|Rot|Gelb|Blau|Grün
+3|Wer spielte in «Das Schweigen der Lämmer» Hannibal Lecter?|Anthony Hopkins|Jack Nicholson|Kevin Spacey|Gary Oldman
+3|Wer spielte die Agentin in «Das Schweigen der Lämmer»?|Jodie Foster|Julianne Moore|Sigourney Weaver|Demi Moore
+3|Wer spielte Ellen Ripley in «Alien»?|Sigourney Weaver|Linda Hamilton|Jodie Foster|Geena Davis
+3|Wer spielte Truman in «Die Truman Show»?|Jim Carrey|Robin Williams|Ben Stiller|Tom Hanks
+3|Welcher Film von Roberto Benigni erzählt vom Lager als Spiel?|Das Leben ist schön|Der Pianist|Cinema Paradiso|Jakob der Lügner
+3|Welcher deutsche Film gewann 2007 den Auslands-Oscar?|Das Leben der Anderen|Good Bye, Lenin!|Der Untergang|Das Boot
+3|Wer führte bei «Das Boot» Regie?|Wolfgang Petersen|Volker Schlöndorff|Werner Herzog|Roland Emmerich
+3|In welchem Film rennt Franka Potente durch Berlin?|Lola rennt|Good Bye, Lenin!|Oh Boy|Victoria
+3|Wie heisst der Auftragskiller mit Pflanze im Film von Luc Besson?|Léon|Nikita|Vincent|Jef
+3|Welches Lied singt Audrey Hepburn in «Frühstück bei Tiffany»?|Moon River|Que Sera, Sera|Over the Rainbow|Night and Day
+1|Welche Farbe hat Pumuckls Haar?|Rot|Schwarz|Blond|Grün
+1|Was für ein Tier ist Dumbo?|Ein Elefant|Ein Hund|Eine Maus|Ein Pferd
+`);
+fragen('blitz','film',`
+2|In welchem Film nimmt Neo eine Pille und erwacht in der wirklichen Welt?|Matrix
+2|Welche Serie begleitet Jon Schnee und die Drachenmutter Daenerys?|Game of Thrones
+3|In welchem Film sieht ein Junge tote Menschen, und Bruce Willis hilft ihm?|The Sixth Sense
+2|Wie heisst der Zauberlehrling mit der runden Brille?|Harry Potter
+2|In welchem Film tanzt John Travolta im weissen Anzug in der Disco?|Saturday Night Fever
+2|In welchem Film sagt Johnny: «Mein Baby gehört zu mir»?|Dirty Dancing
+2|Wie heisst der Preis, den Hollywood jedes Jahr als goldene Figur verleiht?|Oscar
+2|In welchem Musical-Film verlieben sich Danny und Sandy?|Grease
+3|Welcher Film spielt fast ganz im Hinterhof und zeigt James Stewart mit Gipsbein?|Das Fenster zum Hof
+`);
+fragen('echt','film',`
+n|Im Film «Casablanca» sagt jemand «Play it again, Sam».|So wörtlich fällt der Satz nie.
+j|Der Schauspieler Christopher Lee spielte Saruman und kannte Tolkien persönlich.|Er war ihm einmal in einem Pub in Oxford begegnet.
+j|Im Film «Titanic» zeichnete James Cameron das Bild von Rose selbst.|Die Hand, die man zeichnen sieht, ist seine.
+j|Toto, der Hund aus dem «Zauberer von Oz», verdiente mehr als manche Darsteller der Munchkins.|Rund 125 Dollar pro Woche standen etwa 50 gegenüber.
+n|Walt Disney liegt eingefroren unter dem Disneyland.|Er wurde 1966 eingeäschert.
+`);
+fragen('bluff','film',`
+Woraus bestand das Blut in der Duschszene von «Psycho»?|Aus Schokoladensirup|Aus Randensaft;Aus Tinte;Aus Rotwein;Aus Ketchup|In Schwarz-Weiss sah das am besten aus.
+Womit wurde das Knacken der schlüpfenden Raptor-Eier in «Jurassic Park» gemacht?|Mit Eiscornets|Mit Walnüssen;Mit Lederschuhen;Mit rohen Spaghetti;Mit Knallfolie|Für die Schreie der Raptoren wurden auch Schildkröten bei der Paarung aufgenommen.
+Welche Pflanze war das Geräusch-Geheimnis für brechende Knochen in vielen Filmen?|Stangensellerie|Bambus;Kürbis;Lauch;Rhabarber|Gefrorener Sellerie knackt besonders eklig.
+Was regnet es am Ende von «Magnolia»?|Frösche|Münzen;Fische;Popcorn;Schuhe|Hinweise auf die Bibelstelle sind im ganzen Film versteckt.
+Was war das Schnee-Material im «Zauberer von Oz» von 1939?|Asbest|Salz;Kokosflocken;Puderzucker;Gänsefedern|Damals galt der Stoff als praktisch und feuerfest.
+`);
+fragen('bust','film',`
+Wie viele Minuten dauert der Film «Titanic» von 1997 ungefähr?|194|Minuten|1.4|Das echte Schiff sank in weniger Zeit, nämlich in rund 160 Minuten.
+In welchem Jahr kam der erste «Star Wars»-Film ins Kino?|1977|Jahr|1.01|George Lucas war beim Start vor lauter Sorge in den Ferien.
+Wie viele Staffeln hatte «Friends»?|10|Staffeln|1.5|Am Ende verdienten alle sechs eine Million Dollar pro Folge.
 `);

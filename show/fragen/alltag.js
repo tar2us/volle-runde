@@ -1,4 +1,4 @@
-quizPaket('alltag',`
+fragen('quiz','alltag',`
 1|Welche Farbe zeigt die Ampel, wenn man fahren darf?|Grün|Rot|Blau|Weiss
 1|Wie viele Tage hat ein Schaltjahr?|366|365|364|360
 1|Welcher Monat hat am wenigsten Tage?|Februar|April|Juni|November
@@ -68,4 +68,112 @@ quizPaket('alltag',`
 3|Wer erfand «Die Siedler von Catan»?|Klaus Teuber|Reiner Knizia|Uwe Rosenberg|Wolfgang Kramer
 3|Welche Modemarke wurde von Coco gegründet?|Chanel|Dior|Hermès|Prada
 3|In welchem heutigen Land kam Jeans-Pionier Levi Strauss zur Welt?|Deutschland|Schweiz|Österreich|USA
+1|Wie viele Tage hat eine Woche?|Sieben|Fünf|Sechs|Acht
+1|Welcher Tag kommt nach Dienstag?|Mittwoch|Montag|Donnerstag|Freitag
+1|Womit schliesst man eine Tür auf?|Schlüssel|Löffel|Zange|Kerze
+1|Was macht man mit einem Regenschirm?|Sich vor Regen schützen|Suppe kochen|Blumen giessen|Schuhe putzen
+1|Wo parkt ein Flugzeug über Nacht oft?|Im Hangar|In der Garage|Im Dock|Im Stall
+1|Welcher Monat ist der letzte im Jahr?|Dezember|Januar|November|Oktober
+1|Was tut man mit einer Briefmarke?|Aufkleben|Aufessen|Anzünden|Aufblasen
+1|Was macht der Osterhase laut Tradition?|Eier verstecken|Geschenke einpacken|Zähne sammeln|Socken füllen
+2|Welche Marke hat einen angebissenen Apfel als Logo?|Apple|Samsung|Huawei|Nokia
+2|Welche Marke hat drei Streifen als Logo?|Adidas|Nike|Puma|Fila
+2|Welche Marke hat eine grüne Meerjungfrau im Logo?|Starbucks|Rolex|Lacoste|Tic Tac
+2|Welches Tier zeigt das Logo von Ferrari?|Pferd|Stier|Löwe|Jaguar
+2|Welche Automarke hat drei Rauten im Logo?|Mitsubishi|Renault|Mazda|Suzuki
+2|Welche Automarke baut den Golf?|Volkswagen|Opel|Ford|Renault
+2|Welche Automarke baut den 911?|Porsche|BMW|Audi|Ferrari
+2|Welche Automarke baut den Mustang?|Ford|Chevrolet|Dodge|Jeep
+2|Welche Automarke baut das «Model S»?|Tesla|Volvo|Polestar|Lucid
+2|Aus welchem Land kommt die Automarke Toyota?|Japan|Südkorea|China|USA
+2|Aus welchem Land kommt die Automarke Seat?|Spanien|Italien|Portugal|Frankreich
+2|Aus welchem Land kommt die Automarke Renault?|Frankreich|Belgien|Italien|Rumänien
+2|Aus welchem Land kommt Samsung?|Südkorea|Japan|China|Taiwan
+2|Aus welchem Land kam Nokia?|Finnland|Schweden|Japan|Norwegen
+2|Aus welchem Land kommt die Kaffeemaschine Bialetti?|Italien|Spanien|Frankreich|Schweiz
+2|Welcher Milliardär kaufte 2022 Twitter?|Elon Musk|Jeff Bezos|Bill Gates|Mark Zuckerberg
+2|Welche App ist für 24-Stunden-Storys und den Geist im Logo bekannt?|Snapchat|TikTok|Telegram|Pinterest
+2|Zu welchem Konzern gehört WhatsApp?|Meta|Google|Apple|Microsoft
+2|Zu welchem Konzern gehört YouTube?|Google|Meta|Amazon|Microsoft
+2|Welcher Held rettet Prinzessin Zelda?|Link|Mario|Kirby|Samus
+2|In welchem Spiel landet man mit dem Schlachtbus auf einer Insel?|Fortnite|Minecraft|Roblox|Among Us
+2|In welchem Spiel sucht man Verräter auf einem Raumschiff?|Among Us|Fortnite|Fall Guys|Portal
+2|Welches Brettspiel dreht sich um einen Mord in einer Villa?|Cluedo|Risiko|Monopoly|Scotland Yard
+2|Welches Spiel dreht sich um die Eroberung der Welt mit Armeen?|Risiko|Cluedo|Halma|Carcassonne
+2|In welchem Spiel jagt man Mister X durch London?|Scotland Yard|Cluedo|Risiko|Das verrückte Labyrinth
+2|Welches Spiel stapelt und zieht Holzklötze aus einem Turm?|Jenga|Domino|Mikado|Halma
+2|Wie heisst das Spiel mit den dünnen Holzstäbchen, bei dem nichts wackeln darf?|Mikado|Jenga|Yatzy|Ludo
+2|Was braucht man für einen «Yatzy»?|Fünf gleiche Würfel|Vier Asse|Eine Strasse|Drei Paare
+2|Was bedeutet das Kürzel «BRB» im Chat?|Bin gleich zurück|Bitte ruf Bruno|Beste Reaktion bisher|Bald richtig böse
+2|Was bedeutet «YOLO»?|Man lebt nur einmal|Du bist spät dran|Ja oder lieber ohne|Jeder liebt Oliven
+2|Was bedeutet das Smiley-Kürzel ;-)?|Zwinkern|Weinen|Küssen|Staunen
+2|Welche Taste aktualisiert im Browser unter Windows die Seite?|F5|F1|F11|Esc
+2|Wie heisst der Tag nach Karfreitag?|Karsamstag|Ostermontag|Gründonnerstag|Palmsonntag
+2|Wie viele Tage vor Ostern beginnt mit Aschermittwoch die Fastenzeit?|46|30|40|12
+2|Wann feiert man in der Schweiz Muttertag?|Zweiter Sonntag im Mai|Erster Sonntag im Juni|Letzter Sonntag im April|Dritter Sonntag im März
+2|An welchem Tag kommt der Samichlaus?|6. Dezember|24. Dezember|1. Dezember|11. November
+2|Welches Sternzeichen ist das erste im Tierkreis?|Widder|Stier|Steinbock|Wassermann
+2|Welche Farbe trägt man in westlichen Ländern meist an Beerdigungen?|Schwarz|Weiss|Rot|Gelb
+2|Wie viele Karten hat ein Tarot-Deck?|78|52|36|108
+3|Wer entwarf das «kleine Schwarze»?|Coco Chanel|Christian Dior|Elsa Schiaparelli|Hubert de Givenchy
+3|Welche Londoner Designerin machte den Minirock berühmt?|Mary Quant|Vivienne Westwood|Twiggy|Coco Chanel
+3|Wer erfand die Barbie?|Ruth Handler|Margarete Steiff|Käthe Kruse|Barbara Millicent
+3|Nach wem ist der Teddybär benannt?|Theodore Roosevelt|Ted Kennedy|Edward VII.|Teddy Stauffer
+3|In welchem Jahr erschien das erste iPhone?|2007|2005|2009|2003
+3|In welchem Jahr ging Facebook online?|2004|2001|2006|2008
+3|Womit vergleicht man in Schweden das @-Zeichen?|Elefantenrüssel|Schnecke|Affenschwanz|Rollmops
+1|Welche Farbe hat ein Stoppschild?|Rot|Blau|Grün|Gelb
+2|Welche Farbe hat ein klassischer Smiley?|Gelb|Orange|Rot|Grün
+2|Aus welchem Land kommt H&M?|Schweden|Dänemark|Niederlande|Deutschland
+2|Aus welchem Land kommt Zara?|Spanien|Italien|Portugal|Frankreich
+2|Welche Farbe hat Pac-Man?|Gelb|Rot|Blau|Grün
+2|Welche Tastenkombination fügt unter Windows ein?|Ctrl + V|Ctrl + C|Ctrl + P|Ctrl + E
+2|Welche Tastenkombination markiert unter Windows alles?|Ctrl + A|Ctrl + M|Ctrl + S|Ctrl + F
+2|Welches Sternzeichen kommt nach dem Krebs?|Löwe|Zwillinge|Jungfrau|Stier
+3|Aus welchem Land kommt der Begriff «Hygge»?|Dänemark|Schweden|Finnland|Island
+1|Was zieht man über die Hände, wenn es kalt ist?|Handschuhe|Socken|Mütze|Schal
+1|Welche Zahl folgt auf 99?|100|101|98|90
+3|Welche Zahl ist die Antwort auf alles im «Anhalter durch die Galaxis»?|42|7|13|23
+3|Was heisst «Ikea-Effekt»?|Selbstgebautes gefällt mehr|Möbel werden teurer|Man verläuft sich|Alles sieht gleich aus
+3|Wie heisst die Angst vor Freitag dem Dreizehnten?|Paraskavedekatriaphobie|Triskaidekaphobie|Hexakosioihexekontahexaphobie|Coulrophobie
+3|Wovor fürchtet man sich bei Coulrophobie?|Vor Clowns|Vor Puppen|Vor Zügen|Vor Kürbissen
+3|Welches Unternehmen baute den Walkman?|Sony|Philips|Panasonic|Aiwa
+3|Welche Firma brachte 1972 mit «Pong» die Spielhalle in Fahrt?|Atari|Sega|Namco|Nintendo
+1|Welches Tier ist Hello Kitty dem Aussehen nach?|Katze|Hund|Hase|Maus
+1|Wie viele Stunden hat ein Tag?|24|12|20|48
+`);
+fragen('blitz','alltag',`
+2|Wie heisst das Brettspiel, bei dem man Strassen kauft und ins Gefängnis muss?|Monopoly
+2|Bei welchem Brettspiel legt man Buchstaben zu Wörtern?|Scrabble
+2|Welches Online-Lexikon darf jeder bearbeiten?|Wikipedia
+1|Welches Gerät wäscht das Geschirr?|Geschirrspüler
+2|Welches Möbelhaus verkauft das Regal Billy?|Ikea
+2|Welcher dänische Baustein tut an nackten Füssen weh?|Lego
+2|Welche Suchmaschine wurde zum Verb?|Google
+2|Wie heisst die virtuelle Assistentin von Amazon?|Alexa
+2|Wie heisst die Sprachassistentin von Apple?|Siri
+2|Welches Würfelspiel kennt «Grosse Strasse» und «Full House»?|Yatzy
+2|Wie heisst das Kartenlegen gegen sich selbst?|Patience
+2|Welcher Feiertag erinnert in den USA am 4. Juli an die Freiheit?|Unabhängigkeitstag
+1|Welche Farbe hat das Feuerwehrauto?|Rot
+`);
+fragen('echt','alltag',`
+n|Die Tastatur QWERTZ ist nach dem Alphabet geordnet.|Die Anordnung stammt von frühen Schreibmaschinen.
+j|Nintendo stellte ursprünglich Spielkarten her.|Die Firma gibt es seit 1889, Videospiele kamen erst viel später.
+j|Der Playmobil-Mann hat keine Nase.|Der Erfinder orientierte sich an Kinderzeichnungen.
+n|Der 24. Dezember ist in der ganzen Schweiz ein gesetzlicher Feiertag.|Feiertag ist der 25. Dezember.
+`);
+fragen('bluff','alltag',`
+Wofür wurde der hohe Absatz ursprünglich getragen?|Zum Reiten|Zum Tanzen;Gegen Ratten;Zum Traubenstampfen;Gegen Hochwasser|Persische Reiter hielten sich damit besser im Steigbügel.
+Was wollte Spencer Silver erfinden, als der Leim der Post-its entstand?|Einen besonders starken Kleber|Einen Radiergummi;Einen Lack für Schiffe;Einen Fliegenfänger;Eine Zahnfüllung|Es klebte kaum. Ein Kollege nutzte ihn dann für Buchzeichen im Gesangbuch.
+Als was wurde das Mundwasser Listerine früher auch angepriesen?|Als Bodenreiniger|Als Haarwuchsmittel;Als Salatsauce;Als Frostschutz;Als Parfüm|Es war ursprünglich ein Desinfektionsmittel für Operationen.
+Womit wollte Graham Bell Anrufe am Telefon beantworten?|Ahoi|Achtung;Wer da;Guten Tag;Hurra|Durchgesetzt hat sich Edisons «Hello».
+Welches Spielzeug wurde von einem Ingenieur mit einer heruntergefallenen Feder erfunden?|Slinky|Jo-Jo;Frisbee;Hula-Hoop;Zauberwürfel|1943 purzelte sie elegant vom Regal und die Idee war da.
+`);
+fragen('bust','alltag',`
+Wie viele Züge reichen höchstens, um jeden Zauberwürfel zu lösen?|20|Züge|2|Mathematiker nennen das Gottes Zahl.
+Wie viele Steine hat ein Dominospiel mit den Augen null bis sechs?|28|Steine|1.6|Jede Kombination kommt genau einmal vor.
+Wie viele Felder hat das Monopoly-Spielbrett?|40|Felder|1.4|Am häufigsten landet man im Gefängnis.
+Wie viele Tasten hat eine Standardtastatur mit Zahlenblock ungefähr?|105|Tasten|1.5|Die amerikanische hat meist eine weniger.
+Wie viele Kilo Abfall verursacht eine Person in der Schweiz im Jahr ungefähr?|670|Kilogramm|1.8|Rund die Hälfte davon wird wiederverwertet.
 `);

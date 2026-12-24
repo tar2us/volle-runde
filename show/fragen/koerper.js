@@ -1,4 +1,4 @@
-quizPaket('koerper',`
+fragen('quiz','koerper',`
 1|Wie viele Zähne hat ein vollständiges Erwachsenengebiss mit Weisheitszähnen?|32|28|24|36
 1|Welches Organ pumpt das Blut?|Herz|Lunge|Leber|Niere
 1|Womit atmen wir?|Mit der Lunge|Mit der Leber|Mit dem Magen|Mit der Milz
@@ -61,4 +61,95 @@ quizPaket('koerper',`
 3|Welcher Schweizer erfand den Tintenklecks-Test?|Hermann Rorschach|Carl Gustav Jung|Jean Piaget|Eugen Bleuler
 3|Welche Krankheit wurde 1980 von der WHO für ausgerottet erklärt?|Pocken|Masern|Tuberkulose|Kinderlähmung
 3|Wem gelang 1967 in Kapstadt die erste Herztransplantation von Mensch zu Mensch?|Christiaan Barnard|René Favaloro|Åke Senning|Ferdinand Sauerbruch
+1|Wie viele Augen hat ein Mensch?|Zwei|Eins|Drei|Vier
+1|Womit schmecken wir?|Mit der Zunge|Mit den Ohren|Mit den Augen|Mit den Händen
+1|Wo wachsen Fingernägel?|An den Fingern|An den Ohren|An der Nase|Am Ellbogen
+1|Womit putzt man die Zähne?|Mit einer Zahnbürste|Mit einem Kamm|Mit einem Schwamm|Mit einer Feile
+1|Wo sitzt das Gehirn?|Im Kopf|Im Bauch|In der Brust|Im Knie
+1|Wie heisst der Arzt für die Zähne?|Zahnarzt|Hautarzt|Tierarzt|Augenarzt
+1|Welcher Finger ist der dickste und steht seitlich ab?|Daumen|Zeigefinger|Ringfinger|Mittelfinger
+1|Wie nennt man das Gelenk zwischen Ober- und Unterarm?|Ellbogen|Schulter|Handgelenk|Knie
+1|Was läuft oft bei einer Erkältung?|Die Nase|Das Ohr|Der Daumen|Die Schulter
+2|Welche Seite des Körpers steuert die linke Hirnhälfte vor allem?|Die rechte|Die linke|Beide gleich|Nur den Kopf
+2|Auf welcher Körperseite liegt die Leber hauptsächlich?|Rechts|Links|In der Mitte hinten|Im Becken
+2|Wie viele Schläge pro Minute gelten in Ruhe bei Erwachsenen als normal?|60 bis 100|20 bis 40|120 bis 160|180 bis 220
+2|Wie warm ist der Körper normalerweise etwa?|37 Grad|35 Grad|39 Grad|40 Grad
+2|Wie viele Milchzähne hat ein vollständiges Kindergebiss?|20|16|24|28
+2|Wie viele Rippenpaare haben die meisten Menschen?|Zwölf|Zehn|Vierzehn|Acht
+2|Welche Zellen im Blut wehren Krankheiten ab?|Weisse Blutkörperchen|Rote Blutkörperchen|Blutplättchen|Fettzellen
+2|Was sorgt dafür, dass eine Wunde aufhört zu bluten?|Blutplättchen|Magensäure|Speichel|Nervenzellen
+2|Was ist das härteste Material im menschlichen Körper?|Zahnschmelz|Knochen|Knorpel|Fingernagel
+2|Was gibt Haut und Haaren die Farbe?|Melanin|Keratin|Insulin|Kollagen
+2|Welcher Mineralstoff ist besonders wichtig für die Knochen?|Kalzium|Eisen|Jod|Kupfer
+2|Welcher Mineralstoff steckt im roten Blutfarbstoff?|Eisen|Kalzium|Zink|Magnesium
+2|Was fehlt dem Körper bei Diabetes Typ 1?|Insulin|Adrenalin|Hämoglobin|Vitamin C
+2|Was löst Heuschnupfen aus?|Pollen|Viren|Bakterien|Kälte
+2|Wogegen helfen Antibiotika?|Bakterien|Viren|Allergien|Heimweh
+2|Was gähnt ein Mensch besonders leicht nach?|Das Gähnen anderer|Ein Niesen|Ein Lachen|Ein Husten
+2|Wo befindet sich der Meniskus?|Im Knie|In der Schulter|Im Ohr|Im Handgelenk
+2|Wo findet man die Bandscheiben?|Zwischen den Wirbeln|Im Knie|In der Hüfte|Im Kiefer
+2|Was ist ein Hexenschuss?|Plötzlicher Schmerz im Rücken|Eine Verbrennung|Ein Nasenbluten|Ein Schlaganfall
+2|Was passiert beim Schluckauf?|Das Zwerchfell zuckt|Der Magen dreht sich|Die Lunge verklebt|Das Herz stolpert
+2|Welcher Sinn sitzt im Innenohr, neben dem Hören?|Gleichgewicht|Geschmack|Tastsinn|Geruch
+2|Wie nennt man Weitergabe von Eigenschaften durch Gene?|Vererbung|Verdauung|Impfung|Ansteckung
+2|Was messen die zwei Zahlen wie 120 zu 80?|Blutdruck|Blutzucker|Puls|Sauerstoff
+2|Wie nennt man es, wenn jemand schlafend herumläuft?|Schlafwandeln|Schlafkoma|Tagträumen|Hypnose
+2|Welche Angst meint «Akrophobie»?|Höhenangst|Flugangst vor Vögeln|Platzangst|Angst vor Wasser
+3|Wie heisst der Muskel, mit dem wir vor allem atmen?|Zwerchfell|Bizeps|Trapezmuskel|Schneidermuskel
+3|Wie heisst die Stammzellen-Spende gegen Leukämie umgangssprachlich?|Knochenmarkspende|Plasmaspende|Nierenspende|Hautspende
+3|Wie nennt man die starke Verkleinerung der Pupille bei Licht?|Pupillenreflex|Lidschluss|Schielen|Star
+3|Was trübt sich beim Grauen Star?|Die Linse|Die Netzhaut|Die Iris|Der Glaskörper
+3|Wie lang ist die Schwangerschaft beim Menschen, ab letzter Periode gerechnet?|40 Wochen|36 Wochen|44 Wochen|32 Wochen
+3|Was untersucht ein Urologe?|Harnwege|Gehirn|Blut|Lunge
+3|Welches Experiment von Stanley Milgram ist berühmt?|Eines zum Gehorsam|Eines zum Schlaf|Eines mit Marshmallows|Eines mit Hunden
+3|Welches Süsse mussten Kinder in einem Stanford-Test liegen lassen?|Marshmallow|Gummibärchen|Schokolade|Lutscher
+3|Wie heisst die Neigung, nur Bestätigendes wahrzunehmen?|Bestätigungsfehler|Rückschaufehler|Halo-Effekt|Ankereffekt
+2|Welche Farbe können Menschen mit Farbsehschwäche oft schlecht von Rot unterscheiden?|Grün|Blau|Weiss|Schwarz
+3|Welcher Nerv wird beim Karpaltunnelsyndrom eingeklemmt?|Mittelarmnerv|Ischiasnerv|Sehnerv|Trigeminus
+3|Welcher Nerv zieht vom Rücken bis ins Bein und tut oft weh?|Ischiasnerv|Vagusnerv|Sehnerv|Ellennerv
+3|Welche Zellen der Netzhaut erkennen Farben?|Zapfen|Stäbchen|Ganglien|Thrombozyten
+3|Wie heisst die Herzkammer-Untersuchung per Strommessung kurz?|EKG|EEG|MRT|CT
+3|Was misst ein EEG?|Hirnströme|Herzströme|Blutzucker|Lungenvolumen
+3|Welches Hormon nennt man auch Kuschelhormon?|Oxytocin|Cortisol|Adrenalin|Thyroxin
+3|Welches gilt als wichtiges Stresshormon neben Adrenalin?|Cortisol|Oxytocin|Melatonin|Insulin
+3|Welcher Halswirbel trägt den Kopf und heisst wie ein Titan?|Atlas|Prometheus|Kronos|Hyperion
+`);
+fragen('blitz','koerper',`
+2|Welches Organ filtert das Blut und bildet den Urin?|Niere
+2|Welches kleine Anhängsel am Blinddarm wird oft herausoperiert?|Wurmfortsatz
+2|Wie heisst der Knochenkorb, der Herz und Lunge schützt?|Brustkorb
+1|Wo sitzt der Kehlkopf?|Hals
+2|Welches Gelenk verbindet Ober- und Unterschenkel?|Knie
+2|Welche Krankheit macht rote, juckende Pünktchen und heisst auch Varizellen?|Windpocken
+2|Wie heisst die Röhre, durch die das Essen in den Magen rutscht?|Speiseröhre
+2|Wie heisst die Erinnerung aus der Nacht, wenn sie schrecklich war?|Albtraum
+2|Wie nennt man jemanden, der mit links schreibt?|Linkshänder
+2|Welcher Körperteil heisst auf Lateinisch «Cor»?|Herz
+3|Wie heisst die Fachperson, die Medikamente verkauft und oft auch mischt?|Apotheker
+`);
+fragen('echt','koerper',`
+n|Vom Knacken mit den Fingern bekommt man Arthrose.|Studien fanden keinen Zusammenhang. Es knacken Gasblasen in der Gelenkflüssigkeit.
+j|Ein Arzt knackte jahrzehntelang nur mit einer Hand, um das Arthrose-Gerücht zu prüfen.|Donald Unger tat es gut 60 Jahre lang und bekam dafür den Ig-Nobelpreis.
+j|Am Morgen ist man etwas grösser als am Abend.|Tagsüber werden die Bandscheiben zusammengedrückt, das macht etwa einen Zentimeter.
+n|Zucker macht Kinder nachweislich zappelig.|Blindstudien fanden keinen Effekt. Eltern sehen ihn, weil sie ihn erwarten.
+j|Gähnen kann ansteckend sein, wenn man nur darüber liest.|Habt ihr gerade gegähnt?
+n|Kalt und nass werden allein löst eine Erkältung aus.|Dafür braucht es Viren. Kälte kann die Abwehr höchstens schwächen.
+n|Auf der Zunge gibt es für jeden Geschmack eine eigene Zone.|Alle Bereiche mit Geschmacksknospen erkennen alle Geschmäcker.
+j|Ein Mensch hat etwa so viele Haarfollikel pro Fläche wie ein Schimpanse.|Unsere Haare sind nur viel feiner und kürzer.
+j|Babys haben mehr Knochen als Erwachsene.|Rund 300 sind es zuerst, viele wachsen später zusammen.
+`);
+fragen('bust','koerper',`
+Wie oft schlägt ein Herz an einem Tag ungefähr?|100000|Schläge|1.8|Bei rund 70 Schlägen pro Minute.
+Wie viele Liter Blut hat ein Erwachsener ungefähr?|5|Liter|1.6|Das sind rund sieben bis acht Prozent des Körpergewichts.
+Wie schwer ist das Gehirn eines Erwachsenen ungefähr?|1350|Gramm|1.4|Es verbraucht rund ein Fünftel unserer Energie.
+Wie lang ist der Dünndarm eines Erwachsenen ungefähr?|6|Meter|1.7|Gemessen ohne Muskelspannung. Im lebenden Körper ist er kürzer.
+Wie viele Haare hat ein Mensch durchschnittlich auf dem Kopf?|100000|Haare|2|Blonde haben meist etwas mehr, Rothaarige weniger.
+Wie viele Haare verliert man pro Tag normalerweise höchstens?|100|Haare|2|Keine Panik also beim Blick in die Bürste.
+Wie viele Milliarden Nervenzellen hat das Gehirn ungefähr?|86|Milliarden|1.8|Lange sagte man 100, bis jemand richtig zählte.
+Wie viele Mal atmet ein Erwachsener in Ruhe pro Minute ungefähr?|14|Atemzüge|1.7|Das sind rund 20’000 am Tag.
+`);
+fragen('bluff','koerper',`
+Was liess sich der Mediziner Barry Marshall schmecken, um seine Theorie zu beweisen?|Eine Bakterienbrühe|Rohe Schnecken;Einen Liter Essig;Zehn rohe Eier;Alten Käse|Er bekam eine Magenentzündung und später den Nobelpreis.
+Was fehlt manchen Menschen vollständig, was «Aphantasie» heisst?|Bilder im Kopf|Angst;Heimweh;Hunger;Musikgehör|Auf «Stell dir einen Apfel vor» sehen sie nichts.
+Was taten Zuschauer in einem berühmten Versuch nicht, während sie Ballwürfe zählten?|Einen Gorilla bemerken|Atmen;Sich an Farben erinnern;Stillsitzen;Blinzeln|Rund die Hälfte übersah die Person im Affenkostüm.
 `);

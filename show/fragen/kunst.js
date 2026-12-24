@@ -1,4 +1,4 @@
-quizPaket('kunst',`
+fragen('quiz','kunst',`
 1|Wer malte die «Mona Lisa»?|Leonardo da Vinci|Michelangelo|Raffael|Pablo Picasso
 1|Wer verlor im Märchen einen Schuh?|Aschenputtel|Dornröschen|Rapunzel|Rotkäppchen
 1|Wen besucht Rotkäppchen?|Die Grossmutter|Die Tante|Die Lehrerin|Die Hexe
@@ -73,4 +73,138 @@ quizPaket('kunst',`
 3|Aus welcher Sprache stammt das Wort «Tsunami»?|Japanisch|Hawaiianisch|Malaiisch|Chinesisch
 3|Aus welcher Sprache stammt das Wort «Roboter» ursprünglich?|Tschechisch|Russisch|Englisch|Ungarisch
 3|Was bezeichnet ein Euphemismus?|Beschönigung|Übertreibung|Verkleinerung|Wiederholung
+1|Welches Tier frisst die sieben Geisslein?|Wolf|Bär|Fuchs|Löwe
+1|Woraus ist das Haus der Hexe bei «Hänsel und Gretel»?|Lebkuchen|Holz|Eis|Stroh
+1|Wessen Haar ist im Turm so lang?|Rapunzel|Dornröschen|Schneewittchen|Gretel
+1|Wer spinnt Stroh zu Gold?|Rumpelstilzchen|Rübezahl|Frau Holle|Der Däumling
+1|Wer schüttelt die Betten, damit es schneit?|Frau Holle|Die Schneekönigin|Rapunzel|Die Zahnfee
+1|Womit malt man auf einer Leinwand?|Pinsel|Hammer|Löffel|Schere
+1|Welche Farbe entsteht aus Schwarz und Weiss?|Grau|Braun|Blau|Beige
+1|Wer schrieb Märchen auf und hiess Jacob und Wilhelm?|Brüder Grimm|Brüder Wright|Brüder Löwenherz|Brüder Marx
+1|Was ist das Gegenteil von «hell»?|Dunkel|Laut|Kalt|Leer
+1|Wie nennt man jemanden, der Bücher schreibt?|Autorin|Bildhauerin|Dirigentin|Kuratorin
+1|Wie heisst der kleine Raupenheld aus dem Kinderbuch?|Raupe Nimmersatt|Raupe Rudi|Raupe Vielfrass|Raupe Flick
+2|Wer schrieb «Pippi Langstrumpf»?|Astrid Lindgren|Johanna Spyri|Enid Blyton|Selma Lagerlöf
+2|Wer schrieb «Die Schatzinsel»?|Robert Louis Stevenson|Daniel Defoe|Jules Verne|Mark Twain
+2|Wer schrieb «Robinson Crusoe»?|Daniel Defoe|Jonathan Swift|Robert Louis Stevenson|Herman Melville
+2|Wer schrieb «Gullivers Reisen»?|Jonathan Swift|Daniel Defoe|Lewis Carroll|Charles Dickens
+2|Wer schrieb «Tom Sawyer»?|Mark Twain|Jack London|Karl May|Charles Dickens
+2|Wer schrieb «Oliver Twist»?|Charles Dickens|Mark Twain|Oscar Wilde|Rudyard Kipling
+2|Wer schrieb «Alice im Wunderland»?|Lewis Carroll|Roald Dahl|J. M. Barrie|A. A. Milne
+2|Wer schrieb «Das Dschungelbuch»?|Rudyard Kipling|Edgar Rice Burroughs|Jack London|Lewis Carroll
+2|Wer schrieb «Charlie und die Schokoladenfabrik»?|Roald Dahl|Lewis Carroll|Michael Ende|Dr. Seuss
+2|Wer schrieb «Winnetou»?|Karl May|James Fenimore Cooper|Jack London|Jules Verne
+2|Wer schrieb «Die Biene Maja»?|Waldemar Bonsels|Erich Kästner|Wilhelm Busch|Otfried Preussler
+2|Wer schrieb und zeichnete «Max und Moritz»?|Wilhelm Busch|Heinrich Hoffmann|Janosch|Erich Kästner
+2|Wer schrieb «Das Parfum»?|Patrick Süskind|Bernhard Schlink|Daniel Kehlmann|Günter Grass
+2|Wer schrieb «Der Vorleser»?|Bernhard Schlink|Patrick Süskind|Siegfried Lenz|Martin Walser
+2|Wer schrieb «Die Blechtrommel»?|Günter Grass|Heinrich Böll|Siegfried Lenz|Thomas Mann
+2|Wer schrieb «Nathan der Weise»?|Gotthold Ephraim Lessing|Friedrich Schiller|Heinrich von Kleist|Georg Büchner
+2|Wer schrieb «Die Räuber»?|Friedrich Schiller|Johann Wolfgang von Goethe|Heinrich von Kleist|Gotthold Ephraim Lessing
+2|Wer schrieb «Die Physiker»?|Friedrich Dürrenmatt|Max Frisch|Bertolt Brecht|Robert Musil
+2|Wer schrieb «Andorra»?|Max Frisch|Friedrich Dürrenmatt|Urs Widmer|Adolf Muschg
+2|Wer schrieb «Die Dreigroschenoper» mit Kurt Weill?|Bertolt Brecht|Erich Kästner|Kurt Tucholsky|Carl Zuckmayer
+2|Wer schrieb «Der Name der Rose»?|Umberto Eco|Italo Calvino|Dan Brown|Ken Follett
+2|Wer schrieb «Sakrileg» um den Da-Vinci-Code?|Dan Brown|John Grisham|Ken Follett|Tom Clancy
+2|Wer schrieb «Die Säulen der Erde»?|Ken Follett|Noah Gordon|Umberto Eco|Bernard Cornwell
+2|Wer schrieb «Der Alchimist»?|Paulo Coelho|Isabel Allende|Gabriel García Márquez|Mario Vargas Llosa
+2|Wer schrieb «Der alte Mann und das Meer»?|Ernest Hemingway|John Steinbeck|William Faulkner|Herman Melville
+2|Wer schrieb «Schöne neue Welt»?|Aldous Huxley|George Orwell|Ray Bradbury|H. G. Wells
+2|Wer schrieb «Der Rabe» und Gruselgeschichten?|Edgar Allan Poe|H. P. Lovecraft|Bram Stoker|Nathaniel Hawthorne
+2|Welcher Schweizer Autor erfand Johann Friedrich von Allmen?|Martin Suter|Peter Stamm|Charles Lewinsky|Joël Dicker
+2|Welches Wesen ist halb Mensch, halb Pferd?|Zentaur|Minotaurus|Satyr|Greif
+2|Welches Wesen hat einen Menschenkörper und einen Stierkopf?|Minotaurus|Zentaur|Zyklop|Harpyie
+2|Wie viele Augen hat ein Zyklop?|Eins|Zwei|Drei|Hundert
+2|Welcher Held musste zwölf Arbeiten erledigen?|Herakles|Achilles|Odysseus|Theseus
+2|Welcher Held irrte zehn Jahre nach Hause, nach Ithaka?|Odysseus|Achilles|Jason|Aeneas
+2|Wer brachte den Menschen das Feuer?|Prometheus|Hermes|Zeus|Atlas
+2|Was öffnete Pandora?|Eine Büchse|Ein Tor|Ein Fass|Einen Brief
+2|Wie heisst der römische Göttervater?|Jupiter|Mars|Neptun|Saturn
+2|Wie heisst der römische Kriegsgott?|Mars|Merkur|Vulcanus|Pluto
+2|Welcher nordische Gott ist für List und Streiche bekannt?|Loki|Thor|Odin|Balder
+2|Welcher nordische Gott gab ein Auge für Weisheit her?|Odin|Thor|Loki|Tyr
+2|Welches Schwert zog König Artus aus dem Stein?|Excalibur|Balmung|Durendal|Andúril
+2|Welcher Zauberer hilft König Artus?|Merlin|Gandalf|Catweazle|Faust
+2|Was suchten die Ritter der Tafelrunde?|Den Heiligen Gral|Das Goldene Vlies|Den Stein der Weisen|Das Bernsteinzimmer
+2|Welche Stadt baute laut Legende ein Zwillingspaar, von einer Wölfin gesäugt?|Rom|Athen|Troja|Karthago
+2|Wer malte Seerosen in Giverny?|Claude Monet|Édouard Manet|Auguste Renoir|Edgar Degas
+2|Wer malte vor allem Balletttänzerinnen?|Edgar Degas|Claude Monet|Paul Cézanne|Georges Seurat
+2|Welche Kunstrichtung prägte Picasso mit eckigen Formen?|Kubismus|Barock|Romantik|Pop-Art
+2|Welcher Bildhauer schuf den «Denker»?|Auguste Rodin|Michelangelo|Alberto Giacometti|Constantin Brâncuși
+2|Welcher Architekt baute die Sagrada Família?|Antoni Gaudí|Le Corbusier|Frank Lloyd Wright|Oscar Niemeyer
+2|Welcher Künstler verhüllte 1995 den Reichstag?|Christo|Banksy|Joseph Beuys|Jeff Koons
+2|Welche Japanerin malt überall Punkte?|Yayoi Kusama|Yoko Ono|Marie Kondo|Hokusai
+2|Welcher Japaner schuf «Die grosse Welle»?|Hokusai|Hiroshige|Kusama|Murakami
+2|Was heisst «Alea iacta est»?|Der Würfel ist gefallen|Der Weg ist das Ziel|Wissen ist Macht|Die Zeit vergeht
+2|Was heisst «Cogito, ergo sum»?|Ich denke, also bin ich|Ich kam und siegte|Irren ist menschlich|Im Wein liegt Wahrheit
+2|Was heisst «In vino veritas»?|Im Wein liegt Wahrheit|Wein macht müde|Nutze den Tag|Ohne Wein kein Leben
+2|Was ist ein Homonym wie «Bank»?|Gleich, aber andere Bedeutung|Ein Wort ohne Vokale|Ein Fremdwort|Ein erfundener Name
+2|Was ist eine Alliteration?|Gleiche Anfangslaute|Gleiche Endungen|Ein Vergleich|Eine Frage
+2|Was bezeichnet «Déjà-vu» wörtlich?|Schon gesehen|Nie gehört|Noch nicht da|Gut geträumt
+2|Was heisst das englische Wort «gift»?|Geschenk|Gift|Mitgift|Heilmittel
+2|Was heisst «become» auf Deutsch?|Werden|Bekommen|Kommen|Beginnen
+2|Was heisst «Schmetterling» auf Englisch?|Butterfly|Dragonfly|Firefly|Ladybird
+2|Was heisst «Danke» auf Spanisch?|Gracias|Grazie|Obrigado|Merci
+2|Was heisst «Danke» auf Portugiesisch, wenn ein Mann spricht?|Obrigado|Gracias|Grazie|Efcharistó
+2|Was heisst «Guten Tag» auf Italienisch?|Buongiorno|Bonjour|Buenos días|Bom dia
+2|Was heisst «Prost» auf Schwedisch?|Skål|Salute|Na zdrowie|Yamas
+3|Aus welcher Sprache stammt «Schadenfreude» im Englischen?|Deutsch|Niederländisch|Jiddisch|Dänisch
+3|Aus welcher Sprache stammt das Wort «Sauna»?|Finnisch|Schwedisch|Russisch|Estnisch
+3|Aus welcher Sprache stammt das Wort «Joghurt»?|Türkisch|Griechisch|Bulgarisch|Arabisch
+3|Aus welcher Sprache stammt das Wort «Kindergarten» in den USA?|Deutsch|Englisch|Niederländisch|Schwedisch
+3|Wie heisst die Kunstsprache von Ludwik Zamenhof?|Esperanto|Volapük|Interlingua|Klingonisch
+3|Wer schrieb «Die Göttliche Komödie»?|Dante Alighieri|Giovanni Boccaccio|Francesco Petrarca|Niccolò Machiavelli
+3|Wer schrieb «Der Fürst»?|Niccolò Machiavelli|Dante Alighieri|Baldassare Castiglione|Thomas Morus
+3|Wer schrieb «Madame Bovary»?|Gustave Flaubert|Émile Zola|Honoré de Balzac|Victor Hugo
+3|Wer schrieb «Les Misérables»?|Victor Hugo|Alexandre Dumas|Émile Zola|Stendhal
+3|Wer schrieb «Die drei Musketiere»?|Alexandre Dumas|Victor Hugo|Jules Verne|Honoré de Balzac
+3|Wer schrieb «Der Fremde»?|Albert Camus|Jean-Paul Sartre|André Gide|Marcel Proust
+3|Wer schrieb «Schachnovelle»?|Stefan Zweig|Arthur Schnitzler|Joseph Roth|Franz Werfel
+3|Wer schrieb «Buddenbrooks»?|Thomas Mann|Heinrich Mann|Theodor Fontane|Hermann Hesse
+3|Wer schrieb «Effi Briest»?|Theodor Fontane|Theodor Storm|Thomas Mann|Gerhart Hauptmann
+3|Wer malte «Der Wanderer über dem Nebelmeer»?|Caspar David Friedrich|Carl Spitzweg|Philipp Otto Runge|William Turner
+3|Wer malte «Der arme Poet»?|Carl Spitzweg|Caspar David Friedrich|Wilhelm Leibl|Adolph Menzel
+3|Wer malte den «Garten der Lüste»?|Hieronymus Bosch|Pieter Bruegel der Ältere|Albrecht Dürer|Lucas Cranach
+3|Wer zeichnete 1502 einen berühmten Feldhasen?|Albrecht Dürer|Hans Holbein|Lucas Cranach|Leonardo da Vinci
+3|Welcher Schweizer malte den «Holzfäller» und den «Niesen»?|Ferdinand Hodler|Albert Anker|Giovanni Segantini|Félix Vallotton
+3|Welcher Schweizer malte Kinder in Ins, etwa beim «Schulspaziergang»?|Albert Anker|Ferdinand Hodler|Arnold Böcklin|Cuno Amiet
+3|Welcher Basler malte die «Toteninsel»?|Arnold Böcklin|Hans Holbein|Ernst Beyeler|Jean Tinguely
+2|Wer malte «Das letzte Abendmahl» in Mailand?|Leonardo da Vinci|Michelangelo|Tintoretto|Giotto
+`);
+fragen('blitz','kunst',`
+2|Welcher dichtende Haudegen aus einem Stück von Rostand hat eine riesige Nase?|Cyrano de Bergerac
+2|Wie heisst die Strophe mit fünf Zeilen, die oft mit «Es war mal ein Mann aus …» beginnt?|Limerick
+2|Welcher Wal jagt Kapitän Ahab?|Moby Dick
+3|Welcher Spanier kämpfte im Roman gegen Windmühlen?|Don Quijote
+1|Welche Holzpuppe wollte ein richtiger Junge werden?|Pinocchio
+2|Welcher Junge will nie erwachsen werden und fliegt nach Nimmerland?|Peter Pan
+2|Welcher Detektiv trägt laut Klischee eine Deerstalker-Mütze?|Sherlock Holmes
+2|Welcher Gallier fiel als Kind in den Zaubertrank?|Obelix
+2|Welcher Cowboy schiesst schneller als sein Schatten?|Lucky Luke
+2|Welcher Reporter reist mit dem Hund Struppi?|Tim
+2|Wie heisst das japanische Papierfalten?|Origami
+2|Wie heisst ein Bild aus vielen kleinen Steinchen?|Mosaik
+3|Wie heisst ein dreiteiliges Altarbild?|Triptychon
+3|Wie heisst ein Gedicht aus 14 Zeilen, das Shakespeare liebte?|Sonett
+`);
+fragen('echt','kunst',`
+j|Van Gogh verkaufte zu Lebzeiten nur sehr wenige Bilder.|Sicher belegt ist vor allem «Der rote Weingarten».
+j|Die «Mona Lisa» wurde 1911 aus dem Louvre gestohlen.|Der Handwerker Vincenzo Peruggia versteckte sie zwei Jahre in seiner Wohnung.
+n|Van Gogh schnitt sich beide Ohren ab.|Es war nur das linke, je nach Quelle ganz oder teilweise.
+j|Die «Mona Lisa» hat praktisch keine sichtbaren Augenbrauen.|Eine Analyse fand Hinweise, dass sie früher welche hatte.
+j|Agatha Christie verschwand 1926 selbst für elf Tage.|Sie wurde in einem Hotel gefunden und erklärte es nie.
+`);
+fragen('bluff','kunst',`
+Was klebte Maurizio Cattelan 2019 als Kunst an die Wand?|Eine Banane|Einen Fisch;Eine Banknote;Ein Schnitzel;Eine Zahnbürste|2024 wurde eine Ausgabe für 6,2 Millionen Dollar versteigert.
+Was frass laut John Steinbeck einen Teil von «Von Mäusen und Menschen»?|Sein Hund|Seine Mäuse;Seine Ziege;Sein Papagei;Ein Bär|Steinbeck musste die Arbeit von rund zwei Monaten neu schreiben.
+Was soll Picassos erstes Wort bedeutet haben?|Bleistift|Brot;Taube;Stier;Mama|Lápiz ist Spanisch für Bleistift.
+Was hängte das New Yorker MoMA 1961 aus Versehen 47 Tage lang falsch auf?|Ein Bild auf dem Kopf|Einen Teppich als Gemälde;Zwei Fälschungen;Den Feuerlöscherplan;Eine leere Leinwand|Es war «Le Bateau» von Matisse, gemerkt hat es eine Besucherin.
+Was tat der Autor Victor Hugo, um nicht auszugehen und endlich zu schreiben?|Er schloss seine Kleider weg|Er rasierte sich den Kopf;Er nagelte die Tür zu;Er schrieb im Keller;Er verkaufte seine Schuhe|So wurde «Der Glöckner von Notre-Dame» rechtzeitig fertig.
+`);
+fragen('bust','kunst',`
+Wie hoch ist Michelangelos David?|517|Zentimeter|1.5|Der Sockel ist dabei nicht mitgezählt.
+Wie hoch ist die «Mona Lisa»?|77|Zentimeter|1.6|Viele sind im Louvre überrascht, wie klein sie ist.
+Wie viele Theaterstücke schrieb Shakespeare ungefähr?|37|Stücke|1.5|Je nach Zählung sind es 36 bis 39.
+Wie viele Buchstaben hat das griechische Alphabet?|24|Buchstaben|1.3|Vom Alpha bis zum Omega.
+Wie viele Jahre baut man schon an der Sagrada Família, Stand 2024?|142|Jahre|1.3|Baubeginn war 1882.
 `);

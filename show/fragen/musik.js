@@ -1,4 +1,4 @@
-quizPaket('musik',`
+fragen('quiz','musik',`
 1|Wie viele Saiten hat eine normale Gitarre?|Sechs|Vier|Acht|Zwölf
 1|Welches Instrument hat schwarze und weisse Tasten?|Klavier|Trompete|Geige|Harfe
 1|Wer war der «King of Pop»?|Michael Jackson|Elvis Presley|Prince|Freddie Mercury
@@ -77,4 +77,111 @@ quizPaket('musik',`
 3|Welches Instrument spielte Miles Davis?|Trompete|Saxofon|Klavier|Kontrabass
 3|Welches Instrument machte John Coltrane berühmt?|Saxofon|Trompete|Posaune|Klavier
 3|Wer gründete das Montreux Jazz Festival mit?|Claude Nobs|DJ Bobo|Quincy Jones|George Gruntz
+1|Welches Instrument spielt man mit einem Bogen?|Geige|Flöte|Klavier|Trommel
+1|Welches Instrument bläst man?|Blockflöte|Geige|Harfe|Pauke
+1|Welche Tonsilbe kommt nach «Do, Re»?|Mi|Fa|So|La
+1|Wie nennt man eine Gruppe, die zusammen singt?|Chor|Jury|Staffel|Truppe
+1|Welches Lied singt man am Geburtstag?|Happy Birthday|Jingle Bells|O Tannenbaum|La Paloma
+1|Wie heisst die gemeinsame Hymne eines Landes?|Nationalhymne|Volksoper|Landeswalzer|Staatsballade
+1|Womit zupft man oft eine Gitarre?|Plektrum|Bogen|Stimmgabel|Pedal
+1|Welches Lied handelt von einem Rentier mit roter Nase?|Rudolph|Frosty|Let It Snow|Feliz Navidad
+2|Wer singt jedes Jahr «All I Want for Christmas Is You»?|Mariah Carey|Whitney Houston|Céline Dion|Kelly Clarkson
+2|Welches Duo sang «Last Christmas»?|Wham!|Pet Shop Boys|Erasure|Modern Talking
+2|Wer sang mit Andrew Ridgeley bei Wham!?|George Michael|Rick Astley|Boy George|Simon Le Bon
+2|Wer sang «Never Gonna Give You Up»?|Rick Astley|George Michael|Jason Donovan|Paul Young
+2|Wer sang «My Heart Will Go On»?|Céline Dion|Mariah Carey|Barbra Streisand|Shania Twain
+2|Wer sang «I Will Always Love You» in «Bodyguard»?|Whitney Houston|Dolly Parton|Mariah Carey|Toni Braxton
+2|Wer schrieb «I Will Always Love You» ursprünglich?|Dolly Parton|Whitney Houston|Carole King|Loretta Lynn
+2|Wer sang «Billie Jean»?|Michael Jackson|Prince|Stevie Wonder|Lionel Richie
+2|Wer sang «Hallelujah» im Original?|Leonard Cohen|Jeff Buckley|Bob Dylan|Rufus Wainwright
+2|Wer sang «What a Wonderful World»?|Louis Armstrong|Ray Charles|Nat King Cole|Frank Sinatra
+2|Wer sang «My Way» auf Englisch zum Welthit?|Frank Sinatra|Dean Martin|Tony Bennett|Elvis Presley
+2|Wer landete 1989 mit «The Best» einen Hit?|Tina Turner|Bonnie Tyler|Cher|Diana Ross
+2|In welchem Land lebte Tina Turner zuletzt?|Schweiz|Frankreich|Deutschland|Monaco
+2|Wer sang «Total Eclipse of the Heart»?|Bonnie Tyler|Kim Wilde|Tina Turner|Cyndi Lauper
+2|Wer sang «Born in the U.S.A.»?|Bruce Springsteen|John Mellencamp|Tom Petty|Billy Joel
+2|Wer sang «Piano Man»?|Billy Joel|Elton John|Randy Newman|Barry Manilow
+2|Wer sang «Rocket Man»?|Elton John|David Bowie|Billy Joel|Rod Stewart
+2|Wer sang «Space Oddity»?|David Bowie|Elton John|Pink Floyd|Peter Schilling
+2|Wer sang «Wannabe»?|Spice Girls|All Saints|Destiny’s Child|TLC
+2|Wer sang «…Baby One More Time»?|Britney Spears|Christina Aguilera|Jessica Simpson|Kylie Minogue
+2|Wer sang «I Want It That Way»?|Backstreet Boys|*NSYNC|Take That|Boyzone
+2|Wer sang «Single Ladies»?|Beyoncé|Rihanna|Ciara|Alicia Keys
+2|Wer sang «Blinding Lights»?|The Weeknd|Bruno Mars|Drake|Post Malone
+2|Wer sang «As It Was»?|Harry Styles|Niall Horan|Shawn Mendes|Lewis Capaldi
+2|Wer sang «Levitating» und «New Rules»?|Dua Lipa|Rita Ora|Ellie Goulding|Bebe Rexha
+2|Wer sang «Firework» und «Roar»?|Katy Perry|Pink|Kesha|Taylor Swift
+2|Wer sang 2017 «Despacito» mit Daddy Yankee?|Luis Fonsi|Enrique Iglesias|Ricky Martin|J Balvin
+2|Wer sang «Livin’ la Vida Loca»?|Ricky Martin|Enrique Iglesias|Marc Anthony|Chayanne
+2|Welches Duo sang «Sweet Dreams (Are Made of This)»?|Eurythmics|Yazoo|Roxette|Pet Shop Boys
+2|Welche Band sang «Enjoy the Silence»?|Depeche Mode|The Cure|New Order|Erasure
+2|Welche Band sang «Zombie»?|The Cranberries|Garbage|No Doubt|The Corrs
+2|Welche Band sang «Losing My Religion»?|R.E.M.|U2|The Smiths|INXS
+2|Welche Band sang «In the End»?|Linkin Park|Limp Bizkit|Evanescence|Papa Roach
+2|Welche Band sang «Seven Nation Army»?|The White Stripes|The Black Keys|The Strokes|Arctic Monkeys
+2|Welche Band spielte «Enter Sandman»?|Metallica|Megadeth|Iron Maiden|Slayer
+2|Welche Band spielte «Highway to Hell»?|AC/DC|Kiss|Van Halen|Motörhead
+2|Welche Band sang «Africa»?|Toto|Asia|Journey|Foreigner
+2|Welche Band sang «Bittersweet Symphony»?|The Verve|Oasis|Pulp|Blur
+2|Welche Band schminkt sich schwarz-weiss und streckt die Zunge heraus?|Kiss|Slipknot|Mötley Crüe|Twisted Sister
+2|Welche deutsche Band sang «Tage wie diese»?|Die Toten Hosen|Die Ärzte|Sportfreunde Stiller|Silbermond
+2|Welche deutsche Band sang «Schrei nach Liebe»?|Die Ärzte|Die Toten Hosen|Tocotronic|Fettes Brot
+2|Welche Elektro-Pioniere sangen «Die Roboter» und «Autobahn»?|Kraftwerk|Tangerine Dream|Can|Neu!
+2|Welcher Schweizer landete in den 90ern mit «Freedom» und «Pray» Hits?|DJ Bobo|DJ Antoine|Remady|Patrick Juvet
+2|Welche Schweizer Band sang «Heaven» und «Anytime Anywhere»?|Gotthard|Krokus|Shakra|Lovebugs
+2|Welche Schweizer Hardrockband sang «Bedside Radio»?|Krokus|Gotthard|Celtic Frost|Coroner
+2|Welches Elektro-Duo aus der Schweiz sang «Oh Yeah»?|Yello|Grauzone|Double|Liliput
+2|Welche Schweizer Band sang «Eisbär»?|Grauzone|Yello|Rumpelstilz|Züri West
+2|Mit welcher Band sang Polo Hofer «Kiosk»?|Rumpelstilz|Span|Schmetterding|Patent Ochsner
+3|Welche Oper spielt zum Teil in Ägypten und stammt von Verdi?|Aida|Nabucco|Tosca|Norma
+3|Wer komponierte «Madama Butterfly»?|Giacomo Puccini|Giuseppe Verdi|Georges Bizet|Pietro Mascagni
+3|Wer komponierte «Peter und der Wolf»?|Sergei Prokofjew|Dmitri Schostakowitsch|Pjotr Tschaikowski|Camille Saint-Saëns
+3|Wer komponierte den «Karneval der Tiere»?|Camille Saint-Saëns|Claude Debussy|Maurice Ravel|Erik Satie
+3|Wer komponierte «Clair de lune» für Klavier?|Claude Debussy|Maurice Ravel|Erik Satie|Gabriel Fauré
+3|Wer komponierte «Also sprach Zarathustra»?|Richard Strauss|Johann Strauss|Richard Wagner|Gustav Mahler
+3|Wer komponierte das Oratorium «Messiah» mit dem Halleluja?|Georg Friedrich Händel|Johann Sebastian Bach|Joseph Haydn|Henry Purcell
+3|Welcher Komponist schrieb die «Brandenburgischen Konzerte»?|Johann Sebastian Bach|Georg Philipp Telemann|Antonio Vivaldi|Georg Friedrich Händel
+3|Welches Instrument spielte der Virtuose Niccolò Paganini?|Violine|Klavier|Cello|Flöte
+3|Aus welchem Land kam der Komponist Edvard Grieg?|Norwegen|Schweden|Dänemark|Finnland
+1|Welche Farbe trägt das U-Boot der Beatles?|Gelb|Rot|Blau|Grün
+1|Wie viele Beatles gab es?|Vier|Drei|Fünf|Sechs
+1|Womit macht eine Triangel Musik?|Mit einem Metallstab|Mit einem Bogen|Mit Luft|Mit Saiten
+1|Wer sang «Vogue»?|Madonna|Rihanna|Adele|Shakira
+1|Wer sang «Waka Waka» zur WM 2010?|Shakira|Jennifer Lopez|Beyoncé|Rihanna
+3|Welche Band spielte 1969 in Altamont, als ein Fan starb?|The Rolling Stones|The Who|The Doors|The Beatles
+3|In welchem Jahr fand das Woodstock-Festival statt?|1969|1967|1971|1965
+3|Wie hiess Bob Marleys Band?|The Wailers|The Maytals|The Skatalites|Black Uhuru
+3|Wer war Sänger von Joy Division?|Ian Curtis|Bernard Sumner|Morrissey|Robert Smith
+3|Wer war Sänger der Doors?|Jim Morrison|Ray Manzarek|Robert Plant|Eric Burdon
+3|Welches Album veröffentlichte Nirvana 1991 mit einem Baby im Pool?|Nevermind|In Utero|Bleach|Incesticide
+3|Wer produzierte viele ABBA-Hits selbst?|Benny und Björn|Agnetha und Frida|Giorgio Moroder|Phil Spector
+3|Welche Schweizerin gewann 1956 den ersten Eurovision Song Contest?|Lys Assia|Paola|Nella Martinetti|Carol Rich
+`);
+fragen('blitz','musik',`
+2|Welche Band um Bono spielte «With or Without You»?|U2
+2|Welcher Sänger wurde in Memphis zum King of Rock ’n’ Roll?|Elvis Presley
+2|Welches grosse Blechblasinstrument spielt im Orchester die tiefsten Töne?|Tuba
+1|Welches grosse Tasteninstrument steht in fast jeder Kirche?|Orgel
+2|Welches Instrument aus Schottland hat einen Luftsack?|Dudelsack
+2|Welcher Star trug Glitzeranzüge, spielte Klavier und schrieb «Candle in the Wind»?|Elton John
+2|Welche irische Sängerin sang «Orinoco Flow»?|Enya
+2|Welche Schwedin sang «Dancing On My Own»?|Robyn
+2|Wie heisst der Tanz im Dreivierteltakt aus Wien?|Walzer
+2|Welche Stimmlage ist bei Frauen die höchste?|Sopran
+`);
+fragen('bluff','musik',`
+Was steht im Rider von Van Halen, das im Bühnenraum strikt verboten war?|Braune M&M’s|Rote Kerzen;Bananen;Spiegel;Teppiche|So prüfte die Band, ob der Veranstalter den ganzen Vertrag gelesen hatte.
+Was ass Ozzy Osbourne 1982 auf der Bühne an?|Eine Fledermaus|Ein Mikrofon;Eine Rose;Einen Goldfisch;Einen Plastikteller|Er dachte, sie sei aus Gummi, und musste danach zur Tollwutimpfung.
+Woraus besteht das Stück «4’33’’» von John Cage?|Aus Stille|Aus Hustengeräuschen;Aus einem Ton;Aus Vogelgesang;Aus Applaus|Die Musik sind die Geräusche im Saal.
+Welches Haustier-Geräusch komponierte Rossini angeblich als Duett?|Miauende Katzen|Bellende Hunde;Quakende Frösche;Zwitschernde Kanarien;Gackernde Hühner|Das «Katzenduett» ist beliebt, stammt aber wohl nicht direkt von ihm.
+`);
+fragen('echt','musik',`
+j|Der Song «Happy Birthday» war lange urheberrechtlich geschützt.|Erst 2015 kippte ein US-Gericht den Anspruch.
+j|Mozart schrieb einen Kanon mit dem Titel «Leck mich im Arsch».|Er war für lustige Runden mit Freunden gedacht.
+n|Beethoven war von Geburt an taub.|Der Hörverlust begann erst mit etwa 27 Jahren.
+`);
+fragen('bust','musik',`
+Wie viele Pfeifen hat die grösste Orgel der Welt in Atlantic City ungefähr?|33000|Pfeifen|2.2|Nur ein Teil davon ist heute spielbar.
+Wie alt war Mozart, als er starb?|35|Jahre|1.3|Trotzdem hinterliess er über 600 Werke.
+Wie viele Wochen war «The Dark Side of the Moon» bis 2026 ungefähr in den US-Albumcharts?|1000|Wochen|2|Als erstes Album überhaupt. Das sind mehr als 19 Jahre.
 `);

@@ -1,4 +1,4 @@
-quizPaket('sport',`
+fragen('quiz','sport',`
 1|Wie viele Spieler hat ein Fussballteam auf dem Feld?|Elf|Neun|Zehn|Zwölf
 1|Wie lange dauert ein Fussballspiel ohne Nachspielzeit?|90 Minuten|60 Minuten|80 Minuten|100 Minuten
 1|Welche Karte bedeutet im Fussball Platzverweis?|Rot|Gelb|Grün|Blau
@@ -71,4 +71,116 @@ quizPaket('sport',`
 3|Wie heissen die japanischen Sumo-Grossmeister?|Yokozuna|Ronin|Sensei|Ozeki
 3|Welche Kugel zählt im Snooker sechs Punkte?|Pink|Blau|Braun|Grün
 3|Welche Eröffnung im Schach beginnt mit e4 c5?|Sizilianisch|Französisch|Spanisch|Englisch
+1|Womit schiesst man beim Fussball normalerweise Tore?|Mit Fuss oder Kopf|Mit der Hand|Mit einem Schläger|Mit einem Stock
+1|In welcher Jahreszeit fährt man meistens Ski?|Winter|Sommer|Herbst|Frühling
+1|Welche Form hat ein American Football?|Eiförmig|Rund|Flach|Eckig
+1|Wo schwimmt man um die Wette?|Im Becken|Auf dem Rasen|In der Halle ohne Wasser|Im Sandkasten
+1|Wer leitet ein Fussballspiel?|Schiedsrichter|Platzwart|Trainer|Fahnenträgerin
+1|Was trägt man beim Skifahren an den Füssen unter den Ski?|Skischuhe|Finken|Sandalen|Rollschuhe
+1|Welcher Schwimmstil ist nach einem Falter benannt?|Schmetterling|Kraul|Brust|Rücken
+1|Welche Medaille ist die wertvollste?|Gold|Silber|Bronze|Blech
+2|Welcher Fussballclub spielt im Camp Nou?|FC Barcelona|Real Madrid|Valencia|Atlético Madrid
+2|Welcher Fussballclub spielt an der Anfield Road?|FC Liverpool|Everton|Manchester City|Arsenal
+2|Welcher Fussballclub spielt im Old Trafford?|Manchester United|Chelsea|Manchester City|Leeds United
+2|Welcher deutsche Club spielt in Schwarz-Gelb?|Borussia Dortmund|Schalke 04|Bayern München|Werder Bremen
+2|Aus welchem Land kommt Cristiano Ronaldo?|Portugal|Spanien|Brasilien|Italien
+2|Aus welchem Land kommt Lionel Messi?|Argentinien|Uruguay|Spanien|Brasilien
+2|Aus welchem Land kommt Kylian Mbappé?|Frankreich|Belgien|Kamerun|Senegal
+2|Aus welchem Land kommt Erling Haaland?|Norwegen|Schweden|Dänemark|Island
+2|Aus welchem Land kommt Zlatan Ibrahimović?|Schweden|Bosnien|Kroatien|Dänemark
+2|Welcher Schweizer Fussballer traf bei der WM 2014 dreimal gegen Honduras?|Xherdan Shaqiri|Granit Xhaka|Breel Embolo|Haris Seferović
+2|Welcher Schweizer Goalie hielt 2021 den Penalty von Mbappé?|Yann Sommer|Roman Bürki|Yvon Mvogo|Diego Benaglio
+2|Welcher Schweizer Fussball-Captain heisst Granit?|Xhaka|Akanji|Zakaria|Freuler
+2|Welches Land gewann die Fussball-WM der Frauen 2023?|Spanien|England|USA|Deutschland
+2|Welches Land gewann die Männer-EM 2024?|Spanien|England|Frankreich|Niederlande
+2|Welches Land wurde 2004 überraschend Fussball-Europameister?|Griechenland|Portugal|Dänemark|Tschechien
+2|Welches Land wurde 2010 Fussballweltmeister?|Spanien|Niederlande|Deutschland|Uruguay
+2|Welcher Franzose rammte 2006 im WM-Final Marco Materazzi mit dem Kopf?|Zinédine Zidane|Thierry Henry|Patrick Vieira|Franck Ribéry
+2|Wer gewann Roland Garros im Einzel 14 Mal?|Rafael Nadal|Novak Djokovic|Björn Borg|Roger Federer
+2|Aus welchem Land kommt Novak Djokovic?|Serbien|Kroatien|Slowenien|Montenegro
+2|Welche Schwestern dominierten jahrelang das Damentennis?|Williams|Pliskova|Kardashian|Klitschko
+2|Mit welchem Schweizer gewann Federer 2008 Olympiagold im Doppel?|Stan Wawrinka|Yves Allegro|Marco Chiudinelli|Michel Kratochvil
+2|Welche Schweizerin gewann 2021 in Tokio Olympiagold im Tennis?|Belinda Bencic|Viktorija Golubic|Jil Teichmann|Timea Bacsinszky
+2|Wie viele Satzgewinne braucht man in Wimbledon als Mann zum Sieg?|Drei|Zwei|Vier|Fünf
+2|In welchem Kleinstaat fährt die Formel 1 durch die Stadt?|Monaco|Andorra|San Marino|Liechtenstein
+2|Welches Langstreckenrennen dauert 24 Stunden in Frankreich?|Le Mans|Spa|Daytona|Nürburgring
+2|Wie viele Bases hat ein Baseballfeld mit Home Plate?|Vier|Drei|Fünf|Sechs
+2|Wie heisst beim Eishockey ein Spiel ohne Gegentor?|Shutout|Icing|Offside|Powerplay
+2|Wie nennt man Überzahl im Eishockey?|Powerplay|Boxplay|Forecheck|Faceoff
+2|Welcher Schweizer Eishockeyclub heisst EVZ?|EV Zug|EHC Zürich|EV Zermatt|EHC Zofingen
+2|Was macht ein Libero im Volleyball vor allem?|Annehmen und verteidigen|Aufschlagen|Blocken am Netz|Schmettern
+2|Wie heisst der Sprung im Eiskunstlauf mit eineinhalb Drehungen, benannt nach einem Norweger?|Axel|Lutz|Salchow|Rittberger
+2|Welche Schweizerin wurde 1981 Weltmeisterin im Eiskunstlauf und für Pirouetten berühmt?|Denise Biellmann|Sarah Meier|Stéphane Lambiel|Nathalie Krieg
+2|Welche Rennstrecke in St. Moritz ist eine Natureisbahn für Skeleton?|Cresta Run|Streif|Corviglia|Lauberhorn
+2|Wie viele Sekunden hat ein Boxer nach dem Niederschlag Zeit?|Zehn|Fünf|Acht|Zwanzig
+2|Welcher Boxer biss Evander Holyfield ins Ohr?|Mike Tyson|George Foreman|Lennox Lewis|Joe Frazier
+2|Welche Brüder aus der Ukraine waren beide Boxweltmeister?|Klitschko|Lomatschenko|Ussyk|Schewtschenko
+2|In welcher Sportart benutzt man Pferde und Schläger mit langem Stiel?|Polo|Kricket|Krocket|Lacrosse
+2|Was ist im Reitsport die «Dressur»?|Reiten von genauen Figuren|Springen über Hürden|Rennen über Hecken|Reiten ohne Sattel
+2|Welcher Schwimmstil ist der schnellste?|Kraul|Brust|Rücken|Delfin
+2|Welcher Sport heisst in den USA «Soccer»?|Fussball|Rugby|Hockey|Kricket
+2|Welches Land dominiert im Tischtennis?|China|Schweden|Indien|Brasilien
+3|Welcher Italiener lief 1908 als Erster ins Marathonziel und wurde wegen Hilfe disqualifiziert?|Dorando Pietri|Spyridon Louis|Emil Zátopek|Abebe Bikila
+3|Wer gewann den Olympiamarathon 1960 barfuss?|Abebe Bikila|Emil Zátopek|Haile Gebrselassie|Mamo Wolde
+3|Welcher Leichtathlet gewann 1936 in Berlin vier Goldmedaillen?|Jesse Owens|Carl Lewis|Paavo Nurmi|Luz Long
+3|Wer gewann 1972 sieben Goldmedaillen im Schwimmen?|Mark Spitz|Michael Phelps|Ian Thorpe|Johnny Weissmuller
+3|Welcher Schwimmer wurde später Tarzan-Darsteller?|Johnny Weissmuller|Mark Spitz|Michael Gross|Duke Kahanamoku
+3|Welcher Schweizer gewann 1950 als erster die Tour de France?|Ferdy Kübler|Hugo Koblet|Beat Breu|Urs Zimmermann
+3|Welcher Schweizer gewann 1951 die Tour de France?|Hugo Koblet|Ferdy Kübler|Fritz Schär|Rolf Graf
+3|Welcher Radstar verlor alle sieben Tour-Siege wegen Dopings?|Lance Armstrong|Jan Ullrich|Marco Pantani|Floyd Landis
+3|In welcher Sportart startet Jamaika im Film «Cool Runnings»?|Bob|Rodeln|Curling|Skispringen
+3|Welche Schweizerin gewann 1987 in Crans-Montana zweimal WM-Gold in Abfahrt und Super-G?|Maria Walliser|Erika Hess|Michela Figini|Vreni Schneider
+3|Welche Skifahrerin aus Elm gewann drei olympische Goldmedaillen?|Vreni Schneider|Erika Hess|Lise-Marie Morerod|Sonja Nef
+2|In welcher Sportart ist Lewis Hamilton Weltmeister?|Formel 1|MotoGP|Rallye|Radsport
+2|Aus welchem Land kommt Max Verstappen?|Niederlande|Belgien|Deutschland|Österreich
+2|In welcher Sportart ist Tiger Woods berühmt?|Golf|Tennis|Baseball|Boxen
+2|In welcher Sportart ist LeBron James ein Star?|Basketball|Football|Baseball|Eishockey
+2|Aus welchem Land kommt Kricket?|England|Indien|Australien|Südafrika
+3|Welche Nation wurde an der ersten Fussball-WM-Endrunde der Frauen 1991 Weltmeister?|USA|Norwegen|China|Deutschland
+3|Welcher Kletterer bestieg 2017 El Capitan ohne Seil?|Alex Honnold|Tommy Caldwell|Adam Ondra|Ueli Steck
+3|Welcher Schweizer hiess wegen seines Tempos an der Eigernordwand «Swiss Machine»?|Ueli Steck|Dani Arnold|Stephan Siegrist|Erhard Loretan
+3|Wer bestieg als Erster alle 14 Achttausender?|Reinhold Messner|Jerzy Kukuczka|Edmund Hillary|Erhard Loretan
+3|Welcher Schachspieler verlor 1997 gegen den Computer Deep Blue?|Garri Kasparow|Bobby Fischer|Anatoli Karpow|Magnus Carlsen
+3|Aus welchem Land kommt Schachstar Magnus Carlsen?|Norwegen|Schweden|Dänemark|Island
+3|Gegen wen gewann Ali 1974 den «Rumble in the Jungle»?|George Foreman|Joe Frazier|Sonny Liston|Ken Norton
+3|Welche Radrundfahrt führt durch Spanien?|Vuelta|Giro|Tour de Romandie|Paris–Nizza
+3|Wie heisst der Klassiker mit viel Kopfsteinpflaster in Nordfrankreich?|Paris–Roubaix|Mailand–Sanremo|Lüttich–Bastogne–Lüttich|Lombardei-Rundfahrt
+3|Welcher Club gewann als erster dreimal in Folge die moderne Champions League?|Real Madrid|FC Barcelona|Bayern München|AC Mailand
+3|Welcher Torwart gewann als bisher einziger den Ballon d’Or?|Lew Jaschin|Gordon Banks|Dino Zoff|Oliver Kahn
+`);
+fragen('blitz','sport',`
+1|Wie heisst der gelbe Filzball-Sport mit Aufschlag und Netz?|Tennis
+2|In welchem Sport gibt es Ippon und Tatami?|Judo
+2|Bei welchem Schweizer Sport fängt man den Nouss mit Schindeln ab?|Hornussen
+3|Welche Stadt richtete die Olympischen Sommerspiele 2016 aus?|Rio de Janeiro
+1|Wie heisst der Sport mit Brett auf dem Schnee, bei dem man seitlich steht?|Snowboard
+2|In welcher Sportart gibt es den Fosbury-Flop?|Hochsprung
+2|Welche Sportart betreibt man mit Florett, Degen und Säbel?|Fechten
+2|Welcher Brasilianer wurde dreimal Fussballweltmeister?|Pelé
+2|Welches Gerät im Turnen ist nur zehn Zentimeter breit?|Schwebebalken
+2|Wie heisst das Finale der NFL?|Super Bowl
+3|Welche Kampfkunst heisst übersetzt «leere Hand»?|Karate
+`);
+fragen('echt','sport',`
+j|Beim olympischen Marathon 1904 fuhr ein Läufer einen Teil der Strecke im Auto.|Fred Lorz wurde zuerst als Sieger gefeiert und dann disqualifiziert.
+j|Bei den ersten Olympischen Spielen der Antike traten die Männer oft nackt an.|Vom griechischen Wort für nackt, gymnos, kommt auch Gymnastik.
+j|Ein Fussballspiel in Madagaskar endete 2002 mit 149:0, alles Eigentore.|Ein Team protestierte so gegen den Schiedsrichter.
+n|Golf wurde noch nie ausserhalb der Erde gespielt.|Alan Shepard schlug 1971 zwei Bälle auf dem Mond.
+`);
+fragen('bluff','sport',`
+Womit wurden Läufer beim Marathon 1904 «gestärkt»?|Mit Rattengift und Brandy|Mit rohen Zwiebeln;Mit Tabakblättern;Mit Schweineschmalz;Mit Tinte und Zucker|Thomas Hicks bekam Strychnin, damals ein Aufputschmittel, und gewann.
+Was benutzte man beim ersten Basketballspiel als Körbe?|Pfirsichkörbe|Waschzuber;Hüte;Fischernetze;Weinfässer|James Naismith musste nach jedem Treffer jemanden mit der Leiter holen.
+Was gewann man bei den ersten Olympischen Spielen 1896 als Sieger statt Gold?|Eine Silbermedaille|Einen Esel;Ein Fass Olivenöl;Ein Schwert;Eine Goldmünze|Gold für Platz eins gibt es erst seit 1904.
+Was war 1900 in Paris bei Olympia ein Wettkampf mit echten Tieren?|Taubenschiessen|Hahnenkampf;Schweinereiten;Froschhüpfen;Eselpolo|Danach nahm man lieber Tontauben.
+Was stahl 1966 in England ein Dieb, und ein Hund fand es wieder?|Den WM-Pokal|Den Wimbledon-Rasen;Die Kronjuwelen;Den Ryder Cup;Das Tor von Wembley|Der Hund hiess Pickles und lag dabei goldrichtig unter einer Hecke.
+Warum wechselte Tennis in den 1970ern von weissen zu gelben Bällen?|Wegen des Farbfernsehens|Wegen Farbmangel;Wegen einer Wette;Wegen der Vögel;Wegen der Sonne|Wimbledon stellte erst 1986 um.
+`);
+fragen('bust','sport',`
+Wie hoch hängt ein Basketballkorb?|305|Zentimeter|1.2|Genau sind es zehn Fuss.
+Wie breit ist ein Fussballtor?|732|Zentimeter|1.3|Das sind acht Yards.
+Wie schwer ist ein Curlingstein ungefähr?|19|Kilogramm|1.5|Viele stammen von der schottischen Insel Ailsa Craig.
+Wie weit sprang Mike Powell 1991 beim Weltrekord im Weitsprung?|895|Zentimeter|1.2|Er überbot Bob Beamons Rekord von 1968 um fünf Zentimeter.
+Wie hoch ist der Hochsprung-Weltrekord von Javier Sotomayor?|245|Zentimeter|1.15|Er steht seit 1993.
+Wie viele Zentimeter hoch ist ein Tennisnetz in der Mitte?|91|Zentimeter|1.3|An den Pfosten sind es 107.
+Wie schnell war der schnellste gemessene Aufschlag im Herrentennis, Sam Groth 2012?|263|Stundenkilometer|1.3|Offiziell anerkannt wurde er wegen der Messung nicht überall.
 `);

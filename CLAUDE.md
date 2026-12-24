@@ -50,7 +50,14 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 
 **Neues Spiel:** Funktion schreiben, in `SPIELE` in `start.js` mit Regeln eintragen, Symbol in `ico` ergänzen, bei Bedarf Handyregeln in `RG` in `handy.js`, Spielmischung in `MIXL` in `optionen.js`, Name für Gaming in `HG`.
 
-**Neue Fragen:** Quizfragen je Thema in `show/fragen/<thema>.js` (`Stufe|Frage|richtig|falsch|falsch|falsch`), andere Töpfe in `fragen/weitere.js`. Fakten prüfen, danach `node tests/fragen.js`: findet Doppelte und Formfehler.
+**Neue Fragen (den Katalog nie in den Kontext laden!):**
+
+1. `node werkzeuge/fragen.js stand` zeigt in wenigen Zeilen, wo Fragen fehlen.
+2. Neue Fragen blind in eine Datei ausserhalb des Projekts schreiben. Überschrift `@topf thema`, dann eine Frage pro Zeile. Formate stehen in `show/fragen/themen.js`.
+3. `node werkzeuge/fragen.js neu DATEI` vergleicht mit allen Töpfen, nimmt saubere Fragen auf und meldet nur Treffer und Formfehler.
+4. Gemeldete, die doch anders sind: `node werkzeuge/fragen.js nimm DATEI 2,5`. Den Rest verwerfen.
+5. Einzelnes nachsehen: `node werkzeuge/fragen.js suche Wort`. Nie `show/fragen/*.js` oder `daten*.js` ganz lesen.
+6. Rekorde, Zahlen und «als Erster»-Behauptungen im Netz nachschlagen. Liegt das Werkzeug falsch, das Paar in `werkzeuge/doppelte.txt` ergänzen und `eichen` laufen lassen.
 
 **Neues Foto:** 480 × 480 als WebP nach `show/bilder/`, Eintrag in `fotos.js`, Urheber und Lizenz in `Bildnachweis.txt`.
 

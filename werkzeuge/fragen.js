@@ -1,0 +1,56 @@
+// Fragenkatalog, ohne ihn zu lesen. Gedacht für KI und Menschen: Die Ausgabe nennt nur Treffer
+//   node werkzeuge/fragen.js stand                 Anzahl pro Topf und Thema, so sieht man Lücken
+//   node werkzeuge/fragen.js neu DATEI [--test]    prüft neue Fragen, nimmt saubere auf, meldet nur den Rest
+//   node werkzeuge/fragen.js nimm DATEI 2,5       übernimmt diese Nummern aus der letzten Meldung trotzdem
+//   node werkzeuge/fragen.js suche WORT [WORT]     höchstens 12 Fragen, in denen alle Wörter vorkommen
+//   node werkzeuge/fragen.js belegt TOPF THEMA     nur die Antworten, als kurze Sperrliste vor dem Schreiben
+//   node werkzeuge/fragen.js eichen                misst die Erkennung an werkzeuge/doppelte.txt
+// DATEI: Überschrift «@topf thema», darunter eine Frage pro Zeile im Format aus show/fragen/themen.js.
+// Ein ! am Zeilenanfang heisst: geprüft, trotzdem aufnehmen.
+const vm=require('vm'),fs=require('fs'),path=require('path'),show=path.join(__dirname,'..','show'),ordner=path.join(show,'fragen');
+const TOEPFE=['quiz','blitz','echt','bluff','bust','finale'];
+function lade(){const c={},l=f=>fs.readFileSync(path.join(show,f),'utf8'),p=fs.readdirSync(ordner).filter(f=>!['themen.js','auswahl.js'].includes(f)).map(f=>'fragen/'+f);
+ vm.runInNewContext(['daten.js','daten2.js','daten3.js','daten4.js','vorgaben.js','fragen/themen.js',...p].map(l).join('\n;\n')+';this.D=DATEN;this.T=THEMEN;this.Z=ZEILE',c);return c}
+const F=x=>x.q||x.s,A=x=>x.o?x.o[x.c]:x.s?'':String(x.a);
+const titel=s=>(s.match(/«[^»]+»/g)||[]).map(flach),jahre=s=>s.match(/\b1[0-9]{3}\b|\b20[0-9]{2}\b/g)||[];
+/* Ähnlichkeit: Seltene Wörter zählen viel, häufige fast nichts. Verglichen werden Frage und Antwort zusammen, so fallen auch umgedrehte Fragen auf */
+const LEER=new Set('welche welcher welches welchem welchen wessen wie was wer wen wem wo woher worin womit woraus wofür wonach heisst hiess nennt nannte man der die das den dem des ein eine einen einem einer eines ist sind war waren wird wurde werden hat haben hatte kann in im am an auf aus bei mit von vom zu zum zur für und oder als es er sie nach über unter durch um bis nicht nur auch so sich ihr ihre sein seine seinen viele viel gibt kommt macht ungefähr etwa rund dieser diese dieses beim vor mehr'.split(' '));
+const flach=s=>String(s).toLowerCase().replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u').replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+const LEERF=new Set([...LEER].map(flach)),stamm=w=>/^\d+$/.test(w)?w:w.replace(/(ungen|innen|ische[nrs]?|lich|isch|ern|en|er|es|em|e|n|s)$/,m=>w.length-m.length>=4?'':m).slice(0,7);
+const worte=s=>new Set(flach(s).split(' ').filter(w=>w&&!LEERF.has(w)&&(w.length>2||/\d/.test(w))).map(stamm));
+function verzeichnis(liste){const df=new Map(),antw=new Map(),wo=new Map(),E=[];const v={E,dazu(topf,x){const q=worte(F(x)),a=worte(A(x)),e={topf,x,q,a,alle:new Set([...q,...a]),i:E.length};E.push(e);antw.set(flach(A(x)),(antw.get(flach(A(x)))||0)+1);for(const w of e.alle){df.set(w,(df.get(w)||0)+1);(wo.get(w)||wo.set(w,[]).get(w)).push(e.i)}return e},
+ g:w=>Math.log(1+(E.length+1)/((df.get(w)||0)+.5)),
+ // Bester Treffer im Verzeichnis. Nur Einträge mit gemeinsamem, nicht allzu häufigem Wort werden verglichen
+ naechste(topf,x,nur){const n={q:worte(F(x)),a:worte(A(x))};n.alle=new Set([...n.q,...n.a]);const s=l=>{let z=0;for(const w of l)z+=v.g(w);return z},kand=new Set();for(const w of n.alle){const l=wo.get(w)||[];if(l.length<E.length*.06+8)for(const i of l)kand.add(i)}
+  let best=null;for(const i of nur?[nur.i]:kand){const e=E[i],g=[...n.alle].filter(w=>e.alle.has(w));if(!g.length&&!nur)continue;const S=s(g),beide=2*S/(s(n.alle)+s(e.alle));
+   const selten=z=>(antw.get(flach(A(z)))||0)<3,zahl=/^\d+$/.test(flach(A(x))),gleich=A(x)&&A(e.x)&&(flach(A(x))===flach(A(e.x))||!zahl&&n.a.size&&[...n.a].every(w=>e.a.has(w))),gq=[...n.q].filter(w=>e.q.has(w)),dq=s(gq)/Math.max(.01,Math.min(s(n.q),s(e.q)))*.6+.8*s(gq)/Math.max(.01,s(n.q)+s(e.q));
+   // Umgedreht: Die Antwort der einen steckt in der Frage der anderen, und umgekehrt
+   const um=n.a.size&&e.a.size&&[...n.a].every(w=>e.q.has(w))&&[...e.a].every(w=>n.q.has(w));
+   // Gleiche Antwort, aber andere Frage ist erlaubt. Gleiche Schablone mit anderer Antwort («Hauptstadt von …») auch
+   const p=um?.9:gleich?(zahl?dq:.3+dq*.7+(selten(e.x)?.12:0))*(gq.length?1:.6):A(x)&&A(e.x)?beide*(dq>.93?1:.62):beide*1.2;
+   // Andere Werktitel oder andere Jahre heissen fast immer: andere Frage
+   const t1=titel(F(x)),t2=titel(F(e.x)),j1=jahre(F(x)),j2=jahre(F(e.x)),anders=t1.length&&t2.length&&!t1.some(q=>t2.includes(q))||j1.length&&j2.length&&!j1.some(q=>j2.includes(q)),P=um||!anders?p:p*.55;
+   if(!best||P>best.p)best={p:P,e}}return best}};
+ for(const[t,x]of liste)v.dazu(t,x);return v}
+const GRENZE=.56,katalog=c=>verzeichnis(TOEPFE.flatMap(t=>c.D[t].map(x=>[t,x])));
+function form(topf,x,roh){const f=[],o=x.o;if(!F(x))f.push('Frage fehlt');if(/ß|["`\\]|\$\{/.test(roh))f.push('Schreibweise (ß, Anführungszeichen)');if(F(x)?.length>140)f.push('zu lang');
+ if(topf==='quiz'){if(o.length!==4||o.some(z=>!z)||new Set(o.map(flach)).size<4&&new Set(o).size<4)f.push('braucht vier verschiedene Antworten');else if(o[0].length>16&&o[0].length>1.9*Math.max(...o.slice(1).map(z=>z.length)))f.push('Lösung fällt durch Länge auf');if(o.slice(1).some(z=>z.length>48))f.push('Antwort zu lang')}
+ if(['quiz','blitz'].includes(topf)&&![1,2,3].includes(x.h))f.push('Stufe 1 bis 3');if(topf==='blitz'&&!x.a)f.push('Antwort fehlt');if(topf==='echt'&&(!/^[jn]\|/.test(roh)||!x.fact))f.push('j|n, Behauptung, Auflösung');
+ if(topf==='bluff'&&(x.l.length<4||x.l.some(z=>!z)||x.l.map(flach).includes(flach(x.a))||!x.fact))f.push('vier Lügen und ein Fakt');if(topf==='bust'&&!(x.a>0&&x.bust>1&&x.unit&&x.fact))f.push('Zahl, Einheit, Faktor, Fakt');
+ if(o&&o[0]&&o[0].length>4&&!/ oder /.test(F(x))&&flach(F(x)).includes(flach(o[0])))f.push('Antwort steht in der Frage');return f}
+const kurz=(t,x)=>`${t}: ${F(x)}${A(x)?' > '+A(x):''}`;
+function neu(datei,test){const c=lade(),v=katalog(c);let topf='',th='',ok=0;const da={},rest=[];for(const z0 of fs.readFileSync(datei,'utf8').split(/\r?\n/)){let z=z0.trim();if(!z)continue;if(z[0]==='@'){[topf,th]=z.slice(1).trim().split(/\s+/);if(!c.Z[topf]||!c.T[th])throw Error('Unbekannt: '+z);continue}
+  const trotz=z[0]==='!';if(trotz)z=z.slice(1).trim();const x=c.Z[topf](z.split('|').map(q=>q.trim()));let grund='';const f=form(topf,x,z);if(f.length)grund='FORM '+f.join(', ');else if(!trotz){const b=v.naechste(topf,x);if(b&&b.p>=GRENZE)grund=`${b.p>=.8?'DOPPELT':'ÄHNLICH'} ${b.p.toFixed(2)} = ${kurz(b.e.topf,b.e.x)}`}
+  if(grund){rest.push([topf,th,z,grund]);continue}v.dazu(topf,x);{const o=da[th]=da[th]||{};(o[topf]=o[topf]||[]).push(z);ok++}}
+ if(!test)for(const[t,k]of Object.entries(da)){const p=path.join(ordner,t+'.js');let s=fs.existsSync(p)?fs.readFileSync(p,'utf8'):'';for(const[tp,l]of Object.entries(k)){const a=`fragen('${tp}','${t}',\``,i=s.indexOf(a);if(i<0)s+=`${a}\n${l.join('\n')}\n\`);\n`;else{const e=s.indexOf('`);',i);s=s.slice(0,e)+l.join('\n')+'\n'+s.slice(e)}}fs.writeFileSync(p,s)}
+ console.log(`${ok} ${test?'sauber':'aufgenommen'}, ${rest.length} zurück`);rest.forEach(([t,,z,g],i)=>{const x=c.Z[t](z.split('|').map(q=>q.trim()));console.log(`${i+1}. ${F(x)}${A(x)?' > '+A(x):''}\n    ${g}`)});
+ if(!test){const p=datei+'.rest';if(rest.length)fs.writeFileSync(p,rest.map(r=>`@${r[0]} ${r[1]}\n${r[2]}`).join('\n')+'\n');else if(fs.existsSync(p))fs.unlinkSync(p)}}
+// Aus den Zurückgewiesenen die Nummern übernehmen, die doch verschieden sind
+function nimm(datei,nr){const l=fs.readFileSync(datei+'.rest','utf8').trim().split('\n'),p=datei+'.nimm',w=nr.split(',').map(Number);fs.writeFileSync(p,w.map(n=>{const k=l[n*2-2],z=l[n*2-1];if(!z)throw Error('Nummer '+n+' gibt es nicht');return k+'\n!'+z}).join('\n'));neu(p);fs.unlinkSync(p)}
+function stand(){const c=lade();console.log('Thema'.padEnd(12)+'quiz (1/2/3)'.padEnd(20)+'blitz echt bluff bust');for(const t of Object.keys(c.T)){const n=k=>c.D[k].filter(x=>x.th===t),q=n('quiz');console.log(t.padEnd(12)+`${q.length} (${[1,2,3].map(h=>q.filter(x=>x.h===h).length).join('/')})`.padEnd(20)+['blitz','echt','bluff','bust'].map(k=>String(n(k).length).padEnd(5)).join(' '))}console.log('Total'.padEnd(12)+['quiz','blitz','echt','bluff','bust'].map(k=>k+' '+c.D[k].length).join(', '))}
+function eichen(){let ok=0,n=0;const v=katalog(lade()),x=t=>{const[q,w]=t.split(' > ');return w?{q,a:w}:{s:q}};for(const z of fs.readFileSync(path.join(__dirname,'doppelte.txt'),'utf8').split(/\r?\n/)){if(!/^[=x] /.test(z))continue;const[s,a,b]=z.split(' || ');n++;const e=v.dazu('probe',x(b)),p=v.naechste('probe',x(a),e).p;if(p>=GRENZE===(s==='='))ok++;else console.log(`falsch ${p.toFixed(2)} ${z}`)}console.log(`${ok} von ${n} richtig erkannt`);return ok/n}
+const[,,b,...a]=process.argv;
+if(b==='nimm')nimm(a[0],a[1]);else if(b==='neu')neu(a[0],a.includes('--test'));else if(b==='stand')stand();else if(b==='eichen')process.exitCode=eichen()<.9?1:0
+else if(b==='suche'){const w=a.map(flach),l=[];const c=lade();for(const t of TOEPFE)for(const x of c.D[t])if(w.every(q=>flach(F(x)+' '+A(x)).includes(q)))l.push(kurz(t,x));console.log(`${l.length} Treffer`);l.slice(0,12).forEach(x=>console.log('- '+x))}
+else if(b==='belegt'){const c=lade();console.log([...new Set(c.D[a[0]].filter(x=>x.th===a[1]).map(A))].sort().join('; '))}
+else console.log(fs.readFileSync(__filename,'utf8').split('\n').filter(z=>z.startsWith('//')).map(z=>z.slice(3)).join('\n'));

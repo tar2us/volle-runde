@@ -1,4 +1,4 @@
-quizPaket('geschichte',`
+fragen('quiz','geschichte',`
 1|Wer war der erste Mensch auf dem Mond?|Neil Armstrong|Juri Gagarin|Buzz Lightyear|John Glenn
 1|Wer war Napoleon?|Ein französischer Kaiser|Ein italienischer Maler|Ein englischer König|Ein russischer Zar
 1|Wo lebten die Pharaonen?|Ägypten|Griechenland|Persien|China
@@ -28,7 +28,7 @@ quizPaket('geschichte',`
 2|Welche Stadt wurde im Jahr 79 vom Vesuv verschüttet?|Pompeji|Karthago|Syrakus|Ostia
 2|Auf welcher Insel starb Napoleon?|St. Helena|Elba|Korsika|Sardinien
 2|Wo erlitt Napoleon 1815 seine letzte Niederlage?|Waterloo|Austerlitz|Leipzig|Trafalgar
-2|Welche Krankheit nannte man im Mittelalter den Schwarzen Tod?|Pest|Pocken|Cholera|Lepra
+2|Welche Seuche nennt man den Schwarzen Tod?|Pest|Pocken|Cholera|Lepra
 2|Welche französische Königin starb 1793 unter der Guillotine?|Marie Antoinette|Katharina von Medici|Joséphine|Maria Stuart
 2|Welche französische Nationalheldin wurde 1431 verbrannt?|Jeanne d’Arc|Marie Curie|Madame Pompadour|Charlotte Corday
 2|Welcher englische König hatte sechs Ehefrauen?|Heinrich VIII.|Richard Löwenherz|Karl I.|Georg III.
@@ -73,4 +73,116 @@ quizPaket('geschichte',`
 3|Welcher Philosoph musste den Schierlingsbecher trinken?|Sokrates|Platon|Aristoteles|Diogenes
 3|Wer war der Lehrer von Alexander dem Grossen?|Aristoteles|Platon|Sokrates|Pythagoras
 3|Welches Gesetzbuch aus Babylon ist fast 4000 Jahre alt?|Codex Hammurabi|Zwölftafelgesetz|Sachsenspiegel|Code civil
+1|Womit schrieben Mönche im Mittelalter?|Mit Federn|Mit Kugelschreibern|Mit Kreide|Mit Schreibmaschinen
+1|Wer lebte in der Steinzeit oft in Höhlen?|Steinzeitmenschen|Ritter|Piraten|Pharaonen
+1|Welche Flagge hissten Piraten der Legende nach?|Totenkopf|Regenbogen|Lilie|Halbmond
+2|In welchem Jahr landeten Menschen erstmals auf dem Mond?|1969|1959|1965|1972
+2|In welchem Jahr wurde die Berliner Mauer gebaut?|1961|1949|1953|1968
+2|In welchem Jahr endete der Zweite Weltkrieg?|1945|1939|1943|1948
+2|In welchem Jahr begann die Französische Revolution?|1789|1689|1815|1848
+2|In welchem Jahr erklärten die USA ihre Unabhängigkeit?|1776|1492|1812|1865
+2|In welchem Jahr geschahen die Anschläge auf das World Trade Center mit entführten Flugzeugen?|2001|1999|2003|1993
+2|Wer war der erste schwarze Präsident der USA?|Barack Obama|Colin Powell|Jesse Jackson|Martin Luther King
+2|Wer war Che Guevara?|Ein Revolutionär|Ein Maler|Ein Papst|Ein Boxer
+2|Welcher Papst kam aus Polen?|Johannes Paul II.|Benedikt XVI.|Franziskus|Paul VI.
+2|Aus welchem Land stammte Papst Franziskus?|Argentinien|Brasilien|Spanien|Italien
+2|Welche Truppe bewacht den Papst?|Schweizergarde|Carabinieri|Prätorianer|Musketiere
+2|Wie nannte man japanische Krieger mit Schwertern?|Samurai|Ninja-Mönche|Shogune|Geishas
+2|Welcher griechische Stadtstaat war für harte Krieger berühmt?|Sparta|Athen|Korinth|Delphi
+2|Welcher Senator gehörte zu den Mördern von Julius Cäsar?|Brutus|Nero|Caligula|Augustus
+2|Welcher Kaiser soll beim Brand Roms gesungen haben?|Nero|Augustus|Trajan|Hadrian
+2|Wer war der erste römische Kaiser?|Augustus|Julius Cäsar|Nero|Trajan
+2|Welche Zahl entspricht römisch «L»?|50|100|500|10
+2|Wie hiess der Pirat Blackbeard wirklich?|Edward Teach|Henry Morgan|Anne Bonny|Francis Drake
+2|Mit welchem Schiff segelte Kolumbus 1492?|Santa María|Mayflower|Victoria|Beagle
+2|Mit welchem Schiff reiste Charles Darwin um die Welt?|Beagle|Endeavour|Bounty|Discovery
+2|Auf welchem Schiff meuterten 1789 Matrosen gegen Kapitän Bligh?|Bounty|Beagle|Mayflower|Endurance
+2|Welches Luftschiff verbrannte 1937 bei Lakehurst?|Hindenburg|Graf Zeppelin|Italia|Norge
+2|Welche Brüder flogen 1903 das erste gesteuerte Motorflugzeug?|Wright|Montgolfier|Lumière|Grimm
+2|Wer überflog 1927 allein nonstop den Atlantik?|Charles Lindbergh|Amelia Earhart|Louis Blériot|Howard Hughes
+2|Welche Fliegerin verschwand 1937 über dem Pazifik?|Amelia Earhart|Bessie Coleman|Elly Beinhorn|Harriet Quimby
+2|Welches Pferd ritt Alexander der Grosse?|Bukephalos|Pegasus|Marengo|Rosinante
+2|Wie hiess der geteilte deutsche Oststaat?|DDR|BRD|UdSSR|EWG
+2|Wer war «Mutter Teresa»?|Eine Ordensfrau in Indien|Eine Königin von Spanien|Eine Fliegerin|Eine Dichterin
+2|Welche Königin regierte im 19. Jahrhundert Grossbritannien 63 Jahre lang?|Victoria|Elisabeth I.|Anne|Maria II.
+3|Welcher Aufstand gegen ausländische Mächte in China endete 1901?|Boxeraufstand|Opiumkrieg|Langer Marsch|Taiping-Aufstand
+3|Wer stieg in China auf dem Langen Marsch zum Anführer auf?|Mao Zedong|Chiang Kai-shek|Deng Xiaoping|Sun Yat-sen
+3|Wer war Begründer der modernen Türkei?|Mustafa Kemal Atatürk|Süleyman der Prächtige|Enver Pascha|İsmet İnönü
+3|Welche Stadt belagerten die Osmanen 1529 und 1683 erfolglos?|Wien|Budapest|Belgrad|Venedig
+3|Wer war Zarin und deutsche Prinzessin von Anhalt-Zerbst?|Katharina die Grosse|Anna Iwanowna|Elisabeth Petrowna|Maria Fjodorowna
+3|Welche Dynastie regierte Russland von 1613 bis 1917?|Romanow|Rurikiden|Habsburg|Hohenzollern
+3|Welche Familie regierte in Florenz und förderte Künstler?|Medici|Borgia|Sforza|Visconti
+3|Welcher Vertrag beendete 1919 den Krieg mit Deutschland?|Versailler Vertrag|Vertrag von Trianon|Wiener Vertrag|Vertrag von Tordesillas
+3|Welche Stadt galt als Königin der Hanse?|Lübeck|Hamburg|Bremen|Danzig
+3|Wie hiess der erste künstliche Satellit?|Sputnik 1|Explorer 1|Vostok 1|Luna 2
+3|Wer war die erste Frau im Weltall?|Walentina Tereschkowa|Sally Ride|Swetlana Sawizkaja|Mae Jemison
+3|Welches System der Rassentrennung endete 1994 in Südafrika?|Apartheid|Prohibition|Kulturrevolution|Perestroika
+3|Welches Verbot galt in den USA von 1920 bis 1933?|Alkoholverbot|Tanzverbot|Rauchverbot|Streikverbot
+3|Welcher Gangster kam 1931 wegen Steuerhinterziehung in Haft?|Al Capone|John Dillinger|Lucky Luciano|Bugsy Siegel
+3|Wie hiess das Bündnis der kommunistischen Staaten als Gegenstück zur NATO?|Warschauer Pakt|Komintern|Entente|Dreibund
+3|In welcher Stadt sass der Völkerbund?|Genf|Den Haag|Paris|New York
+1|Was stand oft oben auf einem Hügel und schützte Ritter?|Burg|Mühle|Kloster|Scheune
+1|Was war ein Schatz der Piraten?|Gold|Bananen|Bücher|Kohle
+1|Welche Waffe benutzten Ritter?|Schwert|Pistole|Bumerang|Harpune
+3|Welche Seuche kostete 1918 bis 1920 mehr Leben als der Erste Weltkrieg?|Spanische Grippe|Pest|Cholera|Typhus
+3|Welcher Philosoph lebte der Legende nach in einem Fass?|Diogenes|Sokrates|Epikur|Zenon
+3|Welche Bibliothek der Antike galt als grösste der Welt?|Alexandria|Pergamon|Ephesos|Athen
+3|Welches Weltwunder stand auf Rhodos?|Koloss|Leuchtturm|Hängende Gärten|Mausoleum
+3|Welches der sieben antiken Weltwunder steht heute noch?|Pyramiden von Gizeh|Koloss von Rhodos|Leuchtturm von Pharos|Zeus-Statue
+3|Auf welchem Stein halfen drei Schriften beim Entziffern der Hieroglyphen?|Rosetta|Hammurabi|Mescha|Behistun
+3|Welcher Feldherr fiel 1812 in Russland ein und scheiterte am Winter?|Napoleon|Friedrich der Grosse|Wellington|Blücher
+3|Welcher Kongress ordnete Europa 1814 und 1815 neu?|Wiener Kongress|Berliner Kongress|Pariser Kongress|Haager Konferenz
+3|Wer einigte als Kanzler 1871 das Deutsche Reich?|Otto von Bismarck|Helmuth von Moltke|Paul von Hindenburg|Klemens von Metternich
+3|Wer führte die Rothemden an und kämpfte für die Einheit Italiens?|Giuseppe Garibaldi|Camillo Cavour|Giuseppe Mazzini|Benito Mussolini
+3|Welcher Südamerikaner gab Bolivien den Namen?|Simón Bolívar|José de San Martín|Bernardo O’Higgins|Antonio José de Sucre
+3|Welche Wüstenstadt am Nil baute Pharao Echnaton neu?|Amarna|Theben|Memphis|Alexandria
+`);
+fragen('blitz','geschichte',`
+2|Welcher Feldherr sagte «Veni, vidi, vici»?|Julius Cäsar
+2|Welcher griechische König und Feldherr zerschlug den Gordischen Knoten?|Alexander der Grosse
+2|Welches Volk plünderte mit Drachenschiffen halb Europa?|Wikinger
+3|Wie hiess der Geheimdienst der DDR kurz?|Stasi
+3|Welcher US-Präsident schaffte im Bürgerkrieg die Sklaverei ab?|Abraham Lincoln
+2|Welche ägyptische Königin wurde durch ihre Büste in Berlin berühmt?|Nofretete
+2|Welches Rennen fuhren Römer mit Pferd und Zweirad im Circus Maximus?|Wagenrennen
+2|Welcher Prophet teilte laut Bibel das Meer?|Mose
+3|Welcher Venezianer reiste im 13. Jahrhundert bis nach China?|Marco Polo
+3|Welcher mongolische Herrscher war der Enkel von Dschingis Khan und traf Marco Polo?|Kublai Khan
+`);
+fragen('echt','geschichte',`
+n|Marie Antoinette sagte nachweislich: «Dann sollen sie doch Kuchen essen.»|Der Satz steht schon bei Rousseau, als sie noch ein Kind war.
+j|In Strassburg tanzten 1518 Menschen tagelang, ohne aufhören zu können.|Die «Tanzwut» ist gut belegt, die Ursache nicht.
+j|Der letzte Einsatz der Guillotine in Frankreich war 1977.|Im gleichen Jahr kam der erste «Star Wars»-Film ins Kino.
+n|Im Mittelalter glaubten die meisten Gelehrten, die Erde sei flach.|Die Kugelform war seit der Antike bekannt.
+n|Die Pyramiden von Gizeh wurden nachweislich von Sklaven gebaut.|Funde sprechen für bezahlte und verpflegte Arbeiter.
+j|Während des Ersten Weltkriegs spielten Soldaten an Weihnachten 1914 vereinzelt mit dem Feind Fussball.|Der Weihnachtsfriede ist durch Briefe belegt.
+j|Ein japanischer Soldat kämpfte bis 1974 weiter, weil er das Kriegsende nicht glaubte.|Hiroo Onoda lebte fast dreissig Jahre im Dschungel der Philippinen.
+j|Die Titanic hatte einen vierten Kamin, der vor allem zur Belüftung diente.|Nur drei führten Rauch ab. Mit vier sah das Schiff mächtiger aus.
+`);
+fragen('bluff','geschichte',`
+Womit kämpfte Australien 1932 erfolglos im sogenannten Grossen Krieg?|Mit Emus|Mit Kängurus;Mit Kaninchen;Mit Kakadus;Mit Termiten|Die Armee setzte Maschinengewehre ein und zog trotzdem wieder ab.
+Was überflutete 1814 mehrere Strassen in London?|Bier|Milch;Tinte;Gin;Essig|In einer Brauerei platzten riesige Bottiche. Mindestens acht Menschen starben.
+Welches Tier war bei der polnischen Armee im Zweiten Weltkrieg als Soldat eingetragen?|Ein Bär|Ein Esel;Ein Wolf;Ein Storch;Ein Wildschwein|Wojtek trug in der Schlacht um Monte Cassino Munitionskisten.
+Welches Tier flog 1783 mit Schaf und Hahn im Heissluftballon der Brüder Montgolfier?|Eine Ente|Eine Katze;Ein Pudel;Eine Ziege;Ein Hase|Alle drei landeten nach rund acht Minuten lebendig.
+Womit putzten sich viele Römer die Zähne oder wuschen Kleider?|Mit Urin|Mit Olivenkernen;Mit Meersand;Mit Eselsmilch;Mit Wein|Das Ammoniak darin reinigt. Kaiser Vespasian besteuerte Urin sogar.
+Worum ging es 1859 beim Streit zwischen den USA und Grossbritannien auf San Juan Island?|Um ein erschossenes Schwein|Um ein gestohlenes Boot;Um ein Fass Whisky;Um einen Kirschbaum;Um eine verlorene Wette|Der «Schweinekrieg» endete ohne menschliche Tote.
+Wen erklärte Kaiser Caligula laut antiken Autoren beinahe zum Konsul?|Sein Pferd|Seinen Koch;Einen Löwen;Eine Statue;Seinen Barbier|Es hiess Incitatus und soll in einem Marmorstall gelebt haben.
+Was durften Frauen in Paris bis 2013 auf dem Papier nur mit Bewilligung tragen?|Hosen|Hüte;Uhren;Stiefel;Handtaschen|Die Verordnung von 1800 war längst vergessen, aber nie offiziell aufgehoben.
+Was verlangte Zar Peter der Grosse von Männern mit Bart?|Eine Steuer|Einen Eid;Ein Fass Wodka;Einen Hut;Einen Monat Dienst|Wer bezahlte, bekam eine Münze als Quittung.
+Womit wurden in England lange Zeit auch Fenster belegt, sodass viele zugemauert wurden?|Mit einer Steuer|Mit einem Fluch;Mit Teer;Mit einem Lichtverbot;Mit Eisengittern|Die Fenstersteuer galt von 1696 bis 1851.
+Wie viele Tage gab es in Grossbritannien im September 1752 wegen der Kalenderreform nicht?|Elf|Drei;Sieben;Fünfzehn;Einundzwanzig|Auf den 2. folgte direkt der 14. September.
+Was war in den Niederlanden um 1637 zeitweise so teuer wie ein Haus?|Tulpenzwiebeln|Käselaibe;Holzschuhe;Windmühlenflügel;Heringe|Die Tulpenmanie gilt als eine der ersten Spekulationsblasen.
+Was benutzten Leute vor dem Radiergummi, um Bleistift wegzumachen?|Brot|Käse;Speck;Seife;Wachs|Weiches Brot nimmt das Grafit erstaunlich gut auf.
+Wer weckte in englischen Industriestädten früher die Arbeiter?|Leute mit langen Stangen|Dressierte Hähne;Der Pfarrer mit der Orgel;Kanonen am Hafen;Rennende Kinder mit Hunden|Die «Knocker-ups» klopften an die Fenster, manche schossen mit Erbsen.
+`);
+fragen('bust','geschichte',`
+In welchem Jahr begann der Bau des Schiefen Turms von Pisa?|1173|Jahr|1.15|Schief wurde er schon während des Baus.
+Wie viele Jahre regierte Elisabeth II.?|70|Jahre|1.3|Länger regierte in Europa nur Ludwig XIV.
+Wie viele Tage dauerte der Flug von Apollo 11 vom Start bis zur Wasserung ungefähr?|8|Tage|1.7|Auf dem Mond selbst waren Armstrong und Aldrin keine 22 Stunden.
+Wie viele Jahre alt wurde Tutanchamun ungefähr?|19|Jahre|1.5|Auf den Thron kam er schon als Kind.
+Wie viele Menschen überlebten den Untergang der Titanic ungefähr?|710|Menschen|1.8|Rund 1500 kamen ums Leben.
+In welchem Jahr wurde die erste Briefmarke der Welt verkauft?|1840|Jahr|1.05|Die One Penny Black zeigte Königin Victoria.
+Wie viele Jahre stand die Berliner Mauer ungefähr?|28|Jahre|1.4|Vom August 1961 bis November 1989.
+Wie viele Meter hoch war die Cheops-Pyramide ursprünglich ungefähr?|146|Meter|1.6|Fast 4000 Jahre lang war sie das höchste Bauwerk der Welt.
+Wie viele Sekunden dauerte der erste Motorflug der Brüder Wright?|12|Sekunden|2|Geflogen wurden dabei nur 37 Meter.
 `);

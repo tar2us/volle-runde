@@ -1,0 +1,38 @@
+# Eichpaare: = doppelt, x anders. Neue Paare hier ergänzen, wenn das Werkzeug danebenliegt
+= || Welche Schweizer Schokolade hat die Form von Bergspitzen? > Toblerone || Welche Schweizer Schokolade ist dreieckig wie ein Berg? > Toblerone
+= || Wie heisst der Fluss, der bei Schaffhausen als grosser Wasserfall hinunterstürzt? > Rhein || Welcher Fluss stürzt bei Schaffhausen den Rheinfall hinunter? > Rhein
+= || Welches Tier trägt sein Haus auf dem Rücken und hinterlässt Schleim? > Schnecke || Welches Tier trägt sein Haus auf dem Rücken und lässt eine Schleimspur zurück? > Schnecke
+= || Wie heisst der Schweizer Nationalsport im Sägemehl? > Schwingen || Welche Schweizer Sportart findet im Sägemehl statt? > Schwingen
+= || Welche kalte Tomatensuppe kommt aus Spanien? > Gazpacho || Wie heisst die kalte Gemüsesuppe aus Spanien? > Gazpacho
+= || Welche scharfe, grüne Paste gehört zu Sushi? > Wasabi || Wie heisst die scharfe grüne Paste zum Sushi? > Wasabi
+= || Was überflutete 1919 ein Quartier in Boston und tötete 21 Menschen? > Melasse || Woraus bestand die riesige Flutwelle, die 1919 durch Boston rollte? > Melasse
+= || Was war 7Up bis 1948 beigemischt? > Lithium || Welcher Stoff steckte früher im Softdrink 7UP? > Lithium
+= || Strausse stecken bei Gefahr den Kopf in den Sand. || Der Vogel Strauss steckt bei Gefahr den Kopf in den Sand.
+= || Goldfische haben ein Gedächtnis von nur drei Sekunden. || Goldfische vergessen alles nach drei Sekunden.
+= || Stiere werden von der Farbe Rot wütend. || Stiere werden wegen der roten Farbe wütend.
+= || Wir benutzen nur zehn Prozent unseres Gehirns. || Der Mensch nutzt nur zehn Prozent seines Gehirns.
+= || Haare wachsen dicker nach, wenn man sie rasiert. || Rasierte Haare wachsen dicker und dunkler nach.
+= || Glückskekse stammen aus dem alten China. || Glückskekse sind eine uralte Tradition aus China.
+= || Bei Olympia gab es früher Medaillen für Kunst. || An Olympischen Spielen gab es früher Medaillen für Malerei und Musik.
+= || Wie hoch ist das Matterhorn? > 4478 || Wie viele Meter hoch ist das Matterhorn? > 4478
+= || Wie heiss ist die Oberfläche der Sonne ungefähr? > 5500 || Wie viele Grad Celsius heiss ist die Oberfläche der Sonne etwa? > 5500
+= || Wer war der Schlagzeuger der Beatles? > Ringo Starr || Welcher Beatle sass am Schlagzeug? > Ringo Starr
+= || Was ist die Hauptstadt der Mongolei? > Ulaanbaatar || Wie heisst die Hauptstadt der Mongolei? > Ulaanbaatar
+= || Von welchem Land ist Montevideo die Hauptstadt? > Uruguay || Wie heisst die Hauptstadt von Uruguay? > Montevideo
+= || Welches Instrument spielte der Musiker Ringo Starr? > Schlagzeug || Welcher Musiker spielte Schlagzeug? > Ringo Starr
+x || Wie heisst die Hauptstadt von Kenia? > Nairobi || Wie heisst die Hauptstadt von Peru? > Lima
+x || Welche Band sang «Yellow»? > Coldplay || Welche Band sang «Viva la Vida»? > Coldplay
+x || Wer schrieb «Schachnovelle»? > Stefan Zweig || Wer schrieb «Der Steppenwolf»? > Hermann Hesse
+x || Wer malte «Die Sternennacht»? > Vincent van Gogh || Wer malte «Die Kartoffelesser»? > Vincent van Gogh
+x || Aus welchem Land kommt die Automarke Seat? > Spanien || Aus welchem Land kommt die Automarke Volvo ursprünglich? > Schweden
+x || Welcher Fluss fliesst durch Köln? > Rhein || Welcher Fluss fliesst durch Basel? > Rhein
+x || Welches chemische Zeichen hat Kupfer? > Cu || Welches chemische Zeichen hat Gold? > Au
+x || Wie viele Spieler hat ein Wasserballteam im Wasser? > Sieben || Wie viele Halswirbel hat eine Giraffe? > Sieben
+x || Wie nennt man einen männlichen Fuchs? > Rüde || Wie nennt man ein männliches Wildschwein? > Keiler
+x || In welchem Jahr endete der Erste Weltkrieg? > 1918 || In welchem Jahr begann der Erste Weltkrieg? > 1914
+x || Wer spielte Hermine in «Harry Potter»? > Emma Watson || Welche Form hat Harry Potters Narbe? > Blitz
+x || Wer sang «Hello» im Jahr 2015? > Adele || Wer sang «Rolling in the Deep»? > Adele
+x || Welcher Berg ist der höchste Afrikas? > Kilimandscharo || Wie heisst der höchste Berg Japans? > Fuji
+x || Haie bekommen nie Krebs. || Haie gab es schon vor den ersten Bäumen.
+x || Wer führte bei «Titanic» Regie? > James Cameron || Wer führte bei «Psycho» von 1960 Regie? > Alfred Hitchcock
+x || Welche Stadt richtete die Olympischen Spiele 2012 aus? > London || Welche Stadt richtete 1896 die ersten Olympischen Spiele der Neuzeit aus? > Athen

@@ -1,4 +1,4 @@
-quizPaket('essen',`
+fragen('quiz','essen',`
 1|Woraus macht man Pommes frites?|Kartoffeln|Mais|Reis|Rüebli
 1|Woraus macht man Wein?|Trauben|Äpfel|Hopfen|Kirschen
 1|Woraus macht man Popcorn?|Mais|Weizen|Reis|Hafer
@@ -67,4 +67,101 @@ quizPaket('essen',`
 3|Welche drei Zutaten gehören zu gleichen Teilen in einen Negroni?|Gin, Campari, roter Wermut|Gin, Tonic, Limette|Wodka, Kahlúa, Rahm|Whiskey, Bitter, Zucker
 3|Was ist Tempeh?|Fermentierte Sojabohnen|Gebratener Seetang|Getrockneter Fisch|Klebreis
 3|Wie nennt man Gemüse, das in feine Streifen geschnitten ist?|Julienne|Brunoise|Chiffonade|Concassé
+1|Welches Getränk geben Kühe?|Milch|Saft|Tee|Sirup
+1|Womit isst man Suppe?|Löffel|Gabel|Messer|Stäbchen
+1|Was streut man sich gern süss auf die Fasnachtschüechli?|Puderzucker|Salz|Pfeffer|Paprika
+1|Welcher Fisch ist oft in der Dose für Sandwiches?|Thunfisch|Goldfisch|Forelle|Hecht
+1|Was ist in einem Omelett sicher drin?|Eier|Fisch|Tomaten|Reis
+2|Aus welchem Land kommt Croque Monsieur?|Frankreich|Belgien|Kanada|Italien
+2|Aus welchem Land kommt Raclette?|Schweiz|Frankreich|Österreich|Italien
+2|Aus welchem Land kommen Pierogi?|Polen|Italien|Griechenland|Portugal
+2|Aus welchem Land kommt das Gericht Pad Thai?|Thailand|China|Malaysia|Vietnam
+2|Aus welchem Land kommen Tacos?|Mexiko|Spanien|Kuba|Peru
+2|Aus welchem Land kommt Ouzo?|Griechenland|Türkei|Zypern|Bulgarien
+2|Zu welchem Land gehört die Whisky-Insel Islay?|Schottland|Irland|Kanada|USA
+2|Aus welcher Stadt kommen die Pastéis de Belém?|Lissabon|Porto|Madrid|Rio de Janeiro
+2|Welches Fleisch gehört ins Original-Wienerschnitzel?|Kalb|Schwein|Poulet|Rind
+2|Welches Fleisch umhüllt beim Cordon bleu Schinken und Käse?|Kalb oder Schwein|Lamm|Ente|Kaninchen
+2|Woraus wird Polenta gemacht?|Maisgriess|Weizen|Kartoffeln|Kichererbsen
+2|Woraus wird Couscous meist gemacht?|Hartweizen|Reis|Mais|Hirse
+2|Welcher Reis gehört ins Risotto?|Arborio|Basmati|Jasmin|Wildreis
+2|Welche Pasta heisst übersetzt «Öhrchen»?|Orecchiette|Farfalle|Conchiglie|Linguine
+2|Was steckt in Spaghetti aglio e olio?|Knoblauch und Öl|Ei und Speck|Fisch und Zitrone|Pilze und Rahm
+2|Was ist ein Espresso doppio?|Doppelter Espresso|Espresso mit Milch|Espresso mit Rum|Kalter Espresso
+2|Womit wird Kombucha hergestellt?|Fermentierter Tee|Gekochter Ingwer|Gepresste Trauben|Kokoswasser
+2|Welches Getränk mixt man aus Wodka, Ingwerbier und Limette?|Moscow Mule|Bloody Mary|Cosmopolitan|Screwdriver
+2|Welcher Drink enthält Tomatensaft und Wodka?|Bloody Mary|Moscow Mule|Caipirinha|Daiquiri
+2|Welche Spirituose gehört in eine Caipirinha?|Cachaça|Tequila|Gin|Whisky
+2|Welcher Drink enthält Rum, Kokos und Ananas?|Piña Colada|Mai Tai|Mojito|Zombie-Tee
+2|Woher hat Bourbon seinen Ursprung?|USA|Frankreich|Irland|Schottland
+2|Welche vier Zutaten nennt das bayerische Reinheitsgebot heute: Wasser, Hopfen, Hefe und?|Malz|Reis|Zucker|Mais
+2|Welche Frucht riecht so stark, dass sie in vielen Hotels in Asien verboten ist?|Durian|Mango|Litschi|Papaya
+2|Welche Frucht wird getrocknet zur Dörrpflaume?|Zwetschge|Traube|Aprikose|Kirsche
+2|Was ist Edamame?|Junge Sojabohnen|Getrocknete Algen|Marinierter Rettich|Süsser Klebreis
+2|Was ist Miso?|Paste aus Sojabohnen|Scharfer Senf|Fischsauce|Reisnudel
+2|Was ist Naan?|Indisches Fladenbrot|Japanische Suppe|Türkischer Käse|Thailändische Sauce
+2|Was ist Baklava?|Süsses Gebäck mit Nüssen|Gefüllte Aubergine|Salziger Joghurtdrink|Lammspiess
+2|Welche Sauce besteht aus Butter, Mehl und Milch?|Béchamel|Hollandaise|Mayonnaise|Vinaigrette
+2|Welche Sauce gehört klassisch zu Eggs Benedict?|Hollandaise|Béchamel|Tomatensauce|Remoulade
+3|Aus welchem Land stammt der Schaumwein Cava?|Spanien|Italien|Portugal|Frankreich
+3|Aus welcher Traube wird Barolo gekeltert?|Nebbiolo|Sangiovese|Barbera|Merlot
+3|Aus welcher Traube besteht Chianti vor allem?|Sangiovese|Nebbiolo|Primitivo|Syrah
+3|Welche Weissweintraube prägt Chablis?|Chardonnay|Riesling|Sauvignon blanc|Silvaner
+3|Was ist Foie gras?|Stopfleber|Schneckenbutter|Kalbsbries|Pilzpastete
+3|Was sind Escargots?|Schnecken|Froschschenkel|Austern|Muscheln
+3|Wie heisst die Technik, im Vakuumbeutel bei tiefer Temperatur zu garen?|Sous-vide|Flambieren|Confieren|Blanchieren
+3|Was heisst «blanchieren»?|Kurz in kochendem Wasser garen|In Fett ausbacken|Mit Alkohol anzünden|Langsam dörren
+3|Wie heisst der Koch, der Saucen zubereitet?|Saucier|Pâtissier|Sommelier|Entremetier
+3|Wofür ist eine Sommelière zuständig?|Für den Wein|Für das Dessert|Für das Brot|Für die Reservationen
+1|Welche Farbe hat Spinat?|Grün|Rot|Weiss|Orange
+2|Aus welchem Land kommt die Sachertorte?|Österreich|Deutschland|Ungarn|Schweiz
+2|Welches Gewürz ist gelb und kommt ins Risotto milanese?|Safran|Kurkuma|Curry|Senf
+3|Wie heisst die weisse Alba-Kostbarkeit aus dem Piemont?|Trüffel|Spargel|Ricotta|Artischocke
+3|Welches Gewürz stammt von der Muskatnuss-Hülle?|Macis|Piment|Kardamom|Sumach
+3|Was ist Harissa?|Eine scharfe Chilipaste|Ein Fladenbrot|Ein Minztee|Ein Linsengericht
+3|Was ist Za’atar?|Eine Gewürzmischung|Ein Dessert|Ein Schafskäse|Ein Eintopf
+3|Was ist Seitan?|Weizeneiweiss|Sojaquark|Algenmehl|Pilzmyzel
+3|Woraus wird Agar-Agar gewonnen?|Aus Algen|Aus Knochen|Aus Milch|Aus Mais
+3|Welche Pasta-Sauce kommt mit Guanciale, Tomaten und Pecorino aus Amatrice?|Amatriciana|Carbonara|Puttanesca|Arrabbiata
+3|Welcher Drink besteht aus Gin und trockenem Wermut mit Olive?|Martini|Negroni|Gimlet|Manhattan
+3|Welcher Drink besteht aus Whiskey, süssem Wermut und Bitter?|Manhattan|Old Fashioned|Whiskey Sour|Mint Julep
+3|Wie heisst das kleine Horsd’œuvre-Häppchen, mundgerecht auf Brot?|Canapé|Gratin|Consommé|Confit
+`);
+fragen('blitz','essen',`
+1|Welches gelbe, krumme Obst schält man von oben?|Banane
+2|Welches italienische Dessert besteht aus Mascarpone, Löffelbiskuits und Kaffee?|Tiramisu
+3|Wie heisst der japanische Pfannkuchen-Mix aus Kohl und Teig?|Okonomiyaki
+2|Welches Brot isst man in Frankreich lang und knusprig?|Baguette
+2|Welche ungarische Zutat färbt Gulasch rot?|Paprika
+2|Welcher Tee duftet nach Bergamotte?|Earl Grey
+2|Welcher Eiskaffee mit Vanilleglace kommt aus Italien und heisst «ertrunken»?|Affogato
+2|Welche Reisschale mit rohem Fisch kommt aus Hawaii?|Poke Bowl
+`);
+fragen('echt','essen',`
+n|Die Hawaii-Pizza wurde auf Hawaii erfunden.|Sie stammt von Sam Panopoulos aus Kanada, 1962.
+n|Rüebli machen die Augen besser als normal.|Vitamin A hilft nur bei Mangel. Das Gerücht stammt aus britischer Kriegspropaganda.
+j|Ketchup wurde im 19. Jahrhundert in den USA als Medizin verkauft.|Tomatenextrakt gab es in den 1830ern sogar als Pille.
+j|Weisse Schokolade enthält keine Kakaomasse.|Drin sind Kakaobutter, Zucker und Milch.
+n|Scharfes Essen verbrennt die Zunge wirklich.|Capsaicin täuscht nur Hitze vor, indem es Wärmesensoren reizt.
+j|Erdnüsse sind botanisch gesehen keine Nüsse.|Sie gehören wie Bohnen und Erbsen zu den Hülsenfrüchten.
+j|Äpfel schwimmen, Birnen gehen oft unter.|Ein Apfel besteht zu etwa einem Viertel aus Luft.
+n|Alkohol verkocht beim Flambieren vollständig.|Danach sind noch rund drei Viertel davon da.
+j|Käse ist laut Listen das am häufigsten gestohlene Lebensmittel der Welt.|Eine britische Untersuchung kam auf rund vier Prozent der Ware.
+`);
+fragen('bluff','essen',`
+Womit war der Sandwich-Erfinder der Legende nach beschäftigt?|Mit Kartenspielen|Mit Fechten;Mit Geigespielen;Mit einer Belagerung;Mit Schachspielen|Der Earl of Sandwich wollte den Spieltisch nicht verlassen.
+Was verkaufte Nintendo zeitweise neben Spielkarten?|Instantreis|Regenschirme;Toilettenpapier;Eiscreme;Sojasauce|In den 1960ern probierte die Firma auch Taxis aus.
+Woher stammen die Bohnen des teuren Kaffees Kopi Luwak?|Aus dem Kot von Schleichkatzen|Aus Vulkankratern;Aus Schiffswracks;Aus Affennestern;Aus Klostergärten|Viele Tiere werden dafür leider in Käfigen gehalten.
+Was war Hummer in Neuengland im 17. Jahrhundert?|Ein Armeleuteessen|Ein Heilmittel;Eine Währung;Verboten;Ein Königsgericht|Es gab die Tiere dort im Überfluss, man nahm sie sogar als Dünger.
+Womit wurde Erdbeerjoghurt früher oft rosa gefärbt?|Mit Läusen|Mit Randensaft;Mit Rost;Mit Hagebutten;Mit Himbeerlack|Der Farbstoff Karmin aus Schildläusen ist bis heute erlaubt.
+Als was benutzten die Azteken Kakaobohnen neben dem Trinken?|Als Geld|Als Spielwürfel;Als Dünger;Als Seife;Als Schminke|Es gab sogar gefälschte Bohnen.
+Was sollten Cornflakes laut John Harvey Kellogg bei Patienten dämpfen?|Die Lust|Den Hunger;Die Angst;Das Schnarchen;Die Kopfschmerzen|Er hielt mildes Essen für moralisch gesund.
+Welches Gemüse war ursprünglich meist violett oder gelb statt orange?|Das Rüebli|Die Gurke;Der Kürbis;Die Tomate;Der Rettich|Orange setzte sich erst ab dem 17. Jahrhundert in den Niederlanden durch.
+`);
+fragen('bust','essen',`
+Wie viele Kilo Schokolade isst man in der Schweiz pro Kopf und Jahr ungefähr?|11|Kilogramm|1.6|Das sind mehr als zwei Tafeln pro Woche.
+Wie viele Liter Milch braucht es für ein Kilo Hartkäse ungefähr?|12|Liter|1.8|Für Weichkäse genügen etwa acht.
+Wie viele Kaffeebohnen braucht es ungefähr für einen Espresso?|55|Bohnen|1.8|Beethoven soll für seine Tasse genau 60 abgezählt haben.
+Wie viele Kalorien hat eine Tafel Milchschokolade (100 Gramm) ungefähr?|540|Kilokalorien|1.4|Dafür müsste man rund eine Stunde joggen.
+Wie viel Prozent einer Gurke sind Wasser?|96|Prozent|1.15|Bei der Wassermelone sind es rund 92.
 `);
