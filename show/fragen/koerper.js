@@ -113,6 +113,26 @@ fragen('quiz','koerper',`
 3|Welches Hormon nennt man auch Kuschelhormon?|Oxytocin|Cortisol|Adrenalin|Thyroxin
 3|Welches gilt als wichtiges Stresshormon neben Adrenalin?|Cortisol|Oxytocin|Melatonin|Insulin
 3|Welcher Halswirbel trägt den Kopf und heisst wie ein Titan?|Atlas|Prometheus|Kronos|Hyperion
+2|Wie nennt man den Arzt für Knochen und Gelenke?|Orthopäde|Kardiologe|Dermatologe|Neurologe
+2|Wie nennt man den Arzt für Nerven und Gehirn?|Neurologe|Orthopäde|Urologe|Internist
+2|Wie nennt man die Ärztin für Augen?|Ophthalmologin|Onkologin|Pädiaterin|Pathologin
+2|Womit beschäftigt sich die Onkologie?|Mit Krebs|Mit Zähnen|Mit Füssen|Mit Schlaf
+2|Womit beschäftigt sich die Logopädie?|Mit der Sprache|Mit den Füssen|Mit der Ernährung|Mit dem Gang
+2|Wie nennt man die Betäubung vor einer Operation?|Narkose|Diagnose|Prognose|Psychose
+2|Wofür steht die Abkürzung BMI?|Body-Mass-Index|Blut-Mess-Instrument|Bewegungs-Muskel-Index|Basis-Milch-Intoleranz
+2|Welche Zuckerart vertragen viele Erwachsene in Milch schlecht?|Laktose|Fruktose|Glukose|Maltose
+2|Was meiden Menschen mit Zöliakie?|Gluten|Laktose|Nüsse|Salz
+2|Welches Vitamin fehlt vegan lebenden Menschen am ehesten?|Vitamin B12|Vitamin C|Vitamin E|Vitamin K
+2|Wie heisst der Schmerz im Kopf mit Lichtempfindlichkeit und Übelkeit?|Migräne|Arthrose|Asthma|Ekzem
+2|Was ist bei Asthma verengt?|Die Atemwege|Die Speiseröhre|Der Darm|Die Harnröhre
+2|Welcher Muskel gilt als grösster des Körpers?|Der grosse Gesässmuskel|Der Bizeps|Der Kaumuskel|Der Wadenmuskel
+2|Was ist ein «Musikantenknochen»?|Ein Nerv am Ellbogen|Ein Knochen am Ohr|Ein Muskel im Hals|Ein Finger beim Geigen
+2|Womit begann Florence Nightingale berühmt zu werden?|Mit der Krankenpflege|Mit der Zahnmedizin|Mit dem Röntgen|Mit der Impfung
+3|Wie heisst der Eid, der Ärzten zugeschrieben wird?|Hippokratischer Eid|Sokratischer Eid|Galenischer Eid|Rütlischwur
+3|Welcher Arzt forderte im 19. Jahrhundert in Wien das Händewaschen?|Ignaz Semmelweis|Robert Koch|Rudolf Virchow|Joseph Lister
+3|Welcher Forscher entdeckte 1882 den Erreger der Tuberkulose?|Robert Koch|Louis Pasteur|Emil von Behring|Paul Ehrlich
+3|Gegen welche Krankheit entwickelte Jonas Salk eine Impfung?|Kinderlähmung|Pocken|Masern|Tollwut
+2|Wo sitzt das Trommelfell?|Im Ohr|Im Auge|Im Bauch|In der Nase
 `);
 fragen('blitz','koerper',`
 2|Welches Organ filtert das Blut und bildet den Urin?|Niere
@@ -137,6 +157,11 @@ n|Kalt und nass werden allein löst eine Erkältung aus.|Dafür braucht es Viren
 n|Auf der Zunge gibt es für jeden Geschmack eine eigene Zone.|Alle Bereiche mit Geschmacksknospen erkennen alle Geschmäcker.
 j|Ein Mensch hat etwa so viele Haarfollikel pro Fläche wie ein Schimpanse.|Unsere Haare sind nur viel feiner und kürzer.
 j|Babys haben mehr Knochen als Erwachsene.|Rund 300 sind es zuerst, viele wachsen später zusammen.
+j|Im Weltall wird man ein paar Zentimeter grösser.|Ohne Schwerkraft dehnt sich die Wirbelsäule.
+n|Fingerabdrücke von eineiigen Zwillingen sind identisch.|Sie sind sich ähnlich, aber verschieden.
+j|Niesen mit offenen Augen ist möglich.|Der Lidschluss ist ein Reflex, die Augen fallen sonst nicht heraus.
+n|Lesen bei schwachem Licht macht die Augen kaputt.|Es ermüdet sie nur.
+j|Wir haben winzige Milben im Gesicht.|Fast alle Erwachsenen tragen Demodex-Milben, meist unbemerkt.
 `);
 fragen('bust','koerper',`
 Wie oft schlägt ein Herz an einem Tag ungefähr?|100000|Schläge|1.8|Bei rund 70 Schlägen pro Minute.
@@ -147,9 +172,17 @@ Wie viele Haare hat ein Mensch durchschnittlich auf dem Kopf?|100000|Haare|2|Blo
 Wie viele Haare verliert man pro Tag normalerweise höchstens?|100|Haare|2|Keine Panik also beim Blick in die Bürste.
 Wie viele Milliarden Nervenzellen hat das Gehirn ungefähr?|86|Milliarden|1.8|Lange sagte man 100, bis jemand richtig zählte.
 Wie viele Mal atmet ein Erwachsener in Ruhe pro Minute ungefähr?|14|Atemzüge|1.7|Das sind rund 20’000 am Tag.
+Wie viele Liter Speichel bildet ein Mensch pro Tag ungefähr?|1|Liter|2|In einem Leben füllt das locker ein paar Badewannen.
+Wie viele Kilometer lang wären alle Blutgefässe aneinandergereiht, ganz grob geschätzt?|100000|Kilometer|2.5|Neuere Schätzungen liegen teils tiefer.
+Wie viele Mal blinzelt man pro Minute ungefähr?|15|Mal|1.8|Vor dem Bildschirm viel seltener.
 `);
 fragen('bluff','koerper',`
 Was liess sich der Mediziner Barry Marshall schmecken, um seine Theorie zu beweisen?|Eine Bakterienbrühe|Rohe Schnecken;Einen Liter Essig;Zehn rohe Eier;Alten Käse|Er bekam eine Magenentzündung und später den Nobelpreis.
 Was fehlt manchen Menschen vollständig, was «Aphantasie» heisst?|Bilder im Kopf|Angst;Heimweh;Hunger;Musikgehör|Auf «Stell dir einen Apfel vor» sehen sie nichts.
 Was taten Zuschauer in einem berühmten Versuch nicht, während sie Ballwürfe zählten?|Einen Gorilla bemerken|Atmen;Sich an Farben erinnern;Stillsitzen;Blinzeln|Rund die Hälfte übersah die Person im Affenkostüm.
+Was kann ein Mensch mit der Störung «Foreign Accent Syndrome» nach einer Hirnverletzung plötzlich haben?|Einen fremden Akzent|Eine Linkshand;Grüne Augen;Perfektes Gehör;Angst vor Buchstaben|Weltweit sind nur rund hundert Fälle beschrieben.
+Was empfahl man im 19. Jahrhundert kranken Reichen gern gegen fast alles?|Einen Aufenthalt am Meer|Einen Umzug in den Keller;Tägliches Bellen;Ein Bad in Bier;Das Tragen von Blei|Seeluft auf Rezept machte viele Badeorte erst gross.
+Womit behandelt man heute manchmal wieder schlecht heilende Wunden?|Mit Fliegenmaden|Mit Schneckenhäusern;Mit Spinnennetzen;Mit Bienenwachskerzen;Mit Hefe|Die Larven fressen nur totes Gewebe und lassen gesundes in Ruhe.
+Welches Tier setzen Chirurgen noch heute ein, um gestaute Finger zu retten?|Blutegel|Ameisen;Putzerfische;Regenwürmer;Zecken|Sie verbessern den Blutfluss nach dem Annähen.
+Was sehen Menschen mit dem Charles-Bonnet-Syndrom, obwohl sie schlecht sehen?|Dinge, die nicht da sind|Alles spiegelverkehrt;Nur Schwarz und Weiss;Die Zukunft;Magnetfelder|Das Gehirn füllt Lücken mit eigenen Bildern. Verrückt ist dabei niemand.
 `);

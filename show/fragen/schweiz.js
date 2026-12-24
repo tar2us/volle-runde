@@ -169,6 +169,32 @@ fragen('quiz','schweiz',`
 3|Wer entwarf die Bahnhofsuhr der SBB?|Hans Hilfiker|Max Bill|Adrian Frutiger|Willy Guhl
 3|In welchem Ort liess Gessler laut Sage seinen Hut auf eine Stange hängen?|Altdorf|Schwyz|Stans|Brunnen
 3|Wie heisst die Gasse, in der Gessler laut Sage erschossen wurde?|Hohle Gasse|Enge Gasse|Tellgasse|Steile Gasse
+1|Was baut man im Winter vor dem Haus aus drei Kugeln?|Einen Schneemann|Einen Böögg|Einen Turm|Ein Iglu
+1|Welche Zahl wählt man in der Schweiz für die Polizei?|117|118|144|111
+2|Welche Nummer hat die Rega?|1414|144|1811|143
+2|Was transportiert die Rega?|Verletzte und Kranke|Post|Skifahrer mit Abo|Käselaibe
+2|Welche Farben hat das Wappen des Kantons Zürich?|Blau und Weiss|Rot und Weiss|Grün und Weiss|Schwarz und Gelb
+2|Welche Farben hat das Wappen des Kantons Luzern?|Blau und Weiss, senkrecht|Rot und Weiss, quer|Grün und Gold|Schwarz und Weiss
+2|Welches Tier zeigt das Wappen des Kantons Schaffhausen?|Widder|Stier|Löwe|Bär
+2|Welcher Kanton hat einen Schlüssel im Wappen?|Obwalden|Uri|Zug|Jura
+2|Welche Schweizer Stadt nennt man auch «Eulachstadt»?|Winterthur|Aarau|Olten|Thun
+2|Welche Stadt gilt als Schweizer Eisenbahnknoten mit dem Kilometer null?|Olten|Zürich|Bern|Basel
+2|Welches Schloss steht im Wasser bei Montreux?|Chillon|Thun|Hallwyl|Oberhofen
+2|Welcher See liegt zwischen Thun und Interlaken?|Thunersee|Brienzersee|Bielersee|Sempachersee
+2|Zwischen welchen zwei Seen liegt Interlaken?|Thuner- und Brienzersee|Zürich- und Walensee|Bieler- und Murtensee|Sarner- und Lungernsee
+2|Welcher Berg gilt als Zürcher Hausberg?|Uetliberg|Säntis|Rigi|Bachtel
+2|Welcher Berg gilt als Berner Hausberg?|Gurten|Niesen|Napf|Moléson
+2|Welcher Berg gilt als Luzerner Hausberg mit Drachensage?|Pilatus|Titlis|Stanserhorn|Bürgenstock
+2|Welcher Berg im Alpstein hat eine berühmte Wetterstation?|Säntis|Speer|Hoher Kasten|Kronberg
+2|Wie heisst das Berggasthaus an der Felswand im Alpstein?|Aescher|Schäfler|Ebenalp|Forelle
+2|Wie heisst das Festival auf dem Gurten?|Gurtenfestival|Bernfest|Bärenrock|Hausbergfest
+2|In welchem Kanton findet das Festival Paléo statt?|Waadt|Genf|Wallis|Freiburg
+3|Wie viele Halbkantone zählte man früher?|Sechs|Vier|Zwei|Acht
+3|Welche beiden Kantone kamen 1481 dazu?|Freiburg und Solothurn|Basel und Schaffhausen|Zug und Glarus|Genf und Wallis
+3|In welchem Kanton liegt Gruyères, das Dorf des Käses?|Freiburg|Waadt|Bern|Neuenburg
+3|Welcher dieser Kantone ist vom Kanton St. Gallen umschlossen?|Appenzell Ausserrhoden|Glarus|Thurgau|Schaffhausen
+2|Welches Tier zeigt das Wappen des Kantons Uri?|Stier|Bär|Steinbock|Widder
+3|Welcher Kanton trat 1803 der Eidgenossenschaft bei?|Aargau|Zug|Wallis|Freiburg
 `);
 fragen('blitz','schweiz',`
 1|Wie heisst der Vorname des Mädchens, das beim Alpöhi wohnt?|Heidi
@@ -193,6 +219,11 @@ j|Das Rote Kreuz hat als Zeichen die umgekehrte Schweizer Fahne.|Rot auf Weiss s
 j|Die Schweizer Hymne ist der «Schweizerpsalm» und erst seit 1981 definitiv offiziell.|Vorher galt sie zwanzig Jahre lang nur provisorisch.
 n|Der Rütlischwur ist durch einen Vertrag mit Tells Unterschrift belegt.|Tell ist eine Sagengestalt, einen Beleg gibt es nicht.
 n|In der Schweiz sind alle vier Landessprachen etwa gleich verbreitet.|Rätoromanisch ist Hauptsprache von weniger als einem Prozent.
+j|Die Schweiz verbot Absinth fast hundert Jahre lang.|Es galt von 1910 bis 2005, dann durfte die Grüne Fee zurück.
+j|Das Matterhorn wurde bei der Erstbesteigung zum Drama, vier Männer starben beim Abstieg.|1865 riss das Seil, die Seilhälfte liegt heute in Zermatt im Museum.
+n|Heidi ist in den Büchern ein Mädchen aus dem Emmental.|Sie lebt oberhalb von Maienfeld in Graubünden.
+j|Die Schweizer Armee setzte noch Anfang der 1990er-Jahre Brieftauben ein.|Danach gab es Protest von Taubenfreunden im ganzen Land.
+j|Der Teilchenbeschleuniger am CERN liegt teilweise in Frankreich.|Der Tunnel misst rund 27 Kilometer und unterquert die Grenze.
 `);
 fragen('bluff','schweiz',`
 Womit ist der Kopf des Zürcher Bööggs gefüllt?|Mit Knallkörpern|Mit Konfetti;Mit Holzwolle und Mehl;Mit Popcorn;Mit alten Steuerrechnungen|Je schneller er explodiert, desto schöner soll der Sommer werden.
@@ -201,6 +232,8 @@ Was müssen Gemeinden laut altem Schweizer Zivilschutzrecht fast allen Einwohner
 Was hortet die Schweiz unter anderem als Pflichtlager für Krisen?|Kaffee|Schokolade;Fonduegabeln;Wein;Kerzen|Dazu kommen etwa Getreide, Zucker, Speiseöl und Medikamente.
 Was wird in Bern beim «Zibelemärit» neben Zwiebeln geworfen?|Konfetti|Kartoffeln;Knoblauch;Münzen;Nüsse|Am Nachmittag gibt es eine grosse Konfettischlacht.
 Was wurde 1939 an der Landesausstellung zur Sensation, weil man damit über den Zürichsee schwebte?|Eine Seilbahn|Ein Zeppelin;Ein Riesenballon;Eine Rutschbahn;Ein Glasboot|Die Schwebebahn hing an zwei hohen Türmen.
+Was schüttete eine Genferin 1602 der Legende nach einem Angreifer auf den Kopf?|Heisse Suppe|Pfeffer;Mist;Kuhglocken;Käse|Die Mère Royaume soll gleich den ganzen Topf hinterhergeworfen haben.
+Was darf in Schweizer Mietshäusern vielerorts laut Hausordnung einen festen Plan haben und Streit auslösen?|Das Waschen|Das Lüften;Das Singen;Das Backen;Das Duschen am Montag|Der Waschplan ist fast eine Institution.
 `);
 fragen('bust','schweiz',`
 Wie tief ist der Genfersee an der tiefsten Stelle?|310|Meter|1.8|Damit ist er tiefer als der Bodensee mit rund 250 Metern.

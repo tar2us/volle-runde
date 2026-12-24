@@ -156,6 +156,55 @@ fragen('quiz','musik',`
 3|Welches Album veröffentlichte Nirvana 1991 mit einem Baby im Pool?|Nevermind|In Utero|Bleach|Incesticide
 3|Wer produzierte viele ABBA-Hits selbst?|Benny und Björn|Agnetha und Frida|Giorgio Moroder|Phil Spector
 3|Welche Schweizerin gewann 1956 den ersten Eurovision Song Contest?|Lys Assia|Paola|Nella Martinetti|Carol Rich
+1|Wie heisst die Gitarre mit vier dicken Saiten in der Band?|Bass|Ukulele|Banjo|Laute
+2|Welches Instrument gehört nicht zu den Streichern?|Oboe|Cello|Bratsche|Kontrabass
+2|Welches Instrument ist das grösste der Streicher?|Kontrabass|Cello|Bratsche|Violine
+2|Aus welchem Land kommt die Balalaika?|Russland|Polen|Griechenland|Ungarn
+2|Aus welchem Land kommt die Band U2?|Irland|England|Schottland|USA
+2|Aus welchem Land kommt die Band Måneskin?|Italien|Schweden|Norwegen|Dänemark
+2|Aus welchem Land kommt Shakira?|Kolumbien|Spanien|Mexiko|Venezuela
+2|Aus welchem Land kommt Rihanna?|Barbados|Jamaika|Trinidad|Kuba
+2|Aus welchem Land kommt Céline Dion?|Kanada|Frankreich|Belgien|Schweiz
+2|Aus welchem Land kommt Björk?|Island|Schweden|Finnland|Grönland
+2|Wer sang «Bad Romance»?|Lady Gaga|Madonna|Katy Perry|Pink
+2|Wer sang «Uptown Funk» mit Mark Ronson?|Bruno Mars|Justin Timberlake|Pharrell Williams|Usher
+2|Wer sang «Happy» aus «Ich – Einfach unverbesserlich 2»?|Pharrell Williams|Bruno Mars|Robin Thicke|CeeLo Green
+2|Wer sang «Crazy in Love» mit Jay-Z?|Beyoncé|Rihanna|Alicia Keys|Mary J. Blige
+2|Wer sang «Drivers License»?|Olivia Rodrigo|Billie Eilish|Sabrina Carpenter|Tate McRae
+2|Wer sang «Flowers» im Jahr 2023?|Miley Cyrus|Selena Gomez|Dua Lipa|Demi Lovato
+2|Wer sang «Espresso» im Jahr 2024?|Sabrina Carpenter|Olivia Rodrigo|Chappell Roan|Ariana Grande
+2|Wer sang «Someone You Loved»?|Lewis Capaldi|Ed Sheeran|Sam Smith|James Arthur
+2|Wer sang «Angels» und «Let Me Entertain You»?|Robbie Williams|Gary Barlow|Ronan Keating|George Michael
+2|Wer sang «Skyfall»?|Adele|Billie Eilish|Shirley Bassey|Sam Smith
+2|Wer sang «Goldfinger»?|Shirley Bassey|Tina Turner|Nancy Sinatra|Carly Simon
+2|Wer sang «Skandal im Sperrbezirk»?|Spider Murphy Gang|Erste Allgemeine Verunsicherung|Münchener Freiheit|Extrabreit
+2|Wer sang «Da Da Da»?|Trio|Ideal|DÖF|Kraftwerk
+2|Wer sang «Ein Bett im Kornfeld»?|Jürgen Drews|Wolfgang Petry|Costa Cordalis|Roland Kaiser
+2|Wer sang «Er gehört zu mir»?|Marianne Rosenberg|Mary Roos|Vicky Leandros|Katja Ebstein
+2|Welche Band sang «Eye of the Tiger»?|Survivor|Europe|Foreigner|Journey
+2|Welche Band sang «Don’t Stop Believin’»?|Journey|Toto|Boston|Styx
+2|Welche Band sang «Good Vibrations»?|The Beach Boys|The Monkees|The Byrds|The Turtles
+2|Welche Band sang «Go Your Own Way»?|Fleetwood Mac|Eagles|Heart|Blondie
+2|Welche Band sang «Heart of Glass»?|Blondie|The Pretenders|Talking Heads|Roxy Music
+2|Welche Band sang «Staying Alive»?|Bee Gees|ABBA|Village People|Chic
+2|Welche Band sang «Y.M.C.A.»?|Village People|Bee Gees|Kool & the Gang|Boney M.
+2|Welche Band sang «Rasputin»?|Boney M.|ABBA|Dschinghis Khan|Baccara
+2|Welche Band sang «Basket Case»?|Green Day|The Offspring|Blink-182|Weezer
+2|Welche Band sang «Creep»?|Radiohead|Coldplay|Suede|Travis
+2|Welche Band sang «Under the Bridge»?|Red Hot Chili Peppers|Pearl Jam|Faith No More|Soundgarden
+2|Welche Band sang «Wake Me Up When September Ends»?|Green Day|Sum 41|My Chemical Romance|Foo Fighters
+3|Welcher Gitarrist zündete 1967 in Monterey seine Gitarre an?|Jimi Hendrix|Pete Townshend|Eric Clapton|Jeff Beck
+3|Welcher Gitarrist hiess «Slowhand»?|Eric Clapton|Jimmy Page|B. B. King|Carlos Santana
+3|Welche Tonart hat ein Kreuz als Vorzeichen?|G-Dur|F-Dur|C-Dur|B-Dur
+3|Wie heisst das Intervall von C bis G?|Quinte|Quarte|Terz|Sexte
+3|Wie heisst das Intervall von C bis E?|Grosse Terz|Quarte|Quinte|Sekunde
+3|Wie heisst der Text einer Oper?|Libretto|Partitur|Arie|Ouvertüre
+3|Wie heisst das Orchesterstück am Anfang einer Oper?|Ouvertüre|Arie|Finale|Rezitativ
+2|Wie viele Saiten hat eine Ukulele?|Vier|Sechs|Fünf|Acht
+2|Aus welchem Land kommt die Sitar?|Indien|China|Japan|Iran
+2|Aus welchem Land kommt der Flamenco?|Spanien|Portugal|Mexiko|Argentinien
+2|Aus welchem Land kommt der Fado?|Portugal|Spanien|Brasilien|Italien
+2|Aus welchem Land kommt der Samba?|Brasilien|Kuba|Argentinien|Kolumbien
 `);
 fragen('blitz','musik',`
 2|Welche Band um Bono spielte «With or Without You»?|U2
@@ -174,14 +223,29 @@ Was steht im Rider von Van Halen, das im Bühnenraum strikt verboten war?|Braune
 Was ass Ozzy Osbourne 1982 auf der Bühne an?|Eine Fledermaus|Ein Mikrofon;Eine Rose;Einen Goldfisch;Einen Plastikteller|Er dachte, sie sei aus Gummi, und musste danach zur Tollwutimpfung.
 Woraus besteht das Stück «4’33’’» von John Cage?|Aus Stille|Aus Hustengeräuschen;Aus einem Ton;Aus Vogelgesang;Aus Applaus|Die Musik sind die Geräusche im Saal.
 Welches Haustier-Geräusch komponierte Rossini angeblich als Duett?|Miauende Katzen|Bellende Hunde;Quakende Frösche;Zwitschernde Kanarien;Gackernde Hühner|Das «Katzenduett» ist beliebt, stammt aber wohl nicht direkt von ihm.
+Woraus baut das Wiener «Vegetable Orchestra» seine Instrumente?|Aus Gemüse|Aus Schrott;Aus Eis;Aus alten Büchern;Aus Glas|Nach dem Konzert gibt es für das Publikum oft Suppe.
+Was musste für ein Stück von Karlheinz Stockhausen in die Luft?|Ein Streichquartett in Helikoptern|Ein Chor im Zeppelin;Ein Klavier am Kran;Ein Schlagzeuger im Ballon;Ein Dirigent am Fallschirm|Vier Musiker sassen in vier Helikoptern, der Klang wurde übertragen.
+Was hatte der Komponist Erik Satie nach seinem Tod dutzendfach in der Wohnung?|Regenschirme|Katzen;Uhren;Zylinder;Zahnbürsten|Dazu zwei Klaviere übereinander, das obere als Ablage.
+Was ist in Halberstadt seit 2001 im Gange und endet 2640?|Ein Orgelstück|Ein Glockenspiel im Dauerlauf;Eine Oper;Ein Trommelwirbel;Ein Schweigekonzert|Es ist ein Werk von John Cage mit dem Titel «So langsam wie möglich».
+Was warf Keith Moon von The Who berüchtigterweise in Hoteltoiletten?|Feuerwerk|Fische;Trommelstöcke;Uhren;Weinflaschen|Mehrere Hotelketten wollten ihn darum nie mehr sehen.
 `);
 fragen('echt','musik',`
 j|Der Song «Happy Birthday» war lange urheberrechtlich geschützt.|Erst 2015 kippte ein US-Gericht den Anspruch.
 j|Mozart schrieb einen Kanon mit dem Titel «Leck mich im Arsch».|Er war für lustige Runden mit Freunden gedacht.
 n|Beethoven war von Geburt an taub.|Der Hörverlust begann erst mit etwa 27 Jahren.
+j|Die Beatles konnten keine Noten lesen.|Sie arbeiteten nach Gehör, den Notenteil übernahm oft Produzent George Martin.
+j|Elvis Presley trat fast nie ausserhalb Nordamerikas auf.|Nur in Kanada spielte er 1957 fünf Konzerte. Nach Europa kam er bloss als Soldat.
+n|Das Lied «Stille Nacht» stammt aus Bayern.|Es erklang zum ersten Mal 1818 in Oberndorf bei Salzburg.
+n|Eine Stradivari erkennt in Blindtests jeder Profi sofort.|In Versuchen bevorzugten viele Geiger sogar neue Instrumente.
+j|Das «Star-Spangled Banner» hat die Melodie eines englischen Trinklieds.|Der Song gehörte einem Londoner Herrenclub.
 `);
 fragen('bust','musik',`
 Wie viele Pfeifen hat die grösste Orgel der Welt in Atlantic City ungefähr?|33000|Pfeifen|2.2|Nur ein Teil davon ist heute spielbar.
 Wie alt war Mozart, als er starb?|35|Jahre|1.3|Trotzdem hinterliess er über 600 Werke.
 Wie viele Wochen war «The Dark Side of the Moon» bis 2026 ungefähr in den US-Albumcharts?|1000|Wochen|2|Als erstes Album überhaupt. Das sind mehr als 19 Jahre.
+Wie viele Saiten hat eine Konzertharfe?|47|Saiten|1.6|Dazu kommen sieben Pedale.
+Wie viele Sinfonien schrieb Joseph Haydn ungefähr?|104|Sinfonien|1.9|Beethoven kam auf neun.
+Wie viele Minuten dauert Wagners «Ring des Nibelungen» ungefähr insgesamt?|900|Minuten|1.8|Das sind rund 15 Stunden, verteilt auf vier Abende.
+In welchem Jahr veröffentlichten die Beatles ihr letztes Album «Let It Be»?|1970|Jahr|1.01|Aufgenommen wurde es vor «Abbey Road».
+Wie viele Tasten hat ein Akkordeon mit Klaviatur bei 120 Bässen meistens?|41|Tasten|1.6|Dazu kommen eben die 120 Bassknöpfe.
 `);

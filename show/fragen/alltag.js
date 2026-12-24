@@ -141,6 +141,43 @@ fragen('quiz','alltag',`
 3|Welche Firma brachte 1972 mit «Pong» die Spielhalle in Fahrt?|Atari|Sega|Namco|Nintendo
 1|Welches Tier ist Hello Kitty dem Aussehen nach?|Katze|Hund|Hase|Maus
 1|Wie viele Stunden hat ein Tag?|24|12|20|48
+1|Welche Farbe hat ein normales Pflaster gegen kleine Wunden oft?|Beige|Schwarz|Grün|Blau
+1|Womit bläst man Kerzen aus?|Mit dem Mund|Mit der Hand|Mit dem Fuss|Mit dem Ohr
+1|Wie viele Räder hat ein Velo?|Zwei|Drei|Vier|Eins
+1|Wie viele Räder hat ein normales Auto auf der Strasse?|Vier|Drei|Sechs|Zwei
+1|Was macht man an Silvester um Mitternacht?|Anstossen|Eier suchen|Laternen basteln|Kürbisse schnitzen
+2|Wie heisst das Computerspiel, in dem man eine eigene Familie steuert?|Die Sims|SimCity|Stardew Valley|Animal Crossing
+2|Wie heisst der Klempner-Rivale mit dem W auf der Mütze?|Wario|Waluigi|Bowser|Toad
+2|Wie heisst der Bösewicht mit Panzer in den Mario-Spielen?|Bowser|Wario|Ganon|Eggman
+2|Welcher Affe wirft Fässer in Nintendos Klassiker?|Donkey Kong|King Kong|Diddy|Caesar
+2|Wie heisst Nintendos tragbare Konsole von 1989?|Game Boy|Game Gear|Switch|Lynx
+2|In welchem Jahrzehnt erschien die erste PlayStation?|1990er|1980er|2000er|1970er
+2|Welche Firma entwickelte «Fortnite»?|Epic Games|Blizzard|Ubisoft|Valve
+2|Welche Firma steckt hinter «FIFA» und den «Sims»?|Electronic Arts|Ubisoft|Activision|Konami
+2|Wie heisst der Messenger mit dem Papierflieger?|Telegram|Signal|Threema|WhatsApp
+2|Welcher Messenger kommt aus der Schweiz?|Threema|Signal|Telegram|Viber
+2|Welches Netzwerk nutzt man vor allem für den Beruf?|LinkedIn|Snapchat|Pinterest|Tinder
+2|In welcher App wischt man für ein Date nach rechts?|Tinder|Twint|Strava|Duolingo
+2|Welcher Vogel mahnt in einer Sprach-App zum Üben?|Eine Eule|Ein Papagei|Ein Rabe|Eine Taube
+2|Mit welcher App bezahlt man in der Schweiz oft am Hofladen?|Twint|Venmo|Bizum|Swish
+2|Welche Plattform wurde mit DVD-Versand per Post gross?|Netflix|Disney+|Hulu|Spotify
+2|Was ist ein «Influencer»?|Jemand mit Einfluss im Netz|Ein Grippevirus|Ein Heizlüfter|Ein Aktienhändler
+2|Was ist ein «Podcast»?|Eine Audiosendung zum Abrufen|Eine Kaffeekapsel|Eine Kamerafahrt|Ein Tanzschritt
+2|Was ist «Phishing»?|Betrug mit falschen Nachrichten|Angeln im Internet|Ein Bildfilter|Schnelles Tippen
+2|Welcher Schweizer Uhrenhersteller machte Plastikuhren zum Kult?|Swatch|Rolex|Tissot|Omega
+2|Welche Marke stellt Trinkflaschen aus Aluminium in der Schweiz her?|Sigg|Freitag|Bally|Kuhn Rikon
+2|Aus was macht die Zürcher Firma Freitag Taschen?|Aus Lastwagenplanen|Aus Segeltuch|Aus Autogurten|Aus Feuerwehrschläuchen
+2|Welcher Edelstein ist rot?|Rubin|Saphir|Smaragd|Topas
+2|Welcher Edelstein ist grün?|Smaragd|Rubin|Saphir|Amethyst
+2|Welcher Edelstein ist violett?|Amethyst|Smaragd|Rubin|Türkis
+2|Woraus besteht Leder?|Aus Tierhaut|Aus Baumrinde|Aus Pilzen|Aus Baumwolle
+2|Woher kommt Seide?|Von Raupen|Von Spinnen|Von Schafen|Von Baumwolle
+3|Was ergeben gegenüberliegende Seiten eines Spielwürfels zusammen?|Sieben|Sechs|Acht|Fünf
+3|Wie viele Fächer hat ein europäischer Roulettekessel?|37|36|38|40
+3|Wer gründete Apple zusammen mit Steve Jobs?|Steve Wozniak|Bill Gates|Tim Cook|Paul Allen
+2|Welche Heldin mit Zopf erforscht in Videospielen Gräber?|Lara Croft|Samus Aran|Chun-Li|Aloy
+3|Welche Farbe hat das neutrale Feld beim Roulette?|Grün|Rot|Schwarz|Weiss
+3|Welche Pokerhand schlägt eine Strasse?|Flush|Drilling|Zwei Paare|Ein Paar
 `);
 fragen('blitz','alltag',`
 2|Wie heisst das Brettspiel, bei dem man Strassen kauft und ins Gefängnis muss?|Monopoly
@@ -162,6 +199,11 @@ n|Die Tastatur QWERTZ ist nach dem Alphabet geordnet.|Die Anordnung stammt von f
 j|Nintendo stellte ursprünglich Spielkarten her.|Die Firma gibt es seit 1889, Videospiele kamen erst viel später.
 j|Der Playmobil-Mann hat keine Nase.|Der Erfinder orientierte sich an Kinderzeichnungen.
 n|Der 24. Dezember ist in der ganzen Schweiz ein gesetzlicher Feiertag.|Feiertag ist der 25. Dezember.
+j|Bubble Tea ist erst seit den 1980er-Jahren bekannt.|Er kommt aus Taiwan, gleich zwei Teehäuser wollen ihn erfunden haben.
+j|QR-Codes wurden für Autoteile erfunden.|Eine Toyota-Tochterfirma entwickelte sie 1994.
+n|Man muss nach dem Essen mindestens eine Stunde warten, sonst ertrinkt man beim Schwimmen.|Dafür gibt es keine Belege, ein voller Bauch ist höchstens unbequem.
+j|Der Hashtag tauchte 2007 zum ersten Mal auf Twitter auf.|Chris Messina schlug ihn vor, die Firma fand ihn zuerst zu nerdig.
+j|Das Smiley-Emoticon :-) wurde 1982 vorgeschlagen.|Informatiker Scott Fahlman wollte damit Witze im Forum kennzeichnen.
 `);
 fragen('bluff','alltag',`
 Wofür wurde der hohe Absatz ursprünglich getragen?|Zum Reiten|Zum Tanzen;Gegen Ratten;Zum Traubenstampfen;Gegen Hochwasser|Persische Reiter hielten sich damit besser im Steigbügel.
@@ -169,6 +211,11 @@ Was wollte Spencer Silver erfinden, als der Leim der Post-its entstand?|Einen be
 Als was wurde das Mundwasser Listerine früher auch angepriesen?|Als Bodenreiniger|Als Haarwuchsmittel;Als Salatsauce;Als Frostschutz;Als Parfüm|Es war ursprünglich ein Desinfektionsmittel für Operationen.
 Womit wollte Graham Bell Anrufe am Telefon beantworten?|Ahoi|Achtung;Wer da;Guten Tag;Hurra|Durchgesetzt hat sich Edisons «Hello».
 Welches Spielzeug wurde von einem Ingenieur mit einer heruntergefallenen Feder erfunden?|Slinky|Jo-Jo;Frisbee;Hula-Hoop;Zauberwürfel|1943 purzelte sie elegant vom Regal und die Idee war da.
+Womit wischte man sich im alten Rom auf öffentlichen Toiletten vermutlich ab?|Mit einem Schwamm am Stock|Mit Papyrus;Mit Lorbeerblättern;Mit Sand;Mit einer Feder|Manche Forschende meinen, der Schwamm sei eher für die Toilette selbst gewesen.
+Wofür war das kleine Täschchen in der Jeans ursprünglich da?|Für die Taschenuhr|Für Streichhölzer;Für Kautabak;Für ein Ersatzknopf-Set;Für Goldnuggets|Uhren am Handgelenk trugen Männer erst später.
+Was wurde 48 Jahre nach der Konservendose erfunden?|Der Dosenöffner|Der Deckel;Das Etikett;Der Blechlöffel;Der Vorratsschrank|Davor nahm man Hammer und Meissel.
+Als was begann das Spielzeug Frisbee seine Karriere?|Als Kuchenform|Als Hut;Als Radkappe;Als Schneeteller;Als Wurfscheibe für Hunde|Studenten warfen die leeren Formen der Frisbie Pie Company herum.
+Welches Gerät erfand Josephine Cochrane, weil ihr das Personal Porzellan zerschlug?|Den Geschirrspüler|Den Tellerwärmer;Den Servierwagen;Das Abtropfgitter;Den Spülschwamm|Sie zeigte ihn 1893 an der Weltausstellung in Chicago.
 `);
 fragen('bust','alltag',`
 Wie viele Züge reichen höchstens, um jeden Zauberwürfel zu lösen?|20|Züge|2|Mathematiker nennen das Gottes Zahl.
@@ -176,4 +223,6 @@ Wie viele Steine hat ein Dominospiel mit den Augen null bis sechs?|28|Steine|1.6
 Wie viele Felder hat das Monopoly-Spielbrett?|40|Felder|1.4|Am häufigsten landet man im Gefängnis.
 Wie viele Tasten hat eine Standardtastatur mit Zahlenblock ungefähr?|105|Tasten|1.5|Die amerikanische hat meist eine weniger.
 Wie viele Kilo Abfall verursacht eine Person in der Schweiz im Jahr ungefähr?|670|Kilogramm|1.8|Rund die Hälfte davon wird wiederverwertet.
+Wie viele Jahre dauerte es vom ersten Handyanruf 1973 bis zum ersten iPhone?|34|Jahre|1.4|Das erste Handy wog rund ein Kilo.
+Wie viele Stockwerke hat das Empire State Building?|102|Stockwerke|1.5|Gebaut wurde es in nur gut 13 Monaten.
 `);

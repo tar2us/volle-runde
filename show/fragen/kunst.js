@@ -170,6 +170,50 @@ fragen('quiz','kunst',`
 3|Welcher Schweizer malte Kinder in Ins, etwa beim «Schulspaziergang»?|Albert Anker|Ferdinand Hodler|Arnold Böcklin|Cuno Amiet
 3|Welcher Basler malte die «Toteninsel»?|Arnold Böcklin|Hans Holbein|Ernst Beyeler|Jean Tinguely
 2|Wer malte «Das letzte Abendmahl» in Mailand?|Leonardo da Vinci|Michelangelo|Tintoretto|Giotto
+1|Welches Tier steht bei den Bremer Stadtmusikanten zuunterst?|Esel|Hund|Katze|Hahn
+1|Was isst Schneewittchen, bevor es umfällt?|Einen Apfel|Eine Birne|Ein Lebkuchenherz|Eine Pflaume
+1|Was verwandelt sich nach einem Kuss in einen Prinzen?|Ein Frosch|Ein Schwan|Ein Bär|Ein Rabe
+1|Woraus wird die Kutsche von Aschenputtel in vielen Fassungen?|Aus einem Kürbis|Aus einem Apfel|Aus einem Ei|Aus einem Pilz
+2|Wer schrieb «Die kleine Meerjungfrau»?|Hans Christian Andersen|Brüder Grimm|Wilhelm Hauff|Charles Perrault
+2|Wer schrieb «Das hässliche Entlein»?|Hans Christian Andersen|Brüder Grimm|Astrid Lindgren|Selma Lagerlöf
+2|Wer schrieb «Der kleine Muck»?|Wilhelm Hauff|Hans Christian Andersen|Brüder Grimm|Theodor Storm
+2|Wer schrieb «Eine Weihnachtsgeschichte» mit Scrooge?|Charles Dickens|Oscar Wilde|Mark Twain|Charles Perrault
+2|Wer schrieb «Das Bildnis des Dorian Gray»?|Oscar Wilde|Charles Dickens|Edgar Allan Poe|Henry James
+2|Wer schrieb «Dr. Jekyll und Mr. Hyde»?|Robert Louis Stevenson|Bram Stoker|Mary Shelley|H. G. Wells
+2|Wer schrieb «Die Zeitmaschine»?|H. G. Wells|Jules Verne|Isaac Asimov|Aldous Huxley
+2|Wer schrieb «20’000 Meilen unter dem Meer»?|Jules Verne|H. G. Wells|Herman Melville|Jack London
+2|Wer schrieb «Der Ruf der Wildnis»?|Jack London|Ernest Hemingway|Mark Twain|John Steinbeck
+2|Wer schrieb «Früchte des Zorns»?|John Steinbeck|Ernest Hemingway|William Faulkner|Upton Sinclair
+2|Wer schrieb «Der grosse Gatsby»?|F. Scott Fitzgerald|Ernest Hemingway|J. D. Salinger|Truman Capote
+2|Wer schrieb «Der Fänger im Roggen»?|J. D. Salinger|F. Scott Fitzgerald|Jack Kerouac|John Updike
+2|Wer schrieb «Wer die Nachtigall stört»?|Harper Lee|Toni Morrison|Truman Capote|Alice Walker
+2|Wer schrieb «Fahrenheit 451»?|Ray Bradbury|George Orwell|Isaac Asimov|Philip K. Dick
+2|Wer schrieb «Per Anhalter durch die Galaxis»?|Douglas Adams|Terry Pratchett|Neil Gaiman|Isaac Asimov
+2|Wer schrieb «Die Tribute von Panem»?|Suzanne Collins|Stephenie Meyer|Veronica Roth|J. K. Rowling
+2|Wer schrieb die «Twilight»-Romane?|Stephenie Meyer|Suzanne Collins|Anne Rice|Charlaine Harris
+2|Wer schrieb «Tintenherz»?|Cornelia Funke|Michael Ende|Kirsten Boie|Kerstin Gier
+2|Wer schrieb «Die kleine Hexe»?|Otfried Preussler|Erich Kästner|Michael Ende|Christine Nöstlinger
+2|Wer schrieb «Das doppelte Lottchen»?|Erich Kästner|Otfried Preussler|Astrid Lindgren|Enid Blyton
+2|Wer schrieb «Ronja Räubertochter»?|Astrid Lindgren|Cornelia Funke|Michael Ende|Tove Jansson
+2|Wer erfand die Mumins?|Tove Jansson|Astrid Lindgren|Janosch|Dick Bruna
+2|Wer erfand den Bären und den Tiger, die nach Panama wollen?|Janosch|Eric Carle|Tomi Ungerer|Ali Mitgutsch
+2|Wer zeichnete Asterix?|Albert Uderzo|René Goscinny|Hergé|Morris
+2|Wer erfand Tim und Struppi?|Hergé|Morris|Peyo|Albert Uderzo
+2|Wer erfand die Schlümpfe?|Peyo|Hergé|Morris|André Franquin
+2|Wer zeichnete Lucky Luke?|Morris|Hergé|Peyo|Zep
+2|Welcher Schweizer zeichnet «Titeuf»?|Zep|Morris|Hergé|Mix & Remix
+3|Wer malte «Die Freiheit führt das Volk»?|Eugène Delacroix|Jacques-Louis David|Théodore Géricault|Gustave Courbet
+3|Wer malte «Das Floss der Medusa»?|Théodore Géricault|Eugène Delacroix|Jacques-Louis David|William Turner
+3|Wer malte «American Gothic»?|Grant Wood|Edward Hopper|Norman Rockwell|Andrew Wyeth
+3|Wer malte die nächtliche Bar «Nighthawks»?|Edward Hopper|Grant Wood|Jackson Pollock|Andy Warhol
+3|Wer malte «Das schwarze Quadrat»?|Kasimir Malewitsch|Wassily Kandinsky|Piet Mondrian|El Lissitzky
+3|Wer malte Bilder aus Rot, Gelb, Blau und schwarzen Linien?|Piet Mondrian|Kasimir Malewitsch|Paul Klee|Joan Miró
+3|Wer tropfte Farbe auf Leinwände am Boden?|Jackson Pollock|Mark Rothko|Willem de Kooning|Roy Lichtenstein
+3|Wer malte Bilder im Comicstil mit Punkten?|Roy Lichtenstein|Andy Warhol|Keith Haring|Jasper Johns
+3|Wer malte «Las Meninas»?|Diego Velázquez|Francisco de Goya|El Greco|Pablo Picasso
+3|Wer malte «Die nackte Maja»?|Francisco de Goya|Diego Velázquez|El Greco|Peter Paul Rubens
+3|Wer malte die «Schule von Athen»?|Raffael|Michelangelo|Leonardo da Vinci|Tizian
+3|Wer malte Gesichter aus Früchten und Gemüse?|Giuseppe Arcimboldo|Caravaggio|Hieronymus Bosch|Tizian
 `);
 fragen('blitz','kunst',`
 2|Welcher dichtende Haudegen aus einem Stück von Rostand hat eine riesige Nase?|Cyrano de Bergerac
@@ -193,6 +237,12 @@ j|Die «Mona Lisa» wurde 1911 aus dem Louvre gestohlen.|Der Handwerker Vincenzo
 n|Van Gogh schnitt sich beide Ohren ab.|Es war nur das linke, je nach Quelle ganz oder teilweise.
 j|Die «Mona Lisa» hat praktisch keine sichtbaren Augenbrauen.|Eine Analyse fand Hinweise, dass sie früher welche hatte.
 j|Agatha Christie verschwand 1926 selbst für elf Tage.|Sie wurde in einem Hotel gefunden und erklärte es nie.
+j|«Alice im Wunderland» entstand auf einer Bootsfahrt mit einem echten Mädchen namens Alice.|Alice Liddell bat den Autor, die Geschichte aufzuschreiben.
+n|Die griechischen Statuen waren in der Antike schlicht weiss.|Sie waren bunt bemalt, die Farbe ist nur verschwunden.
+j|Das Wort «Quarantäne» kommt von vierzig Tagen.|So lange mussten Schiffe vor Venedig warten.
+n|Shakespeare schrieb den Satz «Elementar, mein lieber Watson».|Er gehört zu Sherlock Holmes, steht aber so in keinem Originalbuch.
+j|J. K. Rowlings Verlag riet ihr zu Initialen, damit Buben das Buch lesen.|Das K kommt von ihrer Grossmutter Kathleen.
+j|Michelangelos «David» schielt leicht.|Aus der normalen Entfernung fällt es nicht auf.
 `);
 fragen('bluff','kunst',`
 Was klebte Maurizio Cattelan 2019 als Kunst an die Wand?|Eine Banane|Einen Fisch;Eine Banknote;Ein Schnitzel;Eine Zahnbürste|2024 wurde eine Ausgabe für 6,2 Millionen Dollar versteigert.
@@ -200,6 +250,11 @@ Was frass laut John Steinbeck einen Teil von «Von Mäusen und Menschen»?|Sein 
 Was soll Picassos erstes Wort bedeutet haben?|Bleistift|Brot;Taube;Stier;Mama|Lápiz ist Spanisch für Bleistift.
 Was hängte das New Yorker MoMA 1961 aus Versehen 47 Tage lang falsch auf?|Ein Bild auf dem Kopf|Einen Teppich als Gemälde;Zwei Fälschungen;Den Feuerlöscherplan;Eine leere Leinwand|Es war «Le Bateau» von Matisse, gemerkt hat es eine Besucherin.
 Was tat der Autor Victor Hugo, um nicht auszugehen und endlich zu schreiben?|Er schloss seine Kleider weg|Er rasierte sich den Kopf;Er nagelte die Tür zu;Er schrieb im Keller;Er verkaufte seine Schuhe|So wurde «Der Glöckner von Notre-Dame» rechtzeitig fertig.
+Wegen welchem Diebstahl wurde Picasso 1911 von der Polizei befragt?|Wegen der «Mona Lisa»|Wegen eines Stiers;Wegen eines Segelboots;Wegen der Kasse im Moulin Rouge;Wegen eines Pelzmantels|Er wurde im Fall des gestohlenen Bildes befragt, hatte aber nichts damit zu tun.
+Woraus formte der Künstler Piero Manzoni 1961 angeblich den Inhalt von 90 Dosen?|Aus eigenem Kot|Aus Lehm vom Grab Dantes;Aus Marzipan;Aus Asche;Aus Zahnpasta|«Merda d’artista» wurde nach Gewicht zum Goldpreis verkauft.
+Was fehlt im Roman «La Disparition» von Georges Perec auf 300 Seiten?|Der Buchstabe E|Ein Punkt;Eine Hauptfigur;Das Wort «und»;Eine Seitenzahl|Auch die deutsche Übersetzung «Anton Voyls Fortgang» kommt ohne E aus.
+Womit schrieb der gelähmte Jean-Dominique Bauby ein ganzes Buch?|Mit dem linken Augenlid|Mit dem grossen Zeh;Mit der Zunge;Mit einem Stift im Ohr;Mit den Augenbrauen|Er blinzelte Buchstabe für Buchstabe «Schmetterling und Taucherglocke».
+Was durfte Roald Dahl als Schuljunge für eine Firma testen?|Schokolade|Seife;Zinnsoldaten;Füllfedern;Hustensirup|Cadbury liess seine Schule neue Sorten testen, das half später bei «Charlie».
 `);
 fragen('bust','kunst',`
 Wie hoch ist Michelangelos David?|517|Zentimeter|1.5|Der Sockel ist dabei nicht mitgezählt.
@@ -207,4 +262,8 @@ Wie hoch ist die «Mona Lisa»?|77|Zentimeter|1.6|Viele sind im Louvre überrasc
 Wie viele Theaterstücke schrieb Shakespeare ungefähr?|37|Stücke|1.5|Je nach Zählung sind es 36 bis 39.
 Wie viele Buchstaben hat das griechische Alphabet?|24|Buchstaben|1.3|Vom Alpha bis zum Omega.
 Wie viele Jahre baut man schon an der Sagrada Família, Stand 2024?|142|Jahre|1.3|Baubeginn war 1882.
+Wie viele Stufen hat die Spanische Treppe in Rom ungefähr?|135|Stufen|1.7|Sitzen darf man darauf seit 2019 nicht mehr.
+Wie viele Bände umfasst die «Harry Potter»-Reihe?|7|Bände|1.4|Weltweit wurden über 500 Millionen Stück verkauft.
+Wie viele Sonette schrieb Shakespeare?|154|Sonette|1.8|Viele richten sich an einen unbekannten jungen Mann.
+Wie viele Schriftzeichen muss man in Japan bis zum Schulabschluss ungefähr lernen?|2136|Zeichen|1.8|So viele stehen auf der offiziellen Liste.
 `);

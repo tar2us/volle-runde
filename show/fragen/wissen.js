@@ -149,6 +149,29 @@ fragen('quiz','wissen',`
 3|Welches Element steckt in Computerchips und gab einem Tal den Namen?|Silizium|Germanium|Kupfer|Lithium
 3|Welches ist das leichteste Metall?|Lithium|Aluminium|Magnesium|Titan
 1|Welche Farbe hat ein klarer Himmel am Tag?|Blau|Grün|Rosa|Grau
+2|Welche Erfindung verbindet man mit Rudolf Diesel?|Einen Motor|Eine Lampe|Ein Telefon|Eine Brille
+2|Welche Erfindung verbindet man mit Carl Benz?|Das Automobil|Das Flugzeug|Die Dampfmaschine|Das Radio
+2|Welche Erfindung verbesserte James Watt entscheidend?|Die Dampfmaschine|Den Webstuhl|Das Teleskop|Die Batterie
+2|Welche Erfindung verbindet man mit Samuel Morse?|Einen Code aus kurz und lang|Eine Schrift für Blinde|Eine Notenschrift|Einen Strichcode
+2|Wer entwickelte die Punktschrift für Blinde?|Louis Braille|Samuel Morse|Louis Pasteur|Joseph Fourier
+2|Wie funkt man SOS im Morsecode?|Drei kurz, drei lang, drei kurz|Drei lang, drei kurz, drei lang|Neunmal kurz|Neunmal lang
+2|Was macht ein Katalysator beim Auto?|Er reinigt Abgase|Er kühlt den Motor|Er lädt die Batterie|Er misst das Tempo
+2|Was speichert eine Batterie?|Chemische Energie|Lichtenergie|Schall|Wärme
+2|Wie nennt man Wasser im gasförmigen Zustand?|Wasserdampf|Tau|Schaum|Reif
+2|Warum schwimmt Eis auf Wasser?|Es ist weniger dicht|Es ist wärmer|Es enthält Salz|Es ist schwerer
+2|Wie viele Tage braucht die Erde für einen Lauf um die Sonne ungefähr?|365|30|24|180
+2|Was dreht sich in 24 Stunden einmal um sich selbst?|Die Erde|Die Sonne|Der Mond|Der Jupiter
+2|Wie heisst das Teleskop, das 2021 startete und goldene Spiegel hat?|James Webb|Hubble|Kepler|Euclid
+3|Was ergibt die Wurzel aus 144?|12|14|11|16
+3|Was ist zwei hoch zehn?|1024|1000|512|2048
+3|Wie heisst der Winkel zwischen 90 und 180 Grad?|Stumpf|Spitz|Gestreckt|Überstumpf
+3|Wie heisst die Linie vom Mittelpunkt zum Rand eines Kreises?|Radius|Durchmesser|Sehne|Tangente
+3|Wie heisst ein Viereck mit genau einem Paar paralleler Seiten meistens?|Trapez|Raute|Rechteck|Drachen
+3|Welche Programmiersprache trägt den Namen einer indonesischen Insel?|Java|Bali|Lombok|Sumatra
+3|Wer schuf 1991 den Kern des Betriebssystems Linux?|Linus Torvalds|Richard Stallman|Bill Gates|Dennis Ritchie
+3|Was bedeutet «HTTP» am Anfang einer Adresse ungefähr?|Regeln für die Übertragung|Name des Servers|Alter der Seite|Land der Seite
+2|Welche Farbe hat Licht mit der längsten sichtbaren Wellenlänge?|Rot|Violett|Grün|Blau
+2|Wie heisst der Planet mit dem Namen des Meeresgottes?|Neptun|Uranus|Pluto|Merkur
 `);
 fragen('blitz','wissen',`
 1|Welcher Himmelskörper umkreist die Erde alle rund 27 Tage?|Mond
@@ -175,6 +198,9 @@ j|Ein Teelöffel eines Neutronensterns würde Milliarden Tonnen wiegen.|Nichts G
 j|Gummienten halfen, Meeresströmungen zu erforschen.|1992 gingen rund 29’000 Badetiere über Bord und trieben um die halbe Welt.
 j|Saturn würde in einer riesigen Badewanne schwimmen.|Seine mittlere Dichte ist kleiner als die von Wasser.
 n|Wasser leitet Strom nur, wenn es warm ist.|Entscheidend sind gelöste Salze. Ganz reines Wasser leitet kaum.
+j|Man kann Diamanten verbrennen.|Sie bestehen aus Kohlenstoff und werden mit genug Hitze und Sauerstoff zu CO₂.
+j|Auf dem Mond sind die Fussspuren von 1969 noch da.|Es gibt weder Wind noch Regen, die sie verwischen.
+n|In der Raumstation ISS gibt es keine Schwerkraft.|Dort wirken noch rund 90 Prozent davon. Die Station fällt ständig um die Erde herum.
 `);
 fragen('bluff','wissen',`
 Worin entdeckte Alexander Fleming 1928 das Penicillin?|In einer verschimmelten Laborschale|In altem Brot;In einem Mäusekäfig;In einer Suppe;In einem nassen Schuh|Alexander Fleming kam aus den Ferien zurück und fand Schimmel in seinen Kulturen.
@@ -185,6 +211,8 @@ Was entpuppte sich 2015 als Quelle rätselhafter Radiosignale am Parkes-Teleskop
 Was spielte Alan Shepard 1971 auf dem Mond?|Golf|Frisbee;Fussball;Boccia;Badminton|Er schlug zwei Bälle mit einem umgebauten Werkzeug.
 Wonach ist die Programmiersprache Python benannt?|Nach einer Komikertruppe|Nach einer Schlange;Nach einem Schiff;Nach einem griechischen Gott;Nach einem Haustier|Ihr Erfinder Guido van Rossum mag Monty Python.
 Was klebte 1947 im Logbuch eines Computers als «erster echter Bug»?|Eine Motte|Eine Spinne;Ein Kaugummi;Ein Käfer;Eine Fliege|Das Wort Bug für Fehler war aber schon älter.
+Was baute Benjamin Franklin neben dem Blitzableiter?|Schwimmflossen für die Hände|Ein U-Boot;Ein Fahrrad;Einen Heissluftballon;Eine Schreibmaschine|Er schwamm schon als Junge für sein Leben gern.
+Womit bekämpft man in Kaliforniens Stauseen Verdunstung und schlechtes Wasser?|Mit schwarzen Plastikbällen|Mit Seerosen;Mit Öl;Mit Segeltüchern;Mit Eisblöcken|2015 rollten in Los Angeles 96 Millionen davon ins Wasser.
 `);
 fragen('bust','wissen',`
 Wie viele Kilometer ist der Mond im Schnitt von der Erde entfernt?|384400|Kilometer|1.6|Alle anderen Planeten würden nebeneinander knapp dazwischen passen.

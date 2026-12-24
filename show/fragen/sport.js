@@ -147,6 +147,45 @@ fragen('quiz','sport',`
 3|Wie heisst der Klassiker mit viel Kopfsteinpflaster in Nordfrankreich?|Paris–Roubaix|Mailand–Sanremo|Lüttich–Bastogne–Lüttich|Lombardei-Rundfahrt
 3|Welcher Club gewann als erster dreimal in Folge die moderne Champions League?|Real Madrid|FC Barcelona|Bayern München|AC Mailand
 3|Welcher Torwart gewann als bisher einziger den Ballon d’Or?|Lew Jaschin|Gordon Banks|Dino Zoff|Oliver Kahn
+2|Wie viele Minuten dauert ein olympischer Judokampf regulär?|Vier|Zwei|Sechs|Zehn
+2|Wie viele Punkte braucht man für einen Satz im Tischtennis?|Elf|21|15|25
+2|Wie viele Punkte braucht man für einen Satz im Volleyball normalerweise?|25|21|15|30
+2|Wie viele Punkte braucht man für einen Satz im Badminton?|21|11|15|25
+2|Wie zählt man im Tennis nach 15 und 30?|40|45|50|35
+2|Wie viele Punkte bringt ein Korb von weit aussen im Basketball?|Drei|Zwei|Vier|Einen
+2|Wie viele Spieler hat ein Eishockeyteam auf dem Eis, Goalie mitgezählt?|Sechs|Fünf|Sieben|Acht
+2|Wie viele Runden hat ein Boxkampf um einen WM-Titel der Männer?|Zwölf|Zehn|Fünfzehn|Acht
+2|Wie lang ist die Laufbahn im Stadion auf der Innenbahn?|400 Meter|500 Meter|300 Meter|1000 Meter
+2|Wie viele Läufer hat eine Staffel über viermal 100 Meter?|Vier|Drei|Fünf|Acht
+2|Welche Disziplin gehört zur nordischen Kombination neben Langlauf?|Skispringen|Schiessen|Slalom|Rodeln
+2|Welche Disziplin im Ski alpin ist die schnellste?|Abfahrt|Super-G|Riesenslalom|Slalom
+2|Welcher Skifahrer gewann 2024 den Gesamtweltcup der Männer?|Marco Odermatt|Aleksander Aamodt Kilde|Henrik Kristoffersen|Marcel Hirscher
+2|Welcher Österreicher gewann achtmal in Folge den Gesamtweltcup?|Marcel Hirscher|Hermann Maier|Benjamin Raich|Karl Schranz
+2|Welcher Österreicher stürzte 1998 in Nagano spektakulär und gewann danach Gold?|Hermann Maier|Stephan Eberharter|Fritz Strobl|Hans Knauss
+2|Welche US-Skifahrerin knackte 2025 die Marke von 100 Weltcupsiegen?|Mikaela Shiffrin|Lindsey Vonn|Picabo Street|Julia Mancuso
+2|Aus welchem Land kommt Mohamed Salah?|Ägypten|Marokko|Tunesien|Algerien
+2|Aus welchem Land kommt Robert Lewandowski?|Polen|Tschechien|Slowakei|Ukraine
+2|Aus welchem Land kommt Luka Modrić?|Kroatien|Serbien|Slowenien|Bosnien
+2|In welcher Sportart gibt es Offside, Flanke und Einwurf?|Fussball|Handball|Basketball|Volleyball
+2|In welcher Sportart gibt es Aufschlag, Block und Smash am hohen Netz?|Volleyball|Squash|Badminton|Handball
+2|In welcher Sportart gibt es den Begriff «Ace»?|Tennis|Rudern|Fechten|Schwimmen
+2|In welcher Sportart gibt es Steuermann und Schlagmann?|Rudern|Segeln|Bob|Kanupolo
+2|In welcher Sportart fährt man Halfpipe?|Snowboard|Langlauf|Biathlon|Curling
+2|Welcher Basler Verein trägt Rot und Blau?|FC Basel|Old Boys|Concordia|Nordstern
+2|Welche zwei Zürcher Fussballclubs spielen das Stadtderby?|FCZ und GC|FCZ und FCB|GC und YB|FCW und FCZ
+3|Wer gewann 1994 den WM-Titel im Fussball nach Elfmeterschiessen?|Brasilien|Italien|Schweden|Bulgarien
+3|Welcher Italiener verschoss 1994 den entscheidenden Elfmeter?|Roberto Baggio|Franco Baresi|Paolo Maldini|Dino Baggio
+3|Welches Land gewann 1992 als Nachrücker die Fussball-EM?|Dänemark|Schweden|Tschechoslowakei|Niederlande
+3|Welcher Niederländer prägte den «totalen Fussball» der 70er?|Johan Cruyff|Marco van Basten|Ruud Gullit|Johan Neeskens
+3|Wer gewann als Spieler und Trainer mit Deutschland die WM?|Franz Beckenbauer|Berti Vogts|Rudi Völler|Joachim Löw
+3|Welcher Schweizer war Fifa-Präsident von 1998 bis 2015?|Sepp Blatter|Gianni Infantino|Urs Linsi|João Havelange
+3|Welcher Skispringer machte den V-Stil bekannt?|Jan Boklöv|Matti Nykänen|Jens Weissflog|Adam Małysz
+3|Welche Schweizer Skifahrerin gewann 1984 Olympiagold in der Abfahrt?|Michela Figini|Maria Walliser|Erika Hess|Vreni Schneider
+3|Welcher Schweizer gewann 1972 in Sapporo Abfahrtsgold?|Bernhard Russi|Roland Collombin|Peter Müller|Pirmin Zurbriggen
+3|Welcher Schweizer gewann 1988 in Calgary Abfahrtsgold?|Pirmin Zurbriggen|Peter Müller|Bernhard Russi|Franz Heinzer
+3|Welcher Schweizer gewann 2010 in Vancouver Abfahrtsgold?|Didier Défago|Didier Cuche|Carlo Janka|Beat Feuz
+3|Welcher Schweizer gewann 2022 in Peking Abfahrtsgold?|Beat Feuz|Marco Odermatt|Didier Défago|Patrick Küng
+2|Wie viele Spieler hat ein Unihockeyteam auf dem Grossfeld, Goalie mitgezählt?|Sechs|Fünf|Vier|Sieben
 `);
 fragen('blitz','sport',`
 1|Wie heisst der gelbe Filzball-Sport mit Aufschlag und Netz?|Tennis
@@ -166,6 +205,11 @@ j|Beim olympischen Marathon 1904 fuhr ein Läufer einen Teil der Strecke im Auto
 j|Bei den ersten Olympischen Spielen der Antike traten die Männer oft nackt an.|Vom griechischen Wort für nackt, gymnos, kommt auch Gymnastik.
 j|Ein Fussballspiel in Madagaskar endete 2002 mit 149:0, alles Eigentore.|Ein Team protestierte so gegen den Schiedsrichter.
 n|Golf wurde noch nie ausserhalb der Erde gespielt.|Alan Shepard schlug 1971 zwei Bälle auf dem Mond.
+j|Curlingsteine für Olympia stammen von einer unbewohnten schottischen Insel.|Der Granit von Ailsa Craig ist besonders hart.
+n|Beim Marathon starb der Legende nach der Bote, nachdem er eine Niederlage gemeldet hatte.|Er soll den Sieg der Athener verkündet haben.
+n|Ein Tennisball ist innen hohl und ohne Druck, egal welche Sorte.|Normale Turnierbälle stehen unter Druck, darum zischt die Dose.
+j|Basketball wurde mit einem Fussball erfunden.|1891 gab es noch keinen eigenen Ball dafür.
+j|Die Olympischen Spiele der Antike endeten erst nach über tausend Jahren.|Von 776 vor Christus bis gegen Ende des 4. Jahrhunderts.
 `);
 fragen('bluff','sport',`
 Womit wurden Läufer beim Marathon 1904 «gestärkt»?|Mit Rattengift und Brandy|Mit rohen Zwiebeln;Mit Tabakblättern;Mit Schweineschmalz;Mit Tinte und Zucker|Thomas Hicks bekam Strychnin, damals ein Aufputschmittel, und gewann.
@@ -174,6 +218,11 @@ Was gewann man bei den ersten Olympischen Spielen 1896 als Sieger statt Gold?|Ei
 Was war 1900 in Paris bei Olympia ein Wettkampf mit echten Tieren?|Taubenschiessen|Hahnenkampf;Schweinereiten;Froschhüpfen;Eselpolo|Danach nahm man lieber Tontauben.
 Was stahl 1966 in England ein Dieb, und ein Hund fand es wieder?|Den WM-Pokal|Den Wimbledon-Rasen;Die Kronjuwelen;Den Ryder Cup;Das Tor von Wembley|Der Hund hiess Pickles und lag dabei goldrichtig unter einer Hecke.
 Warum wechselte Tennis in den 1970ern von weissen zu gelben Bällen?|Wegen des Farbfernsehens|Wegen Farbmangel;Wegen einer Wette;Wegen der Vögel;Wegen der Sonne|Wimbledon stellte erst 1986 um.
+Womit läuft man beim traditionellen Pancake Race in Olney um die Wette?|Mit Pfanne und Omelette|Mit einem Ei im Mund;Mit einer Teekanne auf dem Kopf;Mit einem Schaf;Mit einem Kinderwagen voll Mehl|Der Lauf am Faschingsdienstag geht laut Überlieferung auf 1445 zurück.
+Worin schnorcheln Leute bei der WM im walisischen Llanwrtyd Wells?|In einem Moorgraben|In Milch;In Bier;In Schokolade;In Seifenwasser|Schwimmzüge mit den Armen sind verboten.
+Was werfen Finnen bei einer ironischen Weltmeisterschaft möglichst weit?|Handys|Kühlschränke;Kaffeetassen;Rentiergeweihe;Gummistiefel voll Schnee|Der Rekord liegt bei über hundert Metern.
+Was zieht man beim «Fingerhakeln» in Bayern über den Tisch?|Den Gegner|Einen Bierkrug;Ein Seil aus Wurst;Eine Kuh;Einen Amboss|Beide haken einen Finger in denselben Lederriemen.
+Welche zwei Dinge wechseln sich bei Schachboxen ab?|Schach und Boxen|Schach und Singen;Boxen und Stricken;Boxen und Kopfrechnen;Schach und Seilspringen|Man gewinnt durch K. o. oder Schachmatt.
 `);
 fragen('bust','sport',`
 Wie hoch hängt ein Basketballkorb?|305|Zentimeter|1.2|Genau sind es zehn Fuss.

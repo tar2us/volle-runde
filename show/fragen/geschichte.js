@@ -136,6 +136,24 @@ fragen('quiz','geschichte',`
 3|Wer führte die Rothemden an und kämpfte für die Einheit Italiens?|Giuseppe Garibaldi|Camillo Cavour|Giuseppe Mazzini|Benito Mussolini
 3|Welcher Südamerikaner gab Bolivien den Namen?|Simón Bolívar|José de San Martín|Bernardo O’Higgins|Antonio José de Sucre
 3|Welche Wüstenstadt am Nil baute Pharao Echnaton neu?|Amarna|Theben|Memphis|Alexandria
+2|Welches Reich hatte Istanbul bis ins 20. Jahrhundert als Hauptstadt?|Das Osmanische|Das Persische|Das Mongolische|Das Russische
+2|In welcher Stadt begann 1773 der Protest mit Tee im Hafenbecken?|Boston|New York|Philadelphia|Baltimore
+2|Wer erliess 1933 als US-Präsident den «New Deal»?|Franklin D. Roosevelt|Harry Truman|Herbert Hoover|Woodrow Wilson
+2|Welcher Staat zerfiel 1991 in 15 Länder?|Die Sowjetunion|Jugoslawien|Die Tschechoslowakei|Österreich-Ungarn
+2|Welcher Staat teilte sich 1993 friedlich in zwei?|Die Tschechoslowakei|Jugoslawien|Die Sowjetunion|Der Sudan
+2|Welches Land trat 2020 aus der EU aus?|Grossbritannien|Norwegen|Griechenland|Island
+2|Welche deutsche Stadt war bis 1990 Regierungssitz der BRD?|Bonn|Frankfurt|München|Hamburg
+2|Wie hiess der berühmte Grenzübergang in Berlin?|Checkpoint Charlie|Checkpoint Bravo|Gate Berlin|Tor Zehn
+2|Wie nannte man die Versorgung Westberlins aus der Luft?|Luftbrücke|Luftpost|Luftschloss|Himmelsleiter
+3|Welche Königin von Schottland wurde 1587 hingerichtet?|Maria Stuart|Maria Tudor|Lady Jane Grey|Margaret Tudor
+3|Welcher König unterlag 1485 bei Bosworth und wurde unter einem Parkplatz gefunden?|Richard III.|Heinrich VI.|Eduard IV.|Karl I.
+3|Welches Volk führte Attila an?|Hunnen|Goten|Vandalen|Alanen
+3|Welches Volk plünderte 455 Rom und wurde zum Schimpfwort?|Vandalen|Hunnen|Franken|Sachsen
+3|Welche Stadt zerstörte Rom im Dritten Punischen Krieg?|Karthago|Korinth|Syrakus|Alexandria
+3|Welcher Sklave führte ab 73 vor Christus einen Aufstand gegen Rom?|Spartacus|Hannibal|Vercingetorix|Arminius
+3|Welcher Germane besiegte die Römer im Teutoburger Wald?|Arminius|Alarich|Theoderich|Vercingetorix
+3|Welcher Gallier ergab sich Cäsar bei Alesia?|Vercingetorix|Ambiorix|Arminius|Dumnorix
+2|Welcher US-Präsident wurde 1865 im Theater erschossen?|Abraham Lincoln|John F. Kennedy|George Washington|Andrew Jackson
 `);
 fragen('blitz','geschichte',`
 2|Welcher Feldherr sagte «Veni, vidi, vici»?|Julius Cäsar
@@ -158,6 +176,11 @@ n|Die Pyramiden von Gizeh wurden nachweislich von Sklaven gebaut.|Funde sprechen
 j|Während des Ersten Weltkriegs spielten Soldaten an Weihnachten 1914 vereinzelt mit dem Feind Fussball.|Der Weihnachtsfriede ist durch Briefe belegt.
 j|Ein japanischer Soldat kämpfte bis 1974 weiter, weil er das Kriegsende nicht glaubte.|Hiroo Onoda lebte fast dreissig Jahre im Dschungel der Philippinen.
 j|Die Titanic hatte einen vierten Kamin, der vor allem zur Belüftung diente.|Nur drei führten Rauch ab. Mit vier sah das Schiff mächtiger aus.
+n|Kolumbus betrat als Erster das Festland der heutigen USA.|Er kam in der Karibik, in Mittel- und in Südamerika an.
+j|Die Wikinger waren rund 500 Jahre vor Kolumbus in Nordamerika.|In Neufundland fand man ihre Siedlung L’Anse aux Meadows.
+j|Kleopatra war griechischer Herkunft.|Ihre Familie stammte von einem General Alexanders ab.
+n|Nero spielte Geige, während Rom brannte.|Die Geige gab es noch lange nicht.
+j|Laut einer beliebten Legende kam Liechtensteins Armee 1866 mit einem Mann mehr zurück, als sie losgezogen war.|80 sollen ausgezogen sein, 81 heimgekehrt. Sicher ist: Gekämpft haben sie nie.
 `);
 fragen('bluff','geschichte',`
 Womit kämpfte Australien 1932 erfolglos im sogenannten Grossen Krieg?|Mit Emus|Mit Kängurus;Mit Kaninchen;Mit Kakadus;Mit Termiten|Die Armee setzte Maschinengewehre ein und zog trotzdem wieder ab.

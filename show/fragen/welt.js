@@ -182,6 +182,49 @@ fragen('quiz','welt',`
 3|In welchem Land liegt der Tempel Borobudur?|Indonesien|Kambodscha|Thailand|Sri Lanka
 1|Welche Farbe hat das Kreuz auf der Flagge Englands?|Rot|Blau|Gelb|Schwarz
 3|In welchem Land leben die Samen, neben Norwegen, Finnland und Russland?|Schweden|Estland|Island|Dänemark
+1|Welches Tier reitet man in der Wüste?|Kamel|Pinguin|Elch|Pony
+1|Wo steht der Buckingham-Palast?|London|Paris|Madrid|Kopenhagen
+2|In welcher Stadt steht der Petersdom?|Vatikanstadt|Mailand|Venedig|Turin
+2|In welcher Stadt steht Schloss Schönbrunn?|Wien|Salzburg|München|Prag
+2|In welcher Stadt steht die Alhambra?|Granada|Sevilla|Córdoba|Málaga
+2|In welcher Stadt steht der Rote Platz mit der Basilius-Kathedrale?|Moskau|Sankt Petersburg|Kiew|Minsk
+2|In welcher Stadt findet man die Verbotene Stadt?|Peking|Shanghai|Tokio|Hongkong
+2|In welcher Stadt steht der CN Tower?|Toronto|Montreal|Vancouver|Chicago
+2|In welcher Stadt steht die Space Needle?|Seattle|Portland|Denver|Houston
+2|In welcher Stadt stehen die Petronas Towers?|Kuala Lumpur|Singapur|Jakarta|Bangkok
+2|In welcher Stadt findet man das Hotel Marina Bay Sands?|Singapur|Dubai|Macau|Sydney
+2|Auf welcher Insel stehen die Moai-Figuren?|Osterinsel|Tahiti|Hawaii|Galápagos
+2|Welches Land hat am meisten Pyramiden?|Sudan|Ägypten|Mexiko|Peru
+2|Zu welchem Land gehören die Lofoten?|Norwegen|Schweden|Island|Schottland
+2|Zu welchem Land gehört die Insel Phuket?|Thailand|Vietnam|Malaysia|Indonesien
+2|Welche Sprache spricht man in Israel vor allem?|Hebräisch|Arabisch|Jiddisch|Griechisch
+2|Welche Stadt nennt man «Stadt der Liebe»?|Paris|Venedig|Verona|Wien
+2|Welche Stadt nennt man «Ewige Stadt»?|Rom|Jerusalem|Athen|Kairo
+3|Wie heisst die Steppe in Argentinien?|Pampa|Savanne|Prärie|Puszta
+3|Wie heisst die Steppe in Ungarn?|Puszta|Pampa|Tundra|Taiga
+3|Welcher Fluss bildet einen Teil der Grenze zwischen USA und Mexiko?|Rio Grande|Colorado|Mississippi|Missouri
+3|Welcher Fluss fliesst durch Bagdad?|Tigris|Euphrat|Jordan|Nil
+3|Welcher Fluss ist den Hindus heilig?|Ganges|Indus|Brahmaputra|Mekong
+3|Welcher Fluss mündet bei New Orleans in den Golf?|Mississippi|Rio Grande|Hudson|Ohio
+3|Wie heisst die Hauptstadt von Malta?|Valletta|Sliema|Gozo|Mdina
+3|Wie heisst die Hauptstadt von Zypern?|Nikosia|Limassol|Larnaka|Paphos
+3|Wie heisst die Hauptstadt von Bulgarien?|Sofia|Plovdiv|Varna|Bukarest
+3|Wie heisst die Hauptstadt von Bosnien und Herzegowina?|Sarajevo|Mostar|Banja Luka|Zagreb
+3|Wie heisst die Hauptstadt von Nordmazedonien?|Skopje|Tirana|Pristina|Podgorica
+3|Wie heisst die Hauptstadt von Montenegro?|Podgorica|Budva|Kotor|Skopje
+3|Wie heisst die Hauptstadt von Jordanien?|Amman|Damaskus|Beirut|Akaba
+3|Wie heisst die Hauptstadt von Saudi-Arabien?|Riad|Mekka|Dschidda|Medina
+3|Wie heisst die Hauptstadt der Vereinigten Arabischen Emirate?|Abu Dhabi|Dubai|Schardscha|Doha
+3|Wie heisst die Hauptstadt der Philippinen?|Manila|Cebu|Davao|Quezon City
+3|Wie heisst die Hauptstadt von Tansania?|Dodoma|Daressalam|Arusha|Sansibar
+3|Wie heisst die Hauptstadt der Elfenbeinküste offiziell?|Yamoussoukro|Abidjan|Bouaké|Accra
+2|In welcher Stadt steht der Louvre?|Paris|Lyon|Brüssel|Wien
+2|In welcher Stadt steht die Christusstatue auf dem Corcovado?|Rio de Janeiro|Lissabon|Buenos Aires|Salvador
+2|Zu welchem Land gehört die Insel Santorini?|Griechenland|Italien|Türkei|Kroatien
+2|Zu welchem Land gehört Tasmanien?|Australien|Neuseeland|Südafrika|Indonesien
+2|Welche Sprache spricht man in Ägypten?|Arabisch|Persisch|Türkisch|Hebräisch
+2|Welche Sprache spricht man in Österreich?|Deutsch|Österreichisch|Ungarisch|Slowenisch
+3|Wie heisst der grösste Regenwald der Erde?|Amazonas-Regenwald|Kongo-Regenwald|Daintree-Regenwald|Tongass
 `);
 fragen('blitz','welt',`
 1|Welches Land hat die Hauptstadt Athen?|Griechenland
@@ -210,6 +253,11 @@ j|In Italien gibt es zwei eigenständige Staaten, die ganz vom Land umschlossen 
 j|In Island gibt es keine McDonald’s-Filiale mehr.|Die letzten schlossen 2009. Ein letzter Burger wurde sogar ausgestellt.
 j|In China gilt im ganzen Land dieselbe Uhrzeit.|Geografisch wären es rund fünf Zeitzonen.
 n|Der Sahara-Sand bedeckt die ganze Wüste.|Nur rund ein Viertel ist Sandwüste, der Rest vor allem Geröll und Fels.
+j|Vatikanstadt hat pro Kopf den höchsten Weinkonsum oder zumindest einen der höchsten der Welt.|Messwein und wenige Einwohner treiben die Statistik hoch.
+j|In Bhutan misst der Staat das Glück der Bevölkerung.|Das «Bruttonationalglück» steht seit 2008 in der Verfassung.
+n|Der Panamahut kommt aus Panama.|Er stammt aus Ecuador und wurde über Panama verschifft.
+j|In Venedig ist das Füttern der Tauben verboten.|Seit 2008 kostet es auf dem Markusplatz Busse.
+n|Grönland gehört geografisch zu Europa.|Es liegt auf der nordamerikanischen Platte, gehört politisch aber zu Dänemark.
 `);
 fragen('bluff','welt',`
 Was bewerfen die Leute im italienischen Ivrea an der Fasnacht?|Einander mit Orangen|Den Bürgermeister mit Mehl;Die Kirche mit Nudeln;Pferde mit Konfetti;Ein Boot mit Fischen|Die Orangenschlacht erinnert an einen Aufstand gegen einen Tyrannen.

@@ -139,6 +139,32 @@ fragen('quiz','natur',`
 3|Welcher Baum kann mit rund 5000 Jahren am ältesten werden?|Grannenkiefer|Eiche|Linde|Mammutbaum
 3|Welches Tier hat den höchsten Blutdruck unter den Landsäugetieren?|Giraffe|Elefant|Gepard|Nashorn
 3|Zu welcher Tiergruppe gehören Skorpione?|Spinnentiere|Insekten|Krebse|Tausendfüsser
+2|Wie heisst der grösste Hirsch der Welt?|Elch|Rothirsch|Rentier|Damhirsch
+2|Welche Tiere ziehen laut Legende den Schlitten des Weihnachtsmanns?|Rentiere|Elche|Pferde|Hunde
+2|Welcher Bär lebt in China und ist schwarz-weiss?|Grosser Panda|Brillenbär|Malaienbär|Kragenbär
+2|Welches Tier kann den Kopf in den Panzer ziehen?|Schildkröte|Schnabeltier|Gecko|Igel
+2|Welches Tier wirft sein Geweih jedes Jahr ab?|Hirsch|Steinbock|Gämse|Mufflon
+2|Welches Tier frisst bei uns am liebsten Haselnüsse und versteckt sie?|Eichhörnchen|Marder|Fuchs|Dachs
+2|Welcher Vogel ist in der Schweiz als «Agerschte» bekannt?|Elster|Amsel|Dohle|Star
+2|Welches Tier heisst in Mundart «Güggel»?|Hahn|Gans|Truthahn|Taube
+2|Welches Tier heisst in Mundart «Munggä»?|Murmeltier|Maulwurf|Marienkäfer|Dachs
+2|Wie viele Flügel hat eine Biene?|Vier|Zwei|Sechs|Acht
+2|Wie heisst die Larve des Maikäfers?|Engerling|Made|Raupe|Nymphe
+2|Welches Tier glüht in Sommernächten?|Glühwürmchen|Grille|Nachtfalter|Maikäfer
+2|Welcher Raubvogel jagt nachts lautlos?|Schleiereule|Habicht|Mäusebussard|Falke
+2|Welcher Baum ist auf der Flagge Kanadas mit einem Blatt vertreten?|Ahorn|Eiche|Birke|Linde
+2|Welcher Nadelbaum hat hängende Zapfen?|Fichte|Tanne|Eibe|Wacholder
+2|Welcher heimische Nadelbaum hat rote, giftige Beeren?|Eibe|Lärche|Arve|Föhre
+2|Welche Pflanze brennt auf der Haut?|Brennnessel|Klee|Farn|Schilf
+2|Welche Pflanze verwendet man für Mohnbrötchen?|Schlafmohn|Sonnenblume|Leinkraut|Kümmel
+3|Welches Gift enthält der Kugelfisch?|Tetrodotoxin|Botulinum|Curare|Arsen
+3|Welche Haiart ist mit rund sechs Metern der grösste räuberische Fisch?|Weisser Hai|Tigerhai|Hammerhai|Blauhai
+3|Welcher Vulkan verdunkelte 1815 den Himmel und brachte ein Jahr ohne Sommer?|Tambora|Krakatau|Vesuv|Ätna
+3|Wie heisst das Gestein, auf dem man schreiben kann und das aus Meerestieren entstand?|Kreide|Granit|Basalt|Schiefer
+3|Welches Gestein schwimmt auf Wasser?|Bimsstein|Marmor|Granit|Gneis
+3|Aus welchem Gestein wird Marmor?|Kalkstein|Sandstein|Granit|Schiefer
+3|Woraus besteht Bernstein?|Aus Harz|Aus Lava|Aus Quarz|Aus Salz
+2|Welches Tier trägt Hörner, die es nie abwirft?|Steinbock|Hirsch|Reh|Elch
 `);
 fragen('blitz','natur',`
 1|Welcher Vogel klopft mit dem Schnabel Löcher in Bäume?|Specht
@@ -167,6 +193,10 @@ n|Bienen sterben bei jedem Stich, auch wenn sie andere Insekten stechen.|Nur in 
 j|Es gibt eine Qualle, die sich in ihr Jugendstadium zurückverwandeln kann.|Turritopsis dohrnii gilt darum als biologisch unsterblich.
 n|Ein Tausendfüssler hat immer genau tausend Beine.|Die meisten haben unter 400. Den Rekord hält eine Art mit 1306.
 j|Eukalyptusblätter sind giftig, aber Koalas vertragen sie.|Ihre Leber und lange Därme machen es möglich.
+j|Flusspferde schwitzen eine rötliche Flüssigkeit.|Sie schützt vor Sonne und Keimen.
+j|Die Haut unter dem Fell eines Tigers ist auch gestreift.|Rasiert man ihn, sieht man das Muster immer noch.
+n|Alle Spinnen bauen Netze.|Wolfs- und Springspinnen jagen zu Fuss.
+j|Seekühe und Elefanten sind miteinander verwandt.|Ihre gemeinsamen Vorfahren lebten vor rund 60 Millionen Jahren.
 `);
 fragen('bluff','natur',`
 Welche Form hat der Kot von Wombats?|Würfel|Spiralen;Sterne;Ringe;Perlenketten|So rollt er nicht weg, wenn sie damit ihr Revier markieren.
@@ -179,6 +209,10 @@ Was tun Delfine manchmal mit Kugelfischen?|Sie reichen sie herum|Sie tragen sie 
 Was sammelt der männliche Seidenlaubenvogel für seine Balz?|Blaue Gegenstände|Goldene Käfer;Runde Kiesel;Rote Beeren;Schneckenhäuser|Er nimmt auch Flaschendeckel und Trinkhalme.
 Was macht ein Regenbogenlori gern, wenn er vergorene Früchte frisst?|Er torkelt betrunken|Er fängt an zu bellen;Er wechselt die Farbe;Er schläft kopfüber;Er baut zwei Nester|Betrunkene Papageien landen in Australien regelmässig in Pflegestationen.
 Wie schlafen Pottwale?|Senkrecht im Wasser|Auf dem Meeresgrund;Im Kreis schwimmend;Kopfüber am Eis;Auf der Seite im Tang|Sie stehen dabei wie Säulen, oft nur kurz.
+Was tun manche Ziegen, wenn sie erschrecken?|Sie fallen steif um|Sie wechseln die Farbe;Sie bellen;Sie klettern aufeinander;Sie rülpsen Feuer|Bei den «Ohnmachtsziegen» verkrampfen die Muskeln, bewusstlos sind sie nicht.
+Womit verteidigt sich der Bombardierkäfer?|Mit heissem Spray|Mit Klebefäden;Mit Pfeifen;Mit Lichtblitzen;Mit Stachelwurf|Er mischt Chemikalien im Hinterleib, der Strahl ist rund 100 Grad heiss.
+Was benutzen Seeotter als Tasche für ihren Lieblingsstein?|Eine Hautfalte unter dem Arm|Eine Muschel;Ihre Backen;Einen Algenbeutel;Ihr Ohr|Mit dem Stein knacken sie Muscheln.
+Was klauen Kea-Papageien in Neuseeland gern von Autos?|Gummidichtungen|Rückspiegel;Nummernschilder;Radkappen;Antennenbälle|Die frechen Bergpapageien nehmen fast alles auseinander.
 `);
 fragen('bust','natur',`
 Wie viele Tage ist eine Elefantenkuh ungefähr schwanger?|660|Tage|1.5|Das sind rund 22 Monate.

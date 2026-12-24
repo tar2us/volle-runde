@@ -135,6 +135,46 @@ fragen('quiz','film',`
 3|Welches Lied singt Audrey Hepburn in «Frühstück bei Tiffany»?|Moon River|Que Sera, Sera|Over the Rainbow|Night and Day
 1|Welche Farbe hat Pumuckls Haar?|Rot|Schwarz|Blond|Grün
 1|Was für ein Tier ist Dumbo?|Ein Elefant|Ein Hund|Eine Maus|Ein Pferd
+2|Wie heisst der Enkel in der Trickserie mit Rick?|Morty|Marty|Monty|Matty
+2|Wie heisst der gelbe Bär mit dem Honigtopf?|Winnie Puuh|Balu|Paddington|Yogi
+2|Wie heisst der depressive Esel bei Winnie Puuh?|I-Aah|Ferkel|Tigger|Rabbit
+2|Welcher Hund träumt auf dem Dach der Hundehütte?|Snoopy|Idefix|Pluto|Lassie
+2|Welche Katze jagt Jerry?|Tom|Felix|Garfield|Sylvester
+2|Wer jagt den Roadrunner?|Wile E. Coyote|Bugs Bunny|Daffy Duck|Elmer Fudd
+2|Wie heisst der Hase, der «Is was, Doc?» sagt?|Bugs Bunny|Roger Rabbit|Klopfer|Lola
+2|Welche Serie spielt in der Steinzeit mit Fred und Wilma?|Familie Feuerstein|Die Jetsons|Die Croods|Die Schlümpfe
+2|In welcher Stadt spielt die Serie «Cheers»?|Boston|Philadelphia|New York|Chicago
+2|Welche Serie dreht sich um Carrie Bradshaw?|Sex and the City|Desperate Housewives|Gilmore Girls|Ally McBeal
+2|Welche Serie spielt an der Wisteria Lane?|Desperate Housewives|Dallas|Melrose Place|Ozark
+2|Welche Serie spielt im Spital Sacred Heart mit J.D.?|Scrubs|Emergency Room|Grey’s Anatomy|Dr. House
+2|Welche Serie dreht sich um Meredith in Seattle?|Grey’s Anatomy|Scrubs|Frasier|Emergency Room
+2|Welche Serie dreht sich um Mulder und Scully?|Akte X|Fringe|Lost|Twin Peaks
+2|Welche Serie mit Pedro Pascal zeigt Baby Yoda?|The Mandalorian|Andor|Ahsoka|The Last of Us
+2|Welche Serie zeigt eine Welt voller Pilz-Zombies?|The Last of Us|The Walking Dead|Fallout|Black Summer
+2|Welche Tochter der Addams Family hat ihre eigene Serie?|Wednesday|Morticia|Pugsley|Lurch
+2|Welche Serie begleitet die Liebesgeschichten einer Londoner Adelsfamilie?|Bridgerton|Downton Abbey|The Crown|Sanditon
+2|Welche Serie zeigt Herrschaft und Personal auf einem englischen Landsitz ab 1912?|Downton Abbey|Bridgerton|Poldark|The Crown
+2|Welche Serie erzählt vom Schachtalent Beth Harmon?|Das Damengambit|Das letzte Schach|Die Königin|Matt in drei Zügen
+2|Welcher Film handelt von einem Boxerkampf im Untergrund, über den man nicht spricht?|Fight Club|Rocky|Snatch|Million Dollar Baby
+2|Welcher Film mit Leonardo DiCaprio zeigt einen Kampf mit einem Bären?|The Revenant|Shutter Island|Django Unchained|Blood Diamond
+2|Welcher Film zeigt Leonardo DiCaprio als Börsenmakler?|The Wolf of Wall Street|Wall Street|The Big Short|Der grosse Gatsby
+2|Welcher Film handelt von blauen Wesen auf dem Planeten Pandora?|Avatar|Dune|Oblivion|Prometheus
+2|In welchem Film lebt Tom Hanks am Flughafen?|Terminal|Cast Away|Sully|Philadelphia
+2|In welchem Film pflanzt Matt Damon Kartoffeln auf dem Mars?|Der Marsianer|Interstellar|Gravity|Elysium
+2|In welchem Film treibt Sandra Bullock im All?|Gravity|Interstellar|Der Marsianer|Ad Astra
+2|In welchem Film muss ein Bus schneller als 50 Meilen fahren?|Speed|Taxi|Driver|Stirb langsam
+2|In welchem Film spielt Robin Williams ein Kindermädchen?|Mrs. Doubtfire|Jumanji|Hook|Flubber
+2|In welchem Film wird ein Brettspiel zum Dschungel?|Jumanji|Hook|Zathura|Nachts im Museum
+2|In welchem Film stellt ein Nachtwächter fest, dass die Ausstellung lebt?|Nachts im Museum|Jumanji|Toy Story|Small Soldiers
+2|In welchem Film trägt Julia Roberts hohe Stiefel und trifft Richard Gere?|Pretty Woman|Notting Hill|Erin Brockovich|Die Braut, die sich nicht traut
+2|In welchem Film hat Hugh Grant eine Reisebuchhandlung?|Notting Hill|Tatsächlich … Liebe|About a Boy|Vier Hochzeiten und ein Todesfall
+3|Welcher Film von Christopher Nolan läuft rückwärts erzählt?|Memento|Insomnia|Prestige|Following
+3|Wer führte bei «Uhrwerk Orange» Regie?|Stanley Kubrick|Roman Polański|Sidney Lumet|Ken Russell
+3|Wer führte bei «Der Pianist» Regie?|Roman Polański|Andrzej Wajda|Miloš Forman|István Szabó
+3|Wer führte bei «Einer flog über das Kuckucksnest» Regie?|Miloš Forman|Stanley Kubrick|Robert Altman|Mike Nichols
+3|Wer führte bei «Vertigo» Regie?|Alfred Hitchcock|Otto Preminger|Fritz Lang|Billy Wilder
+3|Wer führte bei «La Dolce Vita» Regie?|Federico Fellini|Vittorio De Sica|Luchino Visconti|Michelangelo Antonioni
+3|Wer führte bei «Fargo» und «The Big Lebowski» Regie?|Die Coen-Brüder|Die Wachowskis|Die Farrellys|Die Duplass-Brüder
 `);
 fragen('blitz','film',`
 2|In welchem Film nimmt Neo eine Pille und erwacht in der wirklichen Welt?|Matrix
@@ -153,6 +193,12 @@ j|Der Schauspieler Christopher Lee spielte Saruman und kannte Tolkien persönlic
 j|Im Film «Titanic» zeichnete James Cameron das Bild von Rose selbst.|Die Hand, die man zeichnen sieht, ist seine.
 j|Toto, der Hund aus dem «Zauberer von Oz», verdiente mehr als manche Darsteller der Munchkins.|Rund 125 Dollar pro Woche standen etwa 50 gegenüber.
 n|Walt Disney liegt eingefroren unter dem Disneyland.|Er wurde 1966 eingeäschert.
+j|In «Psycho» sieht man zum ersten Mal in einem grossen Hollywoodfilm eine WC-Spülung.|1960 galt das als ziemlich gewagt.
+n|Die Szene mit dem fliegenden Fahrrad stammt aus «Star Wars».|Sie ist aus «E.T.» und wurde zum Logo von Spielbergs Firma.
+j|Die Stimme von Darth Vader stammt nicht vom Mann im Anzug.|David Prowse spielte, James Earl Jones sprach.
+j|Eine Gage von einer Million Dollar ging zuerst an Elizabeth Taylor.|Sie bekam sie für «Cleopatra», verhandelt um 1960.
+j|Der weisse Hai ist im Film erst nach über einer Stunde richtig zu sehen.|Der mechanische Hai war ständig kaputt.
+n|Die Oscars hiessen von Anfang an offiziell so.|Offiziell heissen sie Academy Awards, der Spitzname setzte sich in den 1930ern durch.
 `);
 fragen('bluff','film',`
 Woraus bestand das Blut in der Duschszene von «Psycho»?|Aus Schokoladensirup|Aus Randensaft;Aus Tinte;Aus Rotwein;Aus Ketchup|In Schwarz-Weiss sah das am besten aus.
@@ -160,9 +206,20 @@ Womit wurde das Knacken der schlüpfenden Raptor-Eier in «Jurassic Park» gemac
 Welche Pflanze war das Geräusch-Geheimnis für brechende Knochen in vielen Filmen?|Stangensellerie|Bambus;Kürbis;Lauch;Rhabarber|Gefrorener Sellerie knackt besonders eklig.
 Was regnet es am Ende von «Magnolia»?|Frösche|Münzen;Fische;Popcorn;Schuhe|Hinweise auf die Bibelstelle sind im ganzen Film versteckt.
 Was war das Schnee-Material im «Zauberer von Oz» von 1939?|Asbest|Salz;Kokosflocken;Puderzucker;Gänsefedern|Damals galt der Stoff als praktisch und feuerfest.
+Was war King Kong im Film von 1933 meistens in Wirklichkeit?|Eine kleine Puppe|Ein Mann auf Stelzen;Ein echter Gorilla;Ein Schattenspiel;Ein Bär im Kostüm|Sie war nur rund 45 Zentimeter hoch und wurde Bild für Bild bewegt.
+Aus welchen Tierlauten entstand unter anderem das Brüllen des T. rex in «Jurassic Park»?|Einem jungen Elefanten|Einem Esel im Tunnel;Einem Hahn;Einer Gans im Zoo;Einem Seehund|Dazu kamen Tiger und Alligator.
+Woraus wurde der Coderegen in «Matrix» gemacht?|Aus Sushi-Rezepten|Aus Telefonbüchern;Aus Fahrplänen;Aus der Bibel;Aus Steuerformularen|Der Designer erzählte, er habe Zeichen aus Kochbüchern seiner Frau gescannt.
+Was bekam Sean Connery als Bond bei jedem Film aufgesetzt?|Ein Toupet|Farbige Linsen;Falsche Ohren;Eine falsche Nase;Ein künstliches Kinn|Seine Haare lichteten sich schon früh.
+Was war am Set von «Der Zauberer von Oz» für den ersten Zinnmann gefährlich?|Die Schminke|Der Hut;Das Klavier;Der Regen;Die Schuhe|Er atmete Aluminiumpulver ein, kam ins Spital und wurde ersetzt.
+Welche Farbe hatte der Anzug des unsichtbaren «Predator» bei den Dreharbeiten?|Knallrot|Neongrün;Himmelblau;Silbern;Schwarz|Rot hebt sich vom grünen Dschungel am besten ab.
 `);
 fragen('bust','film',`
 Wie viele Minuten dauert der Film «Titanic» von 1997 ungefähr?|194|Minuten|1.4|Das echte Schiff sank in weniger Zeit, nämlich in rund 160 Minuten.
 In welchem Jahr kam der erste «Star Wars»-Film ins Kino?|1977|Jahr|1.01|George Lucas war beim Start vor lauter Sorge in den Ferien.
 Wie viele Staffeln hatte «Friends»?|10|Staffeln|1.5|Am Ende verdienten alle sechs eine Million Dollar pro Folge.
+Wie viele Minuten dauert «Vom Winde verweht» ungefähr?|230|Minuten|1.5|Früher gab es dabei eine Pause.
+Wie hoch ist eine Oscar-Statue?|34|Zentimeter|1.5|Sie wiegt fast vier Kilo.
+In welchem Jahr wurden die ersten Oscars verliehen?|1929|Jahr|1.01|Die Feier dauerte rund 15 Minuten.
+Wie hoch ist ein Buchstabe des Hollywood-Schriftzugs ungefähr?|14|Meter|1.6|Ursprünglich stand dort HOLLYWOODLAND, als Werbung für Häuser.
+Wie viele offizielle James-Bond-Filme gab es bis 2021?|25|Filme|1.3|Der fünfundzwanzigste war «Keine Zeit zu sterben».
 `);

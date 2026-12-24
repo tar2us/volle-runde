@@ -126,6 +126,55 @@ fragen('quiz','essen',`
 3|Welcher Drink besteht aus Gin und trockenem Wermut mit Olive?|Martini|Negroni|Gimlet|Manhattan
 3|Welcher Drink besteht aus Whiskey, süssem Wermut und Bitter?|Manhattan|Old Fashioned|Whiskey Sour|Mint Julep
 3|Wie heisst das kleine Horsd’œuvre-Häppchen, mundgerecht auf Brot?|Canapé|Gratin|Consommé|Confit
+1|Welche Frucht ist gelb, sauer und kommt in den Tee?|Zitrone|Banane|Mango|Quitte
+1|Was streicht man aufs Butterbrot, das aus Früchten gekocht ist?|Konfitüre|Senf|Pesto|Leberwurst
+1|Was gibt es am Kino-Stand oft im Kübel?|Popcorn|Reis|Suppe|Salat
+1|Womit rührt man Zucker in den Kaffee?|Mit einem Löffel|Mit einer Gabel|Mit einem Messer|Mit einem Schwingbesen
+2|Wie nennen Deutsche den Rahm?|Sahne|Quark|Molke|Schmand
+2|Wie nennen Deutsche ein Poulet?|Hähnchen|Pute|Ente|Kaninchen
+2|Wie nennen Deutsche Zucchetti?|Zucchini|Gurke|Kürbis|Aubergine
+2|Wie nennen Deutsche Baumnüsse?|Walnüsse|Haselnüsse|Eicheln|Kastanien
+2|Wie nennen Deutsche Konfitüre meistens?|Marmelade|Kompott|Gelatine|Sirup
+2|Wie nennen Deutsche Federkohl?|Grünkohl|Wirsing|Blumenkohl|Rosenkohl
+2|Wie nennen Österreicher Tomaten?|Paradeiser|Erdäpfel|Karfiol|Marillen
+2|Wie nennen Österreicher Aprikosen?|Marillen|Ribiseln|Zwetschken|Paradeiser
+2|Wie nennen Österreicher Kartoffeln?|Erdäpfel|Karfiol|Fisolen|Kren
+2|Wie heisst die flache italienische Brotspezialität mit Olivenöl?|Focaccia|Ciabatta|Grissini|Panettone
+2|Wie heisst der hohe Weihnachtskuchen aus Mailand?|Panettone|Tiramisu|Cassata|Cannolo
+2|Wie heisst das Schiffchen aus Brotteig mit Käse aus Georgien?|Chatschapuri|Pelmeni|Blini|Lahmacun
+2|Wie heissen die russischen gefüllten Teigtaschen?|Pelmeni|Blini|Gözleme|Samosas
+2|Wie heissen die japanischen gebratenen Teigtaschen?|Gyoza|Tempura|Udon|Mochi
+2|Wie heissen die dicken japanischen Weizennudeln?|Udon|Soba|Ramen|Glasnudeln
+2|Wie heisst der japanische Klebreiskuchen?|Mochi|Dango|Onigiri|Nori
+2|Wie heisst das Algenblatt um die Sushirolle?|Nori|Wakame|Kombu|Agar
+2|Wie heisst rohes Fischfilet ohne Reis in Japan?|Sashimi|Nigiri|Maki|Temaki
+2|Wie heisst die koreanische Reisschüssel mit Gemüse und Ei?|Bibimbap|Bulgogi|Kimchi|Ramyeon
+2|Wie heisst der indische Lehmofen?|Tandur|Wok|Tajine|Kamado
+2|Wie heissen die dreieckigen gefüllten Teigtaschen aus Indien?|Samosas|Naans|Rotis|Dals
+2|Wie heisst das marokkanische Schmorgericht samt Topf?|Tajine|Paella|Moussaka|Kibbeh
+2|Wie heisst der libanesische Petersiliensalat?|Tabouleh|Baba Ganoush|Fattoush|Labneh
+2|Wie heisst die Auberginencreme aus der Levante?|Baba Ganoush|Hummus|Tabouleh|Ajvar
+2|Wie heisst der gegrillte Fleischspiess in Griechenland?|Souvlaki|Dolmades|Moussaka|Pastitsio
+2|Wie heisst der spanische Rohschinken?|Jamón|Chorizo|Prosciutto|Speck
+2|Wie heissen spanische Häppchen in der Bar?|Tapas|Antipasti|Mezze|Canapés
+2|Wie heisst die spanische Kartoffel-Eier-Speise?|Tortilla|Quesadilla|Enchilada|Frittata
+2|Wie heisst das schottische Buttergebäck?|Shortbread|Scone|Crumpet|Muffin
+2|Was isst man in England klassisch zum Cream Tea?|Scones|Bagels|Donuts|Brezeln
+2|Welches Gebäck hat ein Loch und kommt aus der jüdischen Küche nach New York?|Bagel|Brezel|Donut|Croissant
+2|Was giesst man klassisch über Pancakes?|Ahornsirup|Senf|Sojasauce|Essig
+2|Welche Zutat gehört NICHT in eine echte Carbonara?|Rahm|Ei|Pecorino|Pfeffer
+3|Wie heisst die Kochkunst, Gemüse in winzige Würfel zu schneiden?|Brunoise|Julienne|Tournieren|Chiffonade
+3|Welche Mehlschwitze ist die Basis vieler Saucen?|Roux|Jus|Fond|Farce
+3|Was ist ein Fond in der Küche?|Eine konzentrierte Brühe|Ein Topfdeckel|Ein Teigboden|Eine Glasur
+3|Welcher Käse trägt eine essbare Schicht Pflanzenasche in der Mitte?|Morbier|Brie|Comté|Reblochon
+3|Welcher Käse gehört in eine Tartiflette?|Reblochon|Morbier|Cantal|Roquefort
+3|Was gibt Pernod und Ouzo den Geschmack?|Anis|Minze|Kümmel|Wacholder
+3|Woraus wird Calvados gebrannt?|Aus Apfelwein|Aus Trauben|Aus Pflaumen|Aus Gerste
+3|Woraus wird Slibowitz gebrannt?|Aus Zwetschgen|Aus Äpfeln|Aus Kirschen|Aus Aprikosen
+3|Woraus wird Grappa gebrannt?|Aus Trester|Aus Weizen|Aus Zuckerrohr|Aus Honig
+3|Woraus wird Met gemacht?|Aus Honig|Aus Malz|Aus Milch|Aus Birnen
+1|Welche Farbe hat Rotkohl roh am ehesten?|Violett|Gelb|Orange|Weiss
+3|Aus welcher Milch wird Manchego gemacht?|Schafmilch|Kuhmilch|Ziegenmilch|Büffelmilch
 `);
 fragen('blitz','essen',`
 1|Welches gelbe, krumme Obst schält man von oben?|Banane
@@ -147,6 +196,11 @@ j|Erdnüsse sind botanisch gesehen keine Nüsse.|Sie gehören wie Bohnen und Erb
 j|Äpfel schwimmen, Birnen gehen oft unter.|Ein Apfel besteht zu etwa einem Viertel aus Luft.
 n|Alkohol verkocht beim Flambieren vollständig.|Danach sind noch rund drei Viertel davon da.
 j|Käse ist laut Listen das am häufigsten gestohlene Lebensmittel der Welt.|Eine britische Untersuchung kam auf rund vier Prozent der Ware.
+j|Wasabi in vielen Restaurants ist gefärbter Meerrettich.|Echter Wasabi ist teuer und verliert schnell sein Aroma.
+n|Braune Eier sind gesünder als weisse.|Die Farbe hängt nur von der Hühnerrasse ab.
+j|Die Ananas braucht rund eineinhalb Jahre, bis man sie ernten kann.|Aus jeder Pflanze kommt am Anfang nur eine Frucht.
+n|Die Kartoffel stammt aus Irland.|Sie kommt aus den Anden in Südamerika.
+j|Paranüsse sind stärker radioaktiv als die meisten Lebensmittel.|Der Baum zieht Radium aus dem Boden. Ein paar Nüsse sind harmlos.
 `);
 fragen('bluff','essen',`
 Womit war der Sandwich-Erfinder der Legende nach beschäftigt?|Mit Kartenspielen|Mit Fechten;Mit Geigespielen;Mit einer Belagerung;Mit Schachspielen|Der Earl of Sandwich wollte den Spieltisch nicht verlassen.
@@ -157,6 +211,10 @@ Womit wurde Erdbeerjoghurt früher oft rosa gefärbt?|Mit Läusen|Mit Randensaft
 Als was benutzten die Azteken Kakaobohnen neben dem Trinken?|Als Geld|Als Spielwürfel;Als Dünger;Als Seife;Als Schminke|Es gab sogar gefälschte Bohnen.
 Was sollten Cornflakes laut John Harvey Kellogg bei Patienten dämpfen?|Die Lust|Den Hunger;Die Angst;Das Schnarchen;Die Kopfschmerzen|Er hielt mildes Essen für moralisch gesund.
 Welches Gemüse war ursprünglich meist violett oder gelb statt orange?|Das Rüebli|Die Gurke;Der Kürbis;Die Tomate;Der Rettich|Orange setzte sich erst ab dem 17. Jahrhundert in den Niederlanden durch.
+Welches Tier half früher traditionell beim Pflücken von Kokosnüssen in Thailand?|Der Affe|Der Elefant;Die Fledermaus;Das Eichhörnchen;Der Papagei|Tierschützer kritisieren das heute scharf.
+Was steckt im schwedischen Surströmming, dessen Dosen sich wölben?|Vergorener Hering|Eingelegte Zwiebeln;Saurer Käse;Fermentierter Kohl;Geräucherte Rentierwurst|Mehrere Fluggesellschaften haben die Dosen verboten.
+Was lebt im sardischen Käse Casu Marzu?|Fliegenmaden|Hefepilze mit Farbe;Ameisen;Kleine Krebse;Milchschnecken|Verkaufen darf man ihn offiziell nicht.
+Was wurde aus dem missglückten Versuch, ein Kopfwehmittel zu mischen?|Coca-Cola|Ketchup;Tonic Water;Senf;Malzkaffee|Der Apotheker John Pemberton suchte 1886 ein Nerventonikum.
 `);
 fragen('bust','essen',`
 Wie viele Kilo Schokolade isst man in der Schweiz pro Kopf und Jahr ungefähr?|11|Kilogramm|1.6|Das sind mehr als zwei Tafeln pro Woche.
@@ -164,4 +222,7 @@ Wie viele Liter Milch braucht es für ein Kilo Hartkäse ungefähr?|12|Liter|1.8
 Wie viele Kaffeebohnen braucht es ungefähr für einen Espresso?|55|Bohnen|1.8|Beethoven soll für seine Tasse genau 60 abgezählt haben.
 Wie viele Kalorien hat eine Tafel Milchschokolade (100 Gramm) ungefähr?|540|Kilokalorien|1.4|Dafür müsste man rund eine Stunde joggen.
 Wie viel Prozent einer Gurke sind Wasser?|96|Prozent|1.15|Bei der Wassermelone sind es rund 92.
+Wie viele Kalorien hat eine Banane ungefähr?|100|Kilokalorien|1.6|Ein Apfel hat etwa halb so viele.
+Wie viele Tage muss ein Gruyère AOP mindestens reifen?|150|Tage|1.8|Das sind fünf Monate.
+Wie viel Scoville hat eine normale Jalapeño ungefähr?|5000|Scoville|2.2|Die schärfsten Chilis kommen auf über zwei Millionen.
 `);
