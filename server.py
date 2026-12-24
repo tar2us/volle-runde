@@ -119,8 +119,11 @@ class Anfrage(BaseHTTPRequestHandler):
         name = {'/': 'index.html' if self.lokal() else 'handy.html', '/handy': 'handy.html'}.get(pfad, pfad.lstrip('/'))
         endung = os.path.splitext(name)[1]
         bild = name.startswith('bilder/') and endung == '.webp'     # Fotos liegen in einem eigenen Ordner
-        voll = os.path.join(ORDNER, 'bilder', name[7:]) if bild else os.path.join(ORDNER, name)
+        fragen = name.startswith('fragen/') and endung == '.js'     # Fragenpakete ebenso
+        voll = os.path.join(ORDNER, name[:6], name[7:]) if bild or fragen else os.path.join(ORDNER, name)
         if bild:
+            name = name[7:]
+        if fragen:
             name = name[7:]
         if '/' in name or '\\' in name or ':' in name or endung not in TYP or not os.path.isfile(voll):
             return self.antwort(404, 'text/plain; charset=utf-8', b'Nicht gefunden')

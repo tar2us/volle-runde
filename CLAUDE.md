@@ -50,7 +50,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 
 **Neues Spiel:** Funktion schreiben, in `SPIELE` in `start.js` mit Regeln eintragen, Symbol in `ico` ergänzen, bei Bedarf Handyregeln in `RG` in `handy.js`, Spielmischung in `MIXL` in `optionen.js`, Name für Gaming in `HG`.
 
-**Neue Fragen:** Format der Nachbareinträge übernehmen und Fakten prüfen.
+**Neue Fragen:** Quizfragen je Thema in `show/fragen/<thema>.js` (`Stufe|Frage|richtig|falsch|falsch|falsch`), andere Töpfe in `fragen/weitere.js`. Fakten prüfen, danach `node tests/fragen.js`: findet Doppelte und Formfehler.
 
 **Neues Foto:** 480 × 480 als WebP nach `show/bilder/`, Eintrag in `fotos.js`, Urheber und Lizenz in `Bildnachweis.txt`.
 
