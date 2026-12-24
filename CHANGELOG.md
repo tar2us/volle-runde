@@ -2,6 +2,30 @@
 
 Versionen nach dem Muster gross.mittel.klein: gross für Umbauten, mittel für neue Spiele und Funktionen, klein für Korrekturen.
 
+## 1.1.3 (2026-12-24)
+
+Keine Handzeichen mehr:
+
+- Niemand muss eine Antwort zuerst zeigen oder aufschreiben und dann nochmals eintippen. Alle wählen direkt am Handy oder am PC, und die Eingabe am PC verschwindet gleich wieder. Das gilt für Tempoquiz, Echt oder erfunden, Flunkerrunde, Bosskampf, Bust, Stechen und das Finale.
+- «Wer von euch?» ohne Handys: Jedes Team wählt, in welchem Team die Person sitzt. Mit der Mehrheit stimmen bringt 100 Punkte.
+- «Ich hab noch nie»: Jedes Team gibt seine Zahl selbst ein, statt aufzustrecken.
+
+Punkte und Ablauf korrigiert:
+
+- Hat ein Team mehrere Handys, kann nach einer Pause nicht mehr eines allein für alle einloggen.
+- Jackpot-Frage bringt 400 Punkte, auch wenn schon ein Joker gesetzt ist.
+- Falltür: Umverteilen nach dem Abschicken kostet keine Jetons mehr. Teams mit Handy verteilen auch dann am Handy, wenn andere keines haben.
+- Taktgefühl zählt nur acht Schläge, wildes Hämmern hilft nicht mehr.
+- Topliste: «30 Rappen» gilt nicht mehr als «10 Rappen», und unklare Antworten kosten kein Leben.
+- Schutzschild hilft auch gegen Steuerrechnung und Muh-Alarm. Flüche enden mit dem Zwischenspiel.
+- Items, die ein Handy brauchen, bekommt nur, wer etwas damit anfangen kann. Im Finale gibt es nur Items, die dort gehen.
+- Finale: Sonderfelder wirken nur, wenn sich ein Team bewegt hat.
+- Bei Gleichstand auf dem letzten Platz entscheidet das Los, wer Hilfe bekommt.
+- Läuft bei Bust, im Finale mit Einsätzen oder beim Anmachspruch die Uhr ab, geht es weiter.
+- Kuhrennen zahlt genau Einsatz mal Quote. Leuchtschlangen und Jeton-Sumo geben auch bei Gleichstand Punkte.
+- Minispiele stehen still, solange ein Fenster offen ist.
+- Der Knopf «Regeln» zeigt dieselben Regeln wie der Vorspann, passend zu Handys und Einstellungen. Mehrere Regeltexte stimmen jetzt mit dem Spiel überein.
+
 ## 1.1.2 (2026-12-24)
 
 - Die Show läuft viel flüssiger, vor allem auf Laptops mit hoch auflösendem Bildschirm. Grösster Bremser waren die zwei Lichtkegel im Hintergrund, die der PC für jedes Bild neu ausschneiden musste. Sie sehen gleich aus, sind jetzt aber fertige Bilder.

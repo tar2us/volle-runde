@@ -4,7 +4,7 @@ const opt=k=>{if(k==='fx')return fxWahl();const v=G.opt?.[k];return v===undefine
 /* Jedes Minispiel und jedes Arena-Spiel gibt es auch einzeln */
 const MINIS=[...Object.keys(mini).map(k=>({id:'mi_'+k,mini:1,n:mini[k].n,g:'petrol',f:async()=>{await mini[k].f();await weiter()},r:[mini[k].r,'Platz eins bringt 300 Punkte.'],...(mini[k].h?{handy:2}:{})})),
  ...ARENA.map((a,i)=>({id:'ar_'+i,mini:1,n:a.n,g:'nacht',f:async()=>{await a.f();await weiter()},r:[a.r,'Platz eins bringt 300 Punkte.']}))];
-for(const m of MINIS){ico[m.id]=ico[m.id.startsWith('ar_')?'arena':'hoelle'];HG[m.id]={n:miniG[m.id.slice(3)]?.n||m.n,...(miniG[m.id.slice(3)]?.r?{r:[miniG[m.id.slice(3)].r,'Platz eins bringt 300 Punkte.']}:{})}}
+for(const m of MINIS){const h=m.id.startsWith('mi_')&&mini18[m.id.slice(3)];if(h)H18[m.id]={...(h.n?{n:h.n}:{}),...(h.r?{r:[h.r,'Platz eins bringt 300 Punkte.']}:{})};ico[m.id]=ico[m.id.startsWith('ar_')?'arena':'hoelle'];HG[m.id]={n:miniG[m.id.slice(3)]?.n||m.n,...(miniG[m.id.slice(3)]?.r?{r:[miniG[m.id.slice(3)].r,'Platz eins bringt 300 Punkte.']}:{})}}
 const MIXL={mitmach:['krakel','flunker','euch','post','buehne','bombe','verbot','kuh','spruch','karten','nie'],quiz:['tempo','bust','echt','blitz','fall','top','wer','wand','raus','emoji','reihe'],bild:['logo','pixel','flagge','ohr','misch','umriss','emoji']};
 // Welche Spiele gehören zu einer Mischung? Kurz und normal nehmen die ersten, Omega alle
 function mixListe(m,l=G.laenge,mo=modus){const da=new Set(SPIELE.filter(s=>s.id!=='eure'&&(!s.nur||s.nur===mo)&&(!s.handy||H)).map(s=>s.id));

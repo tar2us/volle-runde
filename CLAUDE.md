@@ -16,6 +16,7 @@ Quizshow für den Spieleabend. Der PC zeigt `show/index.html` am Fernseher, die 
 - **Kein Kahoot-Look:** Farben gehören den Teams, nie den Antworten.
 - **Jedes Extra ist abschaltbar:** Items, Ereignisse und Ähnliches bekommen einen Schalter in `vorgaben.js`.
 - **Ohne Moderator spielbar:** Alles geht am PC und über den Game Master am Handy. Spiele laufen auch ohne Handys, ausser sie verlangen sie mit `handy`.
+- **Keine Handzeichen:** Eine Antwort wird genau einmal eingegeben, am Handy oder am PC. Nie zuerst zeigen oder aufschreiben und dann nochmals tippen. Am PC verdeckt mit `alleWaehlen()` und `verdecktTippen()`.
 - **Mehrere Handys pro Team:** Das Team gibt eine gemeinsame Antwort ab und sieht vorher die Tipps der anderen.
 - **18+ bleibt getrennt:** Solche Inhalte nur in `daten18.js` und `heiss.js`.
 - **Runden knackig halten**, und jedes Spiel muss sich vorzeitig beenden lassen.
@@ -43,6 +44,8 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 - Ein Spiel ist eine `async`-Funktion. Szene mit `buehne(html, farbe)`, Knöpfe mit `wahl()` oder `weiter()`, Pausen mit `sleep()`.
 - Eigene Wartestellen immer mit `P((res, off) => …)` bauen und in `off()` aufräumen. Nur so funktioniert «Spiel beenden». Dabei wird `ABBR` geworfen: nie verschlucken.
 - Punkte nur über `punkte(team, zahl)`, sonst wirken Joker, Items und Ereignisse nicht.
+- Läuft eine Uhr ab, muss etwas passieren: meistens `uhr(sek, zeitUm)`. Zeiten in Spielen mit `nach()` oder `bilder()` statt `setTimeout`, dann stehen sie bei offenem Fenster still.
+- Regeltexte zeigt `regelText()`. Ändert sich ein Spiel, auch `SPIELE`, `HG`, `H18` und `RG` prüfen.
 - Buzzer: `buzzer()` und `antwortRunde()`. Eingaben am Handy: `handyRunde()` in `neu.js`.
 - Zeiten durch `speed` teilen, damit die Tests schnell laufen.
 - Flüssig bleiben: Dauerbewegung nur mit `transform` und `opacity`, nie zusammen mit `clip-path`, `mask` oder `filter` auf grossen Flächen. Was im Sparmodus wegfällt, steht unter `.spar` in `neu.css`. Text, der in der Bühne laufend tickt, gehört in `TICKER` in `show.js`.

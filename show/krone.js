@@ -21,7 +21,7 @@ async function krone(){sichern();schlussNach=false;const T=G.teams.length,ST=N(9
   if(H)H.richtig=f.c;Ton.musik(kopf?'spannung':'tempo');tafelR(`${kopf||''}<div class="card klein"><p class="cat">${esc(f.cat)}</p><p class="q">${esc(f.q)}</p>${bild?'<canvas class="kbild" width="480" height="480"></canvas>':''}</div>`);await sleep(bild?500:900+f.q.length*26);if(bild)stop=stoerLauf($('.kbild'),bild,[mix(['pixel','kacheln','ringe','streifen'])[0]],s*1000*.8);
   $('#kp2').insertAdjacentHTML('beforeend',`<div class="kopt">${f.o.map((o,j)=>`<div data-j="${j}"><b>${j+1}</b><span>${esc(o)}</span><em></em></div>`).join('')}</div>${mitH()?bereit():''}`);S.auf();const w=G.teams.map(()=>null);
   if(mitH()){const k='kr'+nr();await handyRunde({sek:s,richtig:f.c,feld:i=>({art:'abcd',k,q:f.q,l:f.o,v:w[i]??-1}),an(i,m,fertig){if(fertig||m.t!=='abcd'||!f.o[m.v])return false;w[i]=m.v;return true}})}
-  else{await weiter('Bereit zum Zeigen');await dreiZweiEins('Zeigt!');(await alleWaehlen(f.o.map((_,j)=>String(j+1)))).forEach((j,i)=>w[i]=j)}
+  else(await alleWaehlen(f.o.map((_,j)=>String(j+1)))).forEach((j,i)=>w[i]=j);
   stop?.(true);Ton.musik(null);$('.bereit')?.remove();const O=$$('.kopt>div');w.forEach((j,i)=>j!==null&&$('em',O[j]).insertAdjacentHTML('beforeend',`<span class="pop" ${st(i)}>${av(i)}</span>`));S.jetons();await sleep(700);S.wirbel(kopf?2.7:1.4);await sleep(kopf?3000:1650);
   if(H)H.richtig=null;O.forEach((e,j)=>e.classList.add(j===f.c?'ri':'fa'));S.auf();const ok=w.map(j=>j===f.c);ok.forEach((v,i)=>{gesicht(i,v?'yes':'sad');if(v)stat(i,'ok')});await sleep(700);return ok};
  const kronenFrage=async kand=>{for(let v=0;v<3;v++){document.body.classList.add('kronzeit');Ton.musik(null);$('.krn')?.classList.add('gross');S.fanfare();
@@ -42,10 +42,10 @@ async function krone(){sichern();schlussNach=false;const T=G.teams.length,ST=N(9
    else(await alleWaehlen(['1','2','3'].map(z=>z*mu+' '),'Einsätze stehen')).forEach((z,i)=>{if(z!==null)e[i]=z+1});
    $$('.kf').forEach(f=>{const i=+f.dataset.i;f.insertAdjacentHTML('beforeend',`<u class="ein">${e[i]*mu}</u>`)});S.jetons();
    const ok=await frage(r<3?1:r<6?2:3,'',art);const nach=pos.map((_,i)=>i).sort((a,b)=>pos[a]-pos[b]);
-   for(const i of nach.filter(i=>!ok[i]))if(e[i]>1)await sturz(i,(e[i]-1)*mu);
+   const vorher=[...pos];for(const i of nach.filter(i=>!ok[i]))if(e[i]>1)await sturz(i,(e[i]-1)*mu);
    for(const i of nach.filter(i=>ok[i])){const b=hinten.includes(i)?hl:0;if(b)toast(`Rückenwind für ${G.teams[i].n}!`);await gehe(i,e[i]*mu+b);await sleep(180)}
    // Sonderfelder, nur wer sich bewegt hat
-   for(const i of nach){const z=feld[pos[i]];if(!z||pos[i]===ST||(!ok[i]&&e[i]<2)||ge[i]===pos[i])continue;ge[i]=pos[i];const k=pos[i];S.auf();const u=$$('.treppe>i')[k]?.querySelector('u');u?.classList.add('jub');toast(`${G.teams[i].n}: ${KFELD[z][0]}`);await sleep(900);if(z==='🎁')gibItem(i);else if(KFELD[z][1]<0)await sturz(i,2);else await gehe(i,2);delete feld[k];u?.remove()}
+   for(const i of nach){const z=feld[pos[i]];if(!z||pos[i]===ST||pos[i]===vorher[i]||ge[i]===pos[i])continue;ge[i]=pos[i];const k=pos[i];S.auf();const u=$$('.treppe>i')[k]?.querySelector('u');u?.classList.add('jub');toast(`${G.teams[i].n}: ${KFELD[z][0]}`);await sleep(900);if(z==='🎁')gibItem(i);else if(KFELD[z][1]<0)await sturz(i,2);else await gehe(i,2);delete feld[k];u?.remove()}
    await sleep(500);let kand=pos.map((k,i)=>k===ST?i:-1).filter(i=>i>=0);if(!kand.length&&letzte){const m=Math.max(...pos);kand=pos.map((k,i)=>k===m?i:-1).filter(i=>i>=0)}
    if(!kand.length){await kleinWeiter('Nächste Runde');continue}
    await kleinWeiter('Weiter',5);sieger=await kronenFrage(kand);if(sieger===null&&letzte){const m=Math.max(...pos);sieger=pos.map((k,i)=>k===m?i:-1).filter(i=>i>=0).sort((a,b)=>G.teams[b].p-G.teams[a].p)[0]}}
@@ -54,4 +54,4 @@ async function krone(){sichern();schlussNach=false;const T=G.teams.length,ST=N(9
  catch(e){if(e!==ABBR){console.error(e);fehler=e}}
  // Rangliste des Abends: Krone, dann Stufe, dann Punkte
  if(gestartet){const l=pos.map((_,i)=>i).sort((a,b)=>(b===sieger)-(a===sieger)||pos[b]-pos[a]||G.teams[b].p-G.teams[a].p);G.platz=l}
- document.body.classList.remove('kronzeit');keyH.clear();DR.clear();if(H)H.geheim=H.text=H.spiel=H.solo=null;buzzLive=false;delete G.sicher;imFinale=wechsel=false;spielM=neuMalen=null;$('#ctl').innerHTML='';save();await ehrung()}
+ document.body.classList.remove('kronzeit');keyH.clear();DR.clear();if(H)H.geheim=H.text=H.spiel=H.solo=H.richtig=H.schaetz=null;buzzLive=false;delete G.sicher;imFinale=wechsel=false;spielM=neuMalen=null;$('#ctl').innerHTML='';save();await ehrung()}

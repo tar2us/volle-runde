@@ -4,9 +4,9 @@ const HD=new Map();// id -> {f: Teamfarbe als Kennung, zuletzt, gm: Game Master,
 let ws=null,netz=[],timer=0,ids=new WeakMap(),lfd=0,abK=null,ab=new Set(),autoT=0,fernL=[],offenQR=false;
 const kid=el=>{if(!ids.has(el))ids.set(el,++lfd);return ids.get(el)};
 const team=f=>G.teams.findIndex(t=>t.f===f),da=i=>[...HD.values()].some(d=>d.f===G.teams[i]?.f);
-// Mehrere Handys pro Team. th: alle im Team, wach: davon kürzlich benutzt, spielt: wer gerade allein an der Reihe ist (reihum)
+// Mehrere Handys pro Team. th: alle im Team, wach: wer zuletzt mitgetippt hat (aus zählt verpasste Runden), malt: kürzlich benutzt, spielt: wer gerade allein an der Reihe ist (reihum)
 const th=i=>{const l=[];for(const[id,d]of HD)if(d.f!=null&&d.f===G.teams[i]?.f)l.push(id);return l};
-const wach=i=>{const l=th(i),j=performance.now(),a=l.filter(id=>j-HD.get(id).tat<150000);return a.length?a:l};
+const wach=i=>{const l=th(i),a=l.filter(id=>(HD.get(id).aus||0)<2&&ziel(HD.get(id))===i);return a.length?a:l},malt=i=>{const l=th(i),j=performance.now(),a=l.filter(id=>j-HD.get(id).tat<150000);return a.length?a:l};
 const hname=id=>{const d=HD.get(id);return d?d.name||(d.f==null?'Game Master':`Handy ${th(team(d.f)).indexOf(id)+1}`):''};
 const gmId=()=>[...HD].find(([,d])=>d.gm)?.[0]??null,ziel=d=>d.gm&&d.fuer!=null&&team(d.fuer)>=0&&!da(team(d.fuer))?team(d.fuer):d.f==null?-1:team(d.f);
 // Figuren der Handys gehören zum Team. Geht ein Handy weg, bleibt die letzte Figur stehen
@@ -18,7 +18,7 @@ const abVon=new Map(),entw=new Map();// pro Team: wer abgeschickt hat, angefange
 const und=l=>l.length<2?l.join(''):l.slice(0,-1).join(', ')+' und '+l[l.length-1],fehlt=(i,da)=>und(wach(i).filter(x=>!da.has(x)).map(hname));
 // Tipps im Team: Jedes Handy zeigt den anderen, was es denkt. Eingeloggt wird gemeinsam, sobald alle dasselbe antippen oder jemand einloggt
 const TIPP=new Set(['abcd','liste','wette','verteil','wahl']),tipps=new Map(),ideen=new Map();
-const topf=(M,f,k)=>{let t=M.get(f);if(!t||t.k!==k)M.set(f,t={k,m:new Map()});for(const x of[...t.m.keys()])if(HD.get(x)?.f!==f)t.m.delete(x);return t};
+const topf=(M,f,k)=>{let t=M.get(f);if(!t||t.k!==k){if(M===tipps&&t)for(const[x,d]of HD)if(d.f===f&&!t.m.has(x))d.aus=(d.aus||0)+1;M.set(f,t={k,m:new Map()})}for(const x of[...t.m.keys()])if(HD.get(x)?.f!==f)t.m.delete(x);return t};
 const einig=(i,t)=>{const l=wach(i);if(!l.length||!l.every(x=>t.m.has(x)))return;const v=t.m.get(l[0]);return l.every(x=>t.m.get(x)===v)?v:undefined};
 function festlegen(i,g,v,id){const f=G.teams[i].f;if(g.art==='wahl'){const b=$$(`[data-t="${i}"][data-o]`,letztes('.vote'))[v];if(!b)return;b.closest('.vt').classList.add('verdeckt');b.click();fertig(i)}else H.spiel?.an(i,{t:g.art,k:g.k,v,e:topf(tipps,f,g.k).e??g.e},id)}
 // Das Feld für ein Handy, bei mehreren im Team mit den Tipps und Ideen der anderen
@@ -38,19 +38,19 @@ function feld0(i,id){const g=roh(i,id);if(!g||th(i).length<2)return g;const f=G.
 const halt=new Set();let haltK='';// Handys, die das Spiel beenden wollen
 const noetig=()=>Math.floor([...HD.values()].filter(d=>team(d.f)>=0).length/2)+1;
 function beenden(){halt.clear();if(offen())zu();abbruch()}
-const RG={echt:['Ihr seht eine Behauptung und beratet euch leise.','Tippt auf dem Handy, ob sie stimmt.','Pro Treffer 100 Punkte, ab drei in Folge gibt es Extrapunkte.'],boss:['Alle gemeinsam gegen einen Boss. Jede richtige Antwort macht Schaden.','Wählt auf dem Handy 1 bis 4. Richtig bringt 50, 100 oder 150 Punkte.','Fällt der Boss, bevor die Runden um sind, bekommen alle 200 Punkte extra.'],hoelle:['Schnelle Minispiele, alle gleichzeitig.','Pro Team spielt ein Handy. Habt ihr mehrere, wechselt ihr euch ab.','Platz eins bringt 300 Punkte, dahinter gibt es je nach Teamzahl 200 und 100.'],arena:['Alle Teams spielen live gegeneinander, jedes mit einem einzigen Knopf. Mehrere Handys im Team wechseln sich ab.','Sechs verschiedene Spiele, die Regeln kommen jeweils davor.','Platz eins bringt 300 Punkte. Schaut auf den Fernseher, der Daumen bleibt auf dem Handy.'],
+const RG={echt:['Ihr seht eine Behauptung und beratet euch leise.','Tippt auf dem Handy, ob sie stimmt.','Pro Treffer 100 Punkte, ab drei in Folge gibt es Extrapunkte.'],boss:['Alle gemeinsam gegen einen Boss. Jede richtige Antwort macht Schaden.','Wählt auf dem Handy 1 bis 4. Richtig bringt 50, 100 oder 150 Punkte.','Fällt der Boss, bevor die Runden um sind, bekommen alle 200 Punkte extra.'],hoelle:['Schnelle Minispiele, alle gleichzeitig.','Pro Team spielt ein Handy. Habt ihr mehrere, wechselt ihr euch ab.','Platz eins bringt 300 Punkte, dahinter gibt es je nach Teamzahl 200 und 100.'],arena:['Alle Teams spielen live gegeneinander, jedes mit einem einzigen Knopf. Mehrere Handys im Team wechseln sich ab.','Mehrere verschiedene Spiele, die Regeln kommen jeweils davor.','Platz eins bringt 300 Punkte. Schaut auf den Fernseher, der Daumen bleibt auf dem Handy.'],
 tempo:['Vier Antworten, eine stimmt. Tippt sie auf dem Handy an.','Je schneller, desto mehr Punkte: von 150 bis 50. Habt ihr mehrere Handys, zeigt euch gegenseitig eure Tipps und werdet euch schnell einig.','Ab drei in Folge gibt es 50 extra. Die letzte Frage zählt doppelt.'],
 fall:['Ihr startet mit zehn Jetons und verteilt sie auf dem Handy auf die Antworten. Mindestens eine Falltür muss leer bleiben.','Falsche Falltüren gehen auf, und die Jetons darauf sind weg.','Was am Ende übrig ist, bringt 50 Punkte pro Jeton.'],
 flunker:['Unglaubliche Tatsachen, bei denen ein Stück fehlt. Erfindet auf dem Handy eine Lüge, die echt klingt.','Danach sucht jedes Team die Wahrheit. Gefunden gibt 200 Punkte.','Für jedes Team, das auf eure Lüge hereinfällt, bekommt ihr 100.'],
 krakel:['Reihum zeichnet ein Team auf dem Handy, mit mehreren Handys sogar gemeinsam. Alle sehen es live.','Die anderen buzzern: Wer es zuerst erkennt, holt 200 bis 100 Punkte.','Das zeichnende Team bekommt dann auch 100 und entscheidet, ob die Antwort stimmt.'],
 bombe:['Die Bombe tickt, und eine Kategorie steht auf dem Bildschirm.','Wer sie hat, sagt ein passendes Wort und drückt auf dem Handy. Dann hat sie das nächste Team.','Explodiert sie bei euch, verliert ihr 100 Punkte. Alle anderen bekommen 50.'],
-top:['Reihum tippt jedes Team etwas ein, das auf der Liste steht.','Je schwieriger der Platz, desto mehr Punkte.','Zwei Leben pro Team. Falsch oder zu langsam kostet eines.'],
+top:['Reihum tippt jedes Team etwas ein, das auf der Liste steht.','Bei Ranglisten gilt: je schwieriger der Platz, desto mehr Punkte.','Zwei Leben pro Team. Falsch oder zu langsam kostet eines.'],
 euch:['Wer passt am besten? Jedes Handy stimmt geheim für eine Person.','Wer die meistgewählte Person trifft, holt 50 Punkte fürs eigene Team.','Erzählt die gewählte Person eine Geschichte dazu, gibt es 100 Punkte extra.'],
-kuh:['Sechs Kühe, ein Ziel, null Ehrgeiz. Setzt auf dem Handy auf eure Favoritin.','Gewinnt sie, bekommt ihr euren Einsatz mal Quote.','Während des Rennens hämmert ihr auf den Buzzer, um sie anzufeuern. Das hilft wirklich. Ein bisschen.']};
+kuh:['Sechs Kühe, ein Ziel, null Ehrgeiz. Setzt auf dem Handy auf eure Favoritin.','Gewinnt sie, bekommt ihr euren Einsatz mal Quote. Wer nicht wettet, setzt 50 Punkte auf irgendeine Kuh.','Während des Rennens hämmert ihr auf den Buzzer, um sie anzufeuern. Das hilft wirklich. Ein bisschen.']};
 const EMO=['😂','🔥','👏','😱','🐮','💩'];
 H={geheim:null,text:null,spiel:null,solo:null,letzter:'',letzteFig:null,richtig:null,schaetz:null,spick,
  spion:(i,z)=>SPI.set(G.teams[i].f,{z,k:roh(i)?.k}),gleicheRunde:(i,j)=>{const a=roh(i),b=roh(j);return!!a&&!!b&&a.k!==undefined&&a.k===b.k&&RUND.has(a.art)&&RUND.has(b.art)&&!a.best},
- fx:(z,o)=>th(z).forEach(x=>sende(x,{fx:o})),leute:()=>[...HD].filter(([,d])=>team(d.f)>=0).map(([id,d])=>({id,i:team(d.f),f:d.f,name:d.name||hname(id),fig:d.fig||null})),gm:()=>{const x=gmId();return x===null?null:hname(x)},einladung,zahl:i=>th(i).length,wach,name:hname,fehlt,
+ fx:(z,o)=>th(z).forEach(x=>sende(x,{fx:o})),leute:()=>[...HD].filter(([,d])=>team(d.f)>=0).map(([id,d])=>({id,i:team(d.f),f:d.f,name:d.name||hname(id),fig:d.fig||null})),gm:()=>{const x=gmId();return x===null?null:hname(x)},einladung,zahl:i=>th(i).length,wach:malt,sieht:i=>[...HD.values()].some(d=>ziel(d)===i),name:hname,fehlt,
  // Läuft die Zeit ab, zählt der häufigste Tipp im Team, bei Gleichstand der erste
  tippen:i=>{const g=roh(i),t=tipps.get(G.teams[i].f);return g&&t&&t.k===g.k&&t.m.size&&['abcd','liste','wette'].includes(g.art)?{t:g.art,k:g.k,v:mehrheit(t.m.values()),e:t.e??g.e}:null},
  wer:i=>th(i).length>1?hname(spielt(i)):'',ctl:()=>ctl(),alle:()=>G.teams.length>0&&G.teams.every((_,i)=>da(i)),da,neu,regeln:s=>H.alle()&&(s.id!=='euch'||H.leute().length>2)?RG[s.id]:null,
@@ -63,7 +63,7 @@ H.passt=passt;
 const txt=e=>{if(!e)return'';const c=e.cloneNode(true);c.querySelectorAll('kbd,svg').forEach(x=>x.remove());return c.textContent.replace(/\s+/g,' ').trim()};
 const frage=()=>txt($('#stage .q:not([aria-label])')).slice(0,260);
 const kat=c=>{const s=c.querySelector('span').cloneNode(true);s.querySelector('small')?.remove();return txt(s)};
-const EING=/^(Auflösen|Abstimmen|Wetten schliessen|Hände bereit|Einsätze stehen|Angriff!|Punkte verteilen)$/,eing=()=>ctlEl().some(b=>EING.test(txt(b)));
+const EING=/^(Auflösen|Abstimmen|Wetten schliessen|Schätzungen stehen|Stimmt so|Einsätze stehen|Angriff!|Punkte verteilen)$/,eing=()=>ctlEl().some(b=>EING.test(txt(b)));
 const letztes=s=>$$('#stage '+s).at(-1);
 // Was sieht Team i gerade auf dem Handy?
 function roh(i,id){const f=G.teams[i].f,on=!!tm(i)?.classList.contains('on'),mehr=th(i).length>1,ich=()=>!mehr||id===undefined||spielt(i)===id,wer=()=>hname(spielt(i));
@@ -85,7 +85,7 @@ function roh(i,id){const f=G.teams[i].f,on=!!tm(i)?.classList.contains('on'),meh
   if(inp){const r=inp.type==='range';return{art:r?'regler':'zahl',k,q:r?txt($('#stage h2')):frage()||txt($('#stage .pts')),max:r?+inp.max:0,v:inp.value,e:txt($('#stage .fact b')).replace(/\.$/,''),ab:ab.has(f),wir:r?'':geschickt(f,id)}}
   const stk=es.querySelector(`.te[data-i="${i}"] .stk`);if(stk)return{art:'wahl',k,q:'Euer Einsatz',l:[...stk.children].map(txt),v:[...stk.children].findIndex(b=>b.getAttribute('aria-pressed')==='true'),best:1,ab:ab.has(f)}}
  const vo=letztes('.vote');if(vo&&!vo.dataset.nurhost&&eing()){const k='v'+kid(vo),o=$$(`[data-t="${i}"][data-o]`,vo);if(o.length){const an=$$('.ant div');return{art:'wahl',k,q:frage(),l:o.map((b,j)=>an[j]?txt($('b',an[j]))+'  '+txt(an[j]).slice(txt($('b',an[j])).length).trim():txt(b)),v:o.findIndex(b=>b.getAttribute('aria-pressed')==='true'),ab:ab.has(f)}}
-  const n=$(`[data-t="${i}"][data-n="1"]`,vo);if(n)return{art:'zaehl',k,q:frage(),t:'Wie viele von euch haben auf die meistgewählte Person gezeigt?',v:+txt($('.ct',n.parentNode)),ab:ab.has(f)}}
+  const n=$(`[data-t="${i}"][data-n="1"]`,vo);if(n)return{art:'zaehl',k,q:frage(),t:vo.dataset.frage,v:+txt($('.ct',n.parentNode)),ab:ab.has(f)}}
  if($('#stage .hub'))return{art:'studio',jk:$('#stage .jks')?MULT.filter(x=>G.teams[i].jk?.[x]).map(x=>({x,n:G.teams[i].jk[x],an:G.teams[i].j===x})):null,s:txt($('#stage .gleich h2'))};
  if(on)return{art:'dran',t:'Ihr seid dran!',s:''};
  return{art:'schau',t:'Schaut auf den Fernseher'}}
@@ -100,12 +100,11 @@ function fern(){const l=[],art=b=>/\bok\b/.test(b.className)?'ok':/\bno\b/.test(
  const tf=b=>G.teams[b.dataset.t]?.f;
  $$('#stage .vote[data-nurhost] [data-o]').forEach(b=>zu(b,'wert','',an(b),tf(b)));
  $$('#stage .vote button[data-t]:not([data-o]):not([data-n])').forEach(b=>zu(b,'wahl',G.teams[b.dataset.t].n,an(b),tf(b)));
- $$('#stage .step [data-d]').forEach(b=>zu(b,'mehr',+b.dataset.d>0?`Eine Hand mehr (${txt($('#stage .step output'))})`:'Eine Hand weniger'));
  $$('#stage .stufe button').forEach(b=>zu(b,'mehr',txt(b),an(b)));
  $$('#stage .left [data-m]').forEach(b=>zu(b,'spiele'));
  $$('#stage .jk').forEach(b=>{const i=+b.dataset.j;if(!da(i))zu(b,'joker',`${G.teams[i].n} ×${b.dataset.x}`,an(b))});return l}
 // Was der Game Master sonst noch wissen muss
-function regie(d){const o=offen()?$('#over .card'):null,q=o?null:$('#stage .q:not([aria-label])')||$('#stage .q'),r=/Runde (\d+) von (\d+)/.exec(txt($('#where'))),laeuft=!$('#bSkip').hidden;
+function regie(d){const o=offen()?$('#over .card'):null,q=o?null:$('#stage .q:not([aria-label])')||$('#stage #tx')||$('#stage .q'),r=/Runde (\d+) von (\d+)/.exec(txt($('#where'))),laeuft=!$('#bSkip').hidden;
  return{ph:G.phase,ti:txt(o?$('h2',o):$('#stage .home h1,#stage h2,#stage h1,#stage h3')).slice(0,90),q:(o?txt($('p',o)):txt(q)).slice(0,220),lo:o?'':txt($('#stage .reveal .ans')).slice(0,90),bz:txt($('#stage .buzzed')),ton:[Ton.m,Ton.s,Stimme.da?Stimme.an:null],ed:modus,
   spiel:laeuft?aktuell.n:'',noch:!!(laeuft&&r&&+r[1]<+r[2]&&!schlussNach),nach:schlussNach,fin:aktuell.n==='Finale',pkt:G.teams.map(t=>t.p||0),ohne:G.teams.filter((t,i)=>!da(i)).map(t=>t.f),fuer:d.fuer??null,ew:!!evWunsch,opt:Object.fromEntries(Object.keys(OPT0).map(k=>[k,opt(k)])),
   setup:G.phase==='start'&&$('.setup')?{la:G.laenge,stil:stilJetzt(),sp:liste().map(s=>[s.id,sp(s.id).n,G[mk()].includes(s.id)?1:0,s.mini?1:0])}:null}}
@@ -113,14 +112,14 @@ function neu(){if(!timer)timer=setTimeout(schub,25)}
 const sende=(an,m)=>ws?.readyState===1&&ws.send(JSON.stringify({an,m}));
 function schub(){timer=0;
  figNeu();G.teams.forEach((t,i)=>{if(solo[t.f]&&!braucht(i))solo[t.f].an=false});
- const sk=$('#bSkip').hidden?'':aktuell.n;if(sk!==haltK){haltK=sk;halt.clear()}for(const x of halt)if(!HD.has(x))halt.delete(x);
+ const sk=$('#bSkip').hidden?'':aktuell.n;if(sk!==haltK){haltK=sk;halt.clear()}for(const x of halt)if(!HD.has(x))halt.delete(x);if(sk&&halt.size&&halt.size>=noetig())beenden();
  // Neue Eingaberunde: Häkchen löschen
  const e=H.text?'t'+H.text.k:(()=>{const v=letztes('.vote:not([data-nurhost])'),s=letztes('.est'),x=v||s;return x?kid(x):null})();if(e!==abK){abK=e;ab.clear();abVon.clear();entw.clear();clearTimeout(autoT);autoT=0}
  const zeichen=(el,i)=>{const h=ab.has(G.teams[i]?.f);if(el&&el.classList.contains('ab')!==h)el.classList.toggle('ab',h)};
  $$('#stage .te').forEach((el,j)=>{const x=el.querySelector('input,[id^=ev]'),i=el.dataset.i??x?.id.replace(/\D/g,'')??j;zeichen(el,+i)});$$('#stage .vote:not([data-nurhost]) .vt').forEach((el,i)=>zeichen(el,i));
  const b=$('#bHandy'),n=HD.size;if(b){const s=n?`Handys (${n})`:'Handys';if(b.textContent!==s)b.textContent=s}if(offenQR)liste2();
  fernL=gmId()===null?[]:fern();const fl=fernL.map(({l,c,z,g,t},i)=>({n:i,l,c,z,g,t})),gm=gmId(),gn=gm===null?null:hname(gm),r=G.phase==='start'?[]:rang();
- for(const[id,d]of HD){const i=ziel(d),T=G.teams[i];const m={m:modus,gm:gn,teams:G.teams.map((t,j)=>({f:t.f,n:t.n,c:FARBEN[t.f][0],ci:FARBEN[t.f][1],da:[...HD].filter(([x,y])=>x!==id&&y.f===t.f).length})),ich:i<0?null:{f:T.f,p:regel.dunkel?'???':num(T.p||0),fl:T.fx?.fluch||'',pl:r.length?1+G.teams.filter(t=>t.p>G.teams[i].p).length:0,x2:faktor[i]?1+faktor[i]:0,roh:regel.dunkel?0:T.p||0,n:d.fuer!=null&&T.f===d.fuer?'Ihr spielt für dieses Team':d.name||''},tasche:i>=0&&opt('items')&&G.phase==='show'?(T.it||[]).map(k=>({k,g:itemGrund(i,k),z:ITEMS[k].art==='du'?ziele(i,k).map(j=>G.teams[j].f):null})):null,stop:sk&&i>=0?{n:halt.size,g:noetig(),du:halt.has(id),was:sk}:null,wo:txt($('#where')),feld:i<0?null:feld(i,id),fern:d.gm?fl:null,regie:d.gm?regie(d):null};
+ for(const[id,d]of HD){const i=ziel(d),T=G.teams[i];const m={m:modus,gm:gn,teams:G.teams.map((t,j)=>({f:t.f,n:t.n,c:FARBEN[t.f][0],ci:FARBEN[t.f][1],da:[...HD].filter(([x,y])=>x!==id&&y.f===t.f).length})),ich:i<0?null:{f:T.f,p:regel.dunkel?'???':num(T.p||0),fl:T.fx?.fluch||'',pl:r.length&&!regel.dunkel?1+G.teams.filter(t=>t.p>G.teams[i].p).length:0,x2:faktor[i]?1+faktor[i]:0,roh:regel.dunkel?0:T.p||0,n:d.fuer!=null&&T.f===d.fuer?'Ihr spielt für dieses Team':d.name||''},tasche:i>=0&&opt('items')&&G.phase==='show'?(T.it||[]).map(k=>({k,g:itemGrund(i,k),z:ITEMS[k].art==='du'?ziele(i,k).map(j=>G.teams[j].f):null})):null,stop:sk&&i>=0?{n:halt.size,g:noetig(),du:halt.has(id),was:sk}:null,wo:txt($('#where')),feld:i<0?null:feld(i,id),fern:d.gm?fl:null,regie:d.gm?regie(d):null};
   const s=JSON.stringify(m);if(s!==d.zuletzt){d.zuletzt=s;const k=modus+T?.f;if(d.bild!==k&&i>=0){d.bild=k;m.bild=chip(T.f)}sende(id,m)}
   // Kommt ein Handy erst später dazu, bekommt es die angefangene Zeichnung
   if(m.feld?.art==='malen'&&d.mk!==m.feld.k+m.feld.w){d.mk=m.feld.k+m.feld.w;const l=H.spiel?.blatt?.(i);if(l?.length)sende(id,{st:{k:m.feld.k,alles:l}})}}
@@ -134,7 +133,7 @@ function nachricht(id,m){const d=HD.get(id);if(!d||!m||typeof m!=='object')retur
  if(m.t==='fig'){d.fig=figOk(m.z);figNeu();return neu()}
  // Game Master: Es gibt immer nur einen. auto heisst, das Handy meldet sich nach einem Unterbruch zurück
  if(m.t==='gm'){const alt=gmId();if(m.an&&m.auto&&alt!==null&&alt!==id)return neu();if(m.an){for(const x of HD.values())x.gm=false;if(typeof m.n==='string'&&m.n.trim()&&!d.name)d.name=m.n.trim().slice(0,14)}d.gm=!!m.an;if(!m.an)d.fuer=null;if(!m.auto){toast(m.an?`${hname(id)} ist jetzt Game Master`:'Game Master hat abgegeben');if(m.an)S.auf()}if(G.phase==='start')setupMal?.();return neu()}
- if(d.gm){d.tat=performance.now();
+ if(d.gm){d.tat=performance.now();d.aus=0;
   if(m.t==='set')return setze(String(m.k),m.v);
   if(m.t==='pkt'){const i=team(m.f),p=Math.max(-5000,Math.min(5000,Math.round(+m.d||0)));if(i>=0&&p&&G.phase!=='start'){punkte(i,p,{ohneJ:1});toast(`Game Master: ${p>0?'+':'−'}${Math.abs(p)} für ${G.teams[i].n}`)}return neu()}
   if(m.t==='ton'){({m:$('#bMus'),s:$('#bSnd'),st:$('#bStim')})[m.k]?.click();return neu()}
@@ -145,7 +144,7 @@ function nachricht(id,m){const d=HD.get(id);if(!d||!m||typeof m!=='object')retur
   if(m.t==='geb'){const i=team(m.f);if(i>=0&&opt('items')&&G.phase==='show'){const l=gibItem(i);if(l.length){toast(`${G.teams[i].n} bekommt ${ITEMS[l[0]].i} ${ITEMS[l[0]].n}`);S.ding()}}return}
   if(m.t==='ende'&&!$('#bSkip').hidden){if(offen())zu();if(m.v==='nach'){schlussNach=!schlussNach;$('#bSkip').classList.toggle('bald',schlussNach);toast(schlussNach?'Nach dieser Runde ist Schluss':'Es geht doch weiter');return neu()}if(m.v==='show'&&aktuell.n!=='Finale')showEnde=true;toast(`Game Master beendet «${aktuell.n}»`);halt.clear();abbruch();return neu()}}
  if(m.t==='f'&&d.gm){const x=fern()[m.n];if(x&&x.l===m.l&&!x.z){x.b.click();neu()}return}
- const i=ziel(d);if(i<0)return;const F=G.teams[i].f;d.tat=performance.now();const mehr=th(i).length>1;
+ const i=ziel(d);if(i<0)return;const F=G.teams[i].f;d.tat=performance.now();d.aus=0;const mehr=th(i).length>1;
  if(m.t==='item'){const j=m.z==null?null:team(m.z);if(typeof m.id==='string'&&ITEMS[m.id])einsetzen(i,m.id,j,d.name);return neu()}
  if(eisig(i)&&m.t!=='emo'&&m.t!=='stopp')return;
  if(m.t==='stopp'){if($('#bSkip').hidden)return;halt.has(id)?halt.delete(id):halt.add(id);const g=noetig();if(halt.size>=g){toast(`Abgestimmt: «${aktuell.n}» ist zu Ende`);beenden()}else if(halt.has(id))toast(`${d.name||G.teams[i].n} will aufhören, ${halt.size} von ${g} Stimmen`);return neu()}

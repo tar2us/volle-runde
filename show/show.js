@@ -61,7 +61,7 @@ $('#hud').onclick=e=>{const b=e.target.closest('.tm');if(schluck){schluck=false;
 const tm=i=>$(`.tm[data-t="${i}"]`);
 let faktor={};// Joker und Goldene Runde geben je einmal den Wert dazu
 const mitJ=(i,p)=>p>0?p*(1+(faktor[i]||0))*(G.teams[i].fx?.turbo?2:1):p;
-function punkte(i,p,{still,ohneJ}={}){if(!p)return 0;const fx=G.teams[i].fx||{};if(!ohneJ){if(p>0){p=mitJ(i,p);if(fx.turbo){delete fx.turbo;badges()}
+function punkte(i,p,{still,ohneJ,schild}={}){if(!p)return 0;const fx=G.teams[i].fx||{};if(ohneJ&&schild&&p<0&&fx.schild){delete fx.schild;badges();toast(`Schutzschild! ${G.teams[i].n} verliert nichts.`);S.ding();return 0}if(!ohneJ){if(p>0){p=mitJ(i,p);if(fx.turbo){delete fx.turbo;badges()}
   // Robin Hood und Taschendieb: Ein Teil der Pluspunkte landet bei einem anderen Team
   const ab=(z,x)=>{x=Math.round(x/10)*10;if(x>0&&z>=0&&z!==i){p-=x;setTimeout(()=>{if(G.teams[z])punkte(z,x,{still:1,ohneJ:1})},700/speed)}return x};
   if(regel.robin?.[0]===i)regel.beute=(regel.beute||0)+ab(regel.robin[1],p/3);if(fx.blut!=null){const z=G.teams.findIndex(t=>t.f===fx.blut);delete fx.blut;const x=ab(z,p/2);if(z>=0){toast(`${G.teams[z].n} klaut ${G.teams[i].n} ${x} Punkte!`);badges()}}}
@@ -91,7 +91,13 @@ async function antwortRunde(b,{pts,ans,fact='',malus=pts/2,andere=50,zeigen}={})
  S.auf();zeigen?.();add(`<div class="card reveal"><p class="ans">${esc(ans)}</p>${fact?`<p class="fact" style="margin-top:.6em">${esc(fact)}</p>`:''}</div>`);
  let ok=false;if(b){ok=await wahl([{v:true,l:`Richtig, +${num(mitJ(b.t,pts))}`,c:'ok',k:'ArrowRight'},{v:false,l:'Falsch',c:'no',k:'ArrowLeft'}]);if(ok){S.gut();punkte(b.t,pts);stat(b.t,'ok');konfetti(40)}else{S.mies();stat(b.t,'nein');if(malus)punkte(b.t,-malus);if(andere)G.teams.forEach((_,i)=>i!==b.t&&punkte(i,andere,{still:1}))}}
  await weiter();dran(-1);return ok}
-/* Alle Teams wählen gleichzeitig, z. B. nach 3-2-1 mit Handzeichen */
-function alleWaehlen(opts,l='Auflösen'){const w=G.teams.map(()=>null);const el=add(`<div class="vote pop">${G.teams.map((t,i)=>`<div class="vt" ${st(i)}>${av(i)}<b>${esc(t.n)}</b><div class="seg">${opts.map((o,j)=>`<button data-t="${i}" data-o="${j}" aria-pressed="false">${esc(o)}</button>`).join('')}</div></div>`).join('')}</div>`);el.onclick=e=>{const b=e.target.closest('[data-o]');if(!b)return;w[b.dataset.t]=+b.dataset.o;$$(`[data-t="${b.dataset.t}"]`,el).forEach(x=>x.setAttribute('aria-pressed',x===b));S.klick();if(!w.includes(null))$('#ctl button').disabled=false};const war=weiter(l);$('#ctl button').disabled=true;return war.then(()=>{el.remove();return w})}
+/* Alle Teams wählen, am Handy oder am PC. Die Wahl am PC verschwindet gleich wieder, damit niemand abschaut. sicht: Wahl bleibt stehen */
+function alleWaehlen(opts,l='Auflösen',{sicht}={}){const w=G.teams.map(()=>null);const el=add(`<div class="vote pop">${G.teams.map((t,i)=>`<div class="vt" ${st(i)}>${av(i)}<b>${esc(t.n)}</b><div class="seg">${opts.map((o,j)=>`<button data-t="${i}" data-o="${j}" aria-pressed="false">${esc(o)}</button>`).join('')}</div></div>`).join('')}</div>`);el.onclick=e=>{const b=e.target.closest('[data-o]');if(!b)return;w[b.dataset.t]=+b.dataset.o;$$(`[data-t="${b.dataset.t}"]`,el).forEach(x=>x.setAttribute('aria-pressed',x===b));if(!sicht)b.closest('.vt').classList.add('verdeckt','da');S.klick();if(!w.includes(null))$('#ctl button').disabled=false};const tip=!sicht&&!mitH()?add('<p class="fact">Beratet euch leise und tippt hier eure Antwort an. Sie verschwindet sofort wieder.</p>'):null;const war=weiter(l);$('#ctl button').disabled=true;return war.then(()=>{el.remove();tip?.remove();return w})}
+// Schätzungen am PC: Sobald das nächste Team tippt, ist die Zahl des letzten nicht mehr zu sehen
+function verdecktTippen(el){el.addEventListener('focusout',e=>{const x=e.target,l=x.parentNode&&$('.les',x.parentNode);if(x.tagName!=='INPUT'||!x.value.trim()||/^(Keine|Bitte)/.test(l?.textContent||''))return;x.dataset.pc=1;x.classList.add('geheim');if(l)l.textContent='Abgegeben'});el.addEventListener('focusin',e=>{if(e.target.dataset?.pc)e.target.classList.remove('geheim')})}
+// Ist die Zeit um, geht es weiter wie mit dem Hauptknopf. Teams ohne Handy tippen nacheinander am PC und bekommen darum mehr Zeit
+const zeitUm=()=>$('#ctl .p')?.click(),mitPC=sek=>sek+15*G.teams.filter((_,i)=>!hDa(i)).length;
+// Wie setTimeout, aber die Zeit steht still, solange ein Fenster offen ist. Gibt die Aufräumfunktion zurück
+function nach(ms,f){let l=performance.now();const iv=setInterval(()=>{const j=performance.now();if(!offen())ms-=j-l;l=j;if(ms<=0){clearInterval(iv);f()}},16);return()=>clearInterval(iv)}
 async function dreiZweiEins(t){const el=add(`<div class="big pop" aria-live="assertive"></div>`);for(const n of['3','2','1']){el.textContent=n;el.classList.remove('pop');void el.offsetWidth;el.classList.add('pop');S.tock();await sleep(850)}el.textContent=t;S.start();await sleep(700);el.remove()}
 /* Konfetti und alle anderen Effekte stehen in fx.js */

@@ -74,7 +74,8 @@ DIE NEUEN SPIELE
 - Krakelmeister: Auf dem Handy zeichnen, am Fernseher raten. Mit Radierer.
 - Stille Post: zeichnen, beschreiben, zeichnen. Braucht drei Teams mit Handy.
   Am Schluss hängen alle Bilder und Sätze an der Wand. Antippen macht sie gross.
-- Wer von euch? Haben alle Teams Handys, wird geheim auf dem Handy gewählt.
+- Wer von euch? Haben alle Teams Handys, stimmt jede Person geheim ab. Sonst
+  wählt jedes Team, in welchem Team die gesuchte Person sitzt.
 - Tickende Bombe: Wort sagen, buzzern, weitergeben.
 - Topliste: Wer nennt etwas, das auf der Liste steht?
 - Das grosse Kuhrennen: wetten, dann die eigene Kuh anfeuern.
@@ -126,6 +127,8 @@ HANDY FINDET DIE SHOW NICHT?
 - Notlösung: am PC den mobilen Hotspot einschalten und die Handys damit verbinden.
 
 GUT ZU WISSEN
+- Antworten müsst ihr nie zeigen oder aufschreiben und dann nochmals tippen.
+  Was ihr am PC eingebt, verschwindet gleich wieder.
 - Hat ein Team kein Handy, geht es mit Tastatur und Maus am PC. Nur die
   Stille Post und das Farbecho brauchen für jedes Team ein Handy.
 - Alles bleibt in eurem WLAN, Internet braucht die Show nicht.
