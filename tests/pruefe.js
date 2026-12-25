@@ -23,5 +23,10 @@ if (version !== stand) fehler.push(`VERSION ist ${version}, aber STAND in vorgab
 for (const f of ['show.css', 'neu.css', 'extras.css', 'gaming.css', 'heiss.css', 'pult.css', 'looks.css']) for (const [, wahl, regel] of lies(f).matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
   if (/infinite/.test(regel) && /clip-path:|mask:/.test(regel)) fehler.push(`${f}: ${wahl.trim().slice(-60)} bewegt sich dauernd und hat clip-path oder mask. Das ruckelt, besser ein fertiges Bild nehmen`);
 }
+// Looks: jeder braucht alle Bilder, und die Oberfläche kommt ohne Emojis aus. Nur Rätsel über Emojis dürfen welche enthalten
+const looks = [...lies('symbole.js').matchAll(/^ (\w+):\{n:'/gm)].map(m => m[1]);
+if (looks.length < 3) fehler.push('LOOKS in symbole.js nicht gefunden, bitte diese Prüfung anpassen');
+for (const l of [...looks, 'club']) for (const b of ['symbole', 'klein', 'spiele', 'kulisse', 'maskottchen', 'arena', 'himmel', 'fern', 'mittel', 'boden', ...(l === 'club' ? [] : ['vorschau']), ...(['abend', 'schnitt'].includes(l) ? ['held'] : [])]) if (!fs.existsSync(path.join(show, 'looks', `${l}-${b}.webp`))) fehler.push(`Look «${l}»: show/looks/${l}-${b}.webp fehlt, siehe docs/AUFBAU.md`);
+for (const f of fs.readdirSync(show).filter(f => /\.(js|css|html)$/.test(f) && !/^(daten|qrcode|nosleep)/.test(f))) lies(f).split('\n').forEach((z, i) => { const m = z.match(/\p{Emoji_Presentation}|\p{Extended_Pictographic}\uFE0F/u); if (m) fehler.push(`${f}, Zeile ${i + 1}: Emoji ${m[0]} in der Oberfläche, besser sy('name')`); });
 if (fehler.length) { console.error(fehler.join('\n')); process.exit(1); }
 console.log(`Alles gut. ${fotos.length} Fotos geprüft.`);

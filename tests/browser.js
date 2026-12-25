@@ -4,7 +4,7 @@
 //   --teams 4            wie viele Teams, zwei bis zehn (Vorgabe 4)
 //   --edition normal     normal, games (nur Fragen über Games), heiss oder alle (Vorgabe alle)
 //   --look schnitt       abend, pixel oder schnitt (Vorgabe abend, bei games pixel). 18+ hat seinen eigenen
-//   --spiele tempo,kuh   nur diese Spiele, «finale» geht auch
+//   --spiele tempo,pferde   nur diese Spiele, «finale» geht auch
 //   --alles              bei Games und 18+ auch die Spiele, die es in jeder Edition gibt
 //   --pro 2              so viele Handys pro Team (Vorgabe 1)
 //   --regeln [a,b]       prüft Regeln und Punkte aus tests/regeln.js
@@ -136,9 +136,9 @@ async function tempo(oeffne) {
   await zeile('Rad dreht', `document.querySelector('[data-w=rad]').click()`);
   await zeile('Szenenwechsel', `abbruch();await wt(500);let k=0;window.IV=setInterval(()=>buehne('<h1>Szene</h1>',['beere','gelb','petrol','orange'][k++%4]),900)`);
   await s.js('clearInterval(IV)');
-  for (const id of ['tempo', 'flagge', 'kuh']) await zeile(sp(id), `abbruch();await wt(500);spielen('${id}').catch(()=>{});await wt(1500);document.querySelector('#ctl .p').click();await wt(1500);
-    if('${id}'==='kuh'){[0,1,2,3].forEach(i=>document.querySelector('[data-t="'+i+'"][data-o="0"]').click());await wt(300);document.querySelector('#ctl .p').click();await wt(4500)}`);
-  function sp(id) { return { tempo: 'Tempoquiz', flagge: 'Flaggen-Alarm', kuh: 'Kuhrennen' }[id]; }
+  for (const id of ['tempo', 'flagge', 'pferde']) await zeile(sp(id), `abbruch();await wt(500);spielen('${id}').catch(()=>{});await wt(1500);document.querySelector('#ctl .p').click();await wt(1500);
+    if('${id}'==='pferde'){[0,1,2,3].forEach(i=>document.querySelector('[data-t="'+i+'"][data-o="0"]').click());await wt(300);document.querySelector('#ctl .p').click();await wt(4500)}`);
+  function sp(id) { return { tempo: 'Tempoquiz', flagge: 'Flaggen-Alarm', pferde: 'Pferderennen' }[id]; }
   return 0;
 }
 

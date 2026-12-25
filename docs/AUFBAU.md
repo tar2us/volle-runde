@@ -54,14 +54,14 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 | `nein`, `erw` | / `f` | Wort der Tickenden Bombe ablehnen, ein verfluchtes Team erwischt |
 | `item`, `emo`, `stopp` | `id, z` / `v` / | Item, Emoji, Stimme fürs Beenden |
 | `gm` | `an, auto, n` | Game Master werden oder abgeben |
-| `set`, `pkt`, `ton`, `ed`, `regeln`, `fuer`, `ev`, `geb`, `ende`, `f` | `k, v` / `f, d` / `k` / `v` / / `f` / `k` / `f` / `v` / `n, l` | nur Game Master: Einstellung, Punkte, Ton, Edition, Regeln zeigen, für ein Team tippen, Ereignis bestellen, Item schenken, beenden, Knopf drücken |
+| `set`, `pkt`, `ton`, `ed`, `look`, `regeln`, `fuer`, `ev`, `geb`, `ende`, `f` | `k, v` / `f, d` / `k` / `v` / / `f` / `k` / `f` / `v` / `n, l` | nur Game Master: Einstellung, Punkte, Ton, Edition, Regeln zeigen, für ein Team tippen, Ereignis bestellen, Item schenken, beenden, Knopf drücken |
 
 ## Der Zustand
 
 **`G`** ist der Spielstand und wird als Ganzes gespeichert:
 
-- `phase`: `start`, `show` oder `ende`. `laenge`: `kurz`, `normal` oder `omega`. `modus`: Edition.
-- `modi`, `modiG`, `modi18`: gewählte Spiele pro Edition. `fertig`, `fertigG`, `fertig18`: schon gespielte.
+- `phase`: `start`, `show` oder `ende`. `laenge`: `kurz`, `normal` oder `omega`. `modus`: `normal` oder `heiss` (18+). Der Look gehört zum PC und nicht zur Show, er steht unter `vr_look` im Browser.
+- `modi`, `modi18`: gewählte Spiele, normal und 18+. `fertig`, `fertig18`: schon gespielte.
 - `opt`: geänderte Einstellungen. Lesen immer mit `opt('name')`, das kennt auch die Vorgaben aus `OPT0`.
 - `sicher`: Sicherung vor dem laufenden Spiel. `naechst`, `platz`, `insider`, `evAlt`, `evPause`: Kleinkram für den Ablauf.
 - `teams[i]`: `n` Name, `p` Punkte, `k` Taste (vergibt `tasten()` aus dem Namen, `kf` heisst von Hand gewählt), `f` Farbe, `fig` Figuren, `jk` Joker im Vorrat, `it` Items, `fx` laufende Wirkungen, `s` Statistik für die Auszeichnungen.
@@ -84,7 +84,7 @@ Nach einer Änderung an `H`, die man nicht auf der Bühne sieht: `H.neu()`.
 
 `show()` wechselt zwischen `studio()` und `spielen(id)`, bis das Finale kommt. `spielen()` macht der Reihe nach:
 
-1. `sichern()` merkt sich Punkte, Joker und Items in `G.sicher`. `spielM` friert die Edition ein.
+1. `sichern()` merkt sich Punkte, Joker und Items in `G.sicher`. `spielM` friert den Inhalt ein (`normal`, `gaming` oder `heiss`).
 2. `jokerWahl()`: Das Spiel steht fest, alle setzen gleichzeitig und verdeckt.
 3. `zufall()` spielt vielleicht ein Ereignis. Danach wird nochmals gesichert, und erst dann ist der Joker weg.
 4. Vorspann mit `regelText()` und «Los gehts». Dann läuft `s.f()`, das eigentliche Spiel.
@@ -117,7 +117,7 @@ Alles geht durch `punkte(i, p, {still, ohneJ, schild})`. Zurück kommt, was wirk
 `einfuehrung()` in `einfuehrung.js` läuft statt einer Show, mit denselben Teams und Einstellungen. Solange `uebung` gilt, speichert `save()` nichts, und `weiter()` drückt sich nach 14 Sekunden selbst.
 
 - Jede Station ist eine `async`-Funktion in `STATIONEN`. `an()` blendet sie aus, wenn das Extra abgeschaltet ist, `m` ist der Satz für den Merkzettel.
-- `sag(text, kurz, html)` zeigt Heidi mit Sprechblase und wartet, bis jedes Team am Handy «Verstanden» tippt. `blase(text)` ändert nur die Sprechblase.
+- `sag(text, kurz, html)` zeigt das Maskottchen mit Sprechblase und wartet, bis jedes Team am Handy «Verstanden» tippt. `blase(text)` ändert nur die Sprechblase.
 - Geübt wird mit den Bausteinen der Show: `uebFrage()` (Eingaberunde), `rateSchritt()`, `malRunde()`, `jokerWahl()`, `muhAlarm()`, `treppe()`.
 - Überspringen ist ein normaler Abbruch mit `ABBR`, danach räumt `uebRaeumen()` auf.
 
@@ -215,12 +215,31 @@ Am Handy: `vrh_team`, `vrh_name`, `vrh_figur`, `vrh_gm`, `vrh_tab`, `vrh_rauf`.
 - **Probebühne** (`probe.js`): zeigt Items und Ereignisse mit einem erfundenen Spielstand. Solange `probe` gilt, speichert `save()` nichts. Das Handy daneben ist `handy.html?probe` in einem Rahmen und spricht direkt mit `H.gast()` statt mit dem Server.
 - **Fragenpakete** (`show/fragen/`): eine Datei pro Thema, dazu `party.js` ohne Thema. `themen.js` kennt Themen und Zeilenformate, `auswahl.js` erweitert `zieh()` um Schwierigkeit und abgewählte Themen. Beides gilt nur in der normalen Edition.
 
-## Editionen
+## Looks und 18+
 
-- `modus` ist `normal`, `gaming` oder `heiss` und bestimmt den Look (`heiss` und `gam` als Kürzel). `spielM` ist der Inhalt des laufenden Spiels. `ih()` und `ig()` fragen nach dem Inhalt, `tx(normal, heiss, gaming)` wählt den passenden Text.
-- `sp(id)` liefert ein Spiel mit den Namen und Regeln aus `H18` oder `HG`. `zieh()` nimmt Fragen aus `DATEN18` oder `DATENG`, und wenn der Topf dort fehlt, aus `DATEN`.
-- Wird während eines Spiels umgeschaltet, wechselt nur der Look, neue Fragen gibt es ab dem nächsten Spiel. Ausnahme: Wer 18+ verlässt, beendet das Spiel sofort.
-- «Kampf um die Krone» nimmt auch bei 18+ die normalen Fragen.
+Look und Inhalt sind getrennt:
+
+- **Look** (`look`: `abend`, `pixel` oder `schnitt`) ist nur das Kleid. `setzeLook()` in `modus.js` zieht alles Sichtbare um, `lookUm()` macht es mit Vorhang. `lookJetzt()` liefert zusätzlich `club`, sobald 18+ läuft. `gam` heisst: Pixel-Look.
+- **Inhalt**: `modus` ist `normal` oder `heiss`. Ist nur das Thema «Games» gewählt (`nurGames()`), kommen alle Fragen und Spielnamen aus `DATENG` und `HG`. `spielM` ist der Inhalt des laufenden Spiels. `ih()` und `ig()` fragen danach, `tx(normal, heiss, games)` wählt den Text.
+- Beim Wechsel zu 18+ gibt es neue Fragen ab dem nächsten Spiel. Wer 18+ verlässt, beendet das Spiel sofort.
+
+Bilder, alles unter `show/looks/` mit dem Look als Vorsilbe:
+
+| Datei | Inhalt | Zeichnet |
+| --- | --- | --- |
+| `-symbole`, `-klein` | Bogen mit allen Symbolen, 160 und 64 Punkte | `bogen.js` |
+| `-spiele` | ein Bild pro Spiel | `bogen.js` |
+| `-kulisse` | Hintergrund aus Licht und Schatten, die Farbe kommt von `--g` | `kulissen.js` |
+| `-maskottchen` | der Charakter des Looks | `maskottchen.js` |
+| `-himmel`, `-fern`, `-mittel`, `-boden`, `-arena` | Ebenen und Figuren der Arena | `arenabilder.js` |
+| `-held`, `-vorschau` | Startseite und Look-Auswahl | `helden.js`, von Hand |
+
+Die Skripte liegen in `werkzeuge/zeichnen` und brauchen Node 22 und Chrome. `show/plaetze.js` schreibt `bogen.js`.
+
+- **Symbol im Text:** `sy('banane')`. In Texten, die ans Handy gehen oder durch `toast()` laufen, `:banane:` schreiben. Nie ein Emoji.
+- **Symbol als Bild:** `symB('kiste')`, Spielbild: `pic('tempo')`, Maskottchen: `heldBild()` und `held().n`.
+- **Arena:** `arenabild.js` baut Ebenen und Leinwand (`arenaAuf()`), lädt alles vor (`arenaLaden()`) und zeichnet mit `figur()`, `klotz()` und `schrift()`. Gerechnet wird immer auf 480 × 270.
+- **Kleid:** Karten, Knöpfe und Farben je Look stehen in `looks.css`, für Fernseher und Handy (`.fon`). Pixel und 18+ haben ihre Grundfarben in `gaming.css` und `heiss.css`.
 
 ## Flüssig bleiben
 

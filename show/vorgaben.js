@@ -1,6 +1,6 @@
 // Einstellungen, Spielmischungen, Items und Ereignisse als reine Daten. Diese Datei lesen der Fernseher und das Handy des Game Masters
 // Gleich wie in der Datei VERSION, tests/pruefe.js vergleicht
-const STAND='1.4.0';
+const STAND='1.5.0';
 const OPT0={mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,spurt:0,stufe:1,items:1,istart:2,inach:'letzte',einb:0,iaus:[],ev:.45,hilfe:1,evaus:[],fx:'auto',laut:.2};
 // g = Gruppe, k = Schlüssel, v = Auswahl [Wert, Text], h = Hilfe, wenn = nur zeigen, falls die andere Einstellung an ist
 const OPTS=[
@@ -81,7 +81,7 @@ const EREIG={
  paeckli:{n:'Überraschungspäckli',i:sy('schleife'),t:'Die hintere Hälfte bekommt Punkte geschenkt, je nach Rückstand.'},
  steuer:{n:'Steuerrechnung',i:sy('rechnung'),t:'Der erste Platz zahlt zehn Prozent an alle anderen.'},
  jackpot:{n:'Jackpot-Frage',i:sy('geld'),t:'Eine einzige Buzzer-Frage für 300 Punkte.'},
- muh:{n:'Muh-Alarm',i:sy('heidi'),t:'Gleich taucht eine Kuh auf. Wer zuerst buzzert, fängt sie.'},
+ schnapp:{n:'Schnapp mich!',i:sy('held'),t:'Gleich taucht das Maskottchen auf. Wer zuerst buzzert, fängt es.'},
  mut:{n:'Mutprobe',i:sy('feuer'),t:'Eine Person muss sich trauen, dafür gibt es 150 Punkte.'},
  tausch:{n:'Taschentausch',i:sy('tausch'),t:'Alle Teams geben ihre Items eins weiter.'},
  nachschub:{n:'Joker-Nachschub',i:sy('karte'),t:'Die hintere Hälfte der Tabelle bekommt einen ×2-Joker.'}};

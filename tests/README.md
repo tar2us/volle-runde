@@ -9,7 +9,7 @@ Alles braucht nur [Node.js](https://nodejs.org) 22 oder neuer, keine Zusatzpaket
 | `node tests/pakete.js` | Fragen in `show/fragen/`: Anzahl pro Thema, ähnliche Fragen | 5 Sekunden |
 | `node tests/spiele.js` | ob Spiele, Items, Ereignisse und Einstellungen überall eingetragen sind | 1 Sekunde |
 | `node tests/browser.js` | spielt alle Spiele und das Finale in Chrome oder Edge durch | rund 10 Minuten |
-| `node tests/browser.js --spiele tempo,kuh --handys 0,4` | nur diese Spiele | 1 Minute |
+| `node tests/browser.js --spiele tempo,pferde --handys 0,4` | nur diese Spiele | 1 Minute |
 | `node tests/browser.js --spiele einfuehrung` | die Einführung für neue Gruppen, ohne dass jemand am PC etwas drückt | 2 Minuten |
 | `node tests/browser.js --regeln` | Regeln und Punkte in der laufenden Show, siehe `tests/regeln.js`. Einzelne: `--regeln turbo,topliste` | 4 Minuten |
 | `node tests/browser.js --teams 10 --handys 10` | mit zehn Teams | 6 Minuten |

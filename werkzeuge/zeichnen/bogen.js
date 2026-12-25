@@ -1,6 +1,8 @@
 // Zeichnet je Look den Bogen mit allen Symbolen und den mit allen Spielbildern: node bogen.js [look …] [--nur symbole|spiele]
 // Braucht Chrome. Ergebnis: show/looks/<look>-symbole.webp und <look>-spiele.webp, dazu show/plaetze.js mit den Plätzen
-const fs = require('fs'), path = require('path'), { S } = require('./symbole'), { DEFS, male } = require('./material'), schuss = require('./schuss'), B = require('./spielbilder');
+const fs = require('fs'), path = require('path'), { S } = require('./symbole'), { DEFS, male } = require('./material'), schuss = require('./schuss'), B = require('./spielbilder'), { MASK } = require('./maskottchen');
+// Ausschnitt des Kopfs für das Symbol «held»: x, y, Seite
+const KOPF = { abend: [6, -16, 232], pixel: [47, -14, 152], schnitt: [27, -24, 194], club: [34, -8, 172] };
 const SHOW = path.join(__dirname, '../../show'), args = process.argv.slice(2), nur = args.includes('--nur') ? args[args.indexOf('--nur') + 1] : '', looks = args.filter(a => ['abend', 'schnitt', 'pixel', 'club'].includes(a));
 const SP = 10, Z = 160, namen = Object.keys(S), reihen = Math.ceil(namen.length / SP), RAND = 11;
 const SPB = 7, ZB = 240;
@@ -19,8 +21,8 @@ const feld = (n, sp, z) => [n % sp * z, (n / sp | 0) * z];
     const ziel = path.join(SHOW, 'looks'); fs.mkdirSync(ziel, { recursive: true });
     const W = SP * Z, H = reihen * Z, auf = []; let h = '', y = 0, js = '';
     if (nur !== 'spiele') {
-      const inhalt = i => male(m, S[namen[i]], RAND, RAND - 3, 120 * (Z - 2 * RAND) / 120);
-      if (m === 'pixel') { h += `<canvas id="px" width="${W}" height="${H}" style="position:absolute;left:0;top:0"></canvas>`; js = `(${pixeln})(${JSON.stringify(namen.map((_, i) => male(m, S[namen[i]], 6, 5, 108)))},${SP},${Z},32,'#px')`; }
+      const inhalt = (i, a = RAND, g = Z - 2 * RAND) => { if (namen[i] !== 'held') return male(m, S[namen[i]], a, a - 3, g); const [x, y, b] = KOPF[m], k = g / b; return male(m, MASK[m].kopf, a - x * k, a - 3 - y * k, 120 * k); };
+      if (m === 'pixel') { h += `<canvas id="px" width="${W}" height="${H}" style="position:absolute;left:0;top:0"></canvas>`; js = `(${pixeln})(${JSON.stringify(namen.map((_, i) => inhalt(i, 6, 108)))},${SP},${Z},32,'#px')`; }
       else h += `<svg style="position:absolute;left:0;top:0" width="${W}" height="${H}">${namen.map((_, i) => { const [a, b] = feld(i, SP, Z); return `<svg x="${a}" y="${b}" width="${Z}" height="${Z}" viewBox="0 0 ${Z} ${Z}">${inhalt(i)}</svg>`; }).join('')}</svg>`;
       auf.push({ out: path.join(ziel, m + '-symbole.webp'), x: 0, y: 0, w: W, h: H, quality: m === 'pixel' ? 100 : 84 }, { out: path.join(ziel, m + '-klein.webp'), x: 0, y: 0, w: W, h: H, scale: .4, quality: m === 'pixel' ? 100 : 88 }); y = H + 40;
     }

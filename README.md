@@ -2,7 +2,7 @@
 
 Eine Quizshow für den Spieleabend: Der PC zeigt sie am Fernseher, die Handys sind Buzzer, Zeichenblock und Fernsteuerung. Alles läuft im eigenen WLAN, ohne Internet, Konto oder App.
 
-Es gibt drei Editionen: Normal, Gaming und 18+ (nur für Erwachsene).
+Drei Looks zum Umschalten: Abendshow, Pixel und Scherenschnitt. Dazu ein eigener Modus ab 18 mit eigenen Fragen und eigenem Look.
 
 ## Spielen
 

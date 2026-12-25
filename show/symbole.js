@@ -5,6 +5,8 @@ const LOOKS={
  schnitt:{n:'Scherenschnitt',t:'Papier, Berge und Abendrot'}};
 // Der Look ist nur das Kleid. Was gespielt wird, steht in `modus`. 18+ hat immer seinen eigenen Look
 let look='abend';
+// Das Maskottchen: führt durch die Einführung und taucht als Überraschung auf. Jeder Look hat seinen eigenen Charakter
+const HELD={abend:{n:'Baron Jeton',g:'Einen wunderschönen guten Abend!'},pixel:{n:'Captain Combo',g:'Willkommen, Spieler eins bis unendlich!'},schnitt:{n:'Meister Reineke',g:'Grüezi zusammen!'},club:{n:'Luzi Fair',g:'Guten Abend, ihr Hübschen.'}};
 // Ein Symbol im Text, so gross wie die Schrift. Unbekannte Namen geben nichts aus
 const SYR=Math.ceil(Object.keys(SYM).length/10);
 const sy=n=>SYM[n]===undefined?'':`<vr-s aria-hidden="true" style="background-position:${(SYM[n]%10*100/9).toFixed(3)}% ${((SYM[n]/10|0)*100/(SYR-1)).toFixed(3)}%"></vr-s>`;

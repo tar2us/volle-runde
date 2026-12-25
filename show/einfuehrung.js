@@ -1,8 +1,7 @@
-// Einführung für neue Gruppen: Heidi, die Kuh, führt durch acht Stationen. Kurz erklären, dann machen es alle selbst.
+// Einführung für neue Gruppen: Das Maskottchen des Looks führt durch acht Stationen. Kurz erklären, dann machen es alle selbst.
 // Geübt wird mit den echten Abläufen (Eingaberunde, Buzzern, Joker, Items, Treppe). Nur die Punkte zählen nicht, und gespeichert wird nichts.
 // Was in den Einstellungen aus ist, kommt auch hier nicht vor. Alles läuft notfalls von allein weiter, denn beim ersten Mal steht niemand am PC
 let uebEnde=false;// «Einführung beenden» statt nur die Station überspringen
-const HEIDI=()=>kuhSvg('#fff7ea','#8a5a33');
 const STATIONEN=[
  {id:'da',i:sy('handy'),n:'Dabei sein',f:stDa,m:'Handy verbinden, Team antippen. Ohne Handy gilt die Taste im Kreis.'},
  {id:'antwort',i:sy('haken'),n:'Antworten',f:stAntwort,m:'Antwort antippen. Haben alle geantwortet, läuft 3, 2, 1.'},
@@ -14,11 +13,11 @@ const STATIONEN=[
  {id:'finale',i:sy('krone'),n:'Finale',f:stFinale,an:()=>opt('finale')==='krone',m:'Eine, zwei oder drei Stufen riskieren. Bananen überspringen.'}];
 const stationen=()=>STATIONEN.filter(s=>!s.an||s.an());
 
-/* Bühne mit Heidi: oben die Stationen, daneben die Sprechblase */
+/* Bühne mit dem Maskottchen: oben die Stationen, daneben die Sprechblase */
 let uebStand={jetzt:'',da:new Set()};
 const leiste=()=>`<ol class="eiw">${stationen().map(s=>`<li class="${s.id===uebStand.jetzt?'jetzt':uebStand.da.has(s.id)?'da':''}"><i>${s.i}</i><span>${s.n}</span></li>`).join('')}</ol>`;
-function heidi(text,html='',g='petrol'){
- buehne(`${leiste()}<div class="hei ${html?'':'allein'}"><div class="heik">${HEIDI()}</div><div class="blase"><p>${text}</p></div></div>${html}`,g);
+function spricht(text,html='',g='petrol'){
+ buehne(`${leiste()}<div class="hei ${html?'':'allein'}"><div class="heik">${heldBild()}</div><div class="blase"><p>${text}</p></div></div>${html}`,g);
  S.auf();rede(text)}
 const rede=text=>Stimme.an&&Stimme.sag(text.replace(/<[^>]+>/g,''),true);
 // Nur die Sprechblase ändern, der Rest der Szene bleibt
@@ -26,7 +25,7 @@ function blase(text){
  const b=$('.blase');if(!b||b.dataset.t===text)return;
  b.dataset.t=text;b.innerHTML=`<p class="pop">${text}</p>`;rede(text);
  const k=$('.heik');if(k){k.classList.remove('redet');void k.offsetWidth;k.classList.add('redet')}}
-// Heidi sagt etwas und wartet, bis jedes Team am Handy «Verstanden» tippt, jemand am PC klickt oder die Zeit um ist
+// Das Maskottchen sagt etwas und wartet, bis jedes Team am Handy «Verstanden» tippt, jemand am PC klickt oder die Zeit um ist
 function verstanden(kurz,{l='Weiter',s=28}={}){return P((res,off)=>{
  const k='ei'+nr(),da=new Set();
  if(H){
@@ -35,7 +34,7 @@ function verstanden(kurz,{l='Weiter',s=28}={}){return P((res,off)=>{
   H.neu();off(()=>{H.spiel=null;H.neu()})}
  const c=$('#ctl');c.innerHTML=`<button class="b p">${l}<kbd>Leertaste</kbd></button>`;c.firstChild.onclick=()=>{S.klick();res()};vonAllein(s);off(()=>c.innerHTML='');
  off(onKey((e,inp)=>{if(!inp&&e.key===' '&&!e.repeat){e.preventDefault();res()}}))})}
-const sag=(text,kurz,html,g)=>{heidi(text,html,g);return verstanden(kurz)};
+const sag=(text,kurz,html,g)=>{spricht(text,html,g);return verstanden(kurz)};
 
 // Eine leichte Frage an alle, mit dem echten Ablauf. neben: im Finale steht sie rechts neben der Treppe. Liefert die Teams, die richtig lagen
 async function uebFrage(f,sek=20,neben=false){
@@ -57,8 +56,8 @@ async function uebFrage(f,sek=20,neben=false){
 /* 1 Dabei sein */
 async function stDa(){
  const hd=G.teams.some((_,i)=>hDa(i));
- await sag(`Grüezi zusammen! Ich bin <b>Heidi</b>. Wir probieren jetzt alles einmal aus. Keine Angst, <b>nichts davon zählt</b>.`,'Heidi zeigt euch, wie das Spiel geht. Nichts davon zählt.','','orange');
- heidi(hd?'Erste Aufgabe: Drückt <b>alle</b> auf euren Knopf, damit ich sehe, wer da ist.':'Erste Aufgabe: Drückt jede Teamtaste einmal. Sie steht unten bei eurem Team im Kreis.',
+ await sag(`${held().g} Ich bin <b>${held().n}</b>. Wir probieren jetzt alles einmal aus. Keine Angst, <b>nichts davon zählt</b>.`,held().n+' zeigt euch, wie das Spiel geht. Nichts davon zählt.','','orange');
+ spricht(hd?'Erste Aufgabe: Drückt <b>alle</b> auf euren Knopf, damit ich sehe, wer da ist.':'Erste Aufgabe: Drückt jede Teamtaste einmal. Sie steht unten bei eurem Team im Kreis.',
   `<div class="est">${G.teams.map((t,i)=>`<div class="te" ${st(i)} data-i="${i}">${av(i)}<b>${esc(t.n)}</b><p class="les" id="ed${i}">${hDa(i)?'Drückt am Handy':`Taste <kbd>${esc(t.k)}</kbd>`}</p></div>`).join('')}</div>`,'orange');
  const da=new Map();
  const dazu=(i,id,name)=>{if(da.has(id))return;da.set(id,i);S.buzz(G.teams[i].f);laune(i,'yes');const e=$('#ed'+i),te=$(`.te[data-i="${i}"]`);if(!te.classList.contains('win')){te.classList.add('win');e.textContent=''}e.append(`${e.textContent?', ':''}${name}`)};
@@ -80,19 +79,19 @@ async function stAntwort(){
  const mehr=G.teams.some((_,i)=>H?.zahl(i)>1);
  await sag(`Bei den meisten Fragen antworten <b>alle gleichzeitig</b>. ${mitH()?'Tippt am Handy, je schneller, desto mehr Punkte.':'Beratet euch leise und wählt am PC. Die Antwort verschwindet sofort wieder.'}${mehr?' Mehrere Handys im Team? Ihr seht die Tipps der anderen. <b>Seid ihr euch einig, wird eingeloggt.</b>':''}`,
   mehr?'Tippt alle, was ihr denkt. Seid ihr euch einig, wird eingeloggt.':'Alle antworten gleichzeitig. Schnell sein lohnt sich.');
- heidi('Los, eine ganz schwere Frage:');
- const gut=await uebFrage({q:'Was sagt eine Kuh?',o:['Miau','Muh','Kikeriki','Kein Kommentar'],c:1},25);
- S.muh();await sleep(700);
- blase(`${gut.length===G.teams.length?'Alle richtig! Ich bin gerührt.':gut.length?`Richtig: <b>${namen(gut)}</b>.`:'Niemand? Muh. Das üben wir nochmals.'} Habt ihr das <b>3, 2, 1</b> gesehen? Sobald alle geantwortet haben, geht es von allein weiter.`);
+ spricht('Los, eine ganz schwere Frage:');
+ const gut=await uebFrage({q:'Was trägt eine Königin auf dem Kopf?',o:['Einen Kochtopf','Eine Krone','Ein Huhn','Kein Kommentar'],c:1},25);
+ S.muenze();await sleep(700);
+ blase(`${gut.length===G.teams.length?'Alle richtig! Ich bin gerührt.':gut.length?`Richtig: <b>${namen(gut)}</b>.`:'Niemand? Autsch. Das üben wir nochmals.'} Habt ihr das <b>3, 2, 1</b> gesehen? Sobald alle geantwortet haben, geht es von allein weiter.`);
  await verstanden('Haben alle geantwortet, zählt es 3, 2, 1. Niemand muss etwas drücken.')}
 
 /* 3 Buzzern: Das schnellste Team antwortet absichtlich falsch. Nur so sieht man, was dann passiert */
 async function stBuzz(){
  await sag(`Beim Buzzern zählt das <b>schnellste Team</b>. Wer drückt, hat fünf Sekunden und sagt die Antwort <b>laut</b>.${mitH()?' Danach zeigt nur euer Handy die Lösung.':''}`,'Buzzern, laut antworten, dann am Handy prüfen.','','beere');
- heidi('Kleine Übung: Wer zuerst buzzert, antwortet <b>absichtlich falsch</b>. Bereit?','','beere');
+ spricht('Kleine Übung: Wer zuerst buzzert, antwortet <b>absichtlich falsch</b>. Bereit?','','beere');
  add(`<div class="card"><p class="cat">Buzzern!</p><p class="q">Welche Farbe hat eine reife Banane?</p></div>`);
  const raus=new Set();let alt='',erst=null,da=false;
- // Heidi kommentiert, was gerade passiert
+ // Das Maskottchen kommentiert, was gerade passiert
  const iv=setInterval(()=>{
   const l=H?.laut,s=l?l.s+'-'+l.t:raus.size?'r'+raus.size:'';if(s===alt||!$('.blase'))return;alt=s;
   if(l?.s===1){erst=erst??l.t;blase(raus.size?`Jetzt ${tn(l.t)}: Diesmal bitte <b>richtig</b>!`:`Am schnellsten: ${tn(l.t)}! Sagt jetzt laut etwas <b>Falsches</b>.`)}
@@ -109,7 +108,7 @@ async function stBuzz(){
 
 /* 4 Spielarten: Übersicht, dann einmal zeichnen und ein Minispiel */
 async function stSpiele(){
- const V=['krakel','buehne','verbot','post','karten','spruch','euch','nie'],M=['hoelle','arena','kuh','bombe','loot'],P0=G[mk()]||[],zeig=l=>P0.filter(l).slice(0,3).map(id=>sp(id).k||sp(id).n).join(', ');
+ const V=['krakel','buehne','verbot','post','karten','spruch','euch','nie'],M=['hoelle','arena','pferde','bombe','loot'],P0=G[mk()]||[],zeig=l=>P0.filter(l).slice(0,3).map(id=>sp(id).k||sp(id).n).join(', ');
  const S4=[[sy('hirn'),'Alle gleichzeitig','Wissen, schätzen, sortieren, lügen',zeig(x=>!V.includes(x)&&!M.includes(x)&&!BUZZG.has(x)&&!/^(mi|ar)_/.test(x))],[sy('glocke'),'Buzzern','Wer es zuerst weiss, drückt',zeig(x=>BUZZG.has(x))],[sy('masken'),'Mitmachen','Zeichnen, vorspielen, erzählen',zeig(x=>V.includes(x))],[sy('joystick'),'Minispiele','Ein Knopf, viel Gefühl',zeig(x=>M.includes(x)||/^(mi|ar)_/.test(x))]];
  await sag('Ein Abend besteht aus vielen kurzen Spielen. Die <b>Regeln</b> stehen jedes Mal kurz davor, am Fernseher und am Handy. Es gibt vier Sorten:','Vor jedem Spiel stehen kurz die Regeln.',
   `<div class="sorten">${S4.map(([i,n,t,h],d)=>`<div style="--d:${d}"><i>${i}</i><b>${n}</b><span>${t}</span>${h?`<small>Heute: ${esc(h)}</small>`:''}</div>`).join('')}</div>`,'beere');
@@ -130,8 +129,8 @@ async function stJoker(){
  G.teams.forEach(t=>t.jk={2:1,3:0,5:0});
  const w=await jokerWahl(sp('tempo'),'tempo'),l=w.map((x,i)=>x?i:-1).filter(i=>i>=0);
  l.forEach(i=>jokR[i]={m:1,rest:JDECKEL[2]});hud();
- heidi(l.length?`Joker gesetzt: <b>${namen(l)}</b>! Unten steht jetzt ×2. Ob sich das lohnt?`:'Niemand traut sich? Dann eben ohne. Die Frage kommt trotzdem:','','gelb');
- const gut=await uebFrage({q:'Wie viele Beine haben drei Kühe?',o:['Drei','Zehn','Zwölf','Kommt auf die Kuh an'],c:2}),gl=l.filter(i=>gut.includes(i));
+ spricht(l.length?`Joker gesetzt: <b>${namen(l)}</b>! Unten steht jetzt ×2. Ob sich das lohnt?`:'Niemand traut sich? Dann eben ohne. Die Frage kommt trotzdem:','','gelb');
+ const gut=await uebFrage({q:'Wie viele Seiten hat ein Würfel?',o:['Drei','Fünf','Sechs','Kommt auf den Würfel an'],c:2}),gl=l.filter(i=>gut.includes(i));
  jokR={};G.teams.forEach(t=>t.jk={2:0,3:0,5:0});
  blase(gl.length?`Mit Joker gab es <b>200 statt 100</b> Punkte: ${namen(gl)}. Ein Joker bringt höchstens ${num(JDECKEL[2])} extra, danach ist er ausgereizt.`:'Zwölf wären es. Setzt den Joker dort, wo ihr stark seid. Ist er weg, ist er weg.');
  await sleep(400);hud();await verstanden('Setzt Joker bei Spielen, in denen ihr stark seid.')}
@@ -142,7 +141,7 @@ async function stItems(){
  G.teams.forEach((t,i)=>t.it=[A.length&&G.teams.some((_,j)=>j!==i&&hDa(j))?A[i%A.length]:'fluch']);badges();
  const hd=G.teams.some((_,i)=>hDa(i));
  await sag(`Jedes Team hat einen <b>Rucksack ${sy('sack')}</b> mit Items. ${hd?'Am Handy oben antippen, das Item <b>auf ein anderes Team ziehen</b>, loslassen.':'Klickt unten auf euer Team und wählt das Item aus.'} Das geht jederzeit, während ein Spiel läuft.`,'Oben am Handy ist euer Rucksack :sack:.','','nacht');
- heidi(hd?'Aufgabe: Tippt den Satz ab <b>und</b> greift jemanden an. Viel Vergnügen!':'Aufgabe: Belegt ein anderes Team mit einem Fluch. Unten auf euer Team klicken!',`${hd?`<div class="card"><p class="cat">Abtippen</p><p class="q" aria-label="Satz">${SATZ}</p></div>`:''}${bereit(i=>hDa(i)?sy('sack')+' '+sy('tastatur'):sy('sack'))}`,'nacht');
+ spricht(hd?'Aufgabe: Tippt den Satz ab <b>und</b> greift jemanden an. Viel Vergnügen!':'Aufgabe: Belegt ein anderes Team mit einem Fluch. Unten auf euer Team klicken!',`${hd?`<div class="card"><p class="cat">Abtippen</p><p class="q" aria-label="Satz">${SATZ}</p></div>`:''}${bereit(i=>hDa(i)?sy('sack')+' '+sy('tastatur'):sy('sack'))}`,'nacht');
  const text=G.teams.map(()=>false),weg=i=>!G.teams[i].it.length,fertig=i=>weg(i)&&(text[i]||!hDa(i));Ton.musik('tempo');
  await P((res,off)=>{
   const k='eit'+nr(),u=uhr(75,()=>res());off(()=>u.weg());
@@ -156,16 +155,16 @@ async function stItems(){
  const hilf=['schild','turbo','spick','zeit','spion','los'].filter(k=>!aus.includes(k)).slice(0,4);
  await sag('Gemein, oder? Es gibt auch <b>nette Items</b>, die euch selbst helfen:','Es gibt Angriffe und Hilfen. Ein Schutzschild wehrt den nächsten Angriff ab.',`<div class="sorten">${hilf.map((k,d)=>`<div style="--d:${d}"><i>${ITEMS[k].i}</i><b>${ITEMS[k].n}</b><span>${ITEMS[k].t}</span></div>`).join('')}</div>`,'nacht')}
 
-/* 7 Überraschungen: Heidi läuft davon */
+/* 7 Überraschungen: Das Maskottchen läuft davon */
 async function stUeber(){
  await sag('Vor manchen Spielen passiert etwas <b>Unerwartetes</b>: goldene Runden, Stromausfälle, Geschenke. Manchmal bin ich auch einfach weg. <b>Sucht mich!</b>','Vor manchen Spielen passiert etwas Unerwartetes.','','petrol');
- await muhAlarm();
+ await schnappAlarm();
  await sag('Ihr habt mich gefunden. Oder auch nicht. Überraschungen könnt ihr in den Einstellungen abschalten, <b>mich nicht</b>.','Alle Extras lassen sich in den Einstellungen abschalten.')}
 
 /* 8 Finale: eine kurze Treppe mit einer Bananensperre */
 async function stFinale(){
  const ST=7,feld={3:'banane',4:'banane'},pos=G.teams.map(()=>2),TR=treppe(ST,feld,pos,G.teams.map(()=>0)),e=G.teams.map(()=>1);
- const szene=(text,html='')=>{buehne(`${leiste()}<div class="krone uebt">${TR.html()}<div class="kp" id="kp2"><div class="hei"><div class="heik">${HEIDI()}</div><div class="blase"><p>${text}</p></div></div>${html}</div></div>`,'nacht');TR.stelle();rede(text)};
+ const szene=(text,html='')=>{buehne(`${leiste()}<div class="krone uebt">${TR.html()}<div class="kp" id="kp2"><div class="hei"><div class="heik">${heldBild()}</div><div class="blase"><p>${text}</p></div></div>${html}</div></div>`,'nacht');TR.stelle();rede(text)};
  szene('Ganz am Schluss geht es um die <b>Krone</b>. Alle steigen eine Treppe hoch, und eure Punkte vom Abend geben euch Vorsprung.');S.fanfare();Ton.musik('finale');
  await verstanden('Im Finale steigt ihr eine Treppe hoch zur Krone.');
  szene('Vor jeder Frage riskiert ihr <b>eine, zwei oder drei Stufen</b>. Stimmt die Antwort, steigt ihr. Sonst kostet es:',`<div class="risk"><div><b>1</b>Stufe<small>falsch: stehen bleiben</small></div><div><b>2</b>Stufen<small>falsch: 1 zurück</small></div><div><b>3</b>Stufen<small>falsch: 3 zurück</small></div></div>`);
@@ -176,7 +175,7 @@ async function stFinale(){
  else(await alleWaehlen(['1','2','3'],'Einsätze stehen',{sek:25})).forEach((z,i)=>{if(z!==null)e[i]=z+1});
  $$('.kf').forEach(f=>f.insertAdjacentHTML('beforeend',`<u class="ein">${e[+f.dataset.i]}</u>`));S.jetons();$('#kp2 .bereit')?.remove();
  blase('Die Einsätze stehen. Jetzt noch richtig antworten:');
- const gut=await uebFrage({q:'Was wollt ihr heute gewinnen?',o:['Die Krone','Einen Staubsauger','Eine Kuh','Nichts, danke'],c:0},20,true);
+ const gut=await uebFrage({q:'Was wollt ihr heute gewinnen?',o:['Die Krone','Einen Staubsauger','Ein Pferd','Nichts, danke'],c:0},20,true);
  await sleep(1100);$$('#kp2>.card,#kp2>.kopt').forEach(x=>x.remove());blase('Jetzt wird geklettert!');
  const rutsch=[];
  for(const i of G.teams.map((_,i)=>i)){
@@ -197,7 +196,7 @@ const MINU={da:.8,antwort:.9,buzz:1.1,spiele:2.7,joker:1,items:1.4,ueber:.7,fina
 // Übersicht: alles der Reihe nach, das Wichtigste oder eine einzelne Station
 function uebersicht(){
  const l=stationen(),neu=!uebStand.da.size,kurzL=l.filter(s=>['da','antwort','buzz','items'].includes(s.id));uebStand.jetzt='';wo('Einführung');$('#bSkip').hidden=true;$('#bRules').hidden=true;$('#hud').hidden=true;
- buehne(`<div class="hei gross"><div class="heik">${HEIDI()}</div><div class="blase"><p>${neu?`Zum ersten Mal hier? In ${minuten(l)} Minuten zeige ich euch alles. <b>Ihr macht gleich selbst mit.</b>`:'Noch etwas unklar? Tippt eine Station an, oder startet eure Show.'}</p></div></div>
+ buehne(`<div class="hei gross"><div class="heik">${heldBild()}</div><div class="blase"><p>${neu?`Zum ersten Mal hier? In ${minuten(l)} Minuten zeige ich euch alles. <b>Ihr macht gleich selbst mit.</b>`:'Noch etwas unklar? Tippt eine Station an, oder startet eure Show.'}</p></div></div>
  <div class="stat">${l.map((s,d)=>`<button data-st="${s.id}" class="${uebStand.da.has(s.id)?'da':''}" style="--d:${d}"><i>${s.i}</i><b>${s.n}</b><small>${s.m}</small></button>`).join('')}</div>`,'orange');
  rede($('.blase').textContent);
  return P((res,off)=>{
@@ -205,18 +204,18 @@ function uebersicht(){
   c.onclick=e=>{const b=e.target.closest('[data-w]');if(b){S.klick();res(b.dataset.w==='kurz'?kurzL:b.dataset.w==='alle'?l:b.dataset.w)}};off(()=>{c.innerHTML='';c.onclick=null});
   off(onKey((e,inp)=>{if(!inp&&e.key===' '&&!e.repeat){e.preventDefault();res(neu?l:'show')}}));
   $('.stat').onclick=e=>{const b=e.target.closest('[data-st]');if(b){S.klick();res(l.filter(s=>s.id===b.dataset.st))}};
-  if(H){H.spiel={feld:()=>({art:'schau',sp:1,t:neu?'Gleich zeigt euch Heidi alles':'Fertig geübt!',s:neu?'Schaut auf den Fernseher und haltet die Handys bereit.':'Am Fernseher geht es weiter.'}),an(){}};H.neu();off(()=>{H.spiel=null;H.neu()})}})}
+  if(H){H.spiel={feld:()=>({art:'schau',sp:1,t:neu?`Gleich zeigt euch ${held().n} alles`:'Fertig geübt!',s:neu?'Schaut auf den Fernseher und haltet die Handys bereit.':'Am Fernseher geht es weiter.'}),an(){}};H.neu();off(()=>{H.spiel=null;H.neu()})}})}
 // Zum Schluss ein Spickzettel und eine Auszeichnung, die nichts wert ist
 async function uebSchluss(){
  const mx=Math.max(...G.teams.map(t=>t.p)),s=G.teams.map((_,i)=>i).filter(i=>G.teams[i].p===mx);uebStand.jetzt='';
- heidi(`Das wars, ihr könnt jetzt alles! Das <b>goldene Glöckchen</b> für die Übung geht an ${namen(s)}. Punkte bringt es keine.`,`<div class="merk">${stationen().map((x,d)=>`<div style="--d:${d}"><i>${x.i}</i><p><b>${x.n}:</b> ${x.m}</p></div>`).join('')}</div>`,'orange');
- S.fanfare();S.glocken();konfetti(150);
+ spricht(`Das wars, ihr könnt jetzt alles! Das <b>goldene Glöckchen</b> für die Übung geht an ${namen(s)}. Punkte bringt es keine.`,`<div class="merk">${stationen().map((x,d)=>`<div style="--d:${d}"><i>${x.i}</i><p><b>${x.n}:</b> ${x.m}</p></div>`).join('')}</div>`,'orange');
+ S.fanfare();S.jubel(1.2);konfetti(150);
  if(H){H.spiel={feld:i=>({art:'schau',sp:1,t:s.includes(i)?':glocke: Das goldene Glöckchen!':'Fertig geübt!',s:'Jetzt gilt es ernst. Viel Spass!'}),an(){}};H.neu()}
  try{return await wahl([{v:'zur',l:'Zur Einrichtung'},{v:'uebersicht',l:'Etwas nochmals üben'},{v:'show',l:'Show starten',c:'p',k:' '}])}finally{if(H){H.spiel=null;H.neu()}}}
 async function einfuehrung(){
  store.set('einf',1);uebung=true;uebEnde=false;uebStand={jetzt:'',da:new Set()};neuMalen=null;G.phase='show';G.teams.forEach(t=>{t.p=500;t.s={}});uebRaeumen();spielM=inhalt();imSpiel=true;
  const knopfAlt=$('#bSkip').innerHTML;$('#bSkip').textContent='Überspringen';
- aktuell={n:'Einführung',r:['Heidi erklärt, danach macht ihr es selbst.','Nichts davon zählt für die Show.']};let w='';
+ aktuell={n:'Einführung',r:[held().n+' erklärt, danach macht ihr es selbst.','Nichts davon zählt für die Show.']};let w='';
  try{for(;;){
   if(w!=='show')w=await uebersicht();
   if(w==='zur'||w==='show')break;

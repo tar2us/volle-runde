@@ -2,7 +2,7 @@
 // Links die Liste, in der Mitte der Fernseher, rechts ein echtes Handy in einem kleinen Fenster. Alles läuft über den normalen Code, nur gespeichert wird nichts
 let probeAlt=null,probeT=[],probeWas=null,probeArt='abcd',probeLfd=0;
 const PAUFG={buzz:'Buzzern',abcd:'Auswählen',text:'Tippen',malen:'Zeichnen'};
-const PFRAGE={q:'Welches Tier steht auf vielen Schweizer Wiesen?',l:['Kuh','Pinguin','Lama','Krokodil'],c:0};
+const PFRAGE={q:'Welches Tier steht im Stall?',l:['Pferd','Pinguin','Wal','Krokodil'],c:0};
 function probeAuf(){if(probe)return;probeAlt={G,neuMalen,setup:G.phase==='start'&&!!$('.setup'),setupMal,klick:$('#stage').onclick};setupMal=null;const da=(G.teams||[]).slice(0,4).map(({n,f,k,fig})=>({n:n.trim()||NAMEN[f],f,k,fig}));for(const f of FARBEN.keys()){if(da.length>=4)break;if(!da.some(t=>t.f===f))da.push({n:NAMEN[f],f,k:''})}
  probe=true;G={teams:da,laenge:'normal',modi:[],modi18:[],fertig:['bust'],fertig18:[],insider:'',phase:'show',modus,opt:{...JSON.parse(JSON.stringify(STILE.party.o)),inach:'aus',istart:0,malus:1}};tasten();$('#stage').onclick=null;$('#ctl').innerHTML='';document.body.classList.add('probe');neuMalen=()=>probeZeig();aktuell={n:'Probebühne',r:[]};wo('Probebühne, hier zählt nichts');
  const zeile=([k,d],a)=>`<button data-${a}="${k}"><i>${d.i}</i><span><b>${d.n}</b>${d.t}</span></button>`,I=Object.entries(ITEMS);
@@ -22,9 +22,9 @@ async function probeZeig(){const me=++probeLfd;probeNeu();$$('#pl [data-pit],#pl
  try{if(probeWas?.ev)await probeEreig(probeWas.ev);else{const k=probeWas?.it,ab=['spick','spion'].includes(k)?'abcd':probeArt;if(k)spaeter(1500,()=>probeItem(k));await probeRunde(ab,k)}}catch(e){if(e!==ABBR)console.error(e);return}if(me===probeLfd){if(probeWas?.it)probeWas=null;probeZeig()}}
 // Eine Aufgabe, bei der das Item stört oder hilft
 async function probeRunde(art,k){const d=ITEMS[k],kopf=d?`<div class="pinf"><i>${d.i}</i><div><h2>${d.n}</h2><p>${d.t}</p></div></div>`:'<div class="pinf"><i>'+sy('zeig')+'</i><div><h2>Sucht euch etwas aus</h2><p>Oder tippt am Handy rechts auf '+sy('sack')+' und zieht selbst ein Item auf ein Team.</p></div></div>',f=PFRAGE,key='pr'+nr(),B=[];
- buehne(`${kopf}<div class="card klein"><p class="cat">${PAUFG[art]}</p><p class="q">${art==='malen'?'Zeichnet eine Kuh auf Skiern':art==='text'?'Schreibt den Namen eurer Hauptstadt':esc(f.q)}</p></div>${art==='abcd'?antw(f.l):''}`,'petrol');
+ buehne(`${kopf}<div class="card klein"><p class="cat">${PAUFG[art]}</p><p class="q">${art==='malen'?'Zeichnet einen Pinguin auf Skiern':art==='text'?'Schreibt den Namen eurer Hauptstadt':esc(f.q)}</p></div>${art==='abcd'?antw(f.l):''}`,'petrol');
  if(art==='buzz'){for(;;){const i=await P((res,off)=>{const u=uhr(90,()=>res(-1));off(()=>u.weg());off(druck(res));$('#ctl').innerHTML='<p class="fact">Drückt am Handy rechts auf den Buzzer.</p>';off(()=>$('#ctl').innerHTML='')});if(i<0)return;S.buzz(G.teams[i].f);fxBuzz(i);await sleep(700)}}
- const w=G.teams.map((_,i)=>i===1?1:null),x={buzz:0,abcd:i=>({art,k:key,q:f.q,l:f.l,v:w[i]??-1}),text:()=>({art,k:key,q:'Schreibt den Namen eurer Hauptstadt',hin:''}),malen:()=>({art,k:key,w:'eine Kuh auf Skiern',fer:1})}[art],c=document.createElement('canvas');c.width=c.height=1000;const tf=art==='malen'?tafel(c):null;
+ const w=G.teams.map((_,i)=>i===1?1:null),x={buzz:0,abcd:i=>({art,k:key,q:f.q,l:f.l,v:w[i]??-1}),text:()=>({art,k:key,q:'Schreibt den Namen eurer Hauptstadt',hin:''}),malen:()=>({art,k:key,w:'ein Pinguin auf Skiern',fer:1})}[art],c=document.createElement('canvas');c.width=c.height=1000;const tf=art==='malen'?tafel(c):null;
  await handyRunde({sek:90,l:'Neu starten',wer:[0],richtig:f.c,blatt:()=>tf?.l,feld:i=>x(i),an(i,m){if(art==='malen'){if(m.t==='mal'&&!m.fer)tf.nimm(m);return m.t==='mal'&&!!m.fer}if(m.t!==art||art==='text'&&!m.ab)return false;if(art==='abcd')w[i]=m.v;return true}});await sleep(1500)}
 function probeItem(k){if(!probe)return;const T=G.teams,gib=(i,k)=>T[i].it.push(k),nutz=(i,k,z)=>{gib(i,k);einsetzen(i,k,z,'')};
  if(k==='spion')return nutz(0,k,1);if(ITEMS[k].art==='ich')nutz(0,k,null);else if(k==='blut')nutz(0,k,1);else return nutz(1,k,0);

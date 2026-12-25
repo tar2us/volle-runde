@@ -319,7 +319,7 @@ const REGELN = {
   }
 };
 // Niemand tut etwas: Läuft jede Eingabe von allein ab?
-for (const id of ['euch', 'flunker', 'fall', 'bust', 'tempo', 'kuh', 'wand']) REGELN['uhr_' + id] = async () => {
+for (const id of ['euch', 'flunker', 'fall', 'bust', 'tempo', 'pferde', 'wand']) REGELN['uhr_' + id] = async () => {
   neueShow(3); let fertig = false; spielen(id).then(() => fertig = true, e => fehler.push(String(e.stack || e))); speed = id === 'wand' ? 24 : 14;
   const iv = setInterval(() => (knopf('Los gehts') || knopf('Weiter') || knopf('Fertig') || knopf('Nächste') || knopf('Antworten zeigen') || knopf('Zeig die Frage') || knopf('Zurück ins Studio'))?.click(), 80);
   const ok = await bis(() => fertig, 36); clearInterval(iv); speed = 1; stimmt(`Bleibt stehen bei «${$('#where').textContent}», Knöpfe: ${$('#ctl').textContent}`, ok);

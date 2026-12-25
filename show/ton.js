@@ -77,7 +77,9 @@ const Ton=(()=>{
   bombtick(f=0){tone(980+f*620,0,.045,{type:'square',v:.2,cut:3200});tone(150,0,.05,{type:'sine',v:.35*f+.08});if(f>.6)tone(62,.02,.12,{type:'sine',v:.55*f})},
   knall(){noise(0,1.5,{f:3200,to:60,v:.72,type:'lowpass'});tone(120,0,1.1,{to:26,v:.62,type:'sine'});noise(.05,.5,{f:900,v:.5});for(let i=0;i<8;i++)noise(.3+Math.random()*.9,.05,{f:1500+Math.random()*3000,v:.12})},
   glocken(){for(let i=0;i<6;i++)glocke(i*.13+Math.random()*.05,[392,440,494,587][Math.random()*4|0],.13,.6)},
-  muh(){const f=118+Math.random()*30;tone(f,0,1.05,{type:'sawtooth',v:.4,to:f*.72,cut:380,cut2:900,q:5,a:.12,vib:.012});tone(f*2,.05,.9,{type:'sawtooth',v:.13,to:f*1.5,cut:700,q:4,a:.15})},
+  // Wiehern: fällt zitternd ab. Galopp: drei Hufe im Dreitakt
+  wiehern(){const f=760+Math.random()*160;tone(f,0,.95,{type:'sawtooth',v:.17,to:f*.42,cut:1500,cut2:700,q:3,a:.05,vib:.09});tone(f*1.5,.03,.6,{type:'triangle',v:.09,to:f*.7,vib:.09});noise(.75,.4,{f:420,v:.12,q:.8})},
+  galopp(){for(let i=0;i<4;i++)[0,.09,.18].forEach((d,k)=>{tone(k<2?190:150,i*.36+d,.05,{type:'sine',v:.4,to:90});noise(i*.36+d,.03,{f:1300,v:.16})})},
   takt(){tone(1318,0,.09,{type:'triangle',v:.4});noise(0,.04,{f:2500,v:.3})},
   simon(i=0){tone([329.6,440,554.4,659.3][i%4],0,.38,{type:'triangle',v:.36});tone([329.6,440,554.4,659.3][i%4]/2,0,.34,{type:'square',v:.07,cut:1400})},
   walze(){tone(300+Math.random()*60,0,.03,{type:'square',v:.2,cut:1500});noise(0,.02,{f:2200,v:.15})},
@@ -147,7 +149,7 @@ const Ton=(()=>{
   return{dauer,ohne:teile[0]||teile[1],mit:teile[1]||teile[0],r}}
  // Eins nach dem anderen, das gewünschte Stück zuerst. Höchstens acht bleiben im Speicher
  async function vorrat(){if(baut||!ac||ac.state!=='running'||!musOn)return;const g=hot?'18':chipM?'G':'',namen=['lounge','denk','tempo','spannung','finale','ehrung','laendler'].map(x=>(M[x+g]?x+g:x)+'@1'),w=wunsch&&name(wunsch[0])+'@'+wunsch[1];
-  // Das Kuhrennen spielt den Ländler schneller
+  // Das Pferderennen spielt den Ländler schneller
   const st=[w,...namen,'laendler@1.35'].find(x=>x&&fertig.get(x)?.r!==ac.sampleRate);if(!st)return;baut=st;
   try{const[n,r]=st.split('@');fertig.set(st,await baue(n,+r));for(const k of fertig.keys())if(fertig.size>8&&k!==style+'@'+rate&&k!==st)fertig.delete(k)}catch(e){console.warn('Musik vorausberechnen:',e);fertig.set(st,{r:ac?.sampleRate})}
   baut=null;setTimeout(()=>(window.requestIdleCallback||setTimeout)(vorrat),400)}

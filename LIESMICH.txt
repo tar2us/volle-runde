@@ -14,7 +14,7 @@ Das schwarze Fenster muss während der Show offen bleiben.
 
 ZUM ERSTEN MAL HIER?
 - Auf der Startseite «Zum ersten Mal hier?» anklicken, Teams anlegen, Handys
-  verbinden und dann «Einführung» wählen. Heidi, die Kuh, zeigt euch in etwa
+  verbinden und dann «Einführung» wählen. Das Maskottchen zeigt euch in etwa
   zehn Minuten alles Wichtige: antworten, buzzern, zeichnen, Joker, Items,
   Überraschungen und das Finale.
 - Ihr macht dabei alles gleich selbst, und nichts davon zählt. Es geht von
@@ -115,12 +115,18 @@ DIE NEUEN SPIELE
 - Topliste: Alle füllen gleichzeitig ihre eigene Liste. Was nur ihr findet,
   zählt doppelt.
 - Bühne frei: Eine Person spielt vor, alle anderen Teams buzzern.
-- Das grosse Kuhrennen: wetten, dann die eigene Kuh anfeuern.
+- Das grosse Pferderennen: wetten, dann das eigene Pferd anfeuern.
 - Flaggen-Alarm und Logo-Alarm: zerlegt und grau, wird langsam klar.
 - Bildstörung: echte Fotos, verpixelt, verdreht oder viel zu nah.
 - Bildersalat: Fotos, Logos, Flaggen und Emojis, immer doppelt gestört.
 - Arena: neu mit Flatterhuhn, Jeton-Sumo und Schneeballhagel.
 - Spielhölle: sieben neue Minispiele, vom Tresorknacker bis zum Farbecho.
+
+ANDERES AUSSEHEN
+- Oben am Fernseher auf «Look» klicken: Abendshow, Pixel oder Scherenschnitt.
+  Der Game Master wechselt am Handy unter «Ton und Look». Das geht jederzeit,
+  Punkte und Fragen bleiben.
+- Nur Fragen über Games? Bei den Spielen «Gaming-Abend» wählen.
 
 ES RUCKELT?
 - Die Show merkt meist selbst, wenn der PC nicht nachkommt, und hält dann
@@ -146,7 +152,7 @@ SCHALTER OBEN RECHTS
 - «Stimme»: Eine Computerstimme liest die Fragen vor. Sie braucht eine
   deutsche Stimme auf dem PC. Zu Beginn ist sie aus.
 - «Musik» und «Ton» lassen sich einzeln ausschalten.
-- Auf dem Handy könnt ihr zwischendurch Emojis auf den Fernseher schicken.
+- Auf dem Handy könnt ihr zwischendurch Reaktionen auf den Fernseher schicken.
 
 EINMALIG
 - Nur beim Quellcode wird Python gebraucht (gratis). Fehlt es, sagt euch das Startfenster,

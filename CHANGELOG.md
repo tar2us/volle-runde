@@ -2,6 +2,34 @@
 
 Versionen nach dem Muster gross.mittel.klein: gross für Umbauten, mittel für neue Spiele und Funktionen, klein für Korrekturen.
 
+## 1.5.0 (2026-12-25)
+
+Die Show hat ein neues Gesicht. Kein Symbol ist mehr ein Emoji, und das Aussehen lässt sich jederzeit wechseln.
+
+Looks:
+
+- Drei Looks zur Wahl: Abendshow (Samt, Gold und Spieltisch), Pixel (Arcade-Halle) und Scherenschnitt (Papier, Berge und Abendrot). Umschalten geht oben am Fernseher oder am Handy des Game Masters, auch mitten im Spiel. Punkte, Spiele und Fragen bleiben
+- 18+ hat seinen eigenen Look, den Nachtclub
+- Jeder Look bringt Kulisse, Rad, Karten, Knöpfe, Schrift, Handyansicht und einen runden Buzzer mit
+- 97 Symbole und 45 Spielbilder sind selbst gezeichnet und in jedem Look aus einem anderen Material: Emaille, Papier, Pixel oder Gold
+- Jeder Look hat sein eigenes Maskottchen: Baron Jeton, Captain Combo, Meister Reineke und bei 18+ Luzi Fair. Es führt durch die Einführung, taucht als Überraschung auf und ist als Reaktion auf dem Handy dabei
+
+Spiele:
+
+- Alle sechs Arena-Spiele neu gezeichnet: Landschaften mit Tiefe, fertige Figuren statt Rechtecke. In Rennen, Turmbau, Sumo, Schlangen und Schneeballhagel laufen eure eigenen Figuren mit
+- Bosskampf und Lootbox gibt es jetzt in jedem Look
+- Aus dem Kuhrennen ist ein Pferderennen mit Jockeys geworden
+
+Games statt Gaming Edition:
+
+- «Games» ist ein Thema wie jedes andere und lässt sich ein- und ausschalten
+- Wer nur Games will, wählt bei den Spielen «Gaming-Abend». Alte Gaming-Abende lassen sich weiterspielen
+
+Unter der Haube:
+
+- Die Zeichenvorlagen liegen in `werkzeuge/zeichnen`. Ein neues Symbol wird einmal gezeichnet und in allen Looks gerendert
+- Geladen wird immer nur der aktive Look
+
 ## 1.4.0 (2026-12-25)
 
 Nach einer Analyse aller Spiele, Items und Ereignisse: weniger warten, keine Taktik mehr, die nur nervt, und mehr Entscheidungen, die zählen. Dazu eine Einführung für alle, die zum ersten Mal spielen.

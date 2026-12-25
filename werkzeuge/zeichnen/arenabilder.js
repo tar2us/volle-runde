@@ -9,7 +9,7 @@ const huegel = (b, l) => { let d = `M-40 ${H + 40}`; for (let x = -40; x <= W + 
 // Alles, was über den rechten Rand ragt, links nochmals: sonst sieht man die Naht
 const naht = f => f(0) + f(-W) + f(W);
 const tanne = (x, y, h) => { const w = h * .46, k = h / 100; let d = `M${x} ${y - h}`; for (let i = 1; i <= 5; i++) d += `L${x + w * .5 * (i / 5) * 1.05} ${y - h + h * .17 * i}L${x + w * .5 * (i / 5) * .55} ${y - h + h * .17 * i - 2 * k}`; d += `L${x + 5 * k} ${y - 12 * k}V${y + 6}H${x - 5 * k}V${y - 12 * k}`; for (let i = 5; i >= 1; i--) d += `L${x - w * .5 * (i / 5) * .55} ${y - h + h * .17 * i - 2 * k}L${x - w * .5 * (i / 5) * 1.05} ${y - h + h * .17 * i}`; d += 'z'; for (let i = 2; i <= 5; i++) { const yy = y - h + h * .17 * i - 9 * k; d += `M${x} ${yy - 5 * k}l${3 * k} ${5 * k}l${-3 * k} ${5 * k}l${-3 * k} ${-5 * k}z`; } return d; };
-const riss = (x, y, k) => `<path transform="translate(${x} ${y}) scale(${k})" d="M0 0V-13C-3-15-4-20-2-23L-6-14V-4L-8-4V-16C-8-24-2-27 4-27H28C33-27 36-32 40-34L37-39L42-37L46-40L46-35C51-34 55-29 55-26C54-23 49-23 46-22C44-17 40-12 36-11V0H32V-10H8V0z"/>`;
+const steinbock = (x, y, k) => `<path transform="translate(${x} ${y}) scale(${k})" d="M0 0V-15C-4-17-4-25 3-28H25C31-29 33-34 36-39C31-47 21-53 9-50C21-59 37-55 42-43L48-40L55-35C55-31 49-30 44-31C42-24 39-18 35-15V0H31V-12H8V0z"/>`;
 const L1 = [[60, 1, 0], [26, 2, 1]], L2 = [[30, 2, 1.5], [12, 3, 0]];
 // Abendland mit Sonne, Chalets und Bäumen. Dieselben Formen in den Farben von Abendshow, Nachtclub und Pixel
 const land = (f, filter = 'filter="url(#lack)"') => ({
@@ -25,7 +25,7 @@ const BILD = {
   pixel: land({ h: ['#0b0b22', '#14143c', '#1e1a5a', '#3a1f7a', '#7a1f8a', '#e3125f', '#ffd23f'], f: ['#1c1c5e', '#14144a'], haus: ['#0b0b22', '#8a4dff'], licht: '#b6ff2e', m: '#0b0b30', stamm: '#5b2e10', baum: ['#00796f', '#5fae00'], b: ['#2230d6', '#36e0ff', '#1c3fae'], z: ['#eef0ff', '#e3125f', '#ffd23f'] }, ''),
   schnitt: {
     himmel: () => R(0, 0, W, H, 0, '#ffd59a') + P(kreis(960, 210, 120), '#fff0cb', 'filter="url(#papg)"') + [[180, 130, 1], [620, 90, .8], [1060, 400, .7]].map(([x, y, k]) => `<path transform="translate(${x} ${y}) scale(${k})" d="M0 40C-6 18 22 8 36 18C44-4 82-4 88 18C108 10 128 22 122 40z" fill="#fff3d8" filter="url(#pap)"/>`).join(''),
-    fern: () => { const L = [[52, 1, 1], [22, 3, 2]]; return P(huegel(430, L), '#f4a56c', 'filter="url(#papg)"') + `<g fill="#d9774f">${[120, 420, 980].map(x => riss(x, hoehe(430, L, x + 20) + 4, 1.1)).join('')}</g>`; },
+    fern: () => { const L = [[52, 1, 1], [22, 3, 2]]; return P(huegel(430, L), '#f4a56c', 'filter="url(#papg)"') + `<g fill="#d9774f">${[120, 420, 980].map(x => steinbock(x, hoehe(430, L, x + 20) + 4, 1.1)).join('')}</g>`; },
     mittel: () => { const L = [[34, 2, 1.5], [14, 3, 0]]; return P(huegel(545, L), '#c04663', 'filter="url(#papg)"') + `<path d="${[90, 170, 520, 860, 930, 1160].map((x, i) => tanne(x, hoehe(545, L, x) + 10, [130, 90, 150, 120, 80, 140][i])).join('')}" fill="#7d2352" fill-rule="evenodd" filter="url(#pap)"/>`; },
     boden: () => P(huegel(676, [[4, 4, 0], [2, 9, 1]]), '#2b0f2e', 'filter="url(#papg)"') + `<path d="${Array.from({ length: 64 }, (_, i) => `M${i * 20} 684l5 -${14 + (i * 7) % 11}l5 ${14 + (i * 7) % 11}z`).join('')}" fill="#2b0f2e"/>`,
     zaun: () => `<g filter="url(#papg)">${P('M30 6h60v500h-60z', '#5f1d4e')}${P('M14 4h92v32h-92z', '#7d2352')}</g><path d="${[80, 170, 260, 350, 440].map(y => `M60 ${y - 26}l18 26l-18 26l-18 -26z`).join('')}" fill="#f4a56c"/>`
