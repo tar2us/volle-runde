@@ -19,7 +19,7 @@ DATEN18.lieder=[
 ['The Entertainer','Scott Joplin',84,'D4:.25 D#4:.25 E4:.25 C5:.5 E4:.25 C5:.5 E4:.25 C5:1.5 C5:.25 D5:.25 D#5:.25 E5:.25 C5:.25 D5:.25 E5:.5 B4:.25 D5:.5 C5:1.5'],
 ];
 const PREIS18={'Schnellster Finger':'Kommt zu schnell','Goldenes Augenmass':'Kennt jede Grösse','Königliches Bust':'Grosse Klappe','Mut zur Lücke':'Ohne Vorspiel','Arcade-Legende':'Beste Ausdauer','Wandelndes Lexikon':'Kopfkino-Preis'};
-const FL='Falsch kostet die Hälfte der Punkte, und alle anderen bekommen 50.';
+const FL='Falsch kostet die Hälfte, und ihr seid für diese Frage raus. Die anderen dürfen weiterraten.';
 const H18={
 bust:{n:'Grösse zählt',r:['Setzt Jetons, dann kommt eine pikante Schätzfrage.','Am nächsten dran: doppelter Einsatz. Ab vier Teams gewinnt auch Platz zwei seinen Einsatz.','Zu dick aufgetragen oder nichts geschrieben: Bust, der Einsatz ist weg.']},
 wand:{n:'Samtwand',r:['Ein Team wählt ein Feld, dann dürfen alle buzzern.','Wer richtig antwortet, wählt als Nächstes. Irgendwo steckt ein Doppel-Jeton.',FL]},

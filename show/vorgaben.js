@@ -54,19 +54,19 @@ const SCHALT={
 const schaltAn=(k,o)=>Object.entries(SCHALT[k].aus).some(([x,v])=>o(x)!==v);
 // art: ich = hilft dem eigenen Team, du = trifft ein anderes Team. fin = geht auch im Finale
 const ITEMS={
- schild:{n:'Schutzschild',i:'🛡️',art:'ich',fin:1,t:'Der nächste Angriff oder Punkteverlust prallt ab.'},
- turbo:{n:'Turbo',i:'🚀',art:'ich',t:'Eure nächsten Pluspunkte zählen doppelt, höchstens 300 extra.'},
- zeit:{n:'Extrazeit',i:'⏱️',art:'ich',fin:1,t:'Zehn Sekunden mehr auf der laufenden Uhr.'},
+ schild:{n:'Schutzschild',i:'🛡️',art:'ich',fin:1,t:'Der nächste Angriff eines anderen Teams prallt ab.'},
+ turbo:{n:'Turbo',i:'🚀',art:'ich',t:'Eure nächsten Pluspunkte zählen doppelt, höchstens 300 extra. Geht nur, bevor die Lösung kommt.'},
+ zeit:{n:'Extrazeit',i:'⏱️',art:'ich',fin:1,t:'Läuft euch die Uhr ab, bekommt nur ihr noch acht Sekunden.'},
  spick:{n:'Spickzettel',i:'📝',art:'ich',fin:1,t:'Streicht falsche Antworten oder grenzt eine Schätzung ein.'},
  spion:{n:'Spion',i:'🕵️',art:'du',fin:1,t:'Ihr seht, was ein anderes Team gerade antwortet.'},
  los:{n:'Glückslos',i:'🎟️',art:'ich',t:'Sofort bis zu 400 Punkte. Oder eine Niete.'},
- eis:{n:'Eiswürfel',i:'🧊',art:'du',fin:1,t:'Friert die Handys eines Teams sechs Sekunden ein.'},
+ eis:{n:'Eiswürfel',i:'🧊',art:'du',fin:1,t:'Friert die Handys eines Teams sechs Sekunden ein, im Tempoquiz zwei.'},
  kopf:{n:'Kopfstand',i:'🙃',art:'du',fin:1,t:'Zwölf Sekunden kopfüber: Der Buzzer kreist, Wörter stehen verkehrt, Tippen geht rückwärts.'},
  tinte:{n:'Tintenfisch',i:'🦑',art:'du',fin:1,t:'Spritzt die Handys voll. Erst wischen, dann antworten.'},
  schrumpf:{n:'Schrumpfstrahl',i:'🔬',art:'du',fin:1,t:'Zwölf Sekunden lang ist alles winzig und huscht davon.'},
  salat:{n:'Buchstabensalat',i:'🔀',art:'du',fin:1,t:'Zwölf Sekunden verwürfelte Wörter. Beim Buzzern stimmt nur einer von sechs Knöpfen.'},
- blut:{n:'Taschendieb',i:'🧤',art:'du',t:'Die Hälfte ihrer nächsten Pluspunkte landet bei euch, höchstens 200.'},
- fluch:{n:'Fluch',i:'🤡',art:'du',t:'Bis zum Ende des Spiels müssen sie etwas Albernes tun.'}};
+ blut:{n:'Taschendieb',i:'🧤',art:'du',t:'Die Hälfte ihres nächsten Gewinns ab 100 Punkten landet bei euch, höchstens 200.'},
+ fluch:{n:'Fluch',i:'🤡',art:'du',t:'Bis zum Ende des Spiels müssen sie etwas Albernes tun. Wer es vergisst, wird erwischt und zahlt 50.'}};
 const EREIG={
  gold:{n:'Goldene Runde',i:'🌟',t:'Alle Pluspunkte zählen in diesem Spiel doppelt.'},
  hoch:{n:'Hochspannung',i:'⚡',t:'Plus und Minus zählen doppelt.'},

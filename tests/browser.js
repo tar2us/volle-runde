@@ -6,6 +6,7 @@
 //   --spiele tempo,kuh   nur diese Spiele, «finale» geht auch
 //   --alles              in Gaming und 18+ auch die Spiele, die es in jeder Edition gibt
 //   --pro 2              so viele Handys pro Team (Vorgabe 1)
+//   --regeln [a,b]       prüft Regeln und Punkte aus tests/regeln.js
 //   --ton                nimmt auf, was der Browser wirklich ausgibt, und klickt dabei wie ein Mensch
 //   --tempo              misst Bilder pro Sekunde, statt zu spielen
 //   --port 8092          Port der Show, der übernächste gehört den Testdateien. So laufen mehrere Tests gleichzeitig
@@ -14,7 +15,7 @@ const { spawn } = require('child_process'), fs = require('fs'), http = require('
 const wurzel = path.join(__dirname, '..'), warte = ms => new Promise(r => setTimeout(r, ms));
 const arg = (n, vor) => { const i = process.argv.indexOf('--' + n); return i < 0 ? vor : process.argv[i + 1]; };
 const PORT = +arg('port', 8092), DATEIEN = PORT + 2;
-const nurTempo = process.argv.includes('--tempo'), nurTon = process.argv.includes('--ton');
+const nurTempo = process.argv.includes('--tempo'), nurTon = process.argv.includes('--ton'), nurRegeln = process.argv.includes('--regeln');
 
 /* Browser suchen: Umgebungsvariable CHROME oder die üblichen Orte */
 function browserPfad() {
@@ -93,6 +94,22 @@ async function durchspielen(oeffne) {
     console.log(`${ed.padEnd(7)} ${n} Handys: ${liste.length} Spiele in ${Math.round((Date.now() - start) / 1000)} s`);
     await s.zu();
   }
+  return schlecht;
+}
+
+/* Jede Regel für sich, in einem eigenen Tab */
+async function regeln(oeffne) {
+  const wahl = arg('regeln'), nur = wahl && !wahl.startsWith('--') ? wahl.split(',') : null;
+  let schlecht = 0;
+  const s = await oeffne();
+  await s.js(`(async()=>{await new Promise(r=>{const s=document.createElement('script');s.src='http://localhost:${DATEIEN}/regeln.js';s.onload=r;document.head.append(s)})})()`);
+  for (const n of nur || await s.js('Object.keys(REGELN)')) {
+    const r = (await s.js(`regelTest(['${n}'])`))[n], gut = r === 'ok';
+    if (!gut) schlecht++;
+    console.log(`${gut ? 'gut   ' : 'FEHLER'} ${n}${gut ? '' : '\n         ' + r.join('\n         ')}`);
+  }
+  if (s.fehler.length) { schlecht++; console.error([...new Set(s.fehler)].slice(0, 5).join('\n')); }
+  await s.zu();
   return schlecht;
 }
 
@@ -178,7 +195,7 @@ async function ton(oeffne) {
       if (!await s.js('typeof SPIELE!=="undefined"')) throw new Error('Die Show lädt nicht. Fehler: ' + (s.fehler[0] || 'keiner gemeldet'));
       return s;
     };
-    const schlecht = await (nurTempo ? tempo : nurTon ? ton : durchspielen)(oeffne);
+    const schlecht = await (nurTempo ? tempo : nurTon ? ton : nurRegeln ? regeln : durchspielen)(oeffne);
     if (!nurTempo) console.log(schlecht ? `${schlecht} Fehler.` : 'Alles gut.');
     code = schlecht ? 1 : 0;
   } catch (e) { console.error(e); }

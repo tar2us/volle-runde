@@ -54,4 +54,4 @@ async function krone(){sichern();schlussNach=false;const T=G.teams.length,ST=N(9
  catch(e){if(e!==ABBR){console.error(e);fehler=e}}
  // Rangliste des Abends: Krone, dann Stufe, dann Punkte
  if(gestartet){const l=pos.map((_,i)=>i).sort((a,b)=>(b===sieger)-(a===sieger)||pos[b]-pos[a]||G.teams[b].p-G.teams[a].p);G.platz=l}
- document.body.classList.remove('kronzeit');keyH.clear();DR.clear();if(H)H.geheim=H.text=H.spiel=H.solo=H.richtig=H.schaetz=null;buzzLive=false;delete G.sicher;imFinale=wechsel=false;spielM=neuMalen=null;$('#ctl').innerHTML='';save();await ehrung()}
+ document.body.classList.remove('kronzeit');keyH.clear();DR.clear();if(H)H.geheim=H.text=H.spiel=H.solo=H.richtig=H.schaetz=H.laut=null;cdAkt?.();pausiert=false;buzzLive=false;delete G.sicher;imFinale=wechsel=false;spielM=neuMalen=null;$('#ctl').innerHTML='';save();await ehrung()}

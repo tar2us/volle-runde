@@ -10,10 +10,11 @@ window.bots=(n,opt={})=>{const pro=opt.pro||1;BOT.ws.forEach(w=>{w.zu=1;w.close(
   if(getan===key&&f.art!=='malen'){if(f.art==='text'&&/Wahrheit|steht schon/.test(f.hin||'')){}else return}
   naechst=j+(300+R(1200))/speed;
   switch(f.art){
+   case'laut':send({t:'laut',v:f.s<2?'gesagt':Math.random()<.55?'ja':'nein'});getan=key;break;
    case'abcd':send({t:'abcd',k,v:R(f.l.length)});getan=key;break;
    case'liste':{const o=f.l.map((x,q)=>x.z?-1:q).filter(q=>q>=0);send({t:'liste',k,v:o[R(o.length)]});getan=key;break}
    case'verteil':{const v=f.l.map(()=>0),fr=R(f.l.length);for(let q=0;q<f.n;q++){let t;do t=R(f.l.length);while(t===fr);v[t]++}send({t:'vert',k,v});send({t:'vert',k,v,ab:1});getan=key;break}
-   case'wette':send({t:'wette',k,v:R(6),e:[50,100,200][R(3)]});getan=key;break;
+   case'wette':send({t:'wette',k,v:R(6),e:f.es[R(3)]});getan=key;break;
    case'text':send({t:'text',k,v:['Quatsch mit Sosse','Ein Dachs auf dem Velo','Schoggi','Zürich','Hund','42','Banane','Rot','Goethe','Angela Merkel'][R(10)]+(R(2)?'':' '+R(99)),ab:1});getan=key;break;
    case'zahl':send({t:'zahl',k,v:String(10**R(5)+R(50)),ab:1});getan=key;break;
    case'regler':send({t:'regler',k,v:R(f.max/50)*50,ab:1});getan=key;break;
