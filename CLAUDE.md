@@ -70,6 +70,8 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 - Angriffe am Handy: `effekt()` in `telefon.js`. Ein neuer muss Buzzern, Auswählen, Tippen und Zeichnen schwerer machen.
 - Zeiten durch `speed` teilen, damit die Tests schnell laufen.
 - Flüssig bleiben: Dauerbewegung nur mit `transform` und `opacity`, nie zusammen mit `clip-path`, `mask` oder `filter` auf grossen Flächen. Was im Sparmodus wegfällt, steht unter `.spar` in `neu.css`. Text, der in der Bühne laufend tickt, gehört in `TICKER` in `show.js`. Steht eine Frage da, hält `.frage` den Hintergrund an (gesetzt in `buehne()`).
+- Kommt es Schlag auf Schlag (Maulwurf, Farbchaos), `padBleibt()` statt `padDruck()` nehmen. Sonst verschwindet der Knopf am Handy zwischen zwei Durchgängen.
+- Bilderrätsel laufen im gemeinsamen Tempo `BILDZEIT` und `bildWert()` in `stoerung.js`.
 - Text aus Daten oder von Handys immer mit `esc()` ins HTML setzen.
 - Fragen mit `zieh(topf, anzahl)` holen, das vermeidet Wiederholungen.
 

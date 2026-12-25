@@ -66,10 +66,11 @@ SO LÄUFT DER ABEND
   zu tun, wartet der Angriff auf die nächste Aufgabe.
 - Überraschungen können vor einem Spiel auftauchen. Liegt ein Team weit
   zurück, kommen eher solche, die den Abstand verkleinern.
-- Im Studio dreht ihr das Rad oder tippt ein Spiel direkt an.
+- Im Studio dreht ihr das Rad oder tippt ein Spiel direkt an. Ist nur noch
+  ein Spiel übrig, startet ihr es ohne Rad.
 - Finale «Kampf um die Krone»: Eure Punkte geben Vorsprung auf der Treppe.
-  Vor jeder Frage riskiert ihr eine, zwei oder drei Stufen. Falsch kostet
-  keine, eine oder drei. Auf der Treppe liegen Bananen und Raketen. Sie
+  Ihr seht zuerst nur das Thema und riskiert eine, zwei oder drei Stufen.
+  Die Fragen sind schwer, und falsch kostet keine, eine oder drei. Auf der Treppe liegen Bananen und Raketen. Sie
   zählen, wenn ihr darauf landet, drüberspringen geht. Das hinterste Team
   legt vor jeder Runde eine Banane. Beim gestörten Bild wird gebuzzert.
   Wer oben steht, bekommt die Kronenfrage, und die entscheidet den Abend.
@@ -104,7 +105,7 @@ DIE NEUEN SPIELE
   holt mehr.
 - Reihenfolge: Alle sortieren gleichzeitig dieselben fünf Karten.
 - Falltür: Jetons auf Antworten verteilen, falsche Klappen gehen auf. Was
-  übrig bleibt, zahlt jede Runde aus.
+  übrig bleibt, zahlt jede Runde aus. Wer sich sicher ist, setzt alle auf eine.
 - Flunkerrunde: Lügen erfinden und die Wahrheit finden.
 - Krakelmeister: Auf dem Handy zeichnen, am Fernseher raten. Mit Radierer.
 - Stille Post: zeichnen, beschreiben, zeichnen. Braucht drei Teams mit Handy.
@@ -113,7 +114,7 @@ DIE NEUEN SPIELE
 - Wer von euch? Haben alle Teams Handys, stimmt jede Person geheim ab. Sonst
   wählt jedes Team, in welchem Team die gesuchte Person sitzt.
 - Tickende Bombe: Wort sagen, buzzern, weitergeben. Passt ein Wort nicht,
-  lehnen es die Unbeteiligten am Handy ab.
+  drückt am Handy auf «Wort zählt nicht!», und die Bombe fliegt zurück.
 - Topliste: Alle füllen gleichzeitig ihre eigene Liste. Was nur ihr findet,
   zählt doppelt.
 - Bühne frei: Eine Person spielt vor, alle anderen Teams buzzern.
@@ -153,7 +154,8 @@ PROBLEME MIT DEM TON?
 SCHALTER OBEN RECHTS
 - «Stimme»: Eine Computerstimme liest die Fragen vor. Sie braucht eine
   deutsche Stimme auf dem PC. Zu Beginn ist sie aus.
-- «Musik» und «Ton» lassen sich einzeln ausschalten.
+- «Musik» und «Ton» lassen sich einzeln ausschalten. Läuft trotzdem Musik,
+  ist die Show noch in einem zweiten Fenster oder Tab offen.
 - Auf dem Handy könnt ihr zwischendurch Reaktionen auf den Fernseher schicken.
 
 EINMALIG

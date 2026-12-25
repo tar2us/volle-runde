@@ -26,6 +26,18 @@ Spiele:
 - Bosskampf und Lootbox gibt es jetzt in jedem Look
 - Aus dem Kuhrennen ist ein Pferderennen mit Jockeys geworden
 
+Nach der ersten Runde zu dritt:
+
+- Finale: Alle starten im untersten Drittel der Treppe statt auf halber Höhe. Die Fragen sind mittel bis schwer, und beim Setzen seht ihr das Thema. Immer drei Stufen zu riskieren lohnt sich damit nicht mehr
+- Ist nur noch ein Spiel übrig, startet es ohne Rad
+- Tickende Bombe: Passt ein Wort nicht, reicht ein Druck auf «Wort zählt nicht!», ab fünf Teams zwei. Das darf auch das Team, das die Bombe gerade bekommen hat, höchstens zweimal pro Bombe
+- Falltür: Alle Jetons dürfen auf dieselbe Tür, mit dem Knopf «Alle» in einem Zug
+- Reihenfolge: Die Karte klebt beim Ziehen am Finger, und die anderen machen Platz
+- Maulwurfjagd, Farbchaos und Reflex: Der Knopf am Handy bleibt die ganze Zeit da. Wer beim Maulwurf blind hämmert, ist kurz gesperrt
+- Bilderrätsel, Flaggen und Umrisse werden in 19 statt 30 Sekunden klar, und die Punkte fallen im gleichen Tempo
+- Logo-Alarm: höchstens drei bis vier von zehn sind Autos oder Technik
+- Musik: Ist die Show in zwei Fenstern offen, verstummt das alte. Vorher spielte es weiter und liess sich nicht ausschalten. Im Melodienquiz läuft nie Hintergrundmusik, und in den Einstellungen gibt es «Aus»
+
 Games statt Gaming Edition:
 
 - «Games» ist ein Thema wie jedes andere und lässt sich ein- und ausschalten

@@ -23,7 +23,7 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 | Richtung | Nachricht | Bedeutung |
 | --- | --- | --- |
 | Server → PC | `{id, ev:'da'}`, `{id, ev:'weg'}` | Handy gekommen oder gegangen |
-| Server → PC | `{ev:'ersetzt'}` | Die Show läuft jetzt in einem anderen Fenster |
+| Server → PC | `{ev:'ersetzt'}` | Die Show läuft jetzt in einem anderen Fenster. Dieses verstummt mit `Ton.schluss()` |
 | Server → PC | `{id, m}` | Nachricht `m` von Handy `id` |
 | PC → Server | `{an, m}` | Nachricht `m` an Handy `an` |
 
