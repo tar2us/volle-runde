@@ -1,7 +1,7 @@
 /* 18+-Modus: Nachtclub, roter Samt, Lippenstift */
 .heiss{--ink:#1c020b;--paper:#fff0ec;--hot:#d1002f;--gelb:#ffc2b3;--f:"Abril Fatface","Didot","Bodoni MT",Georgia,serif;color-scheme:dark}
 .heiss.g-orange{--g:#8f001f;--g2:#b1042d;--t:#ffe4dc}.heiss.g-petrol{--g:#2a0311;--g2:#45081f;--t:#ffe4dc}.heiss.g-pink{--g:#c70a48;--g2:#e01c5b;--t:#fff}
-.heiss.g-gelb{--g:#ff9d92;--g2:#ffb3a7;--t:#2b0410}.heiss.g-beere{--g:#5c0030;--g2:#780440;--t:#ffe4dc}.heiss.g-nacht{--g:#100208;--g2:#270613;--t:#ffe4dc}
+.heiss.g-gelb{--g:#7a1030;--g2:#b02a4e;--t:#ffe4dc}.heiss.g-beere{--g:#5c0030;--g2:#780440;--t:#ffe4dc}.heiss.g-nacht{--g:#100208;--g2:#270613;--t:#ffe4dc}
 .heiss #rings{background:radial-gradient(ellipse 60% 90% at 50% 0,rgb(255 160 150/.3),transparent 70%),linear-gradient(transparent 55%,rgb(0 0 0/.38)),repeating-linear-gradient(92deg,var(--g) 0,var(--g2) calc(var(--u)*2.2),var(--g) calc(var(--u)*4.6),color-mix(in srgb,var(--g) 72%,#000) calc(var(--u)*6.4),var(--g) calc(var(--u)*7.4))}
 .heiss h1{letter-spacing:-.01em;color:#fff;text-shadow:0 0 .08em #ff6b8a,0 0 .32em #ff1f55,0 0 .7em #ff1f55}.heiss.g-nacht h2,.heiss.g-petrol h2,.heiss.g-beere h2,.heiss.g-orange h2{text-shadow:0 0 .5em rgb(255 60 100/.65)}
 .heiss .card h2{text-shadow:none!important}.heiss .b.p,.heiss.g-beere .b.p{background:linear-gradient(#ff2f62,#b8002a);color:#fff}.heiss .reveal,.heiss.g-gelb .reveal{background:#16020a;color:#ffd9d0;box-shadow:0 0 0 4px #ff2f62,0 0 calc(var(--u)*3) rgb(255 31 85/.55)}

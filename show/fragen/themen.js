@@ -1,8 +1,8 @@
 // Themen der Fragen. Jede weitere Datei in diesem Ordner füllt ein Thema
 const THEMEN={
- schweiz:{n:'Schweiz',i:'🏔️'},welt:{n:'Welt und Reisen',i:'🌍'},geschichte:{n:'Geschichte und Politik',i:'🏛️'},wissen:{n:'Wissenschaft und Technik',i:'🔬'},
- natur:{n:'Tiere und Natur',i:'🐾'},koerper:{n:'Körper und Psyche',i:'🧠'},film:{n:'Film und Serien',i:'🎬'},musik:{n:'Musik',i:'🎵'},
- sport:{n:'Sport',i:'⚽'},essen:{n:'Essen und Trinken',i:'🍕'},kunst:{n:'Kunst, Bücher und Sprache',i:'📚'},alltag:{n:'Alltag und Popkultur',i:'📱'}};
+ schweiz:{n:'Schweiz',i:sy('berg')},welt:{n:'Welt und Reisen',i:sy('globus')},geschichte:{n:'Geschichte und Politik',i:sy('tempel')},wissen:{n:'Wissenschaft und Technik',i:sy('kolben')},
+ natur:{n:'Tiere und Natur',i:sy('pfote')},koerper:{n:'Körper und Psyche',i:sy('hirn')},film:{n:'Film und Serien',i:sy('klappe')},musik:{n:'Musik',i:sy('note')},
+ sport:{n:'Sport',i:sy('ball')},essen:{n:'Essen und Trinken',i:sy('pizza')},kunst:{n:'Kunst, Bücher und Sprache',i:sy('buecher')},alltag:{n:'Alltag und Popkultur',i:sy('handy')},games:{n:'Games',i:sy('gamepad')}};
 /* Eine Zeile pro Frage, je nach Topf:
  quiz   Stufe|Frage|richtig|falsch|falsch|falsch
  blitz  Stufe|Frage|Antwort
@@ -27,5 +27,5 @@ const fragen=(topf,thema,text)=>DATEN[topf].push(...text.trim().split('\n').filt
 for(const t of Object.values(THEMEN))t.t='Quiz-, Blitz-, Schätz- und Flunkerfragen aus diesem Thema';
 // Zwei Einstellungen mehr: Schwierigkeit und Themen. Diese Datei lesen der Fernseher und das Handy des Game Masters
 Object.assign(OPT0,{fstufe:'mix',themaus:[]});
-OPTS.unshift({g:'Fragen',i:'❓',l:[{k:'fstufe',n:'Schwierigkeit',v:[['leicht','Leicht'],['mix','Gemischt'],['schwer','Schwer']]},{k:'themaus',n:'Diese Themen sind dabei',liste:'THEMEN'}]});
+OPTS.unshift({g:'Fragen',i:sy('frage'),l:[{k:'fstufe',n:'Schwierigkeit',v:[['leicht','Leicht'],['mix','Gemischt'],['schwer','Schwer']]},{k:'themaus',n:'Diese Themen sind dabei',liste:'THEMEN'}]});
 const fragenStand=w=>`${{leicht:'leicht',mix:'gemischt schwer',schwer:'schwer'}[w('fstufe')]}, ${w('themaus').length?`${Object.keys(THEMEN).length-w('themaus').length} von ${Object.keys(THEMEN).length} Themen`:'alle Themen'}`;

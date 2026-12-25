@@ -1,8 +1,5 @@
 // Gestörte Bilder: Fotos, Logos, Flaggen und Emojis, die langsam klar werden. Jede Störung lässt sich mit jeder anderen kombinieren
 DATEN.fotos=FOTOS;DATEN.logos=LOGOS;
-Object.assign(ico,{
- logo:`<rect x="8" y="8" width="104" height="104" rx="20" fill="#fff7ea"/><path d="M60 24l11 23 25 3-18 18 4 25-22-12-22 12 4-25-18-18 25-3z" fill="#e4264f"/><path d="M8 60h104M60 8v104" stroke="#2b0f1e" stroke-width="5" stroke-dasharray="9 7"/>`,
- misch:`<rect x="6" y="20" width="108" height="78" rx="14" fill="#2b0f1e"/><rect x="16" y="30" width="88" height="58" rx="5" fill="#0b5c63"/><path d="M16 42h60v9H16zM40 60h64v9H40zM16 76h44v8H16z" fill="#ffc93c"/><path d="M76 42h28v9H76zM16 60h24v9H16zM60 76h44v8H60z" fill="#e4264f"/><path d="M44 20L30 4M76 20L90 4" stroke="#2b0f1e" stroke-width="6" stroke-linecap="round"/>`});
 Object.assign(HG,{logo:{n:'Markenzeichen'},misch:{n:'Glitch-Party'}});
 const lwd=(w,h=w)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
 const ladeBild=src=>new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>j(new Error('Bild fehlt: '+src.slice(0,60)));i.src=src});
@@ -16,7 +13,7 @@ const MOTIV={
 /* Störungen: neu() legt den Zufall fest, mal() zeichnet Quelle q bei Fortschritt s (0 bis 1) */
 const weich=t=>t<=0?0:t>=1?1:t*t*(3-2*t);
 const STOER={
- pixel:{n:'Pixelsalat',neu:()=>({k:lwd(1)}),mal(x,q,s,z,W,H){const g=[4,5,6,8,10,13,17,23,32,48,80][Math.max(0,Math.min(10,s*11|0))]||4;z.k.width=g;z.k.height=Math.max(2,Math.round(g*H/W));const k=z.k.getContext('2d');k.imageSmoothingQuality='high';k.drawImage(q,0,0,z.k.width,z.k.height);x.imageSmoothingEnabled=false;x.drawImage(z.k,0,0,W,H);x.imageSmoothingEnabled=true}},
+ pixel:{n:'Pixelsalat',neu:()=>({k:lwd(1)}),mal(x,q,s,z,W,H){const g=[6,8,10,12,15,19,24,31,42,60,96][Math.max(0,Math.min(10,s*11|0))]||4;z.k.width=g;z.k.height=Math.max(2,Math.round(g*H/W));const k=z.k.getContext('2d');k.imageSmoothingQuality='high';k.drawImage(q,0,0,z.k.width,z.k.height);x.imageSmoothingEnabled=false;x.drawImage(z.k,0,0,W,H);x.imageSmoothingEnabled=true}},
  unscharf:{n:'Brille vergessen',neu:()=>({k:lwd(1)}),mal(x,q,s,z,W,H){const g=Math.round(5+195*s**2.2);z.k.width=g;z.k.height=Math.max(3,Math.round(g*H/W));const k=z.k.getContext('2d');k.imageSmoothingQuality='high';k.drawImage(q,0,0,z.k.width,z.k.height);x.imageSmoothingQuality='high';x.drawImage(z.k,0,0,W,H)}},
  // Startet auf einer Stelle mit vielen Einzelheiten, sonst sieht man minutenlang nur Himmel
  lupe:{n:'Viel zu nah dran',neu(q){const W=q.width,H=q.height,x=q.getContext('2d',{willReadFrequently:true});const D=x.getImageData(0,0,W,H).data;let b=[W/2,H/2],m=-1;for(let v=0;v<26;v++){const a=W*(.2+Math.random()*.6)|0,c=H*(.2+Math.random()*.6)|0;let u=0,w=0,n=0;for(let j=0;j<2304;j+=9){const i=(((c|0)-24+(j/48|0))*W+(a|0)-24+j%48)*4,l=D[i]*.3+D[i+1]*.6+D[i+2]*.1;u+=l;w+=l*l;n++}const va=w/n-(u/n)**2;if(va>m){m=va;b=[a,c]}}return{b}},mal(x,q,s,z,W,H){const f=.09+.91*s**1.8,w=W*f,h=H*f,a=Math.max(0,Math.min(W-w,z.b[0]-w/2)),c=Math.max(0,Math.min(H-h,z.b[1]-h/2));x.drawImage(q,a,c,w,h,0,0,W,H)}},
@@ -33,15 +30,19 @@ function stoerLauf(c,q,arten,ms){const W=c.width,H=c.height,x=c.getContext('2d')
  const f=n=>{if(aus||!c.isConnected)return;if(!offen()&&!pausiert)t+=Math.max(0,Math.min(250,n-l))*speed;l=n;if(n-lm>32){lm=n;mal(Math.min(1,t/ms))}raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f);
  return klar=>{aus=true;cancelAnimationFrame(raf);if(klar){x.clearRect(0,0,W,H);x.drawImage(g,0,0)}}}
 const stoerName=l=>l.map(k=>STOER[k].n).join(', ');
+/* Nach so vielen Sekunden ist ein Bild ganz klar. Gilt für alle Bilderrätsel, auch für Umrisse und Flaggen. Die Punkte fallen im gleichen Tempo von 250 auf 50 */
+const BILDZEIT=19,bildWert=t=>Math.max(50,250-Math.floor(t/(BILDZEIT/5))*50);
 // Gemeinsamer Ablauf: Bild zeigen, buzzern, auflösen. hole(r) liefert Motiv und Störungen
 async function bildRaten(n,hole,farben){for(let r=0;r<n;r++){zaehl(r+1,n);let m;try{m=await hole(r)}catch(e){if(e===ABBR)throw e;console.error(e);continue}Ton.musik('tempo');buehne(`<p class="pts"><span id="up">250</span> Punkte</p><canvas class="stb" width="${m.c.width}" height="${m.c.height}" style="--v:${m.c.width/m.c.height}" role="img" aria-label="Gestörtes Bild"></canvas><p class="fact" id="tip" style="min-height:1.5em"><b>${esc(m.kopf)}</b>, ${esc(stoerName(m.ar))}</p>`,farben[r%farben.length]);
- const stop=stoerLauf($('.stb'),m.c,m.ar,30000);let t=0,p=250;await raten({sek:34,musik:'tempo',tick(){t+=.1*speed;const q=Math.max(50,250-Math.floor(t/6)*50);if(q!==p){p=q;$('#up').textContent=p;S.tick()}if(t>19&&!$('#tip').dataset.t){$('#tip').dataset.t=1;$('#tip').innerHTML='<b>Tipp:</b> '+esc(m.tip);S.wusch()}},wert:()=>p,ans:m.a,zeigen(){stop(true);$('.stb').classList.add('fertig');$('#tip').textContent=m.tip}})}}
+ const stop=stoerLauf($('.stb'),m.c,m.ar,BILDZEIT*1000);let t=0,p=250;await raten({sek:BILDZEIT+6,musik:'tempo',tick(){t+=.1*speed;const q=bildWert(t);if(q!==p){p=q;$('#up').textContent=p;zuck($('#up'),[{transform:'scale(1.6) rotate(-6deg)'},{transform:'none'}],320);S.tick()}if(t>BILDZEIT*.6&&!$('#tip').dataset.t){$('#tip').dataset.t=1;$('#tip').innerHTML='<b>Tipp:</b> '+esc(m.tip);S.wusch()}},wert:()=>p,ans:m.a,zeigen(){stop(true);$('.stb').classList.add('fertig');$('#tip').textContent=m.tip}})}}
 const GEOM=['pixel','lupe','streifen','kacheln','ringe','strudel','loecher','unscharf'],reihum=(l,n)=>{const o=[];while(o.length<n)o.push(...mix(l));return o};
 /* Bildstörung mit echten Fotos */
 async function pixel2(){const n=N(4,7,10),a=reihum(GEOM,n),k=reihum(['Ort','Essen','Tier','Ding'],n);await bildRaten(n,async r=>({...await MOTIV.foto(zieh('fotos',1,f=>f.k===k[r]&&(r>=n/2||f.d<3))[0]),ar:[a[r]]}),['pink','petrol','orange','beere'])}
+// Automarken und Technik machen zwei Drittel der Logos aus. Pro Runde sind es höchstens drei bis vier von zehn, der Rest ist Sport, Essen, Läden und Reisen
+const logoZug=(k,n)=>zieh('logos',n,l=>l.k===k),logoWahl=n=>{const a=n>5?Math.round(n/6):Math.random()*2|0,t=n>5?2:1-a;return[...logoZug('auto',a),...logoZug('tech',t),...logoZug(undefined,n-a-t)]};
 /* Logo-Alarm: wie der Flaggen-Alarm, zerlegt und ohne Farbe */
-async function logoAlarm(){const n=N(4,7,10),l=zieh('logos',n).sort((a,b)=>a.d-b.d),a=reihum(['kacheln','kacheln','ringe','strudel','loecher','kacheln'],n);await bildRaten(n,async r=>({...await MOTIV.logo(l[r]),ar:['grau',a[r]]}),['gelb','beere','petrol','pink'])}
+async function logoAlarm(){const n=N(4,7,10),l=logoWahl(n).sort((a,b)=>a.d-b.d),a=reihum(['kacheln','kacheln','ringe','strudel','loecher','kacheln'],n);await bildRaten(n,async r=>({...await MOTIV.logo(l[r]),ar:['grau',a[r]]}),['gelb','beere','petrol','pink'])}
 /* Bildersalat: alles durcheinander, immer zwei Störungen zugleich */
-async function bilderSalat(){const n=N(4,7,10),w=reihum(['foto','logo','flagge','foto','emoji'],n),a=reihum(GEOM.filter(x=>x!=='unscharf'),n);await bildRaten(n,async r=>{const t=w[r],q=zieh({foto:'fotos',logo:'logos',flagge:'flaggen',emoji:'pixel'}[t],1,x=>!x.d||x.d<3)[0];return{...await MOTIV[t](q),ar:[mix(['grau','negativ','unscharf'])[0],a[r]]}},['nacht','orange','petrol','beere'])}
+async function bilderSalat(){const n=N(4,7,10),w=reihum(['foto','logo','flagge','foto','emoji'],n),a=reihum(GEOM.filter(x=>x!=='unscharf'),n);await bildRaten(n,async r=>{const t=w[r],art=Math.random()<.35?mix(['auto','tech'])[0]:undefined,q=zieh({foto:'fotos',logo:'logos',flagge:'flaggen',emoji:'pixel'}[t],1,x=>(!x.d||x.d<3)&&(t!=='logo'||x.k===art))[0];return{...await MOTIV[t](q),ar:[mix(['grau','negativ','unscharf'])[0],a[r]]}},['nacht','orange','petrol','beere'])}
 // Eine Auswahlfrage zu einem Foto, für das Finale
 async function bildFrage(){try{const f=zieh('fotos',1,x=>x.d<3)[0],m=await MOTIV.foto(f),o=mix([f.n,...mix(FOTOS.filter(x=>x.k===f.k&&x.n!==f.n)).slice(0,3).map(x=>x.n)]);return{cat:'Gestörtes Bild',q:'Was ist das?',o,a:f.n,c:o.indexOf(f.n),bild:m.c,fact:f.t}}catch(e){if(e===ABBR)throw e;console.error(e);return null}}

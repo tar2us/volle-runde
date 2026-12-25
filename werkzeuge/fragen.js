@@ -9,8 +9,8 @@
 // Ein ! am Zeilenanfang heisst: geprüft, trotzdem aufnehmen.
 const vm=require('vm'),fs=require('fs'),path=require('path'),show=path.join(__dirname,'..','show'),ordner=path.join(show,'fragen');
 const TOEPFE=['quiz','blitz','echt','bluff','bust','finale'];
-function lade(){const c={},l=f=>fs.readFileSync(path.join(show,f),'utf8'),p=fs.readdirSync(ordner).filter(f=>!['themen.js','auswahl.js'].includes(f)).map(f=>'fragen/'+f);
- vm.runInNewContext(['daten.js','daten2.js','daten3.js','daten4.js','vorgaben.js','fragen/themen.js',...p].map(l).join('\n;\n')+';this.D=DATEN;this.T=THEMEN;this.Z=ZEILE',c);return c}
+function lade(){const c={document:{querySelectorAll:()=>[]},Image:class{}},l=f=>fs.readFileSync(path.join(show,f),'utf8'),p=fs.readdirSync(ordner).filter(f=>!['themen.js','auswahl.js'].includes(f)).map(f=>'fragen/'+f);
+ vm.runInNewContext(['daten.js','daten2.js','daten3.js','daten4.js','plaetze.js','symbole.js','vorgaben.js','fragen/themen.js',...p].map(l).join('\n;\n')+';this.D=DATEN;this.T=THEMEN;this.Z=ZEILE',c);return c}
 const F=x=>x.q||x.s||(Array.isArray(x.h)?'Wer bin ich':x.t),A=x=>x.o?x.o[x.c]:x.s||x.l&&x.t?'':String(x.a);
 const titel=s=>(s.match(/«[^»]+»/g)||[]).map(flach),jahre=s=>s.match(/\b1[0-9]{3}\b|\b20[0-9]{2}\b/g)||[];
 /* Ähnlichkeit: Seltene Wörter zählen viel, häufige fast nichts. Verglichen werden Frage und Antwort zusammen, so fallen auch umgedrehte Fragen auf */

@@ -33,8 +33,8 @@ const SPIELE = {
   buehne: p => alle.forEach(t => { if (buzz(p, () => [300, 200, 150][r() * 3 | 0], 1.6, 0, t) >= 0) p[t] += 150; }),
   euch: p => { for (let q = 0; q < 5; q++) { alle.forEach(i => p[i] += (r() < .5 ? 75 : 0) + (r() < .5 ? 75 : 0)); if (r() < .6) p[r() * T | 0] += 100; } },
   tempo: p => alle.forEach(i => { let s = 0; for (let q = 0; q < 9; q++) if (r() < .2 + k[i] * .9) p[i] += (50 + (r() * 6 | 0) * 10 + (++s > 2 ? 50 : 0)) * (q > 7 ? 2 : 1); else s = 0; }),
-  // Höchstens sechs Jetons pro Tür, 20 Punkte pro Jeton und Runde
-  fall: jeder(x => { let j = 10, s = 0; [2, 3, 3, 4, 4].forEach(t => { const v = Math.min(6, j), g = r() < (t < 3 ? .4 : t < 4 ? .25 : .15) + x * .7 ? v : r() < .5 ? j - v : 0; s += g * 20; j = g || 2; }); return s; }),
+  // 20 Punkte pro Jeton und Runde. Wer sich sicher ist, setzt alles auf eine Tür und liegt damit öfter richtig, sonst liegen sechs von zehn auf der besten
+  fall: jeder(x => { let j = 10, s = 0; [2, 3, 3, 4, 4].forEach(t => { const sicher = r() < x, v = sicher ? j : Math.ceil(j * .6), g = r() < (sicher ? .75 + x * .3 : (t < 3 ? .4 : t < 4 ? .25 : .15) + x * .5) ? v : r() < .5 ? j - v : 0; s += g * 20; j = g || 2; }); return s; }),
   flunker: mal(4, p => { const n = Math.max(4, Math.min(T + 1, 6)); alle.forEach(i => { if (r() < .15 + k[i] * .5) p[i] += 200; else { const z = r() * (n - 1) | 0; if (z < T && z !== i) p[z] += T > 6 ? 50 : 100; } }); }),
   krakel: p => alle.forEach(t => { if (r() < .85) { const z = mix(alle.filter(i => i !== t)).sort((a, b) => k[b] + r() - k[a] - r())[0]; p[z] += [300, 200, 150][r() * 3 | 0]; p[t] += 150; } }),
   post: p => alle.forEach(i => { let z; do z = r() * T | 0; while (z === i); p[z] += 150; }),
@@ -42,7 +42,7 @@ const SPIELE = {
   // Alle gleichzeitig, 60 Sekunden: gemeinsam gefunden 50, allein gefunden 100, drei Fehler sind das Ende
   top: mal(2, p => { const hat = alle.map(i => { const l = Array(10).fill(false); let leb = 3; for (let q = 0; q < 9 && leb; q++) { const j = Math.min(9, Math.abs(r() + r() - 1) * 11 | 0); if (r() < .3 + k[i] * .9) l[j] = true; else if (r() < .5) leb--; } return l; }); for (let j = 0; j < 10; j++) { const w = alle.filter(i => hat[i][j]); w.forEach(i => p[i] += w.length < 2 ? 100 : 50); } }),
   flagge: bild(6), logo: bild(7), pixel: bild(7), misch: bild(7),
-  kuh: mal(3, p => { const q = [2, 3, 4, 5, 6, 6], sum = q.reduce((a, x) => a + 1 / x, 0); let z = r() * sum, s = 0; while ((z -= 1 / q[s]) > 0) s++; const zw = r() * 6 | 0; alle.forEach(i => { const w = r() * 6 | 0, e = (T > 5 ? [25, 50, 100] : [50, 100, 150])[r() * 3 | 0]; if (w === s) p[i] += e * (.83 * q[s] * sum - 1); else if (w !== zw) p[i] -= e; }); }),
+  pferde: mal(3, p => { const q = [2, 3, 4, 5, 6, 6], sum = q.reduce((a, x) => a + 1 / x, 0); let z = r() * sum, s = 0; while ((z -= 1 / q[s]) > 0) s++; const zw = r() * 6 | 0; alle.forEach(i => { const w = r() * 6 | 0, e = (T > 5 ? [25, 50, 100] : [50, 100, 150])[r() * 3 | 0]; if (w === s) p[i] += e * (.83 * q[s] * sum - 1); else if (w !== zw) p[i] -= e; }); }),
   boss: p => { [50, 50, 50, 100, 100, 150, 150].forEach(h => alle.forEach(i => { if (r() < .2 + k[i] * .9) p[i] += h; })); alle.forEach(i => p[i] += 150); },
   loot: jeder(() => { const K = mix([50, 50, 50, 100, 100, 100, 150, 200, 0, 0]); let s = 0; const n = 2 + (r() * 3 | 0); for (let q = 0; q < n; q++) { if (!K[q]) return 0; s += K[q]; } return s; }),
   nie: mal(5, p => alle.forEach(i => { if (r() < .4) p[i] += r() < .4 ? 200 : 100; })), karten: p => { for (let q = 0; q < 2; q++) alle.forEach(i => { if (r() < .8) p[i] += 100 * (1 + r() * 3 | 0); }); },

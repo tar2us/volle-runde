@@ -6,7 +6,7 @@ Quizshow für den Spieleabend. Der PC zeigt `show/index.html` am Fernseher, die 
 
 - Starten: `python server.py` (öffnet den Browser, Port ab 8080; mit `--still` ohne Browser, `PORT=8093` wählt den Port)
 - Prüfen, nach jeder Änderung: `node tests/pruefe.js`, `node tests/fragen.js` (alle Fragen), `node tests/pakete.js` (Fragenpakete) und `node tests/spiele.js` (ist alles überall eingetragen?)
-- Durchspielen im echten Browser: `node tests/browser.js`, gezielt mit `--spiele tempo,kuh --handys 0,4`. Tempo messen, vorher und nachher: `node tests/browser.js --tempo`. Kommt wirklich Ton heraus: `node tests/browser.js --ton`. Stimmen Regeln und Punkte: `node tests/browser.js --regeln`, einzelne mit `--regeln turbo,topliste`. Wer eine Regel ändert, ändert auch ihre Prüfung in `tests/regeln.js`
+- Durchspielen im echten Browser: `node tests/browser.js`, gezielt mit `--spiele tempo,pferde --handys 0,4 --look schnitt`. Tempo messen, vorher und nachher: `node tests/browser.js --tempo`. Kommt wirklich Ton heraus: `node tests/browser.js --ton`. Stimmen Regeln und Punkte: `node tests/browser.js --regeln`, einzelne mit `--regeln turbo,topliste`. Wer eine Regel ändert, ändert auch ihre Prüfung in `tests/regeln.js`
 - Rezepte zum Erweitern: `docs/ERWEITERN.md`. Innenleben: `docs/AUFBAU.md`. Vor neuen Spielen, Fragen, Items oder Ereignissen lesen
 - Fertiges Programm (PyInstaller): baut `.github/workflows/programm.yml` bei jedem Tag `v*`, geprüft mit `tests/programm.py`. Python bleibt für die Entwicklung.
 - Mit virtuellen Handys durchspielen: siehe `tests/README.md`
@@ -23,6 +23,9 @@ Quizshow für den Spieleabend. Der PC zeigt `show/index.html` am Fernseher, die 
 - **Keine Handzeichen:** Eine Antwort wird genau einmal eingegeben, am Handy oder am PC. Nie zuerst zeigen oder aufschreiben und dann nochmals tippen. Am PC verdeckt mit `alleWaehlen()` und `verdecktTippen()`.
 - **Mehrere Handys pro Team:** Das Team gibt eine gemeinsame Antwort ab und sieht vorher die Tipps der anderen.
 - **18+ bleibt getrennt:** Solche Inhalte nur in `daten18.js` und `heiss.js`.
+- **Keine Emojis in der Oberfläche:** Symbole sind selbst gezeichnet und kommen mit `sy('name')`, siehe «Looks und 18+» in `docs/AUFBAU.md`. Nur in Rätseln über Emojis sind sie erlaubt.
+- **Look und Inhalt bleiben getrennt:** Ein Look ändert nie Regeln, Punkte oder Fragen, und jede Szene muss in allen vier Looks lesbar sein. Hinter Text bewegt sich nichts Helles. Schriften nur über `var(--f)` (Titel) und `var(--l)` (Lesetext), nie fest.
+- **Der normale Look bleibt der von 1.3:** flach, bunt, harte Schattenkanten, dieselbe Hand wie die Jeton-Figuren. Kein Glanz, kein Leuchten, keine Verläufe, kein Gold, Holz oder Samt, keine weissen Sticker-Ränder. Drei aufwendige Neuentwürfe sind daran gescheitert. Neu sein dürfen Symbole, Bilder und Bewegung.
 - **Runden knackig halten**, und jedes Spiel muss sich vorzeitig beenden lassen.
 
 ## Aufbau von `show/`
@@ -35,10 +38,14 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | `runde.js` | Buzzern mit einer Chance für die anderen, 3-2-1 vor der Auflösung, Extrazeit |
 | `start.js` | Liste `SPIELE`, Startseite, Studio mit Rad, Ablauf eines Spiels, Siegerehrung |
 | `spiele.js`, `neu.js`, `gleichzeitig.js`, `neu2.js`, `arena.js`, `stoerung.js` | die Spiele |
-| `gaming.js`, `heiss.js`, `modus.js` | Editionen Gaming und 18+, Umschalten |
+| `gaming.js`, `heiss.js`, `modus.js` | Gamingwelt mit Boss und Lootbox, 18+, Umschalten von Look und 18+ |
+| `symbole.js`, `plaetze.js`, `looks.css`, `looks/` | Looks, Symbole (`sy()`), Maskottchen. Gezeichnet in `werkzeuge/zeichnen` |
+| `studio.css`, `leben.*`, `bilder*.*`, `held.*`, `finale.css`, `arena.css`, `handy.css` | der normale Look: lebendige Spielbilder, Baron Jeton, Bewegung |
+| `schrift.css`, `schriften/` | Schriften, je Look eine für Titel und eine für Lesetext |
+| `arenabild.js` | Ebenen und Sprites der Arena |
 | `vorgaben.js` | Einstellungen, Items und Ereignisse als Daten, auch vom Handy gelesen |
 | `optionen.js`, `chaos.js`, `krone.js` | Einrichtung, Items und Ereignisse, Finale |
-| `einfuehrung.js` | Einführung für neue Gruppen: Heidi und acht Stationen (`STATIONEN`), nutzt die echten Abläufe. `uebung` heisst: nichts speichern |
+| `einfuehrung.js` | Einführung für neue Gruppen: das Maskottchen und acht Stationen (`STATIONEN`), nutzt die echten Abläufe. `uebung` heisst: nichts speichern |
 | `probe.js` | Probebühne: Items und Ereignisse ansehen, mit einem virtuellen Handy im iframe (`handy.html?probe`) |
 | `handy.js` | PC-Seite der Handys: bestimmt mit `roh()`, was ein Team sieht, nimmt Eingaben an, Game Master |
 | `telefon.js`, `telefon.css` | Handyseite |
@@ -63,10 +70,12 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 - Angriffe am Handy: `effekt()` in `telefon.js`. Ein neuer muss Buzzern, Auswählen, Tippen und Zeichnen schwerer machen.
 - Zeiten durch `speed` teilen, damit die Tests schnell laufen.
 - Flüssig bleiben: Dauerbewegung nur mit `transform` und `opacity`, nie zusammen mit `clip-path`, `mask` oder `filter` auf grossen Flächen. Was im Sparmodus wegfällt, steht unter `.spar` in `neu.css`. Text, der in der Bühne laufend tickt, gehört in `TICKER` in `show.js`. Steht eine Frage da, hält `.frage` den Hintergrund an (gesetzt in `buehne()`).
+- Kommt es Schlag auf Schlag (Maulwurf, Farbchaos), `padBleibt()` statt `padDruck()` nehmen. Sonst verschwindet der Knopf am Handy zwischen zwei Durchgängen.
+- Bilderrätsel laufen im gemeinsamen Tempo `BILDZEIT` und `bildWert()` in `stoerung.js`.
 - Text aus Daten oder von Handys immer mit `esc()` ins HTML setzen.
 - Fragen mit `zieh(topf, anzahl)` holen, das vermeidet Wiederholungen.
 
-**Neues Spiel:** Funktion schreiben, in `SPIELE` in `start.js` mit Regeln eintragen, Symbol in `ico` ergänzen, in `WAHL` (Gaming `WAHLG`, 18+ `WAHL18`) aufnehmen, bei Bedarf Handyregeln in `RG` in `handy.js`, Spielmischung in `MIXL` in `optionen.js`, Name für Gaming in `HG`.
+**Neues Spiel:** Funktion schreiben, in `SPIELE` in `start.js` mit Regeln eintragen, Bild in `show/bilder.js` und für die anderen Looks in `werkzeuge/zeichnen/spielbilder.js` zeichnen, dann `bogen.js` laufen lassen, in `WAHL` (18+ `WAHL18`) aufnehmen, bei Bedarf Handyregeln in `RG` in `handy.js`, Spielmischung in `MIXL` in `optionen.js`, Name für den Gaming-Abend in `HG`.
 
 **Neue Fragen (den Katalog nie in den Kontext laden!):**
 

@@ -10,7 +10,7 @@ function countdown(sek,fertig){
   const j=performance.now();if(!offen())rest-=j-l;l=j;
   if(rest<=0){weg();fertig();return}
   const n=Math.ceil(rest*speed/1000);if(n===alt)return;
-  alt=n;e.innerHTML=`<b class="pop">${n}</b><span>Alle haben geantwortet</span>`;S.tock();H?.neu()},40);
+  alt=n;e.innerHTML=`<b class="pop" data-n="${n}">${n}</b><span>Alle haben geantwortet</span>`;S.tock();H?.neu()},40);
  weg.rest=()=>alt;cdAkt=weg;return weg}
 
 /* Extrazeit: liegt bereit, bis dem Team die Uhr abläuft. Dann gibt es Nachschlag nur für dieses Team */

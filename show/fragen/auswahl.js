@@ -1,6 +1,8 @@
 // Wendet Themen und Schwierigkeit auf die Töpfe an. Gilt nur in der normalen Edition
-const TCAT={Tiere:'natur',Natur:'natur',Essen:'essen','Essen und Trinken':'essen',Film:'film','Film und Serien':'film',Musik:'musik',Schweiz:'schweiz',Sport:'sport',Wissen:'wissen',Technik:'wissen',Geografie:'welt',Geschichte:'geschichte',Kunst:'kunst',Wort:'kunst','Märchen':'kunst',Alltag:'alltag',Games:'alltag'};
+const TCAT={Tiere:'natur',Natur:'natur',Essen:'essen','Essen und Trinken':'essen',Film:'film','Film und Serien':'film',Musik:'musik',Schweiz:'schweiz',Sport:'sport',Wissen:'wissen',Technik:'wissen',Geografie:'welt',Geschichte:'geschichte',Kunst:'kunst',Wort:'kunst','Märchen':'kunst',Alltag:'alltag',Games:'games'};
 const FTOPF=['quiz','blitz','bluff','echt','bust','top','werbinich','finale','reihe','raus','emoji','wand'];for(const k of FTOPF)for(const x of DATEN[k])if(!x.th&&TCAT[x.cat])x.th=TCAT[x.cat];
+// Die Fragen aus der Gamingwelt sind auch in der gemischten Show dabei, als Thema «Games»
+{const was=x=>String(x.items&&!x.q?x.items.map(y=>y.t||y).sort():x.e||x.qs&&x.cat||x.kind&&x.a||x.s||x.q||x.t).toLowerCase();for(const k of FTOPF){const da=new Set(DATEN[k].map(was));for(const x of DATENG[k==='quiz'?'boss':k]||[])if(!da.has(was(x)))DATEN[k].push({...x,th:'games'})}}
 // Welche Stufe kommt wirklich, wenn ein Spiel Stufe 1, 2 oder 3 verlangt?
 const HSTUFE={leicht:[0,1,1,2],mix:[0,1,2,3],schwer:[0,2,3,3]};
 const zieh0=zieh;zieh=function(k,n,filter){if(im()!=='normal'||!FTOPF.includes(k))return zieh0(k,n,filter);const s=opt('fstufe'),aus=opt('themaus'),m=HSTUFE[s]||HSTUFE.mix;let f=filter;

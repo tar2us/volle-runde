@@ -2,9 +2,10 @@
 // Braucht Node 22 oder neuer, Python und Chrome, Edge oder Chromium. Keine Zusatzpakete.
 //   --handys 0,4         mit wie vielen virtuellen Handys (Vorgabe 0,2,4)
 //   --teams 4            wie viele Teams, zwei bis zehn (Vorgabe 4)
-//   --edition normal     normal, gaming, heiss oder alle (Vorgabe alle)
-//   --spiele tempo,kuh   nur diese Spiele, «finale» geht auch
-//   --alles              in Gaming und 18+ auch die Spiele, die es in jeder Edition gibt
+//   --edition normal     normal, games (nur Fragen über Games), heiss oder alle (Vorgabe alle)
+//   --look schnitt       studio, pixel oder schnitt (Vorgabe studio, bei games pixel). 18+ hat seinen eigenen
+//   --spiele tempo,pferde   nur diese Spiele, «finale» geht auch
+//   --alles              bei Games und 18+ auch die Spiele, die es in jeder Edition gibt
 //   --pro 2              so viele Handys pro Team (Vorgabe 1)
 //   --regeln [a,b]       prüft Regeln und Punkte aus tests/regeln.js
 //   --ton                nimmt auf, was der Browser wirklich ausgibt, und klickt dabei wie ein Mensch
@@ -74,12 +75,12 @@ const VORBEREITEN = `await new Promise(r=>{const s=document.createElement('scrip
 
 async function durchspielen(oeffne) {
   let schlecht = 0;
-  const editionen = arg('edition', 'alle') === 'alle' ? ['normal', 'gaming', 'heiss'] : [arg('edition')], nur = arg('spiele')?.split(',');
+  const editionen = arg('edition', 'alle') === 'alle' ? ['normal', 'games', 'heiss'] : [arg('edition')], nur = arg('spiele')?.split(',');
   for (const ed of editionen) for (const n of arg('handys', '0,2,4').split(',').map(Number)) {
     const s = await oeffne(), start = Date.now();
     const ids = await s.js(`(async()=>{${VORBEREITEN}
-      store.set('fx','spar');sparen();if('${ed}'!=='normal')setzeModus('${ed}');Ton.init();speed=12;teams(${+arg('teams', 4)},'kurz');BOT.ohneItems=1;if(${n})bots(${n},{pro:${+arg('pro', 1)}});await wt(1500);(${pcBot})(${n});regie();
-      return SPIELE.filter(s=>('${ed}'==='normal'?!s.nur:s.nur==='${ed}'||${process.argv.includes('--alles')}&&!s.nur&&!s.mini)&&s.id!=='eure'&&!/^ar_/.test(s.id)&&gehtJetzt(s.id)).map(s=>s.id)})()`);
+      store.set('fx','spar');sparen();if('${ed}'==='heiss')setzeModus('heiss');else setzeLook('${arg('look', ed === 'games' ? 'pixel' : 'studio')}');if('${ed}'==='games')BOT.opt={...BOT.opt,mix:'games',themaus:ohneGames()};Ton.init();speed=12;teams(${+arg('teams', 4)},'kurz');BOT.ohneItems=1;if(${n})bots(${n},{pro:${+arg('pro', 1)}});await wt(1500);(${pcBot})(${n});regie();
+      return SPIELE.filter(s=>('${ed}'==='normal'?!s.nur:'${ed}'==='games'?['boss','loot'].includes(s.id)||${process.argv.includes('--alles')}&&!s.nur&&!s.mini:s.nur==='${ed}'||${process.argv.includes('--alles')}&&!s.nur&&!s.mini)&&s.id!=='eure'&&!/^ar_/.test(s.id)&&gehtJetzt(s.id)).map(s=>s.id)})()`);
     const liste = nur ? ids.filter(i => nur.includes(i)) : ids;
     for (const id of liste) {
       let r;
@@ -135,9 +136,14 @@ async function tempo(oeffne) {
   await zeile('Rad dreht', `document.querySelector('[data-w=rad]').click()`);
   await zeile('Szenenwechsel', `abbruch();await wt(500);let k=0;window.IV=setInterval(()=>buehne('<h1>Szene</h1>',['beere','gelb','petrol','orange'][k++%4]),900)`);
   await s.js('clearInterval(IV)');
-  for (const id of ['tempo', 'flagge', 'kuh']) await zeile(sp(id), `abbruch();await wt(500);spielen('${id}').catch(()=>{});await wt(1500);document.querySelector('#ctl .p').click();await wt(1500);
-    if('${id}'==='kuh'){[0,1,2,3].forEach(i=>document.querySelector('[data-t="'+i+'"][data-o="0"]').click());await wt(300);document.querySelector('#ctl .p').click();await wt(4500)}`);
-  function sp(id) { return { tempo: 'Tempoquiz', flagge: 'Flaggen-Alarm', kuh: 'Kuhrennen' }[id]; }
+  // Joker-Wahl und Vorspann wegklicken, bis die erste Frage steht
+  const bisFrage = `for(let i=0;i<14&&!document.querySelector('.q,#up,[data-t][data-o]:not(.jk *)');i++){document.querySelector('#ctl .p:not(:disabled)')?.click();await wt(500)}await wt(700);`;
+  for (const id of ['tempo', 'flagge', 'pferde']) {
+    await zeile(sp(id), `abbruch();await wt(500);spielen('${id}').catch(()=>{});await wt(900);${bisFrage}
+      if('${id}'==='pferde'){[0,1,2,3].forEach(i=>document.querySelector('[data-t="'+i+'"][data-o="0"]')?.click());await wt(300);document.querySelector('#ctl .p')?.click();await wt(4500)}`);
+    if (id === 'tempo') await zeile('Auflösung', `[0,1,2,3].forEach(i=>document.querySelector('[data-t="'+i+'"][data-o="'+i+'"]')?.click());await wt(300);document.querySelector('#ctl .p')?.click()`);
+  }
+  function sp(id) { return { tempo: 'Tempoquiz', flagge: 'Flaggen-Alarm', pferde: 'Pferderennen' }[id]; }
   return 0;
 }
 
@@ -215,6 +221,7 @@ async function ton(oeffne) {
   for (const k of kinder) k.kill();
   dateien.close();
   await warte(500);
-  try { fs.rmSync(profil, { recursive: true, force: true }); } catch (e) { /* der Browser räumt noch auf */ }
+  // Windows gibt die Dateien erst frei, wenn alle Teile des Browsers beendet sind. Darum mehrmals versuchen, sonst sammeln sich Profile an
+  for (let i = 0; i < 20 && fs.existsSync(profil); i++) { try { fs.rmSync(profil, { recursive: true, force: true }); } catch (e) { await warte(400); } }
   process.exit(code);
 })();

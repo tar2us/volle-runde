@@ -2,6 +2,53 @@
 
 Versionen nach dem Muster gross.mittel.klein: gross für Umbauten, mittel für neue Spiele und Funktionen, klein für Korrekturen.
 
+## 1.5.0 (2026-12-26)
+
+Der bunte Look aus dem Fernsehstudio bleibt, aber fast alles darin ist neu gezeichnet und bewegt sich besser. Kein Symbol ist mehr ein Emoji, und das Aussehen lässt sich jederzeit wechseln.
+
+Der normale Look:
+
+- Alle 97 Symbole von Hand neu gezeichnet, im selben Strich wie eure Jeton-Figuren
+- Die Spielbilder sind kleine Trickfilme statt Standbilder
+- Baron Jeton, ein Jeton mit Hut und Monokel, ist das neue Maskottchen. Er führt durch die Einführung, redet, staunt und lüftet den Hut
+- Neue Bewegung überall: Szenenwechsel, Fragen, Auflösung, Punkte, Rad, Finale und Siegerehrung
+- Arena, Minispiele und Handyseite neu gezeichnet
+- Hinter dem Text bewegt sich nichts Helles mehr: Lichtkegel und Schnee sind weg, Konfetti fliegt hinter Namen und Karten durch
+
+Zwei weitere Looks zum Umschalten:
+
+- Pixel (Arcade-Halle) und Scherenschnitt (Papier, Berge und Abendrot), jeder mit eigener Kulisse, Schrift, Handyansicht und eigenem Maskottchen. 18+ hat seinen eigenen Look, den Nachtclub
+- Umschalten geht oben am Fernseher, in der Einrichtung unter «Stimmung» oder am Handy des Game Masters, auch mitten im Spiel. Punkte, Spiele und Fragen bleiben
+
+Spiele:
+
+- In Rennen, Turmbau, Sumo, Schlangen und Schneeballhagel laufen eure eigenen Figuren mit
+- Bosskampf und Lootbox gibt es jetzt in jedem Look
+- Aus dem Kuhrennen ist ein Pferderennen mit Jockeys geworden
+
+Nach der ersten Runde zu dritt:
+
+- Finale: Alle starten im untersten Drittel der Treppe statt auf halber Höhe. Die Fragen sind mittel bis schwer, und beim Setzen seht ihr das Thema. Immer drei Stufen zu riskieren lohnt sich damit nicht mehr
+- Ist nur noch ein Spiel übrig, startet es ohne Rad
+- Tickende Bombe: Passt ein Wort nicht, reicht ein Druck auf «Wort zählt nicht!», ab fünf Teams zwei. Das darf auch das Team, das die Bombe gerade bekommen hat, höchstens zweimal pro Bombe
+- Falltür: Alle Jetons dürfen auf dieselbe Tür, mit dem Knopf «Alle» in einem Zug
+- Reihenfolge: Die Karte klebt beim Ziehen am Finger, und die anderen machen Platz
+- Maulwurfjagd, Farbchaos und Reflex: Der Knopf am Handy bleibt die ganze Zeit da. Wer beim Maulwurf blind hämmert, ist kurz gesperrt
+- Bilderrätsel, Flaggen und Umrisse werden in 19 statt 30 Sekunden klar, und die Punkte fallen im gleichen Tempo
+- Logo-Alarm: höchstens drei bis vier von zehn sind Autos oder Technik
+- Musik: Ist die Show in zwei Fenstern offen, verstummt das alte. Vorher spielte es weiter und liess sich nicht ausschalten. Im Melodienquiz läuft nie Hintergrundmusik, und in den Einstellungen gibt es «Aus»
+
+Games statt Gaming Edition:
+
+- «Games» ist ein Thema wie jedes andere und lässt sich ein- und ausschalten
+- Wer nur Games will, wählt bei den Spielen «Gaming-Abend». Alte Gaming-Abende lassen sich weiterspielen
+
+Unter der Haube:
+
+- Die Zeichenvorlagen liegen in `werkzeuge/zeichnen`, die lebendigen Zeichnungen in `show/bilder*.js` und `show/held.js`
+- Geladen wird immer nur der aktive Look
+- Das Glücksrad dreht flüssig: in der Messung 57 statt 30 Bilder pro Sekunde
+
 ## 1.4.1 (2026-12-25)
 
 - Joker lohnen sich mehr: ×2 bringt bis 800 Punkte extra statt 400, ×3 bis 1’500 statt 700, ×5 bis 2’500 statt 1’000

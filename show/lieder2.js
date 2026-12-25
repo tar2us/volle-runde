@@ -24,7 +24,7 @@ LIEDER.push(
 ['Can-Can','Jacques Offenbach',150,'C5:2 D5:.5 F5:.5 E5:.5 D5:.5 G5 G5 G5:.5 A5:.5 E5:.5 F5:.5 D5 D5 D5:.5 F5:.5 E5:.5 D5:.5 C5:.5 C6:.5 B5:.5 A5:.5 G5:.5 F5:.5 E5:.5 D5:.5 C5'],
 ['La Cucaracha','Volkslied aus Spanien und Mexiko',138,'C4:.5 C4:.5 C4:.5 F4:1.5 A4 C4:.5 C4:.5 C4:.5 F4:1.5 A4:2 -:.5 F4:1.5 F4:.5 E4:.5 E4:.5 D4:.5 D4:.5 C4:2']
 );
-// Für die Gaming Edition, wird in gaming.js an die Liste gehängt
+// Für den Gaming-Abend, neu.js hängt sie an die Liste
 const LIEDERG=[
 ['The Legend of Zelda','Koji Kondo',150,'A4:2 E4:1.5 A4:.5 A4:.25 B4:.25 C#5:.25 D5:.25 E5:3 -:.5 E5:.5 E5:.33 F5:.33 G5:.33 A5:3'],
 ['Song of Storms (Zelda)','Koji Kondo',170,'D4:.5 F4:.5 D5:2 D4:.5 F4:.5 D5:2 E5:1.5 F5:.5 E5:.5 F5:.5 E5:.5 C5:.5 A4:2'],

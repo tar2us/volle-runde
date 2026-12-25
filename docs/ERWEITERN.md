@@ -129,7 +129,7 @@ Dann ans Ende von `FOTOS` in `fotos.js`. Die bisher letzte Zeile braucht neu ein
 ```
 `f` ist der Dateiname ohne Endung (klein, ohne Umlaute und Leerschläge), `n` die Lösung, `k` genau `Ort`, `Essen`, `Tier` oder `Ding`, `t` der Tipp, `d` die Schwierigkeit. Zuletzt `Bildnachweis.txt` ergänzen, mit Windows-Zeilenenden: `Postauto: Dateiname.jpg, Urheberin, CC BY-SA 4.0`.
 
-**Logo:** aus [Simple Icons](https://simpleicons.org) das `d` des Pfads kopieren (Feld 24 × 24) und in `LOGOS` in `logos.js` einfügen. `c` ist die Farbe, `b` ein freiwilliger Hintergrund:
+**Logo:** aus [Simple Icons](https://simpleicons.org) das `d` des Pfads kopieren (Feld 24 × 24) und in `LOGOS` in `logos.js` einfügen. `c` ist die Farbe, `b` ein freiwilliger Hintergrund. Automarken bekommen `"k":"auto"`, Technik, Apps und Games `"k":"tech"`: Davon gibt es viele, darum begrenzt `logoWahl()` sie pro Runde:
 ```js
 {"n":"Beispiel AG","t":"Ein Dreieck auf Gelb","d":2,"c":"#111111","p":"M12 2 22 22H2z","b":"#ffc93c"},
 ```
@@ -149,7 +149,7 @@ In `lieder2.js` ans Ende von `LIEDER.push(…)`: Titel, Urheber, Tempo in Schlä
 - Zuerst erklingt ein Viertel der Noten (mindestens vier), dann gut die Hälfte, dann alles. Das Erkennbare gehört also an den Anfang. Nur ein kurzes Motiv nehmen, 10 bis 30 Noten.
 - Eine falsch geschriebene Note bricht das Spiel ab. Probehören in der Konsole: `Ton.init();Ton.melodie('E4 E4 F4 G4',132)`
 
-Was in `LIEDER` steht, spielt auch die Gaming Edition. Nur für Gaming ist `LIEDERG`, für 18+ `DATEN18.lieder` in `heiss.js`.
+Was in `LIEDER` steht, spielt auch der Gaming-Abend. Nur für den Gaming-Abend ist `LIEDERG`, für 18+ `DATEN18.lieder` in `heiss.js`.
 
 ## 5. Item
 
@@ -281,13 +281,12 @@ async function mehrOderWeniger(){const fr=zieh('mehr',N(5,8,10)),n=fr.length;
 | Was | Wo | Pflicht? |
 | --- | --- | --- |
 | Name, Farbe, Regeln | `SPIELE` in `start.js`, vor `eure` | ja |
-| Symbol, Feld 120 × 120 | `ico`, bei einem Spiel in `neu.js` im `Object.assign(ico,{…})` | ja |
-| Standardprogramm | `WAHL` in `start.js`, dazu `WAHLG` (`gaming.js`) und `WAHL18` (`heiss.js`) | ja, hier oder in `MIXL` |
+| Bild, Feld 120 × 120 | `BILD` in `show/bilder.js` für den normalen Look, `ico` in `werkzeuge/zeichnen/spielbilder.js` für die anderen, dann `node werkzeuge/zeichnen/bogen.js --nur spiele` | ja |
+| Standardprogramm | `WAHL` in `start.js`, für 18+ `WAHL18` (`heiss.js`), für den Gaming-Abend `MIXL.games` (`optionen.js`) | ja, hier oder in `MIXL` |
 | Spielmischung «Mitmachen», «Nur Quiz», «Bild und Ton» | `MIXL` in `optionen.js` | ja, hier oder in `WAHL` |
 | Geschätzte Dauer | `DAUER` in `optionen.js`: Runden bei kurz, normal und Omega, Sekunden pro Runde, `1` wenn jedes Team einzeln dran ist | ja |
 | Regeln, wenn alle Handys haben | `RG` in `handy.js`, Text wie `r` | nur wenn sie anders lauten |
 | Name und Regeln der Editionen | `HG` in `gaming.js`, `H18` in `heiss.js` | freiwillig |
-| Pixelsymbol für Gaming | Liste der Kennungen in der letzten Schleife von `neu2.js` | freiwillig |
 | Anleitung | `LIESMICH.txt`, `CHANGELOG.md` | ja |
 ```js
 {id:'mehr',n:'Mehr oder weniger',g:'orange',f:mehrOderWeniger,r:['Zwei Dinge, eine Frage. Welches ist grösser, länger oder schwerer?','Jedes Team wählt verdeckt, bevor die Uhr abläuft.','Pro Treffer 100 Punkte.']},
@@ -301,7 +300,7 @@ mehr:{n:'Noob oder Pro'}
 - `g` ist die Bühnenfarbe: `orange`, `petrol`, `beere`, `gelb`, `pink` oder `nacht`. `k` ist ein Kurzname fürs Rad.
 - Ist jedes Team einzeln dran, die Rundenzahl mit `jeTeam(1,2,3)` bestimmen. Bei zehn Teams würde es sonst ewig dauern.
 - Punkte in `tests/balance.js` nachtragen. Der Vorsprung des besten Teams soll etwa gleich gross sein wie in den anderen Spielen.
-- `handy:3` heisst: nur mit Handys und mindestens drei Teams. `nur:'gaming'` oder `nur:'heiss'` beschränkt auf eine Edition, solche Spiele gehören in `NURG` oder `NUR18`.
+- `handy:3` heisst: nur mit Handys und mindestens drei Teams. `nur:'heiss'` beschränkt auf 18+, solche Spiele gehören in `NUR18`.
 - Eigene Datei statt `neu.js`? Flach in `show/` ablegen und in `index.html` nach `show.js` und `spiele.js`, aber vor `start.js` laden.
 
 **Lieber schnelle Finger?** Mit `handyRunde()` zählt die Zeit, und Tipps im Team gehen automatisch. Nur aufrufen, wenn `mitH()` stimmt, sonst `alleWaehlen()`. `an()` prüft die Eingabe und liefert `true`, wenn das Team fertig ist:
@@ -367,3 +366,17 @@ Bei mehreren Handys gilt so der letzte Tipp. Soll das Team gemeinsam einloggen, 
 - [ ] `CHANGELOG.md` und bei Sichtbarem `LIESMICH.txt` nachgeführt
 - [ ] Neue Version? Dann `VERSION` und dazu gleich `STAND` in `vorgaben.js`
 - [ ] Eigener Zweig, nie direkt auf `main`
+
+## Neues Symbol
+
+1. In `werkzeuge/zeichnen/symbole.js` hinten anhängen: Teile auf 120 × 120, jedes mit Farbname, Pfad und Art. Farbnamen stehen in `material.js`, dort hat jeder Look seine eigenen Töne.
+2. Für den normalen Look dasselbe Symbol in `werkzeuge/zeichnen/studio/` eigens zeichnen, im Strich von `vorbild.js`. Ohne eigene Zeichnung dient die Vorlage von oben.
+3. `node werkzeuge/zeichnen/bogen.js` rendert die Bögen aller Looks und schreibt `show/plaetze.js`.
+4. Im Code `sy('name')` verwenden, in Texten fürs Handy `:name:`.
+
+## Neuer Look
+
+1. Farben und Material in `werkzeuge/zeichnen/material.js` ergänzen, danach Kulisse, Arena und Maskottchen in den Skripten daneben. Alle Skripte nehmen den Namen des Looks als Argument.
+2. In `LOOKS` und `HELD` in `show/symbole.js` eintragen, dazu `ARF` in `arenabild.js` und `RADK` in `start.js`.
+3. Kleid in `show/looks.css` schreiben: Bilder, Farbwelten `.g-…`, Karten, Knöpfe, Handy.
+4. `node tests/browser.js --look name` spielt alles in diesem Look durch.

@@ -26,7 +26,7 @@ async function handy(i, n = 'P' + i) {
   return h;
 }
 function neueShow(T, opt = {}, laenge = 'kurz') {
-  G = { teams: NAMEN.slice(0, T).map((n, i) => ({ n, f: i, k: '', p: 0, j: 0, s: {} })), laenge, modi: ['blitz'], modi18: [], modiG: [], fertig: ['x'], fertig18: [], fertigG: [], insider: '', phase: 'show', modus, opt: { ev: 0, items: 1, istart: 0, inach: 'aus', j2: 0, j3: 0, ...opt } };
+  G = { teams: NAMEN.slice(0, T).map((n, i) => ({ n, f: i, k: '', p: 0, j: 0, s: {} })), laenge, modi: ['blitz'], modi18: [], fertig: ['x'], fertig18: [], insider: '', phase: 'show', modus, opt: { ev: 0, items: 1, istart: 0, inach: 'aus', j2: 0, j3: 0, ...opt } };
   tasten(); ausruesten(); hud();
 }
 const knopf = t => [...document.querySelectorAll('#ctl button')].find(b => b.textContent.includes(t) && !b.disabled);
@@ -159,24 +159,43 @@ const REGELN = {
   },
   async finale_einsatz() {
     neueShow(3, { ev: 0, hilfe: 0 }, 'normal'); G.teams.forEach((t, i) => t.p = [2000, 1000, 0][i]);
-    const p = [await handy(0), await handy(1), await handy(2)], stufe = i => { const e = $(`.kf[data-i="${i}"]`); return e ? Math.round(parseFloat(/calc\(([\d.]+)%/.exec(e.style.left)[1]) / 100 * 17 - .5) : null; };
+    const p = [await handy(0), await handy(1), await handy(2)], stufe = i => { const e = $(`.kf[data-i="${i}"]`); return e ? Math.round(parseFloat(/calc\(([\d.]+)%/.exec(e.style.left)[1]) / 100 * 13 - .5) : null; };
     imSpiel = false; krone().catch(e => fehler.push(String(e.stack || e)));
     speed = 6; await drueck('Los gehts', 20); speed = 1;
-    soll('Start: Vorsprung nach Punkten', [0, 1, 2].map(stufe), [9, 6, 3]);
-    await p[0].art('liste'); stimmt(`Vorschau fehlt: ${p[0].z.feld.l[2].s}`, p[0].z.feld.l[2].s === 'richtig: Stufe 12, falsch: Stufe 6');
+    soll('Start: Vorsprung nach Punkten', [0, 1, 2].map(stufe), [4, 3, 1]);
+    await p[0].art('liste'); stimmt(`Vorschau fehlt: ${p[0].z.feld.l[2].s}`, p[0].z.feld.l[2].s === 'richtig: Stufe 7, falsch: Stufe 1');
     stimmt(`Bei einer Stufe bleibt man stehen: ${p[0].z.feld.l[0].s}`, p[0].z.feld.l[0].s.endsWith('stehen bleiben'));
     [2, 1, 0].forEach((v, i) => p[i].s({ t: 'liste', k: p[i].z.feld.k, v }));
     speed = 4; await p[0].art('abcd', 15); speed = 1;
     const falsch = (H.richtig + 1) % 4, k = p[0].z.feld.k; p[0].s({ t: 'abcd', k, v: falsch }); p[1].s({ t: 'abcd', k, v: falsch }); p[2].s({ t: 'abcd', k, v: H.richtig });
     await schnell(() => knopf('Nächste Runde'));
-    soll('drei, zwei und eine Stufe', [0, 1, 2].map(stufe), [6, 5, 4]);
+    soll('drei, zwei und eine Stufe', [0, 1, 2].map(stufe), [1, 2, 2]);
+  },
+  // Im normalen Look ist jedes Spielbild eine eigene Zeichnung, sonst ein Ausschnitt aus einem Bogen. Fehlt der Zuschnitt, erscheinen alle auf einmal und verdecken den Bildschirm
+  async spielbilder_zugeschnitten() {
+    neueShow(3); for (const l of ['studio', 'pixel', 'schnitt']) {
+      setzeLook(l); buehne(`<div class="intro"><div class="pic">${pic('pferde')}</div><div><h2>Test</h2></div></div>`); await bis(() => $('.intro .pic svg')?.getBoundingClientRect().width > 60, 3);
+      const b = $('.intro .pic svg'), i = b.querySelector('image'), r = b.getBoundingClientRect(); if (l === 'studio') soll('studio: Zeichnung statt Bogen', [!i, b.childElementCount > 0], [true, true]); else soll(l + ': Zuschnitt am Bild', /^inset\(/.test(getComputedStyle(i).clipPath), true); stimmt(l + ': Bild ist sichtbar und kleiner als die halbe Bühne, Breite ' + Math.round(r.width), r.width > 60 && r.width < innerWidth * .5);
+    }
+    for (const id of Object.keys(SPB)) if (!/18$/.test(id)) stimmt('studio: Zeichnung für ' + id, !!BILD[id] || !SPIELE.some(s => s.id === id && s.nur !== 'heiss'));
+    setzeLook('pixel'); for (const id of [...Object.keys(SPB), 'krone']) { const t = document.createElement('template'); t.innerHTML = id === 'krone' ? symB(id) : pic(id); const i = t.content.querySelector('image'), q = (i.style.clipPath.match(/[\d.]+px/g) || []).map(parseFloat), z = [q[0], q[1] ?? q[0], q[2] ?? q[0], q[3] ?? q[1] ?? q[0]], B = +i.getAttribute('width'), H = +i.getAttribute('height'); soll(id + ': genau ein Feld bleibt', [Math.round(B - z[1] - z[3]), Math.round(H - z[0] - z[2])], [120, 120]); }
+    setzeLook('studio');
+  },
+  // Heller Text vor bewegtem Weiss ist unlesbar. Im normalen Look dürfen die Ringe Ton in Ton wandern, solange der Text auf beiden Tönen gut lesbar ist und bei einer Frage alles steht
+  async hintergrund_still() {
+    const hell = f => { const c = document.createElement('canvas').getContext('2d'); c.fillStyle = f; c.fillRect(0, 0, 1, 1); const [r, g, b] = [...c.getImageData(0, 0, 1, 1).data].map(v => (v /= 255) <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4); return .2126 * r + .7152 * g + .0722 * b; };
+    const kontrast = (a, b) => { const [x, y] = [hell(a), hell(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); }, laufen = () => document.getAnimations().filter(a => a.effect.target?.id === 'rings' && a.playState === 'running').length;
+    neueShow(3); for (const l of ['pixel', 'schnitt']) { setzeLook(l); buehne('<h1>Test</h1>'); await ms(120); soll(l + ': bewegt sich hinter dem Text', laufen(), 0); }
+    setzeLook('studio'); for (const g of ['orange', 'petrol', 'pink', 'gelb', 'beere', 'nacht']) { buehne('<h1>Test</h1>', g); await ms(30); const s = getComputedStyle(document.body), v = n => s.getPropertyValue(n).trim(), k = Math.min(kontrast(v('--t'), v('--g')), kontrast(v('--t'), v('--g2'))); stimmt(`studio ${g}: Text lesbar auf beiden Tönen, Kontrast ${k.toFixed(1)}`, k >= 4.5); }
+    buehne('<div class="card"><p class="q">Frage?</p></div>', 'beere'); await ms(120); soll('studio: bei einer Frage steht der Hintergrund', laufen(), 0);
+    stimmt('Kein Schnee hinter dem Text', !$('#schnee')); konfetti(40); await ms(60); soll('Konfetti liegt hinten', getComputedStyle($('#conf')).zIndex, '-1');
   },
   async finale_banane() {
     neueShow(3, { ev: .45, items: 0 }, 'normal'); G.teams.forEach((t, i) => t.p = [2000, 1000, 0][i]);
-    const p = [await handy(0), await handy(1), await handy(2)], felder = () => [...document.querySelectorAll('.treppe>i')].map(e => e.querySelector('u')?.textContent || '');
+    const p = [await handy(0), await handy(1), await handy(2)], lage = n => { const u = document.createElement('u'); u.innerHTML = sy(n); return u.firstChild.style.backgroundPosition; }, felder = () => [...document.querySelectorAll('.treppe>i')].map(e => { const s = e.querySelector('u vr-s'); return s ? ['banane', 'rakete', 'geschenk'].find(n => lage(n) === s.style.backgroundPosition) || 'unbekannt' : ''; });
     krone().catch(e => fehler.push(String(e.stack || e)));
     speed = 6; await drueck('Los gehts', 20);
-    const f0 = felder(); soll('Zu Beginn zwei Bananen nebeneinander', [f0.filter(x => x === '🍌').length, f0[f0.indexOf('🍌') + 1]], [2, '🍌']); soll('Raketen', f0.filter(x => x === '🚀').length, 2);
+    const f0 = felder(); soll('Zu Beginn zwei Bananen nebeneinander', [f0.filter(x => x === 'banane').length, f0[f0.indexOf('banane') + 1]], [2, 'banane']); soll('Raketen', f0.filter(x => x === 'rakete').length, 2);
     for (const h of p) { await h.art('liste'); h.s({ t: 'liste', k: h.z.feld.k, v: 0 }); }
     await p[0].art('abcd', 15); for (const h of p) h.s({ t: 'abcd', k: h.z.feld.k, v: (H.richtig + 1) % 4 });
     await drueck('Nächste Runde', 20); speed = 1;
@@ -185,10 +204,10 @@ const REGELN = {
     soll('Die anderen schauen zu', [p[0].z.feld.art, p[1].z.feld.art], ['schau', 'schau']);
     const k = +/\d+/.exec(g.l[0].t)[0]; stimmt('Das Feld ist schon belegt', !felder()[k]);
     p[2].s({ t: 'liste', k: g.k, v: 0 }); await p[2].art('liste'); await ms(300);
-    soll('Die Banane liegt', felder()[k], '🍌');
+    soll('Die Banane liegt', felder()[k], 'banane');
   },
   async finale_duell() {
-    neueShow(3, { ev: 0, hilfe: 0 }, 'normal'); const p = [await handy(0), await handy(1), await handy(2)], stufe = i => Math.round(parseFloat(/calc\(([\d.]+)%/.exec($(`.kf[data-i="${i}"]`).style.left)[1]) / 100 * 17 - .5);
+    neueShow(3, { ev: 0, hilfe: 0 }, 'normal'); G.teams.forEach((t, i) => t.p = [3000, 1000, 0][i]); const p = [await handy(0), await handy(1), await handy(2)], stufe = i => Math.round(parseFloat(/calc\(([\d.]+)%/.exec($(`.kf[data-i="${i}"]`).style.left)[1]) / 100 * 13 - .5);
     krone().catch(e => fehler.push(String(e.stack || e))); speed = 8; await drueck('Los gehts', 20);
     for (let r = 0; r < 2; r++) { for (const h of p) { await bis(() => h.z.feld.art === 'liste'); h.s({ t: 'liste', k: h.z.feld.k, v: 0 }); } await bis(() => p.every(h => h.z.feld.art === 'abcd'), 15); for (const h of p) h.s({ t: 'abcd', k: h.z.feld.k, v: (H.richtig + 1) % h.z.feld.l.length }); await drueck('Nächste Runde', 20); }
     speed = 1; await p[0].art('buzz', 15); const vor = [0, 1, 2].map(stufe);
@@ -196,7 +215,7 @@ const REGELN = {
     await p[1].art('buzz'); p[1].s({ t: 'b' }); await p[1].art('laut'); p[1].s({ t: 'laut', v: 'gesagt' }); await bis(() => p[1].z.feld.s === 2); p[1].s({ t: 'laut', v: 'ja' });
     await drueck('Nächste Runde', 15);
     soll('falsch zwei runter, richtig drei hoch, sonst nichts', [0, 1, 2].map(i => stufe(i) - vor[i]), [-2, 3, 0]);
-    soll('Punkte bleiben im Finale gleich', punkteJetzt(), [0, 0, 0]);
+    soll('Punkte bleiben im Finale gleich', punkteJetzt(), [3000, 1000, 0]);
   },
   async reihenfolge() {
     neueShow(3); const p = [await handy(0), await handy(1)];
@@ -232,10 +251,10 @@ const REGELN = {
   async falltuer() {
     neueShow(2); const p = [await handy(0), await handy(1)];
     await start('fall'); const g = await p[0].art('verteil');
-    soll('Zuerst zwei Türen, höchstens sechs', [g.l.length, g.mx], [2, 6]);
-    p[0].s({ t: 'vert', k: g.k, v: [10, 0], ab: 1 }); await ms(200); soll('Zehn auf einer Tür', p[0].z.feld.v, [0, 0]);
-    const c = H.spiel.richtig, v = c ? [4, 6] : [6, 4]; p[0].s({ t: 'vert', k: g.k, v, ab: 1 }); p[1].s({ t: 'vert', k: g.k, v: [...v].reverse(), ab: 1 });
-    await schnell(() => knopf('Weiter')); soll('20 Punkte pro Jeton, jede Runde', punkteJetzt(), [120, 80]);
+    soll('Zuerst zwei Türen', g.l.length, 2);
+    p[0].s({ t: 'vert', k: g.k, v: [11, 0], ab: 1 }); await ms(200); soll('Mehr Jetons als man hat', p[0].z.feld.v, [0, 0]);
+    const c = H.spiel.richtig, v = c ? [0, 10] : [10, 0]; p[0].s({ t: 'vert', k: g.k, v, ab: 1 }); p[1].s({ t: 'vert', k: g.k, v: [...v].reverse(), ab: 1 });
+    await schnell(() => knopf('Weiter')); soll('20 Punkte pro Jeton, alle auf einer Tür', punkteJetzt(), [200, 0]);
   },
   async bust_zuerst_schaetzen() {
     neueShow(2); const p = [await handy(0), await handy(1)];
@@ -251,9 +270,45 @@ const REGELN = {
     await start('bombe'); await drueck('Zünden'); await bis(() => p.some(h => h.z.feld.art === 'buzz'));
     const d = p.findIndex(h => h.z.feld.art === 'buzz'), z = i => p[(d + i) % 4]; await ms(500);
     z(0).s({ t: 'b' }); await bis(() => z(1).z.feld.art === 'buzz');
-    soll('Ablehnen dürfen nur Unbeteiligte', [0, 1, 2, 3].map(i => !!z(i).z.feld.nb), [false, false, true, true]);
-    z(2).s({ t: 'nein' }); await ms(200); stimmt('Eine Stimme von zwei reicht schon', z(1).z.feld.art === 'buzz');
-    z(3).s({ t: 'nein' }); stimmt('Bombe geht nicht zurück', !!await bis(() => z(0).z.feld.art === 'buzz', 2));
+    soll('Einspruch dürfen alle ausser dem Team, das geworfen hat', [0, 1, 2, 3].map(i => !!z(i).z.feld.nb), [false, true, true, true]);
+    z(1).s({ t: 'nein' }); stimmt('Ein Einspruch bringt die Bombe nicht zurück', !!await bis(() => z(0).z.feld.art === 'buzz', 2));
+    await ms(500); z(0).s({ t: 'b' }); await bis(() => z(1).z.feld.nb); z(1).s({ t: 'nein' }); await bis(() => z(0).z.feld.art === 'buzz', 2);
+    await ms(500); z(0).s({ t: 'b' }); await bis(() => z(2).z.feld.nb); soll('Nach zwei Einsprüchen ist für dieses Team Schluss', [1, 2, 3].map(i => !!z(i).z.feld.nb), [false, true, true]);
+  },
+  async bombe_viele_teams() {
+    neueShow(5); const p = []; for (const i of [0, 1, 2, 3, 4]) p.push(await handy(i));
+    await start('bombe'); await drueck('Zünden'); await bis(() => p.some(h => h.z.feld.art === 'buzz'));
+    const d = p.findIndex(h => h.z.feld.art === 'buzz'), z = i => p[(d + i) % 5]; await ms(500);
+    z(0).s({ t: 'b' }); await bis(() => z(2).z.feld.nb); z(2).s({ t: 'nein' }); await bis(() => /1 von 2/.test(z(2).z.feld.nb)); stimmt('Bei fünf Teams reicht schon ein Einspruch', z(1).z.feld.art === 'buzz');
+    z(3).s({ t: 'nein' }); stimmt('Zwei Einsprüche bringen die Bombe nicht zurück', !!await bis(() => z(0).z.feld.art === 'buzz', 2));
+  },
+  // Der Knopf bleibt zwischen den Schlägen da, und blindes Hämmern bringt nichts
+  async maulwurf_knopf_bleibt() {
+    neueShow(2); const p = [await handy(0), await handy(1)], arten = new Set(); buehne(''); let zu = false;
+    mini.maulwurf.f().then(() => zu = true, e => e === ABBR || fehler.push(String(e.stack || e))); await drueck('Bereit'); await p[0].art('buzz');
+    const iv = setInterval(() => { if (!zu) arten.add(p[0].z.feld.art); p[0].s({ t: 'b' }); }, 60), weiss = setInterval(() => { const o = $('.loch .hoch'); if (o && !o.classList.contains('weg') && o.innerHTML === mw) p[1].s({ t: 'b' }); }, 30), mw = (() => { const t = document.createElement('div'); t.innerHTML = `<span>${pic('mi_maulwurf')}</span>`; return t.firstChild.innerHTML; })();
+    await ms(9000); clearInterval(iv); clearInterval(weiss); soll('Der Knopf ist immer da', [...arten], ['buzz']);
+    const s = [0, 1].map(i => +$('.pv', $(`[data-p="${i}"]`)).textContent.replace('−', '-').split(': ')[1] || 0); stimmt(`Wer hämmert, liegt vorne: ${s}`, s[0] < s[1]);
+    abbruch(); DR.clear();
+  },
+  async letztes_spiel_ohne_rad() {
+    neueShow(2); G.modi = ['blitz', 'echt']; const lauf = () => { studio().catch(e => { if (e !== ABBR) fehler.push(String(e)); }); return ms(300); };
+    await lauf(); stimmt('Bei zwei Spielen fehlt das Rad', !!$('#rad')); abbruch(); await ms(100);
+    G.fertig = ['blitz']; await lauf(); stimmt('Beim letzten Spiel dreht noch das Rad', !$('#rad') && !$('[data-w=rad]')); stimmt('Das letzte Spiel steht nicht da', $('#stage .gleich h2').textContent === sp('echt').n && $('[data-w=echt]')); abbruch();
+  },
+  async finale_start_und_thema() {
+    neueShow(3, { ev: 0, hilfe: 0 }, 'normal'); G.teams.forEach((t, i) => t.p = [4000, 2000, 0][i]); const p = [await handy(0), await handy(1), await handy(2)];
+    krone().catch(e => fehler.push(String(e.stack || e))); speed = 8; await drueck('Los gehts', 20); await p[0].art('liste');
+    const n = $$('.treppe>i').length - 1, st = [0, 1, 2].map(i => Math.round(parseFloat(/calc\(([\d.]+)%/.exec($(`.kf[data-i="${i}"]`).style.left)[1]) / 100 * (n + 1) - .5));
+    stimmt(`Alle starten im untersten Drittel: ${st} von ${n}`, st[0] > st[2] && st[2] === 1 && st[0] <= n / 3);
+    const th = /^Thema (.+), (mittel|schwer)\./.exec(p[0].z.feld.q); stimmt('Das Thema steht beim Setzen auf dem Handy: ' + p[0].z.feld.q, !!th);
+    for (const h of p) h.s({ t: 'liste', k: h.z.feld.k, v: 0 }); await p[0].art('abcd', 15); soll('Die Frage passt zum Thema', $('#kp2 .cat').textContent, th?.[1]);
+  },
+  async musik_aus() {
+    neueShow(2); G.phase = 'show'; const an = Ton.m; if (!Ton.m) $('#bMus').click();
+    setze('laut', 0); soll('Aus in den Einstellungen', [Ton.m, opt('laut'), $('#bMus').getAttribute('aria-pressed')], [false, 0, 'false']);
+    setze('laut', .1); soll('Leise schaltet wieder ein', [Ton.m, opt('laut')], [true, .1]); $('#bMus').click(); soll('Knopf oben und Einstellung stimmen überein', opt('laut'), 0);
+    setze('laut', .2); if (Ton.m !== an) $('#bMus').click();
   },
   async wer_von_euch() {
     neueShow(3); const p = [await handy(0, 'A1'), await handy(0, 'A2'), await handy(0, 'A3'), await handy(1, 'B1'), await handy(2, 'C1')];
@@ -331,7 +386,7 @@ const REGELN = {
   }
 };
 // Niemand tut etwas: Läuft jede Eingabe von allein ab?
-for (const id of ['euch', 'flunker', 'fall', 'bust', 'tempo', 'kuh', 'wand']) REGELN['uhr_' + id] = async () => {
+for (const id of ['euch', 'flunker', 'fall', 'bust', 'tempo', 'pferde', 'wand']) REGELN['uhr_' + id] = async () => {
   neueShow(3); let fertig = false; spielen(id).then(() => fertig = true, e => fehler.push(String(e.stack || e))); speed = id === 'wand' ? 24 : 14;
   const iv = setInterval(() => (knopf('Los gehts') || knopf('Weiter') || knopf('Fertig') || knopf('Nächste') || knopf('Antworten zeigen') || knopf('Zeig die Frage') || knopf('Zurück ins Studio'))?.click(), 80);
   const ok = await bis(() => fertig, 36); clearInterval(iv); speed = 1; stimmt(`Bleibt stehen bei «${$('#where').textContent}», Knöpfe: ${$('#ctl').textContent}`, ok);

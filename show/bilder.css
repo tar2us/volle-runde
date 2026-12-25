@@ -1,0 +1,13 @@
+/* Bewegung in den Spielbildern des normalen Looks. Nur transform und opacity.
+   Gemeinsame Klassen, einstellbar im Element: --d Dauer, --v Verzögerung, --w Winkel oder Weg. Drehpunkt mit transform-origin im Element */
+.bild{overflow:visible}.bild [class^="a-"],.bild [class*=" a-"]{transform-box:fill-box;transform-origin:50% 50%;animation:var(--n) var(--d,2s) var(--e,ease-in-out) var(--v,0s) infinite}
+.bild .a-dreh{--n:a-dreh;--e:linear;--d:8s}.bild .a-schwing{--n:a-schwing;animation-direction:alternate;--d:1s;--w:8deg}.bild .a-puls{--n:a-puls;--d:1.4s}.bild .a-hupf{--n:a-hupf;--d:1.2s;--w:-8px}
+.bild .a-schweb{--n:a-schweb;animation-direction:alternate;--d:1.8s;--w:-4px}.bild .a-wackel{--n:a-wackel;--d:2.4s;--w:7deg}.bild .a-blink{--n:a-blink;--d:1.2s;--e:steps(1)}.bild .a-funkel{--n:a-funkel;--d:1.8s}
+.bild .a-zieh{--n:a-zieh;animation-direction:alternate;--d:1.6s;--w:6px}.bild .a-zwinker{--n:a-zwinker;--d:3.6s}
+@keyframes a-dreh{to{transform:rotate(1turn)}}@keyframes a-schwing{from{transform:rotate(calc(var(--w)*-1))}to{transform:rotate(var(--w))}}@keyframes a-puls{0%,100%{transform:none}50%{transform:scale(1.09)}}
+@keyframes a-hupf{0%,46%,100%{transform:none}12%{transform:scale(1.08,.9)}28%{transform:translateY(var(--w)) scale(.96,1.05)}}@keyframes a-schweb{to{transform:translateY(var(--w))}}
+@keyframes a-wackel{0%,58%,100%{transform:none}64%,76%,88%{transform:rotate(var(--w))}70%,82%,94%{transform:rotate(calc(var(--w)*-1))}}@keyframes a-blink{50%{opacity:0}}
+@keyframes a-funkel{0%,100%{transform:scale(0) rotate(-40deg)}45%{transform:scale(1.1)}60%{transform:scale(1) rotate(12deg)}}@keyframes a-zieh{to{transform:translateX(var(--w))}}@keyframes a-zwinker{0%,90%,100%{transform:none}95%{transform:scaleY(.08)}}
+.spar .bild *{animation:none!important}
+/* Das Bild hat seinen eigenen Gag, darum wiegt es nicht noch als Ganzes */
+.intro .pic .bild,.gleich .bild{animation:none}

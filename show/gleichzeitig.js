@@ -33,7 +33,7 @@ async function reihe(){
   el?.remove();$('.bereit')?.remove();
   // Auflösung: Karte für Karte an ihren Platz
   Ton.musik('spannung');const L=$('.rhe');L.classList.add('loest');await sleep(500);
-  for(let q=0;q<5;q++){const li=$(`[data-x="${q}"]`,L);L.insertBefore(li,L.children[q]);$('small',li).textContent=f.items[q].v;li.classList.add('ri');S.tock();await sleep(650)}
+  for(let q=0;q<5;q++){const li=$(`[data-x="${q}"]`,L);umziehen($$('li',L),()=>L.insertBefore(li,L.children[q]));$('small',li).textContent=f.items[q].v;li.classList.add('ri');S.tock();await sleep(650)}
   Ton.musik(null);S.auf();const loes=wort([0,1,2,3,4]),feh=ord.map(vertauscht);
   add(`<div class="est eng">${G.teams.map((t,i)=>`<div class="te ${da[i]&&!feh[i]?'win':''}" ${st(i)} data-i="${i}">${av(i,da[i]&&feh[i]<2?'yes':'ok')}<b>${esc(t.n)}</b><p class="rhw">${da[i]?[...wort(ord[i])].map((c,j)=>`<i class="${c===loes[j]?'ok':''}">${c}</i>`).join(''):'–'}</p><span class="les">${!da[i]?'nichts sortiert':feh[i]?`${feh[i]} vertauscht: +${num(mitJ(i,reihePunkte(feh[i])))}`:`Perfekt: +${num(mitJ(i,300))}`}</span></div>`).join('')}</div>`);
   let gut=0;alle(i=>{if(!da[i])return;const p=reihePunkte(feh[i]);if(feh[i]<2){gut++;stat(i,'ok')}punkte(i,p,{still:1})});

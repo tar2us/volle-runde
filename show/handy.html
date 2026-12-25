@@ -8,22 +8,26 @@
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="schrift.css">
 <link rel="stylesheet" href="telefon.css">
+<link rel="stylesheet" href="looks.css">
+<link rel="stylesheet" href="handy.css">
 </head>
-<body>
+<body class="fon l-studio">
 <header id="kopf" hidden><span id="bild"></span><span class="na"><b id="na"></b><span id="pu"></span></span><button id="beutel" hidden aria-label="Items"></button><button id="menu" aria-expanded="false">Menü</button></header>
 <div id="stopp" hidden role="status"></div>
 <div id="fluchb" hidden role="status"></div>
-<div id="knapp" hidden role="status">⏰ Noch zehn Sekunden!</div>
+<div id="knapp" hidden role="status"></div>
 <main id="m"><p class="gross">Verbinde …</p></main>
 <section id="regie" hidden aria-label="Regie des Game Masters"></section>
 <section id="fern" hidden aria-label="Schnelle Knöpfe des Game Masters"></section>
-<nav id="tabs" hidden><button data-tab="spiel">🎮 Mitspielen</button><button data-tab="regie">🎛️ Regie</button></nav>
+<nav id="tabs" hidden><button data-tab="spiel" data-sy="gamepad">Mitspielen</button><button data-tab="regie" data-sy="regler">Regie</button></nav>
 <div id="weg" hidden role="alert"><div><p class="gross">Verbindung verloren</p><p>Ich versuche es weiter. Seid ihr im richtigen WLAN, und läuft die Show auf dem PC noch?</p></div></div>
 <div id="tasche" hidden role="dialog" aria-modal="true" aria-label="Items"></div>
 <div id="figed" hidden role="dialog" aria-modal="true" aria-label="Figur basteln"></div>
 <div id="fx" hidden></div>
 <div id="mn" hidden role="dialog" aria-modal="true" aria-label="Menü"></div>
 <script src="nosleep.js"></script>
+<script src="plaetze.js"></script>
+<script src="symbole.js"></script>
 <script src="vorgaben.js"></script>
 <script src="fragen/themen.js"></script>
 <script src="figuren.js"></script>

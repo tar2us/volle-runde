@@ -14,7 +14,7 @@ Das schwarze Fenster muss während der Show offen bleiben.
 
 ZUM ERSTEN MAL HIER?
 - Auf der Startseite «Zum ersten Mal hier?» anklicken, Teams anlegen, Handys
-  verbinden und dann «Einführung» wählen. Heidi, die Kuh, zeigt euch in etwa
+  verbinden und dann «Einführung» wählen. Das Maskottchen zeigt euch in etwa
   zehn Minuten alles Wichtige: antworten, buzzern, zeichnen, Joker, Items,
   Überraschungen und das Finale.
 - Ihr macht dabei alles gleich selbst, und nichts davon zählt. Es geht von
@@ -66,10 +66,11 @@ SO LÄUFT DER ABEND
   zu tun, wartet der Angriff auf die nächste Aufgabe.
 - Überraschungen können vor einem Spiel auftauchen. Liegt ein Team weit
   zurück, kommen eher solche, die den Abstand verkleinern.
-- Im Studio dreht ihr das Rad oder tippt ein Spiel direkt an.
+- Im Studio dreht ihr das Rad oder tippt ein Spiel direkt an. Ist nur noch
+  ein Spiel übrig, startet ihr es ohne Rad.
 - Finale «Kampf um die Krone»: Eure Punkte geben Vorsprung auf der Treppe.
-  Vor jeder Frage riskiert ihr eine, zwei oder drei Stufen. Falsch kostet
-  keine, eine oder drei. Auf der Treppe liegen Bananen und Raketen. Sie
+  Ihr seht zuerst nur das Thema und riskiert eine, zwei oder drei Stufen.
+  Die Fragen sind schwer, und falsch kostet keine, eine oder drei. Auf der Treppe liegen Bananen und Raketen. Sie
   zählen, wenn ihr darauf landet, drüberspringen geht. Das hinterste Team
   legt vor jeder Runde eine Banane. Beim gestörten Bild wird gebuzzert.
   Wer oben steht, bekommt die Kronenfrage, und die entscheidet den Abend.
@@ -104,7 +105,7 @@ DIE NEUEN SPIELE
   holt mehr.
 - Reihenfolge: Alle sortieren gleichzeitig dieselben fünf Karten.
 - Falltür: Jetons auf Antworten verteilen, falsche Klappen gehen auf. Was
-  übrig bleibt, zahlt jede Runde aus.
+  übrig bleibt, zahlt jede Runde aus. Wer sich sicher ist, setzt alle auf eine.
 - Flunkerrunde: Lügen erfinden und die Wahrheit finden.
 - Krakelmeister: Auf dem Handy zeichnen, am Fernseher raten. Mit Radierer.
 - Stille Post: zeichnen, beschreiben, zeichnen. Braucht drei Teams mit Handy.
@@ -113,20 +114,26 @@ DIE NEUEN SPIELE
 - Wer von euch? Haben alle Teams Handys, stimmt jede Person geheim ab. Sonst
   wählt jedes Team, in welchem Team die gesuchte Person sitzt.
 - Tickende Bombe: Wort sagen, buzzern, weitergeben. Passt ein Wort nicht,
-  lehnen es die Unbeteiligten am Handy ab.
+  drückt am Handy auf «Wort zählt nicht!», und die Bombe fliegt zurück.
 - Topliste: Alle füllen gleichzeitig ihre eigene Liste. Was nur ihr findet,
   zählt doppelt.
 - Bühne frei: Eine Person spielt vor, alle anderen Teams buzzern.
-- Das grosse Kuhrennen: wetten, dann die eigene Kuh anfeuern.
+- Das grosse Pferderennen: wetten, dann das eigene Pferd anfeuern.
 - Flaggen-Alarm und Logo-Alarm: zerlegt und grau, wird langsam klar.
 - Bildstörung: echte Fotos, verpixelt, verdreht oder viel zu nah.
 - Bildersalat: Fotos, Logos, Flaggen und Emojis, immer doppelt gestört.
 - Arena: neu mit Flatterhuhn, Jeton-Sumo und Schneeballhagel.
 - Spielhölle: sieben neue Minispiele, vom Tresorknacker bis zum Farbecho.
 
+ANDERES AUSSEHEN
+- Oben am Fernseher auf «Look» klicken: Normal, Pixel oder Scherenschnitt.
+  Der Game Master wechselt am Handy unter «Ton und Look». Das geht jederzeit,
+  Punkte und Fragen bleiben.
+- Nur Fragen über Games? Bei den Spielen «Gaming-Abend» wählen.
+
 ES RUCKELT?
 - Die Show merkt meist selbst, wenn der PC nicht nachkommt, und hält dann
-  Hintergrund und Schnee still.
+  Hintergrund still.
 - Von Hand: «Neue Show», «Stimmung», «Alles einzeln einstellen», «Bild und
   Ton»: Dort die Effekte auf «Sparsam» stellen. Das geht auch in der Regie am
   Handy und gilt für diesen PC, bis ihr es wieder ändert.
@@ -147,8 +154,9 @@ PROBLEME MIT DEM TON?
 SCHALTER OBEN RECHTS
 - «Stimme»: Eine Computerstimme liest die Fragen vor. Sie braucht eine
   deutsche Stimme auf dem PC. Zu Beginn ist sie aus.
-- «Musik» und «Ton» lassen sich einzeln ausschalten.
-- Auf dem Handy könnt ihr zwischendurch Emojis auf den Fernseher schicken.
+- «Musik» und «Ton» lassen sich einzeln ausschalten. Läuft trotzdem Musik,
+  ist die Show noch in einem zweiten Fenster oder Tab offen.
+- Auf dem Handy könnt ihr zwischendurch Reaktionen auf den Fernseher schicken.
 
 EINMALIG
 - Nur beim Quellcode wird Python gebraucht (gratis). Fehlt es, sagt euch das Startfenster,
@@ -187,4 +195,5 @@ GUT ZU WISSEN
 
 Die Fotos stammen von Wikimedia Commons, siehe Bildnachweis.txt.
 Enthaltene freie Software: qrcode-generator (Kazuhiko Arase, MIT),
-NoSleep.js (Rich Tibbett, MIT). Schriften unter der SIL Open Font License.
+NoSleep.js (Rich Tibbett, MIT). Schriften unter der SIL Open Font License:
+Bagel Fat One, Figtree, Abril Fatface, Jersey 10, Londrina Solid, Josefin Sans.
