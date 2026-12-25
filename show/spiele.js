@@ -5,7 +5,7 @@ const alle=f=>G.teams.forEach((_,i)=>f(i));
 let schlussNach=false;const zaehl=(i,n)=>{if(schlussNach&&i>1)throw ABBR;wo(`${aktuell.n}, Runde ${i} von ${n}`)};
 let aktuell={n:''};
 // Bild zu einem Spiel aus dem Bogen des Looks. Minispiele nehmen ein Symbol
-const PICS={mi_stopp:'uhr',mi_reflex:'blitz',mi_wolke:'glanz',mi_sturm:'hand',mi_farbe:'palette',mi_ballon:'knaller',mi_takt:'note',mi_einundzwanzig:'karte',mi_merk:'hirn'};
+const PICS={mi_stopp:'uhr',mi_reflex:'blitz',mi_wolke:'frage',mi_sturm:'hand',mi_farbe:'palette',mi_ballon:'knaller',mi_takt:'note',mi_einundzwanzig:'karte',mi_merk:'hirn'};
 const lookJetzt=()=>heiss?'club':look,held=()=>HELD[lookJetzt()],heldBild=()=>lookJetzt()==='studio'?heldLebt():`<svg viewBox="0 0 264 306" aria-hidden="true" data-held><image href="looks/${lookJetzt()}-maskottchen.webp" width="264" height="306"/></svg>`;
 // Ein Symbol gross, als Bild zum Skalieren
 const symB=y=>pic(y,y);
@@ -29,7 +29,7 @@ async function bust(){const n=N(2,4,6),fr=zieh('bust',n);for(let r=0;r<n;r++){co
 
 /* 2 Die Wand */
 async function wand(){const k=N(3,4,4),cats=zieh('wand',k),weg=new Set(),rows=N(4,4,5);const dj=`${Math.random()*k|0}-${1+(Math.random()*(rows-1)|0)}`;let d=Math.random()*G.teams.length|0,ges=k*rows;
- while(weg.size<ges){Ton.musik('lounge');wo(`${sp('wand').n}, noch ${ges-weg.size} Felder`);buehne(`<h3>${esc(G.teams[d].n)} ${hDa(d)?'wählt am Handy':'wählt'} ein Feld</h3><div class="wand" style="--n:${k}">${cats.map(c=>`<div class="c"><span>${esc(c.cat)}<small>${esc(c.hint)}</small></span></div>`).join('')}${Array.from({length:rows},(_,r)=>cats.map((c,x)=>`<button data-f="${x}-${r}" ${weg.has(x+'-'+r)?'disabled':''} aria-label="${esc(c.cat)}, ${c.qs[r].p/2} Punkte">${c.qs[r].p/2}</button>`).join('')).join('')}</div>`,'petrol');dran(d);
+ while(weg.size<ges){Ton.musik('lounge');wo(`${sp('wand').n}, noch ${ges-weg.size} Felder`);buehne(`<h3>${esc(G.teams[d].n)} ${hDa(d)?'wählt am Handy':'wählt'} ein Feld</h3><div class="wand" style="--n:${k}">${cats.map(c=>`<div class="c" style="--i:${cats.indexOf(c)}"><span>${esc(c.cat)}<small>${esc(c.hint)}</small></span></div>`).join('')}${Array.from({length:rows},(_,r)=>cats.map((c,x)=>`<button data-f="${x}-${r}" style="--i:${x+r+1}" ${weg.has(x+'-'+r)?'disabled':''} aria-label="${esc(c.cat)}, ${c.qs[r].p/2} Punkte">${c.qs[r].p/2}</button>`).join('')).join('')}</div>`,'petrol');dran(d);
  const f=await P((res,off)=>{$('.wand').onclick=e=>{const b=e.target.closest('[data-f]');if(b&&!b.disabled)res(b.dataset.f)};/* Wer sich nicht entscheidet, bekommt irgendein Feld */const u=uhr(20,()=>res(mix($$('.wand [data-f]:enabled'))[0]?.dataset.f||'ende'));off(()=>u.weg());const c=$('#ctl');c.innerHTML=`<button class="b">${tx('Wand','Samtwand','Questlog')} beenden</button>`;c.firstChild.onclick=()=>res('ende');off(()=>c.innerHTML='')});if(f==='ende')break;weg.add(f);dran(-1);const[x,r]=f.split('-').map(Number),q=cats[x].qs[r];let p=q.p/2;S.wusch();
  if(f===dj){boden('gelb');buehne(`<div class="intro"><div class="pic">${pic('bust')}</div><div><h2>Doppel-Jeton!</h2><ul><li>Dieses Feld zählt doppelt.</li><li>Wer zuerst buzzert, darf antworten.</li></ul></div></div>`);S.fanfare();await weiter('Zeig die Frage');p*=2}
  Ton.musik('denk');buehne(`<div class="card"><p class="cat">${esc(cats[x].cat)}, ${num(p)} Punkte</p><p class="q">${esc(q.q)}</p></div>`,'petrol');const s=await raten({sek:25,wert:()=>p,ans:q.a,musik:'denk'});d=s?s.t:(d+1)%G.teams.length}}
