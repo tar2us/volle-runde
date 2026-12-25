@@ -85,7 +85,7 @@ async function stAntwort(){
  spricht('Los, eine ganz schwere Frage:');
  const gut=await uebFrage({q:'Was trägt eine Königin auf dem Kopf?',o:['Einen Kochtopf','Eine Krone','Ein Huhn','Kein Kommentar'],c:1},25);
  S.muenze();await sleep(700);
- blase(`${gut.length===G.teams.length?'Alle richtig! Ich bin gerührt.':gut.length?`Richtig: <b>${namen(gut)}</b>.`:'Niemand? Autsch. Das üben wir nochmals.'} Habt ihr das <b>3, 2, 1</b> gesehen? Sobald alle geantwortet haben, geht es von allein weiter.`,'zwinkern');
+ blase(`${gut.length===G.teams.length?'Alle richtig! Ich bin gerührt.':gut.length?`Richtig: <b>${namen(gut)}</b>.`:'Niemand? Autsch. Das üben wir nochmals.'} Habt ihr das <b>3, 2, 1</b> gesehen? Sobald alle geantwortet haben, geht es von allein weiter.`,gut.length?'zwinkern':'');
  await verstanden('Haben alle geantwortet, zählt es 3, 2, 1. Niemand muss etwas drücken.')}
 
 /* 3 Buzzern: Das schnellste Team antwortet absichtlich falsch. Nur so sieht man, was dann passiert */

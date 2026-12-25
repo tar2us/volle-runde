@@ -5,8 +5,8 @@
 const BARON=(()=>{
 const D='#2b0f1e',ROT='#e4264f',HAUT='#ec5876',GLAS='#ff9fb8',W='#fff7ea',G='#ffc93c',GD='#ef9a1f',HUT1='#50263f',HUT2='#361627';
 const f=(d,c=D,x='')=>`<path d="${d}" fill="${c}"${x&&' '+x}/>`,s=(d,w,c=D,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"${x&&' '+x}/>`,o=(x,y,r,c=D)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`,el=(x,y,a,b,c=D)=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${c}"/>`,ring=(x,y,r,w,c,a='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${c}" stroke-width="${w}"${a&&' '+a}/>`,g=(k,i,x='')=>`<g class="${k}"${x&&' '+x}>${i}</g>`;
-// Der Jeton: wie chip() in show.js, dazu ein Umriss mit dicker, sauberer Unterkante
-const jeton=f('M1.5 51a48.5 48.5 0 0 1 97 0v5.5a48.5 48.5 0 0 1-97 0z')+o(50,51,45,ROT)+ring(50,51,39.5,11,W,'stroke-dasharray="20.68 20.68" stroke-dashoffset="10.34"')+o(50,51,34,HAUT)+f('M89.1 28.7A45 45 0 0 1 14.4 78.5A46.5 46.5 0 0 0 89.1 28.7z',D,'opacity=".24"')+s('M10.6 48A40 40 0 0 1 16.5 30.5M11.8 58.5l-.3-1.6',4,'#fff');
+// Der Jeton: kreisrund und mit derselben Unterkante wie chip() in show.js, dazu nur ein feiner Umriss, weil er auf jedem Grund stehen muss
+const jeton=o(50,53.8,48.4)+o(50,51,48.4)+o(50,51,46.5,ROT)+ring(50,51,40.6,11.4,W,'stroke-dasharray="21.26 21.26" stroke-dashoffset="10.63"')+o(50,51,34.9,HAUT)+f('M90.9 28.8A46.5 46.5 0 0 1 14.8 81.4A48 48 0 0 0 90.9 28.8z',D,'opacity=".22"')+s('M9 48.5A41.5 41.5 0 0 1 15.4 29.5M10.2 59.5l-.4-1.7',4,'#fff');
 // Münder. «froh» ist die Ruhepose, die anderen kommen nur in Bewegung vor. a, e, o und zu sind die Laute beim Reden
 const zunge=(x,y,b)=>f(`M${x-b} ${y}Q${x-b*.4} ${y-b*.75} ${x} ${y-b*.35}Q${x+b*.5} ${y-b*.8} ${x+b} ${y-1}Q${x+b*.55} ${y+b*.55} ${x} ${y+b*.55}T${x-b} ${y}z`,'#ff6b81');
 const MUND={
@@ -36,7 +36,7 @@ const hut=f(K,D,`stroke="${D}" stroke-width="7" stroke-linejoin="round"`)+f(K,HU
  +f(KR,D,`stroke="${D}" stroke-width="7" stroke-linejoin="round"`)+f(KR,HUT1)+f('M50.5 0C43.5 10.5 23 16.5 0 16.5S-42.5 12 -50 3Q-24 10.5 0 10.5T50.5 0z',HUT2);
 // Ohne Angabe nur die Ruhepose, für das Symbol. Mit alles=true stecken alle Mienen darin, unsichtbar bis sie dran sind
 const satz=(k,S,r,alles)=>Object.entries(S).filter(([n])=>alles||n===r).map(([n,i])=>g(`${k}-${n}`,i,n===r?'':'opacity="0"')).join('');
-return alles=>g('b-alles',g('b-koerper',jeton+g('b-gesicht',g('b-mund',satz('m',MUND,'froh',alles))+g('b-al',satz('al',AL,'offen',alles))+g('b-ar',satz('ar',AR,'offen',alles)))+g('b-kette',kette)+g('b-pendel',(alles?g('b-lang',lang,'opacity="0"'):'')+g('b-mono',mono+(alles?g('b-glas',glas,'opacity="0"'):''))))+`<g transform="translate(47 13) rotate(-10)">${g('b-hut',hut)}</g>`)})();
+return alles=>g('b-alles',g('b-koerper',jeton+g('b-gesicht',g('b-mund',satz('m',MUND,'froh',alles))+g('b-al',satz('al',AL,'offen',alles))+g('b-ar',satz('ar',AR,'offen',alles)))+g('b-kette',kette)+g('b-pendel',(alles?g('b-lang',lang,'opacity="0"'):'')+g('b-mono',mono+(alles?g('b-glas',glas,'opacity="0"'):''))))+`<g transform="translate(47 10.5) rotate(-10)">${g('b-hut',hut)}</g>`)})();
 
 /* Mienen und Bewegungen. Jede Regung ist eine Liste von Spuren über die Dauer d:
    Teile bewegen sich mit [Zeit 0–1, x, y, Drehung, Breite, Höhe, Schwung bis zum nächsten Punkt],
@@ -46,18 +46,18 @@ const SCHW={a:'cubic-bezier(.15,.7,.35,1)',e:'cubic-bezier(.55,0,.9,.45)',s:'cub
 const REGUNG={
  // Hut lüften, dazu eine kleine Verbeugung
  gruss:{d:1600,alles:[[0,0,0,0,1,1,'a'],[.1,0,0,0,1.07,.9,'a'],[.22,0,-7,-3,.95,1.08,'e'],[.32,0,0,-7,1.03,.96],[.42,0,0,-7,1,1],[.6,0,0,-7,1,1,'e'],[.7,0,0,2,1.06,.92,'a'],[.82,0,0,0,.98,1.03],[1]],
-  hut:[[0,0,0,0,1,1,'a'],[.1,0,3,0,1.06,.92,'a'],[.27,17,-40,30,.98,1.06],[.36,16,-35,24],[.45,16,-37,29],[.57,15,-36,25,1,1,'e'],[.7,0,2,-4,1.1,.84,'a'],[.79,0,-6,2,.98,1.05,'e'],[.87,0,1,0,1.03,.95],[1]],
+  hut:[[0,0,0,0,1,1,'a'],[.1,0,3,0,1.06,.92,'a'],[.27,15,-33,28,.98,1.05],[.36,14,-29,22],[.45,14,-31,27],[.57,14,-30,23,1,1,'e'],[.7,0,2,-4,1.1,.84,'a'],[.79,0,-6,2,.98,1.05,'e'],[.87,0,1,0,1.03,.95],[1]],
   gesicht:[[0],[.22],[.34,-2,5],[.6,-2,5],[.72]],al:[[.2,.68,'lach']],ar:[[.2,.68,'lach']]},
  // Zwei Hüpfer, der Hut kommt jedes Mal zu spät
  froh:{d:1150,alles:[[0,0,0,0,1,1,'a'],[.12,0,0,0,1.12,.84,'a'],[.29,0,-28,-6,.93,1.1],[.33,0,-28,-5,.96,1.05,'e'],[.47,0,0,0,1.13,.83,'a'],[.63,0,-17,6,.96,1.06,'e'],[.78,0,0,0,1.08,.9,'a'],[.89,0,0,0,.98,1.03],[1]],
   hut:[[0,0,0,0,1,1,'a'],[.12,0,3,0,1.03,.94,'a'],[.29,0,-3,0,.98,1.06,'a'],[.4,3,-25,12,.98,1.05,'e'],[.53,0,3,-2,1.09,.84,'a'],[.63,0,-2,0,1,1,'a'],[.72,-2,-14,-9,1,1,'e'],[.84,0,2,0,1.06,.9,'a'],[1]],
   mund:[[.1,.86,'haha']],al:[[.1,.86,'lach']],ar:[[.1,.86,'lach']]},
  // Lachen: Kopf zurück, der ganze Jeton bebt
- lachen:{d:1500,alles:[[0,0,0,0,1,1,'a'],[.09,0,0,3,1.06,.9,'a'],[.18,0,-4,-8,.96,1.07],[.27,0,0,-6,1.05,.94],[.36,0,-3,-8,.97,1.05],[.45,0,0,-6,1.05,.94],[.54,0,-3,-7,.97,1.05],[.63,0,0,-5,1.04,.95],[.72,0,-2,-5,.98,1.03],[.82,0,0,-1,1.03,.97],[1]],
+ lachen:{d:1500,alles:[[0,0,0,0,1,1,'a'],[.09,0,0,3,1.06,.9,'a'],[.18,0,-4,-8,.96,1.07],[.27,0,0,-5,1.03,.97],[.36,0,-4,-8,.985,1.02],[.45,0,0,-5,1.03,.97],[.54,0,-4,-7,.985,1.02],[.63,0,0,-4,1.03,.97],[.72,0,-3,-5,.99,1.015],[.82,0,0,-1,1.03,.97],[1]],
   hut:[[0],[.09,0,2],[.2,0,-9,-5],[.29,0,1],[.38,0,-7,4],[.47,0,1],[.56,0,-6,-4],[.65,0,1],[.74,0,-4,2],[.84,0,1],[1]],
   mund:[[.07,.86,'haha']],al:[[.07,.86,'lach']],ar:[[.07,.86,'lach']]},
  // Enttäuscht: Luft raus, der Hut rutscht ins Gesicht, am Schluss ein tapferer Ruck
- weh:{d:2300,alles:[[0,0,0,0,1,1,'a'],[.08,0,-3,0,.97,1.05,'e'],[.2,0,0,0,1.1,.85,'a'],[.29,0,0,2,1.06,.91],[.45,0,0,3,1.07,.89],[.62,0,0,3,1.06,.91],[.78,0,0,3,1.08,.87,'a'],[.88,0,-4,0,.96,1.06,'e'],[.95,0,0,0,1.03,.97],[1]],
+ weh:{d:2300,alles:[[0,0,0,0,1,1,'a'],[.08,0,-3,0,.97,1.05,'e'],[.2,0,0,0,1.1,.85,'a'],[.29,0,0,2,1.02,.98],[.45,0,0,3,1.03,.97],[.62,0,0,3,1.02,.98],[.78,0,0,3,1.05,.93,'a'],[.88,0,-4,0,.96,1.06,'e'],[.95,0,0,0,1.03,.97],[1]],
   hut:[[0,0,0,0,1,1,'a'],[.1,0,-7,0,1,1.03,'e'],[.23,-1,4,-3,1.08,.88,'a'],[.34,-7,2,-9],[.78,-8,3,-11,1,1,'a'],[.88,0,-8,2,1,1,'e'],[.95,0,1,0,1.05,.92],[1]],
   gesicht:[[0],[.2,0,3],[.78,-1,4],[.88]],mund:[[.1,.84,'weh']],al:[[.12,.84,'weh']],ar:[[.12,.84,'weh']]},
  // Staunen: Der Hut fliegt hoch, das Monokel springt aus dem Auge, baumelt an der Kette und wird wieder hochgezogen
@@ -88,7 +88,7 @@ const schalter=(e,zeiten,d,sonst)=>{const k=[{offset:0,opacity:sonst,easing:'ste
 const miene=(b,k,l,d)=>{const m=b.querySelector(`.${KURZ[k]}-${RUHE[k]}`);if(m)schalter(m,l,d,1);for(const n of new Set(l.map(x=>x[2]))){const e=b.querySelector(`.${KURZ[k]}-${n}`);if(e)schalter(e,l.filter(x=>x[2]===n),d,0)}};
 const ruhig=()=>RUHIG.matches;
 // Ein Baron spielt eine Regung. Eine neue löst die alte sofort ab
-function spiel(b,n,ab=0){const R=REGUNG[n];if(!R||!b||ruhig()||!b.animate)return;for(const a of b._an||[])a.cancel();b._zu=performance.now()+R.d+ab;AB=ab;const vor=new Set(b.getAnimations({subtree:true}));
+function spiel(b,n,ab=0){const R=REGUNG[n];if(!R||!b||ruhig()||!b.animate)return;for(const a of b._an||[])a.cancel();b._zu=b._bis=performance.now()+R.d+ab;b._nr=(b._nr||0)+1;AB=ab;const vor=new Set(b.getAnimations({subtree:true}));
  for(const[k,l]of Object.entries(R)){if(k==='d')continue;if(RUHE[k]){if(k!=='mund'||performance.now()>=(b._redet||0))miene(b,k,l,R.d);continue}
   if(k==='lose'){schalter(b.querySelector('.b-kette'),l,R.d,1);schalter(b.querySelector('.b-lang'),l,R.d,0);continue}if(k==='glas'){schalter(b.querySelector('.b-glas'),l,R.d,0);continue}
   const e=b.querySelector(TEIL[k]);if(e)an(e,l.map(bild),R.d)}
@@ -108,8 +108,9 @@ function lebe(b){const weiter=()=>setTimeout(tick,900+Math.random()*1900),tick=(
 // Neue Barone in der Seite wecken. Der Aufrufer setzt den Text gleich danach ein, darum erst vor dem nächsten Bild
 let wach=0;const wecken=()=>{cancelAnimationFrame(wach);wach=requestAnimationFrame(()=>{for(const b of document.querySelectorAll('.baron:not([data-da])')){b.dataset.da=1;lebe(b);if(b.dataset.tut)spiel(b,b.dataset.tut)}for(const t of document.querySelectorAll('.tvs:not([data-da])'))studioAn(t)})};
 const heldLebt=(tut='')=>{wecken();return`<svg viewBox="-13 -41 126 146" class="baron" aria-hidden="true" data-held${tut?` data-tut="${tut}"`:''}>${BARON(true)}</svg>`};
-// Den Baron auf der Bühne etwas spielen lassen: heldTut('froh'), heldTut('rede',text). In den anderen Looks geschieht nichts
-const heldTut=(was,text,wo=document)=>{for(const b of wo.querySelectorAll('.baron')){b.dataset.da||(b.dataset.da=1,lebe(b));was==='rede'?rede(b,text):spiel(b,was)}};
+// Den Baron auf der Bühne etwas spielen lassen: heldTut('froh'), heldTut('rede',text). In den anderen Looks geschieht nichts.
+// Ist er noch mitten in einer Regung, kommt die nächste gleich danach, sonst fiele er aus der Luft
+const heldTut=(was,text,wo=document)=>{for(const b of wo.querySelectorAll('.baron')){b.dataset.da||(b.dataset.da=1,lebe(b));if(was==='rede'){rede(b,text);continue}const rest=(b._bis||0)-performance.now();if(rest<80||!REGUNG[was])spiel(b,was);else{const n=b._nr=(b._nr||0)+1;setTimeout(()=>b.isConnected&&b._nr===n&&spiel(b,was),rest)}}};
 /* Startseite: der alte Fernseher aus Version 1.3, darin Baron Jeton, davor die Jetons. Jede Figur hat ihre eigene Ebene, bewegt wird nur transform */
 const T='#2b0f1e',tl=(d,w,c=T,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`,tr=(x,y,w,h,r,c,k='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}" ${k}/>`,tk=(x,y,r,c,k='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" ${k}/>`;
 const BOGEN=['#f4772e','#ffc93c','#ff9fb8','#e4264f','#fff7ea'].map((c,i)=>tk(282,430,330-60*i,c,'class="tv-bo"')).join('');
@@ -138,7 +139,7 @@ function studioAn(t){t.dataset.da=1;const $1=q=>t.querySelector(q),b=$1('.baron'
   strich(430);t.querySelectorAll('.tv-bo').forEach((e,i)=>los(e,[tf(0,'scale(0)','a'),tf(.6,'scale(1.07)'),tf(.8,'scale(.985)'),tf(1,'none')],440,680+i*80));los($1('.tv-bd'),[tf(0,'translateY(60px)','u'),tf(1,'none')],300,900);los($1('.tv-gl'),[{opacity:0},{opacity:.16}],300,1100);
   k.classList.add('zu');spiel(b,'rein',1080);nachher(t,1980,()=>{k.classList.remove('zu');spiel(b,'gruss');laut(t)});
   J.forEach((e,i)=>i<4&&los(e,SPRUNG.unten,560,1500+i*110));los(J[4],SPRUNG.oben,620,2050);nachher(t,2050+385,()=>ruck(t));
- }else{strich(0);J.forEach((e,i)=>los(e,SPRUNG.ort,480,120+i*70));spiel(b,'froh',200)}
+ }else{strich(0);los(k,[tf(0,'scale(1,0)'),tf(.6,'scale(1,0)','e'),tf(1,'none')],285);J.forEach((e,i)=>los(e,SPRUNG.ort,480,120+i*70));spiel(b,'froh',200)}
  studioLebt(t,lang?4200:2200)}
 // Später, aber nur, solange die Startseite noch dasteht
 const nachher=(t,ms,f)=>setTimeout(()=>t.isConnected&&f(),ms);
