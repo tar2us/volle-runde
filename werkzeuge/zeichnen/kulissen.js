@@ -61,8 +61,8 @@ function pixelhalle() {
   const R = (f, a, b, w, h) => { p.fillStyle = f; p.fillRect(a | 0, b | 0, w | 0, h | 0); };
   for (let i = 0; i < 90; i++) R(`rgb(255 255 255/${.18 + r() * .5})`, r() * 320, r() * 110, 1, 1);
   for (let i = 0; i < 7; i++) { const a = r() * 310, b = r() * 80; R('rgb(255 255 255/.55)', a, b, 1, 3); R('rgb(255 255 255/.55)', a - 1, b + 1, 3, 1); }
-  // Sonne mit Streifen
-  for (let y = 0; y < 60; y++) { if (y > 26 && y % 7 < (y - 22) / 9) continue; const w = Math.sqrt(900 - (y - 30) ** 2); R(y < 26 ? 'rgb(255 210 63/.78)' : 'rgb(255 122 176/.72)', 250 - w, 62 + y, 2 * w, 1); }
+  // Sonne mit Streifen, gedämpft: Davor steht oft weisser Text
+  for (let y = 0; y < 60; y++) { if (y > 26 && y % 7 < (y - 22) / 9) continue; const w = Math.sqrt(900 - (y - 30) ** 2); R(y < 26 ? 'rgb(255 176 92/.36)' : 'rgb(255 110 170/.32)', 250 - w, 62 + y, 2 * w, 1); }
   // Zwei Reihen Hochhäuser, hinten heller
   for (const [a, h0, h1, y0] of [[.2, 20, 52, 132], [.42, 12, 40, 140]]) for (let q = -4; q < 320;) { const w = 9 + r() * 16 | 0, h = h0 + r() * (h1 - h0) | 0; R(`rgb(5 5 30/${a})`, q, y0 - h, w, h + 10); if (r() > .6) R(`rgb(5 5 30/${a})`, q + w / 2, y0 - h - 7, 1, 7); for (let b = y0 - h + 3; b < y0 - 2; b += 4) for (let e = q + 2; e < q + w - 2; e += 3) if (r() > .62) R(r() > .5 ? 'rgb(182 255 46/.36)' : 'rgb(54 224 255/.34)', e, b, 1, 2); q += w + 1 + r() * 3; }
   // Boden als Gitter mit Fluchtpunkt

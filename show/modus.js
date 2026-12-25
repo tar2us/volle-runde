@@ -17,7 +17,8 @@ function vorhang(art,tun,danach){$('#vor')?.remove();$('#toast')?.remove();if(ma
 function umschalten(m){if(m==='heiss')vorhang('samt',()=>wechsle(m),()=>{S.pfiff();konfetti(70)});else{$('#vor')?.remove();wechsle(m);S.wusch()}}
 function lookUm(l){if(heiss||!LOOKS[l]||l===look)return;bogenLaden(l,'symbole','spiele','kulisse','maskottchen');vorhang({abend:'gold',pixel:'pix',schnitt:'papier'}[l],()=>{setzeLook(l);if(neuMalen)neuMalen()},()=>{l==='pixel'?S.muenze():S.ding();konfetti(50)})}
 function klickModus(m){Ton.init();const v=$('#vor'),lief=v?.classList.contains('samt');v?.remove();if(lief&&m==='heiss'&&modus!==m)return;const ziel=modus===m?'normal':m;if(ziel===modus)return;ziel==='heiss'?frage18(ja=>ja&&umschalten('heiss')):umschalten(ziel)}
-// Auswahl mit Vorschau
-function lookWahl(){Ton.init();ueber(`<h2>Welcher Look?</h2><div class="looks">${Object.entries(LOOKS).map(([k,l])=>`<button data-a="${k}" aria-pressed="${k===look}"><img src="looks/${k}-vorschau.webp" alt="" width="320" height="180"><b>${l.n}</b><small>${l.t}</small></button>`).join('')}</div><p class="sm">Das ändert nur das Aussehen. Spiele, Fragen und Punkte bleiben, auch mitten im Spiel.</p><div class="row"><button class="b" data-a="zu">Schliessen</button></div>`,a=>{zu();lookUm(a)});$('#over').firstElementChild?.classList.add('breit')}
+// Auswahl mit Vorschau, im Fenster oben und in der Einrichtung. a = Attribut für den Klick
+const lookKarten=a=>`<div class="looks">${Object.entries(LOOKS).map(([k,l])=>`<button ${a}="${k}" aria-pressed="${k===look}"><img src="looks/${k}-vorschau.webp" alt="" width="320" height="180"><b>${l.n}</b><small>${l.t}</small></button>`).join('')}</div>`;
+function lookWahl(){Ton.init();ueber(`<h2>Welcher Look?</h2>${lookKarten('data-a')}<p class="sm">Das ändert nur das Aussehen. Spiele, Fragen und Punkte bleiben, auch mitten im Spiel.</p><div class="row"><button class="b" data-a="zu">Schliessen</button></div>`,a=>{zu();lookUm(a)});$('#over').firstElementChild?.classList.add('breit')}
 $('#bLook').onclick=lookWahl;$('#bHot').onclick=()=>klickModus('heiss');
 {const l=store.get('look','abend');look=LOOKS[l]?l:'abend'}

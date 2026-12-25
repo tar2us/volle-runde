@@ -173,10 +173,10 @@ const REGELN = {
   },
   async finale_banane() {
     neueShow(3, { ev: .45, items: 0 }, 'normal'); G.teams.forEach((t, i) => t.p = [2000, 1000, 0][i]);
-    const p = [await handy(0), await handy(1), await handy(2)], felder = () => [...document.querySelectorAll('.treppe>i')].map(e => e.querySelector('u')?.textContent || '');
+    const p = [await handy(0), await handy(1), await handy(2)], lage = n => { const u = document.createElement('u'); u.innerHTML = sy(n); return u.firstChild.style.backgroundPosition; }, felder = () => [...document.querySelectorAll('.treppe>i')].map(e => { const s = e.querySelector('u vr-s'); return s ? ['banane', 'rakete', 'geschenk'].find(n => lage(n) === s.style.backgroundPosition) || 'unbekannt' : ''; });
     krone().catch(e => fehler.push(String(e.stack || e)));
     speed = 6; await drueck('Los gehts', 20);
-    const f0 = felder(); soll('Zu Beginn zwei Bananen nebeneinander', [f0.filter(x => x === '🍌').length, f0[f0.indexOf('🍌') + 1]], [2, '🍌']); soll('Raketen', f0.filter(x => x === '🚀').length, 2);
+    const f0 = felder(); soll('Zu Beginn zwei Bananen nebeneinander', [f0.filter(x => x === 'banane').length, f0[f0.indexOf('banane') + 1]], [2, 'banane']); soll('Raketen', f0.filter(x => x === 'rakete').length, 2);
     for (const h of p) { await h.art('liste'); h.s({ t: 'liste', k: h.z.feld.k, v: 0 }); }
     await p[0].art('abcd', 15); for (const h of p) h.s({ t: 'abcd', k: h.z.feld.k, v: (H.richtig + 1) % 4 });
     await drueck('Nächste Runde', 20); speed = 1;
@@ -185,7 +185,7 @@ const REGELN = {
     soll('Die anderen schauen zu', [p[0].z.feld.art, p[1].z.feld.art], ['schau', 'schau']);
     const k = +/\d+/.exec(g.l[0].t)[0]; stimmt('Das Feld ist schon belegt', !felder()[k]);
     p[2].s({ t: 'liste', k: g.k, v: 0 }); await p[2].art('liste'); await ms(300);
-    soll('Die Banane liegt', felder()[k], '🍌');
+    soll('Die Banane liegt', felder()[k], 'banane');
   },
   async finale_duell() {
     neueShow(3, { ev: 0, hilfe: 0 }, 'normal'); const p = [await handy(0), await handy(1), await handy(2)], stufe = i => Math.round(parseFloat(/calc\(([\d.]+)%/.exec($(`.kf[data-i="${i}"]`).style.left)[1]) / 100 * 17 - .5);

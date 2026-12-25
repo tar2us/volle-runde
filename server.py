@@ -128,10 +128,17 @@ class Anfrage(BaseHTTPRequestHandler):
         return self.client_address[0] == '127.0.0.1' and name in ('localhost', '127.0.0.1')
 
     def antwort(self, status, typ, d):
+        marke = None
+        if typ == 'image/webp' and status == 200:   # Bilder darf der Browser behalten, er fragt nur nach, ob sie noch stimmen
+            marke = '"' + hashlib.sha1(d).hexdigest()[:16] + '"'
+            if self.headers.get('If-None-Match') == marke:
+                status, d = 304, b''
         self.send_response(status)
         self.send_header('Content-Type', typ)
         self.send_header('Content-Length', str(len(d)))
-        self.send_header('Cache-Control', 'no-store')
+        self.send_header('Cache-Control', 'no-cache' if marke else 'no-store')
+        if marke:
+            self.send_header('ETag', marke)
         self.end_headers()
         if self.command != 'HEAD':
             self.wfile.write(d)

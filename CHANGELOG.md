@@ -8,7 +8,7 @@ Die Show hat ein neues Gesicht. Kein Symbol ist mehr ein Emoji, und das Aussehen
 
 Looks:
 
-- Drei Looks zur Wahl: Abendshow (Samt, Gold und Spieltisch), Pixel (Arcade-Halle) und Scherenschnitt (Papier, Berge und Abendrot). Umschalten geht oben am Fernseher oder am Handy des Game Masters, auch mitten im Spiel. Punkte, Spiele und Fragen bleiben
+- Drei Looks zur Wahl: Abendshow (Samt, Gold und Spieltisch), Pixel (Arcade-Halle) und Scherenschnitt (Papier, Berge und Abendrot). Umschalten geht oben am Fernseher, in der Einrichtung unter «Stimmung» oder am Handy des Game Masters, auch mitten im Spiel. Punkte, Spiele und Fragen bleiben
 - 18+ hat seinen eigenen Look, den Nachtclub
 - Jeder Look bringt Kulisse, Rad, Karten, Knöpfe, Schrift, Handyansicht und einen runden Buzzer mit
 - 97 Symbole und 45 Spielbilder sind selbst gezeichnet und in jedem Look aus einem anderen Material: Emaille, Papier, Pixel oder Gold
@@ -29,6 +29,7 @@ Unter der Haube:
 
 - Die Zeichenvorlagen liegen in `werkzeuge/zeichnen`. Ein neues Symbol wird einmal gezeichnet und in allen Looks gerendert
 - Geladen wird immer nur der aktive Look
+- Das Glücksrad dreht flüssig: in der Messung 57 statt 30 Bilder pro Sekunde
 
 ## 1.4.0 (2026-12-25)
 
