@@ -51,8 +51,9 @@ const RUEB = 'M88 34C102 46 100 66 84 77C64 90 42 105 20 114C10 117 4 110 8 101C
 Z.rueebli = un('gruen', f => tu('M82 40C68 26 66 8 76 4C86 4 92 18 92 34z', f) + tu('M84 38C88 18 100 4 108 8C114 16 106 32 92 42z', f) + tu('M86 40C98 30 114 28 117 36C117 46 102 52 90 46z', f), 5)
   + biss(1, 7) + biss(2, 12) + `<g mask="url(#zb1)">${tu(RUEB, '#ffc48a')}</g><g mask="url(#zb2)">${fl('orange', RUEB, 9)}</g>` + st('M24 84l10 6M77 78l-9-9M52 95l-8-8', 5, C.orange[1]) + li('M76 38q9 3 9 12', 5.5);
 
-Z.frosch = un('gruen', f => tu('M8 80C8 57 30 46 60 46S112 56 112 79C112 103 88 113 60 113S8 103 8 80z', f) + tu(kr(32, 34, 24), f) + tu(kr(89, 32, 25), f), 8) + tu(kr(33, 34, 16), '#fff') + tu(kr(87, 31, 18), '#fff') + tu(kr(41, 41, 8)) + tu(kr(77, 41, 9)) + st('M19 82Q58 116 103 78', 6)
-  + [[48, 47, 60], [-48, 75, 60]].map(([w, x, y]) => { const d = sel(x, y, 12, 7.5, w); return st(d, 5.4) + tu(d, 'himmel'); }).join('') + tu(el(61, 73, 7.5, 10)) + tu(kr(57, 66, 3) + kr(65, 66, 3), 'rot');
+Z.frosch = un('gruen', f => tu('M8 80C8 57 30 46 60 46S112 56 112 79C112 103 88 113 60 113S8 103 8 80z', f) + tu(kr(32, 34, 24), f) + tu(kr(89, 32, 25), f), 8) + tu(kr(33, 35, 17), '#fff') + tu(kr(87, 32, 18), '#fff') + tu(kr(41, 40, 8.5)) + tu(kr(96, 35, 9))
+  + nur(kr(33, 35, 17), tu('M10 10H60V29L10 35z', C.gruen[1]) + st('M10 35L60 29', 4.4)) + tu(el(53, 62, 3, 4) + el(66, 61, 3, 4)) + st('M18 78Q58 112 103 73', 6)
+  + (d => st(d, 5.4) + fl('pink', d, 5))('M61 93C72 93 84 90 92 83C101 96 100 116 86 118C72 119 63 108 61 93z') + st('M79 93q5 7 6 13', 3.6, C.pink[1]);
 
 // Karten: ein Satz. Alle vier leicht gekippt, mit derselben hellen Linie innen, damit auch die dunklen auf dunklem Grund stehen
 const NACHT = '#6a3658', PIK = 'M61 5C68 24 109 44 109 74C109 97 83 103 70 89C71 100 76 107 85 113H37C46 107 51 99 52 89C38 103 11 97 11 74C11 44 54 24 61 5z', KARO = 'M57 7Q60 3 63 7Q82 36 107 56Q111 60 107 64Q82 84 63 113Q60 117 57 113Q38 84 13 64Q9 60 13 56Q38 36 57 7z', HERZ = 'M57 112C22 87 7 64 9 40C12 11 47 8 60 32C73 8 108 11 111 40C113 64 98 87 63 112Q60 114 57 112z';
@@ -91,8 +92,10 @@ Z.plus = dreh(-10, fl('gruen', 'M44 13Q44 7 50 6Q60 4 70 6Q76 7 76 13L75 45L107 
 
 Z.keinhandy = sitz(-4, -2, 0.95, dreh(-10, fl('petrol', rr(18, 3, 60, 112, 12), 7) + tu(rr(25, 17, 46, 80, 5)) + tu(rr(27.5, 19.5, 41, 75, 3), 'creme') + tu('M27.5 62L68.5 24V91.500Q68.5 94.5 65.5 94.500H30.500Q27.5 94.5 27.5 91.500z', C.creme[1]) + st('M42 10h12', 4, 'creme')) + st('M66 63L106 103M106 63L66 103', 23) + un('rot', f => st('M66 63L106 103M106 63L66 103', 17, f), 5));
 
-const ACHT = r => Array.from({ length: 8 }, (_, k) => { const a = (22.5 + k * 45) * Math.PI / 180; return `${k ? 'L' : 'M'}${(60 + r * Math.cos(a)).toFixed(1)} ${(47 + r * Math.sin(a)).toFixed(1)}`; }).join('') + 'z';
-Z.stopp = sitz(-2, -1, 0.93, dreh(11, un('gelb', f => st('M60 88V113', 15, f), 4) + st(ACHT(46), 5) + fl('rot', ACHT(48), 8) + st(ACHT(37), 4.5, 'creme') + tu(rr(45, 32, 30, 30, 5), 'creme')));
+// Stoppschild mit flacher Hand, gross genug für die kleinen Knöpfe
+const ACHT = r => Array.from({ length: 8 }, (_, k) => { const a = (22.5 + k * 45) * Math.PI / 180; return `${k ? 'L' : 'M'}${(60 + r * Math.cos(a)).toFixed(1)} ${(60 + r * Math.sin(a)).toFixed(1)}`; }).join('') + 'z', HALT = f => tu('M37 58H85V84Q85 101 68 101H56Q46 101 41 92z', f) + st('M43 62V39M55 62V28M67 62V30M79 66V40', 12.5, f) + st('M44 86L27 67', 13, f);
+const GROSS = x => `<g transform="translate(60 61) scale(1.12) translate(-58 -62)">${x}</g>`;
+Z.stopp = dreh(7, fl('rot', ACHT(59), 8) + nur(ACHT(59), GROSS(HALT(T) + st('M43 62V39M55 62V28M67 62V30M79 66V40', 18) + st('M44 86L27 67', 18.5) + st('M37 58H85V84Q85 101 68 101H56Q46 101 41 92z', 5.6))) + GROSS(un('creme', HALT, 6) + st('M49 42V58M61 38V58M73 40V58', 3.4)));
 
 const JET = (x, y, r, c, w = 0) => fl(c, kr(x, y, r), r * .16) + `<circle cx="${x}" cy="${y}" r="${(r * .86).toFixed(1)}" fill="none" stroke="${C.creme[0]}" stroke-width="${(r * .28).toFixed(1)}" stroke-dasharray="${(r * .86 * Math.PI / 6).toFixed(2)}" transform="rotate(${w} ${x} ${y})"/>` + fl(c, kr(x, y, +(r * .7).toFixed(1)), r * .14);
 Z.team = JET(29, 37, 28, 'blau', 10) + auge(21, 31, 6, 2, 1) + auge(36, 31, 6, 2, 1) + st('M23 43q6 4 11 0', 3.6) + JET(91, 33, 28, 'gelb', 25) + auge(83, 27, 6, -2, 1) + auge(98, 27, 6, -2, 1) + st('M84 39q6 5 12 0', 3.6)
@@ -110,9 +113,9 @@ const LAND = 'M20 30C30 18 48 8 58 16C68 24 54 34 50 40C46 48 34 46 34 56C36 64 
 Z.globus = sitz(-3, 2, 0.97, un('rot', f => st('M58 100V108', 12, f) + tu('M32 114Q32 103 46 103H72Q86 103 86 114z', f), 4) + st('M84 6A51 51 0 0 1 28 92', 14) + st('M84 6A51 51 0 0 1 28 92', 8.5, 'gelb') + tu(kr(84, 6, 7), 'gelb') + tu(kr(28, 92, 7), 'gelb')
   + tu(kr(54, 48, 42.5)) + fl('himmel', kr(54, 48, 40), 7) + nur(kr(54, 48, 40), tu(LAND, 'gruen') + tu('M94 48A40 40 0 0 1 24 78A44 44 0 0 0 78 20A40 40 0 0 1 94 48z', '#0b3b63', 'opacity=".28"')) + li('M22 40q3-10 10-16', 5));
 
-const STUFE = rr(3, 101, 114, 13, 3), PODEST = rr(10, 90, 100, 13, 3), SAEULEN = 'M17 50h16v42h-16zM43 52h16v40h-16zM69 54h16v38h-16zM92 92V78L97 72L101 79L108 73V92z';
-Z.tempel = fl('creme', STUFE, 4) + auf(STUFE, 'creme', PODEST, 4) + tu('M17 50L103 57V89H17z') + nur(PODEST, st(SAEULEN, 5.4)) + tu(SAEULEN, 'creme') + tu('M27 50h6v42h-6zM53 52h6v40h-6zM79 54h6v38h-6zM102 79L108 73V92H102z', C.creme[1])
-  + dreh(5, fl('creme', rr(4, 39, 110, 13, 4), 4) + fl('creme', 'M9 37Q4 37 8 33L55 7Q60 4 65 7L112 33Q116 37 111 37z', 5) + st('M8 38H112', 2.6) + tu('M28 32L60 14L92 32z', 'rot') + tu('M60 14L92 32H60z', C.rot[1]), 20, 45);
+const STUFE = rr(2, 99, 116, 15, 4), PODEST = rr(9, 86, 102, 15, 4), SAEULEN = 'M14 48h23v40h-23zM47 50h23v38h-23zM80 90V74L87 68L94 77L103 70V90zM80 50H103V60L96 66L89 58L80 63z';
+Z.tempel = fl('creme', STUFE, 5) + auf(STUFE, 'creme', PODEST, 5) + tu('M14 48L103 55V88H14z') + nur(PODEST, st(SAEULEN, 5.4)) + tu(SAEULEN, 'creme') + tu('M29 48h8v40h-8zM62 50h8v38h-8zM95 76L103 70V90H95zM95 50H103V60L96 66L95 65z', C.creme[1])
+  + dreh(4, fl('creme', rr(3, 35, 112, 17, 5), 5) + fl('creme', 'M8 34Q2 34 7 29L54 1Q60 -2 66 1L113 29Q118 34 112 34z', 5) + st('M7 35H113', 3) + tu('M25 29L60 8L95 29z', 'rot') + tu('M60 8L95 29H60z', C.rot[1]), 20, 45);
 
 const GLAS = 'M46 14H74V46L104 95Q113 113 94 113H26Q7 113 16 95L46 46z', SCHAUM = 'M43 18C33 16 34 4 43 4C44 -5 57 -8 62 -2C68 -8 80 -5 80 4C89 5 89 17 79 18V36Q79 42 73.5 42T68 36V24Q66 19 62 23Q57 27 53 21L50 18z';
 Z.kolben = sitz(10, 0, 0.9, dreh(13, fl('#dcf2fb', GLAS, 0) + nur(GLAS, dreh(-13, tu('M-10 72Q12 64 34 72T78 72T130 72V130H-10z', 'gruen') + tu('M-10 100Q60 118 104 84L130 74V130H-10z', C.gruen[1]) + tu(kr(42, 88, 7) + kr(66, 82, 4.5) + kr(74, 99, 6), '#8fe0ae'))) + st('M56 42L42 65', 5, '#fff')
