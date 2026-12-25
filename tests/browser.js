@@ -168,7 +168,8 @@ async function ton(oeffne) {
   console.log(`${await s.js('navigator.userAgent')}\nTonspuren am Tab: ${spuren}`);
   await hoere('Vor dem ersten Klick: still', 1000, false);
   await klick('#neu'); await hoere('Neue Show, Fanfare', 2500);
-  await klick('#los'); await hoere('Studio, Musik', 4000);
+  // Beim ersten Mal fragt die Show, ob jemand die Einführung braucht
+  await klick('#los'); await klick('[data-a=los]'); await hoere('Studio, Musik', 4000);
   await klick('[data-w=rad]'); await hoere('Rad dreht', 5000);
   await s.js('abbruch();Ton.ruhe();selbsttest()'); await klick('[data-a=ton]'); await warte(6000);
   const urteil = await s.js("document.querySelector('#urteil').textContent.trim().slice(0,60)");
