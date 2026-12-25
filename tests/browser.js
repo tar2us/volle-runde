@@ -216,6 +216,7 @@ async function ton(oeffne) {
   for (const k of kinder) k.kill();
   dateien.close();
   await warte(500);
-  try { fs.rmSync(profil, { recursive: true, force: true }); } catch (e) { /* der Browser räumt noch auf */ }
+  // Windows gibt die Dateien erst frei, wenn alle Teile des Browsers beendet sind. Darum mehrmals versuchen, sonst sammeln sich Profile an
+  for (let i = 0; i < 20 && fs.existsSync(profil); i++) { try { fs.rmSync(profil, { recursive: true, force: true }); } catch (e) { await warte(400); } }
   process.exit(code);
 })();

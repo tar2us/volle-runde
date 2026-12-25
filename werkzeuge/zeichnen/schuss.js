@@ -19,5 +19,5 @@ module.exports = async function schuss(html, auftrag, js = '') {
       fs.writeFileSync(a.out, Buffer.from(r.data, 'base64')); console.log(path.relative(process.cwd(), a.out), Math.round(fs.statSync(a.out).size / 1024) + ' KB');
     }
     ws.close();
-  } finally { p.kill(); await warte(300); try { fs.rmSync(profil, { recursive: true, force: true }); } catch { /* Chrome räumt noch auf */ } }
+  } finally { p.kill(); for (let i = 0; i < 20 && fs.existsSync(profil); i++) { await warte(i ? 400 : 200); try { fs.rmSync(profil, { recursive: true, force: true }); } catch { /* Chrome räumt noch auf */ } } }
 };
