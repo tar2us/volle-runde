@@ -34,6 +34,17 @@ jobs:
         with:
           node-version: 22
       - run: node tests/browser.js --handys ${{ matrix.handys }}
+  # Stimmen Regeln und Punkte in der laufenden Show?
+  regeln:
+    needs: pruefen
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tests/browser.js --regeln
   # Kommt unter Windows wirklich Ton aus dem Browser? Mit Chrome und Edge
   ton:
     needs: pruefen
