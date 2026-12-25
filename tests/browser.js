@@ -197,7 +197,7 @@ async function ton(oeffne) {
     await new Promise((ja, nein) => { dateien.on('error', nein); dateien.listen(DATEIEN, '127.0.0.1', ja); });
     kinder.push(spawn(process.platform === 'win32' ? 'python' : 'python3', ['server.py', '--still'], { cwd: wurzel, env: { ...process.env, PORT: String(PORT) }, stdio: 'ignore' }));
     kinder.push(spawn(pfad, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profil}`, '--no-first-run', '--window-size=1360,900', '--disable-background-networking', '--disable-component-update', '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', ...(nurTon ? ['--auto-accept-this-tab-capture', '--autoplay-policy=document-user-activation-required'] : ['--mute-audio', '--autoplay-policy=no-user-gesture-required']), ...(process.platform === 'linux' ? ['--no-sandbox'] : []), 'about:blank'], { stdio: 'ignore' }));
-    for (let i = 0; ; i++) { try { await fetch(`http://127.0.0.1:${PORT}/info`); break; } catch (e) { if (i > 60) throw new Error('server.py startet nicht'); await warte(250); } }
+    for (let i = 0; ; i++) { try { await fetch(`http://127.0.0.1:${PORT}/info`); break; } catch (e) { const c = kinder[0].exitCode; if (c !== null || i > 240) throw new Error(c !== null ? `server.py hat sich beendet, Code ${c}` : 'server.py antwortet nach einer Minute nicht'); await warte(250); } }
     const datei = path.join(profil, 'DevToolsActivePort');
     for (let i = 0; i < 100 && !(fs.existsSync(datei) && fs.readFileSync(datei, 'utf8').includes('\n')); i++) await warte(200);
     const dt = fs.readFileSync(datei, 'utf8').split('\n')[0];
