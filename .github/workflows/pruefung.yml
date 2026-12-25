@@ -19,6 +19,8 @@ jobs:
       - run: node werkzeuge/fragen.js eichen
       - run: node tests/spiele.js
       - run: python3 -m py_compile server.py
+      # Dieselbe Kontrolle wie nach dem Bau, damit ein Fehler nicht erst nach dem Markieren auffällt
+      - run: python3 tests/programm.py server.py
   # Spielt alle Spiele und beide Editionen in einem echten Browser durch
   durchspielen:
     needs: pruefen
