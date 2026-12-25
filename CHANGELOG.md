@@ -2,7 +2,7 @@
 
 Versionen nach dem Muster gross.mittel.klein: gross für Umbauten, mittel für neue Spiele und Funktionen, klein für Korrekturen.
 
-## 1.5.0 (2026-12-25)
+## 1.5.0 (2026-12-26)
 
 Der bunte Look aus dem Fernsehstudio bleibt, aber fast alles darin ist neu gezeichnet und bewegt sich besser. Kein Symbol ist mehr ein Emoji, und das Aussehen lässt sich jederzeit wechseln.
 
