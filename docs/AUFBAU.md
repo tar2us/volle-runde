@@ -50,6 +50,7 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 | `mal` | `k` und `s`, `leer`, `zur`, `tausch` oder `fer` | Zeichnen |
 | `feld`, `ctl` | `k, f` / `k, n, l` | Feld auf der Bühne, Knopf der Bedienleiste |
 | `laut` | `v` | Nach dem Buzzern: `gesagt`, dann `ja` oder `nein` |
+| `knopf` | `k` | Einführung: «Ich bin da!», «Verstanden» |
 | `nein`, `erw` | / `f` | Wort der Tickenden Bombe ablehnen, ein verfluchtes Team erwischt |
 | `item`, `emo`, `stopp` | `id, z` / `v` / | Item, Emoji, Stimme fürs Beenden |
 | `gm` | `an, auto, n` | Game Master werden oder abgeben |
@@ -111,12 +112,21 @@ Alles geht durch `punkte(i, p, {still, ohneJ, schild})`. Zurück kommt, was wirk
 - Hilfe für Teams, die hinten liegen, geht immer an `hintere(a)`, die hintere Hälfte. Bekäme nur der letzte Platz etwas, würde es sich lohnen, absichtlich zurückzufallen.
 - Minispiele zahlen über `preise()`, das Zwischenspiel setzt dafür `preisF=.5`.
 
+## Einführung
+
+`einfuehrung()` in `einfuehrung.js` läuft statt einer Show, mit denselben Teams und Einstellungen. Solange `uebung` gilt, speichert `save()` nichts, und `weiter()` drückt sich nach 14 Sekunden selbst.
+
+- Jede Station ist eine `async`-Funktion in `STATIONEN`. `an()` blendet sie aus, wenn das Extra abgeschaltet ist, `m` ist der Satz für den Merkzettel.
+- `sag(text, kurz, html)` zeigt Heidi mit Sprechblase und wartet, bis jedes Team am Handy «Verstanden» tippt. `blase(text)` ändert nur die Sprechblase.
+- Geübt wird mit den Bausteinen der Show: `uebFrage()` (Eingaberunde), `rateSchritt()`, `malRunde()`, `jokerWahl()`, `muhAlarm()`, `treppe()`.
+- Überspringen ist ein normaler Abbruch mit `ABBR`, danach räumt `uebRaeumen()` auf.
+
 ## Buzzern
 
 Steht in `runde.js`. Falsch heisst: Nur dieses Team ist raus, die anderen raten mit der Restzeit weiter. Darum darf die Lösung nicht auf den Fernseher.
 
 1. `buzzer()` wartet auf das schnellste Team. Bilder und Zeichnungen stehen danach still, solange `pausiert` gilt.
-2. `lautAntwort()`: fünf Sekunden für die Antwort. Dann steht die Lösung auf dem Handy dieses Teams, und es urteilt selbst. Das letzte Team ohne Konkurrenz sieht sie am Fernseher.
+2. `lautAntwort()`: fünf Sekunden für die Antwort. Dann steht die Lösung auf dem Handy dieses Teams, und es urteilt selbst. Nach 30 Sekunden ohne Urteil gilt es als falsch. Das letzte Team ohne Konkurrenz sieht sie am Fernseher.
 3. Richtig: Punkte. Falsch: halber Wert weg, weiter bei 1.
 
 Hat das Team kein Handy, hilft ein Game Master ohne Team. Fehlt auch der, steht die Lösung am Fernseher, die Frage ist vorbei, und alle anderen bekommen 50 Punkte.

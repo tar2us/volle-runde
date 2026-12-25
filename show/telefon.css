@@ -84,3 +84,5 @@ input:not([type=range]):not([type=checkbox]){font:700 30px Figtree,sans-serif;te
 @media(max-width:420px){.far{grid-template-columns:repeat(6,1fr)}}
 /* Fluch der anderen */
 #erw{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;background:#3d1c5a;color:#fff;padding:7px 14px;font-size:15px;line-height:1.25}#erw button{min-height:40px;padding:0 14px;border-radius:99px;background:var(--gelb);color:#2b0f1e;font-weight:700}
+/* Einführung */
+.b.riese{min-height:112px;font-size:28px;border-radius:26px;margin-top:10px}

@@ -120,7 +120,7 @@ async function stSpiele(){
  await sag(r.sieg!==undefined?`${tn(r.sieg)} erkennt ein <b>${esc(r.w)}</b>. Dafür gibt es Punkte, <b>auch für die Kunst</b>. Schön zeichnen lohnt sich also.`:`Das war ein <b>${esc(r.w)}</b>. Moderne Kunst, sage ich immer.`,'Erkennt jemand das Bild, bekommen beide Teams Punkte.','','pink');
  await sag('Jetzt ein <b>Minispiel</b>. Pro Team spielt eine Person mit einem einzigen Knopf. Der Ballon wächst: <b>Drückt, bevor er platzt.</b> Wer zuletzt aussteigt, gewinnt.','Drückt, bevor der Ballon platzt. Wer zuletzt aussteigt, gewinnt.','','pink');
  await mini.ballon.f();await sleep(2400);
- await sag('Und wenn euch ein Spiel nicht gefällt? Oben auf <b>«Spiel beenden»</b>, oder am Handy unter «Menü» abstimmen. Niemand muss leiden.','Unter «Menü» könnt ihr abstimmen, ein Spiel zu beenden.')}
+ await sag(G.teams.some((_,i)=>hDa(i))?'Gefällt euch ein Spiel nicht? Unter <b>«Menü»</b> am Handy stimmt ihr ab, ob es endet. Dort kann auch jemand <b>Game Master</b> werden und alles vom Sofa aus steuern.':'Gefällt euch ein Spiel nicht? Oben auf <b>«Spiel beenden»</b> klicken. Niemand muss leiden.','Unter «Menü»: ein Spiel beenden oder Game Master werden.')}
 
 /* 5 Joker */
 async function stJoker(){

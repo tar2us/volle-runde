@@ -22,7 +22,7 @@ function mitNachschlag(wer){const l=wer.filter(nachschlag);if(l.length){S.tock()
 /* Buzzern: Ein Team antwortet laut. Liegt es falsch, ist nur dieses Team raus, die anderen raten weiter.
    Darum kommt die Lösung nicht auf den Fernseher, sondern nur auf das Handy des Teams. Es urteilt selbst */
 let pausiert=false;// Bilder und Zeichnungen stehen still, während jemand antwortet
-const LAUT=5;// Sekunden für die Antwort
+const LAUT=5,URTEIL=30;// Sekunden für die Antwort und für das Urteil danach
 // Liefert {ok, offen}. offen: Die Lösung stand schon am Fernseher, weil niemand sie geheim lesen konnte
 async function lautAntwort(i,{ans,w,letzte,auf,ort='#stage',einheit}){
  const geheim=!letzte&&(hDa(i)||!!H?.gmFrei()),n=esc(G.teams[i].n),plus='+'+(einheit?einheit(w):num(mitJ(i,w)));
@@ -36,6 +36,8 @@ async function lautAntwort(i,{ans,w,letzte,auf,ort='#stage',einheit}){
   if(geheim)wie.innerHTML=`<b>${n} schaut nach …</b> Die Lösung steht nur ${hDa(i)?'auf ihrem Handy':'beim Game Master'}.`;
   else{wie.remove();auf()}
   const ok=await P((res,off)=>{
+   // Entscheidet niemand, gilt es als falsch. Sonst könnte ein Team alle aufhalten
+   const u=uhr(URTEIL,()=>{toast(`Kein Urteil, das gilt als falsch. ${G.teams[i].n} hätte sich melden müssen.`);res(false)});off(()=>u.weg());
    if(H&&geheim){H.laut={t:i,s:2,a:ans,p:plus,an:v=>(v==='ja'||v==='nein')&&res(v==='ja')};H.neu();off(()=>{H.laut=null;H.neu()})}
    const c=$('#ctl');c.innerHTML=`<button class="b ok">Richtig, ${plus}<kbd>→</kbd></button><button class="b no">Falsch<kbd>←</kbd></button>`;
    if(!geheim)hinweis(`Hat ${n} das gesagt? Die anderen sind die Jury.`);

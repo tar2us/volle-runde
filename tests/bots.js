@@ -11,6 +11,7 @@ window.bots=(n,opt={})=>{const pro=opt.pro||1;BOT.ws.forEach(w=>{w.zu=1;w.close(
   if(getan===key&&f.art!=='malen'){if(f.art==='text'&&/Wahrheit|steht schon/.test(f.hin||'')){}else return}
   naechst=j+(300+R(1200))/speed;
   switch(f.art){
+   case'knopf':if(f.b){send({t:'knopf',k});getan=key}break;
    case'laut':send({t:'laut',v:f.s<2?'gesagt':Math.random()<.55?'ja':'nein'});getan=key;break;
    case'abcd':send({t:'abcd',k,v:R(f.l.length)});getan=key;break;
    case'liste':{const o=f.l.map((x,q)=>x.z?-1:q).filter(q=>q>=0);send({t:'liste',k,v:o[R(o.length)]});getan=key;break}

@@ -4,7 +4,15 @@ Versionen nach dem Muster gross.mittel.klein: gross für Umbauten, mittel für n
 
 ## 1.4.0 (2026-12-25)
 
-Nach einer Analyse aller Spiele, Items und Ereignisse: weniger warten, keine Taktik mehr, die nur nervt, und mehr Entscheidungen, die zählen.
+Nach einer Analyse aller Spiele, Items und Ereignisse: weniger warten, keine Taktik mehr, die nur nervt, und mehr Entscheidungen, die zählen. Dazu eine Einführung für alle, die zum ersten Mal spielen.
+
+Einführung für neue Gruppen:
+
+- Heidi, die Kuh, führt durch acht Stationen: dabei sein, antworten, buzzern, Spielarten, Joker, Items, Überraschungen und Finale
+- Alle machen sofort selbst mit, am Handy oder am PC. Geübt wird mit den echten Abläufen, nichts davon zählt
+- Es geht von allein weiter, ohne dass jemand am PC steht. Stationen lassen sich überspringen, wiederholen oder einzeln starten, und es gibt eine kurze Fassung
+- Was in den Einstellungen ausgeschaltet ist, kommt nicht vor
+- Zu finden auf der Startseite, in der Einrichtung und einmalig als Frage vor der ersten Show
 
 Buzzern und Tempo:
 

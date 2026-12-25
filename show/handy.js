@@ -109,6 +109,7 @@ function fern(){const l=[],art=b=>/\bok\b/.test(b.className)?'ok':/\bno\b/.test(
  $$('#stage .vote button[data-t]:not([data-o]):not([data-n])').forEach(b=>zu(b,'wahl',G.teams[b.dataset.t].n,an(b),tf(b)));
  $$('#stage .stufe button').forEach(b=>zu(b,'mehr',txt(b),an(b)));
  $$('#stage .left [data-m]').forEach(b=>zu(b,'spiele'));
+ $$('#stage .stat [data-st]').forEach(b=>zu(b,'mehr',txt(b.querySelector('b'))));
  return l}
 // Was der Game Master sonst noch wissen muss
 function regie(d){const o=offen()?$('#over .card'):null,q=o?null:$('#stage .q:not([aria-label])')||$('#stage #tx')||$('#stage .q'),r=/Runde (\d+) von (\d+)/.exec(txt($('#where'))),laeuft=!$('#bSkip').hidden;

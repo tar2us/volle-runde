@@ -38,6 +38,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | `gaming.js`, `heiss.js`, `modus.js` | Editionen Gaming und 18+, Umschalten |
 | `vorgaben.js` | Einstellungen, Items und Ereignisse als Daten, auch vom Handy gelesen |
 | `optionen.js`, `chaos.js`, `krone.js` | Einrichtung, Items und Ereignisse, Finale |
+| `einfuehrung.js` | Einführung für neue Gruppen: Heidi und acht Stationen (`STATIONEN`), nutzt die echten Abläufe. `uebung` heisst: nichts speichern |
 | `probe.js` | Probebühne: Items und Ereignisse ansehen, mit einem virtuellen Handy im iframe (`handy.html?probe`) |
 | `handy.js` | PC-Seite der Handys: bestimmt mit `roh()`, was ein Team sieht, nimmt Eingaben an, Game Master |
 | `telefon.js`, `telefon.css` | Handyseite |
@@ -53,6 +54,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 - Punkte nur über `punkte(team, zahl)`, sonst wirken Joker, Items und Ereignisse nicht.
 - Läuft eine Uhr ab, muss etwas passieren: meistens `uhr(sek, zeitUm)`. Zeiten in Spielen mit `nach()` oder `bilder()` statt `setTimeout`, dann stehen sie bei offenem Fenster still.
 - Neulinge mitdenken: Auf jedem Bild muss klar sein, wer jetzt was womit tut. Kurze Hinweise unter den Knöpfen mit `hinweis()`, Tasten der Teams ohne Handy mit `tastenText()`.
+- Ändert sich ein Grundablauf (Buzzern, Joker, Items, Finale), auch die Einführung in `einfuehrung.js` anpassen. `node tests/browser.js --spiele einfuehrung` spielt sie durch.
 - Regeltexte zeigt `regelText()`, im Vorspann erscheinen sie auch auf dem Handy. Ändert sich ein Spiel, auch `SPIELE`, `HG`, `H18` und `RG` prüfen.
 - Ton: Musik rechnet `ton.js` voraus und spielt sie als Ganzes ab. Neue Klänge kurz halten, denn sie entstehen live. Spiele nach Gehör ziehen `Ton.verzug` ab.
 - Buzzer: `raten()` oder `rateSchritt()` in `runde.js`. Wer falsch liegt, ist raus, die anderen raten weiter. Darum darf die Lösung bis dahin nur auf dem Handy des Teams stehen, das gebuzzert hat. Eingaben am Handy: `handyRunde()` in `neu.js`, mit `pc` auch für Teams ohne Handy.

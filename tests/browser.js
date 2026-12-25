@@ -91,6 +91,14 @@ async function durchspielen(oeffne) {
       const e = await s.js(`(async()=>{teams(${+arg('teams', 4)},'kurz');G.teams.forEach((t,i)=>t.p=i*300);let f='';finale().catch(e=>f=String(e));const bis=Date.now()+100000;while(G.phase!=='ende'&&!f&&Date.now()<bis)await wt(300);return f||G.phase})()`);
       if (e !== 'ende') { schlecht++; console.error(`  FEHLER Finale, ${n} Handys: ${e}`); }
     }
+    // Einführung: Am PC steht niemand, sie muss von allein bis zum Schluss kommen
+    if ((!nur || nur.includes('einfuehrung')) && ed === 'normal') {
+      const e = await s.js(`(async()=>{teams(${+arg('teams', 4)},'kurz');BOT.halt=1;const wege=[],knopf=t=>[...document.querySelectorAll('#ctl button')].find(b=>b.textContent.startsWith(t));let f='';const alt=G;einfuehrung().catch(e=>f=String(e.stack||e));await wt(400);knopf('Los gehts').click();
+        const bis=Date.now()+170000;while(!knopf('Etwas nochmals')&&!f&&Date.now()<bis){const w=document.querySelector('#where').textContent;if(w!==wege.at(-1))wege.push(w);await wt(100)}
+        const da=!!knopf('Etwas nochmals');if(da){knopf('Show starten').click();await wt(900)}BOT.halt=0;return JSON.stringify({f,da,wege,phase:G.phase,studio:!!document.querySelector('.hub'),punkte:G.teams.map(t=>t.p),uebung,wo:document.querySelector('#where').textContent})})()`);
+      const r = JSON.parse(e);
+      if (r.f || !r.da || !r.studio || r.uebung || r.punkte.some(Boolean) || r.wege.length < 8) { schlecht++; console.error(`  FEHLER Einführung, ${n} Handys: ${e}`); } else console.log(`        Einführung mit ${n} Handys: ${r.wege.length} Stationen`);
+    }
     const log = [...s.fehler, ...await s.js('BOT.log')];
     if (log.length) { schlecht++; console.error(`  FEHLER in der Konsole (${ed}, ${n} Handys):\n    ${[...new Set(log)].slice(0, 5).join('\n    ')}`); }
     console.log(`${ed.padEnd(7)} ${n} Handys: ${liste.length} Spiele in ${Math.round((Date.now() - start) / 1000)} s`);

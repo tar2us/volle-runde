@@ -5,17 +5,22 @@ const KROSVG='<svg viewBox="0 0 100 70" aria-hidden="true"><path d="M8 62L2 14l2
 const KFELD={'🚀':['Rakete! Zwei Stufen hoch.',2],'🍌':['Ausgerutscht! Zwei Stufen runter.',-2],'🎁':['Ein Item für unterwegs.',0]};
 // Falsch bei einer Stufe: stehen bleiben. Bei zwei: eine zurück. Bei drei: drei zurück
 const KVERL=[0,1,3],KTIEF=3;// So viele Stufen unter den eigenen Start kann man fallen
+// Die Treppe selbst: pos sind die Stufen der Teams, netz die tiefsten, auf die sie fallen können. Beides sowie feld gehört dem Aufrufer
+function treppe(ST,feld,pos,netz){
+ const x=k=>(k+.5)/(ST+1)*100,y=k=>7+k/ST*62,stelle=()=>{const auf={};pos.forEach((k,i)=>(auf[k]=auf[k]||[]).push(i));$$('.kf').forEach(e=>{const i=+e.dataset.i,l=auf[pos[i]],q=l.indexOf(i),n=l.length;e.style.left=`calc(${x(pos[i])}% + var(--u)*${((q-(n-1)/2)*(n>6?1.15:n>3?1.7:2.6)).toFixed(2)})`;e.style.bottom=`calc(${y(pos[i])}% + var(--u)*${n>6?(q%3)*2.1:(q%2)*.9})`;e.style.zIndex=10+q})};
+ const html=()=>`<div class="treppe" style="--n:${ST+1}">${Array.from({length:ST+1},(_,k)=>`<i style="left:${k*100/(ST+1)}%;width:${100/(ST+1)}%;height:${y(k)}%" class="${k===ST?'top':''}"><b>${k||'Start'}</b>${feld[k]?`<u>${feld[k]}</u>`:''}</i>`).join('')}<div class="krn" style="left:${x(ST)}%">${KROSVG}</div>${G.teams.map((t,i)=>`<div class="kf" data-i="${i}" ${st(i)}>${av(i)}<span>${esc(t.n)}</span></div>`).join('')}</div>`;
+ // Schritt für Schritt, damit man mitfiebern kann
+ const gehe=async(i,n)=>{const e=$(`.kf[data-i="${i}"]`),d=Math.sign(n);for(let k=0;k<Math.abs(n);k++){const z=pos[i]+d;if(z<netz[i]||z>ST)break;pos[i]=z;e.classList.remove('hopp','sturz');void e.offsetWidth;e.classList.add(d>0?'hopp':'sturz');stelle();d>0?S.stufe(pos[i]):S.klick();await sleep(d>0?330:210)}e.classList.remove('hopp','sturz')};
+ return{stelle,html,gehe}}
 async function krone(){sichern();schlussNach=false;const T=G.teams.length,ST=N(13,16,19),MAX=N(7,9,11),hl=opt('hilfe');
  const p0=G.teams.map(t=>t.p),mn=Math.min(...p0),mxp=Math.max(...p0),sc=Math.max(mxp-mn,800,mxp*.4),pos=p0.map(p=>KTIEF+Math.round((p-mn)/sc*N(4,6,7))),feld={},netz=G.teams.map(()=>0),felder=opt('ev')>0;let banane=[];
  // Zu Beginn: zwei Bananen hintereinander als Sperre, Raketen nur unten, ein Geschenk dazwischen. Weitere Bananen legen die Teams
  if(felder){const b=8+(Math.random()*(ST-11)|0);feld[b]=feld[b+1]='🍌';banane=[b,b+1];const u=mix([4,5,6,7,8,9].filter(k=>!feld[k]));feld[u[0]]=feld[u[1]]='🚀';if(opt('items'))feld[u[2]]='🎁'}
  aktuell={n:'Finale',r:['Eure Punkte geben euch Vorsprung auf der Treppe.','Vor jeder Frage wählt ihr eine, zwei oder drei Stufen. Richtig: so viele hoch. Falsch: null, eine oder drei runter.',...(felder?['Felder zählen, wenn ihr darauf landet: 🚀 zwei hoch, 🍌 zwei runter, 🎁 ein Item. Drüberspringen geht.']:[]),...(felder&&hl?['Wer ganz hinten liegt, legt vor jeder Runde eine Banane.']:[]),'Beim gestörten Bild wird gebuzzert: Nur das erste richtige Team steigt.','Wer oben steht, bekommt die Kronenfrage. Richtig gewinnt den Abend, falsch wirft euch drei Stufen zurück.']};
  hud();$('#hud').hidden=true;$('#bSkip').hidden=$('#bRules').hidden=false;Ton.musik(null);let sieger=null,gestartet=false,r=0;
- const x=k=>(k+.5)/(ST+1)*100,y=k=>7+k/ST*62,wo2=()=>{const auf={};pos.forEach((k,i)=>(auf[k]=auf[k]||[]).push(i));$$('.kf').forEach(e=>{const i=+e.dataset.i,l=auf[pos[i]],q=l.indexOf(i),n=l.length;e.style.left=`calc(${x(pos[i])}% + var(--u)*${((q-(n-1)/2)*(n>6?1.15:n>3?1.7:2.6)).toFixed(2)})`;e.style.bottom=`calc(${y(pos[i])}% + var(--u)*${n>6?(q%3)*2.1:(q%2)*.9})`;e.style.zIndex=10+q})};
- const szene=(html,g='nacht')=>{buehne(`<div class="krone"><div class="treppe" style="--n:${ST+1}">${Array.from({length:ST+1},(_,k)=>`<i style="left:${k*100/(ST+1)}%;width:${100/(ST+1)}%;height:${y(k)}%" class="${k===ST?'top':''}"><b>${k||'Start'}</b>${feld[k]?`<u>${feld[k]}</u>`:''}</i>`).join('')}<div class="krn" style="left:${x(ST)}%">${KROSVG}</div>${G.teams.map((t,i)=>`<div class="kf" data-i="${i}" ${st(i)}>${av(i)}<span>${esc(t.n)}</span></div>`).join('')}</div><div class="kp" id="kp2">${html}</div></div>`,g);wo2()};
+ const{html:trHtml,stelle:wo2,gehe}=treppe(ST,feld,pos,netz);
+ const szene=(html,g='nacht')=>{buehne(`<div class="krone">${trHtml()}<div class="kp" id="kp2">${html}</div></div>`,g);wo2()};
  const tafelR=html=>{$('#kp2').innerHTML=html};
- // Schritt für Schritt, damit man mitfiebern kann
- const gehe=async(i,n)=>{const e=$(`.kf[data-i="${i}"]`),d=Math.sign(n);for(let k=0;k<Math.abs(n);k++){const z=pos[i]+d;if(z<netz[i]||z>ST)break;pos[i]=z;e.classList.remove('hopp','sturz');void e.offsetWidth;e.classList.add(d>0?'hopp':'sturz');wo2();d>0?S.stufe(pos[i]):S.klick();await sleep(d>0?330:210)}e.classList.remove('hopp','sturz')};
  const gesicht=(i,m)=>{const e=$(`.kf[data-i="${i}"] svg`);if(e)e.outerHTML=av(i,m)};
  // Eine Frage an alle. Liefert pro Team, ob es richtig lag
  const frage=async(h,kopf,art='quiz',wer=null)=>{let f,ri,bild=null,stop=null;const s=(hm=>hm&&G.teams.some((_,i)=>H.zahl(i)>1)?25:20)(mitH());

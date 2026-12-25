@@ -51,7 +51,7 @@ const EVW={
  regen:()=>opt('items')?1.8:0,paeckli:a=>a.d>=300?1.5*a.h:0,steuer:a=>a.d>=400&&G.teams[a.erst].p>=500?1.2*a.h:0,jackpot:()=>1.6,muh:()=>1.6,mut:()=>1.6,tausch:()=>opt('items')&&G.teams.filter(t=>t.it?.length).length>1?1:0,nachschub:a=>a.d>=200&&opt('j2')?a.h:0};
 let evWunsch=null;// Vom Game Master bestellt: true oder eine Kennung
 function evWaehlen(){const a=abstandP();a.h=opt('hilfe')?1+opt('hilfe')*Math.min(1.5,a.d/900):.6;let l=erlaubt(EREIG,'evaus').map(k=>[k,EVW[k](a)]).filter(x=>x[1]>0);const f=l.filter(x=>x[0]!==G.evAlt);if(f.length)l=f;let s=Math.random()*l.reduce((q,x)=>q+x[1],0);for(const[k,w]of l){s-=w;if(s<=0)return k}return l[0]?.[0]}
-const kleinWeiter=(l='Weiter',s=9)=>weiter(l,probe?4:opt('auto')?Math.min(opt('auto'),s):0);
+const kleinWeiter=(l='Weiter',s=9)=>weiter(l,probe?4:uebung?9:opt('auto')?Math.min(opt('auto'),s):0);
 async function evKarte(k,text,g='nacht'){const d=EREIG[k];Ton.musik(null);S.sirene?.();blitz2('#ffc93c');buehne(`<div class="evk"><p class="cat">Zufallsereignis</p><div class="evi">${d.i}</div><h1>${d.n}</h1><p class="pts">${text||d.t}</p></div>`,g);await sleep(1300)}
 // Läuft vor einem Spiel. Verändert regel und faktor oder gleich den Punktestand
 async function zufall(){const p=opt('ev'),erst=!(G.fertig.length+G.fertigG.length+G.fertig18.length);let k=evWunsch;evWunsch=null;if(!k){if(!p||erst||Math.random()>=p*(G.evPause?.45:1)){G.evPause=0;return}}if(k===true||!k)k=evWaehlen();if(!k||!EREIG[k])return;G.evAlt=k;G.evPause=1;const a=abstandP(),E=tn(a.erst),L=tn(a.letzt),T=G.teams.length;

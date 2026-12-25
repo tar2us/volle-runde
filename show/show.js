@@ -21,8 +21,8 @@ let H=null;const DR=new Set(),mitH=()=>!!H?.alle(),hDa=i=>!!H?.da(i);
 let speed=1; // für Testläufe
 /* Speicher */
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('vr_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('vr_'+k,JSON.stringify(v))}catch(e){}}};
-let used=store.get('used',{});let probe=false;// Probebühne: nichts davon wird gespeichert
-const save=()=>{if(!probe)store.set('g',G)};
+let used=store.get('used',{});let probe=false,uebung=false;// Probebühne und Einführung: nichts davon wird gespeichert
+const save=()=>{if(!probe&&!uebung)store.set('g',G)};
 // Zieht n unbenutzte Einträge; ist der Topf leer, beginnt er von vorne
 function zieh(k,n,filter){const H=ih()?DATEN18[k]:ig()?DATENG[k]:null,all=H||DATEN[k];if(ih())k='h_'+k;else if(ig())k='g_'+k;let u=new Set(used[k]||[]);let idx=mix(all.map((_,i)=>i).filter(i=>!u.has(i)&&(!filter||filter(all[i]))));if(idx.length<n){const rest=mix(all.map((_,i)=>i).filter(i=>u.has(i)&&(!filter||filter(all[i]))));u=new Set([...u].filter(i=>!rest.includes(i)));idx=idx.concat(rest)}idx=idx.slice(0,n);used[k]=[...u,...idx];store.set('used',used);return idx.map(i=>all[i])}
 /* Abbrechbare Versprechen: jede Wartestelle endet, wenn ein Spiel beendet wird */
@@ -63,7 +63,8 @@ const KN={' ':'Leertaste',ArrowRight:'→',ArrowLeft:'←',ArrowUp:'↑',ArrowDo
 function wahl(bs){return P((res,off)=>{const c=$('#ctl');c.innerHTML=bs.map((b,i)=>`<button class="b ${b.c||''}" data-i="${i}">${esc(b.l)}${b.k?`<kbd>${KN[b.k]||b.k}</kbd>`:''}</button>`).join('');const go=b=>{S.klick();res(b.v)};c.onclick=e=>{const b=e.target.closest('button');if(b&&bs[b.dataset.i])go(bs[b.dataset.i])};off(()=>{c.innerHTML='';c.onclick=null});off(onKey((e,inp)=>{if(inp||e.repeat)return;const b=bs.find(b=>b.k&&(b.k===e.key||b.k.toLowerCase()===e.key.toLowerCase()));if(b){e.preventDefault();if(!$(`button[data-i="${bs.indexOf(b)}"]`,c)?.disabled)go(b)}}))})}
 // s: Sekunden, nach denen es von allein weitergeht. Ohne Angabe gilt die Einstellung, aber nur für unverfängliche Knöpfe
 const AUTOL=/^(Weiter$|Los gehts$|Nächste|Fertig$|Zurück ins Studio$|Weiter zu)/;
-const weiter=(l='Weiter',s=AUTOL.test(l)?opt('auto'):0)=>{const w=wahl([{v:1,l,c:'p',k:' '}]);if(s)vonAllein(s);return w};
+// In der Einführung geht es auch ohne jemanden am PC weiter
+const weiter=(l='Weiter',s=uebung&&!/^(Auflösen|Joker|Einsätze)/.test(l)?14:AUTOL.test(l)?opt('auto'):0)=>{const w=wahl([{v:1,l,c:'p',k:' '}]);if(s)vonAllein(s);return w};
 function vonAllein(s){const b=$('#ctl .p');if(!b)return;b.classList.add('auto');b.style.setProperty('--s',s/speed+'s');let r=s*1000/speed,l=performance.now();const iv=setInterval(()=>{const j=performance.now();if(!b.isConnected)return clearInterval(iv);b.classList.toggle('halt',offen());if(!offen())r-=j-l;l=j;if(r<=0){clearInterval(iv);if(!b.disabled)b.click()}},100)}
 /* Teamleiste */
 function hud(){const h=$('#hud');h.hidden=!G.teams.length||G.phase==='start';if(h.hidden)return;h.classList.toggle('viel',viele());h.innerHTML=G.teams.map((t,i)=>`<button class="tm" ${st(i)} data-t="${i}" aria-label="${esc(t.n)}, ${t.p} Punkte${malX(i)>1?`, Pluspunkte zählen ${malX(i)}-fach`:''}, Punkte korrigieren">${av(i)}<span><b>${esc(t.n)}</b><span class="sc">${num(t.p)}</span>${malX(i)>1?`<span class="dj">${malX(i)}×</span>`:''}</span><span class="key">${esc(t.k)}</span></button>`).join('');badges()}

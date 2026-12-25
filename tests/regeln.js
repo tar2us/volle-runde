@@ -306,6 +306,11 @@ const REGELN = {
     p[1].s({ t: 'b' }); await p[1].art('laut'); p[1].s({ t: 'laut', v: 'gesagt' }); await bis(() => p[1].z.feld.s === 2); soll('Begriff zum Prüfen', p[1].z.feld.a, g.w);
     p[1].s({ t: 'laut', v: 'ja' }); await bis(() => $('#stage .reveal')); await ms(200); soll('300 fürs Erkennen, 150 fürs Vorspielen', punkteJetzt(), [150, 300, 0]);
   },
+  async kein_urteil() {
+    neueShow(3); const p = [await handy(0), await handy(1), await handy(2)];
+    await start('blitz'); await p[0].art('buzz'); p[0].s({ t: 'b' }); await p[0].art('laut'); p[0].s({ t: 'laut', v: 'gesagt' }); await bis(() => p[0].z.feld.s === 2);
+    stimmt('Ohne Urteil steht die Show', !!await schnell(() => p[1].z.feld.art === 'buzz')); soll('Gilt als falsch', punkteJetzt(), [-75, 0, 0]);
+  },
   async uhr_bei_echt() {
     neueShow(2); const p = [await handy(0), await handy(1)];
     await start('echt'); await p[0].art('wahl'); stimmt('Uhr fehlt', !!$('#clock'));
