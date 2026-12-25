@@ -184,7 +184,7 @@ async function stFinale(){
  for(const i of G.teams.map((_,i)=>i)){
   if(!gut.includes(i)){if(KVERL[e[i]-1])await TR.gehe(i,-KVERL[e[i]-1]);continue}
   await TR.gehe(i,e[i]);await sleep(200);
-  if(feld[pos[i]]){rutsch.push(i);S.auf();toast(`Ausgerutscht: ${G.teams[i].n}!`);await sleep(900);$$('.treppe>i')[pos[i]].querySelector('u')?.remove();delete feld[pos[i]];await TR.gehe(i,-2)}}
+  if(feld[pos[i]]){rutsch.push(i);S.auf();toast(`Ausgerutscht: ${G.teams[i].n}!`);TR.treffer(i,pos[i]);await sleep(900);$$('.treppe>i')[pos[i]].querySelector('u')?.remove();delete feld[pos[i]];await TR.gehe(i,-2)}}
  const drueber=gut.filter(i=>e[i]===3);await sleep(500);
  blase(drueber.length?`Über beide Bananen gesprungen: ${namen(drueber)}. <b>Genau so geht das!</b>${opt('hilfe')?' Übrigens: Das hinterste Team legt vor jeder Runde eine neue Banane.':''}`:`${rutsch.length?'Autsch! ':''}Mit <b>drei Stufen</b> wärt ihr über beide Bananen gesprungen. Schaut also immer, wo ihr landet.${opt('hilfe')?' Das hinterste Team legt vor jeder Runde eine neue Banane.':''}`,drueber.length?'froh':'nicken');
  await verstanden('Schaut vor dem Einsatz, wo ihr landet.');
