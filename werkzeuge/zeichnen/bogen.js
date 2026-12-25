@@ -22,7 +22,7 @@ const feld = (n, sp, z) => [n % sp * z, (n / sp | 0) * z];
     const ziel = path.join(SHOW, 'looks'); fs.mkdirSync(ziel, { recursive: true });
     const W = SP * Z, H = reihen * Z, auf = []; let h = '', y = 0, js = '';
     if (nur !== 'spiele') {
-      const inhalt = (i, a = RAND, g = Z - 2 * RAND) => { if (namen[i] !== 'held') return male(m, S[namen[i]], a, a - 3, g); if (m === 'abend') return baron(a + g / 2 - 118 * g / 230, a - 1 + 15 * g / 230, g / 230); const [x, y, b] = KOPF[m], k = g / b; return male(m, MASK[m].kopf, a - x * k, a - 3 - y * k, 120 * k); };
+      const inhalt = (i, a = RAND, g = Z - 2 * RAND) => { if (namen[i] !== 'held') return male(m, S[namen[i]], a, a - 3, g); if (m === 'abend') return baron(a + g / 2 - 49 * g / 141, a + 35.5 * g / 141, g / 141); const [x, y, b] = KOPF[m], k = g / b; return male(m, MASK[m].kopf, a - x * k, a - 3 - y * k, 120 * k); };
       if (m === 'pixel') { h += `<canvas id="px" width="${W}" height="${H}" style="position:absolute;left:0;top:0"></canvas>`; js = `(${pixeln})(${JSON.stringify(namen.map((_, i) => inhalt(i, 6, 108)))},${SP},${Z},32,'#px')`; }
       else h += `<svg style="position:absolute;left:0;top:0" width="${W}" height="${H}">${namen.map((_, i) => { const [a, b] = feld(i, SP, Z); return `<svg x="${a}" y="${b}" width="${Z}" height="${Z}" viewBox="0 0 ${Z} ${Z}">${inhalt(i)}</svg>`; }).join('')}</svg>`;
       auf.push({ out: path.join(ziel, m + '-symbole.webp'), x: 0, y: 0, w: W, h: H, quality: m === 'pixel' ? 100 : 84 }, { out: path.join(ziel, m + '-klein.webp'), x: 0, y: 0, w: W, h: H, scale: .4, quality: m === 'pixel' ? 100 : 88 }); y = H + 40;
