@@ -30,7 +30,7 @@ function spick(i){const g=roh(i);if(!g||!RUND.has(g.art)||g.best)return null;con
  if(g.art==='zahl'&&H.schaetz?.a>0)return()=>{const{a,u}=H.schaetz,jahr=Number.isInteger(a)&&a>1000&&a<2100&&!u,r=Math.random;SPK.set(key,{t:jahr?`Zwischen ${a-5-Math.round(r()*35)} und ${a+5+Math.round(r()*35)}`:`Zwischen ${rd(a*(.5+r()*.4))} und ${rd(a*(1.1+r()*.8))}`})};return null}
 function antwortVon(j){const q=roh(j);if(!q)return'…';const f=G.teams[j].f,t=tipps.get(f),n=v=>typeof q.l[v]==='string'?q.l[v]:q.l[v]?.t;if(q.art==='verteil')return(q.v||[]).map((x,y)=>x?`${x}× ${n(y)}`:'').filter(Boolean).join(', ')||'noch nichts gesetzt';if(q.l&&q.v>=0)return n(q.v);if(q.l&&t?.k===q.k&&t.m.size)return n(mehrheit(t.m.values()))+', noch nicht eingeloggt';const w=abVon.get(f)?.v||[...(ideen.get(f)?.k===q.k?ideen.get(f).m.values():[])].at(-1);return w?`«${w}»`:'überlegen noch'}
 function feld0(i,id){const g=roh(i,id);if(!g||th(i).length<2)return g;const f=G.teams[i].f;
- if(g.art==='text'||g.art==='zahl'){g.ideen=[...topf(ideen,f,g.k).m].filter(([x,v])=>x!==id&&v).map(([x,v])=>({n:hname(x),v}));return g}
+ if(g.einzeln)return g;if(g.art==='text'||g.art==='zahl'){g.ideen=[...topf(ideen,f,g.k).m].filter(([x,v])=>x!==id&&v).map(([x,v])=>({n:hname(x),v}));return g}
  if(!TIPP.has(g.art)||g.best)return g;const t=topf(tipps,f,g.k),l=[...t.m];g.viele=1;g.tipps=l.map(([x,v])=>({v,n:hname(x),du:x===id}));if(g.art==='verteil')return g;
  if(g.art==='wahl'&&!g.ab)g.v=-1;if(g.art==='wette')g.e=t.e??g.e;
  const andere=l.filter(([x])=>x!==id).map(([x])=>hname(x)),rest=fehlt(i,t.m);
@@ -77,24 +77,23 @@ function roh(i,id){const f=G.teams[i].f,on=!!tm(i)?.classList.contains('on'),meh
  // Jemand hat gebuzzert: laut antworten, dann steht die Lösung nur auf dem Handy dieses Teams
  if(H.laut){const l=H.laut;return l.t===i?{art:'laut',k:'l'+l.s,s:l.s,a:l.s>1?l.a:'',p:l.p||''}:{art:'schau',t:`${G.teams[l.t].n} ${l.s>1?'schaut nach':'antwortet'}`,s:l.s>1?'Falsch? Dann könnt ihr gleich nochmals buzzern.':'Hört gut zu!'}}
  if(H.spiel){const s=H.spiel.feld(i,id);if(s)return H.spiel.solo&&s.art!=='schau'&&!ich()?{art:'schau',t:`${wer()} spielt für euch`,s:'Helft mit und ruft, was ihr gesehen habt!'}:s}
- if(H.geheim){const g=H.geheim;if(g.t===i&&!ich())return{art:'schau',t:`${wer()} ${g.no?'erklärt':'spielt vor'}`,s:'Ihr ratet. Ruft laut, was es sein könnte!'};if(g.t===i)return{art:'geheim',du:mehr,k:'g'+g.k,w:g.w,no:g.no||[],ctl:ctl()};if(g.no)return{art:'waechter',k:'w'+g.k,w:g.w,no:g.no,ctl:ctl().filter(c=>c.c==='no'),wer:G.teams[g.t].n};return{art:'schau',t:`${G.teams[g.t].n} ist dran`}}
+ if(H.geheim){const g=H.geheim;if(g.t===i&&!ich())return{art:'schau',t:`${wer()} ${g.no?'erklärt':'spielt vor'}`,s:g.raten?'Die anderen Teams raten. Verratet nichts!':'Ihr ratet. Ruft laut, was es sein könnte!'};if(g.t===i)return{art:'geheim',du:mehr,k:'g'+g.k,w:g.w,no:g.no||[],ctl:ctl()};if(g.nb===i)return{art:'schau',t:'Ihr ratet mit!',s:`Pro Begriff bekommt ihr die Hälfte. Ruft laut, was ${G.teams[g.t].n} meint.`};if(g.no)return{art:'waechter',k:'w'+g.k,w:g.w,no:g.no,ctl:ctl().filter(c=>c.c==='no'),wer:G.teams[g.t].n};if(!g.raten)return{art:'schau',t:`${G.teams[g.t].n} ist dran`}}
  if(H.solo===i&&mehr)return ich()?{art:'dran',t:'Du bist dran!',s:'Gleich steht der Begriff nur auf deinem Handy.'}:{art:'schau',t:`${wer()} ist dran`,s:'Ihr dürft gleich raten.'};
  if(H.text)return{art:'text',k:'t'+H.text.k,q:frage(),ab:ab.has(f),wir:geschickt(f,id)};
  if(DR.size){const p=$(`.pad[data-p="${i}"]`);if(p&&!ich())return{art:'schau',t:`${wer()} spielt für euch`,s:'Anfeuern! Nächstes Mal ist jemand anderes dran.'};return{art:'buzz',k:p?'pad':'buzz',spiel:!!p,aus:tm(i)?.classList.contains('off')||!!p?.classList.contains('done'),s:p?txt($('.pv',p))!==G.teams[i].k?txt($('.pv',p)):'':$('#stage .wiese')?'Erst drücken, wenn die Kuh da ist!':$('#stage .bahn')?'Hämmert, was das Zeug hält!':tm(i)?.classList.contains('off')?'Ihr habt schon geraten. Jetzt sind die anderen dran.':'Drückt, sobald ihr es wisst. Dann laut antworten.'}}
  if(mehr&&$('#stage .pads'))return ich()?{art:'schau',t:'Du spielst für euer Team!',s:'Schau auf den Fernseher, der Daumen bleibt hier.'}:{art:'schau',t:`${wer()} spielt für euch`,s:'Anfeuern! Nächstes Mal ist jemand anderes dran.'};
- const so=$('.sort');if(so&&!so.dataset.zu)return on?{art:'sort',k:'s'+kid(so),q:txt($('#stage h3')).replace(G.teams[i].n+': ',''),von:txt($$('.end')[0]),bis:txt($$('.end')[1]),l:[...so.children].map(li=>({x:li.dataset.x,t:txt($('span',li))}))}:{art:'schau',t:'Die anderen sortieren',s:'Verwirren ist erlaubt.'};
  const wa=$('.wand');if(wa)return on?{art:'wand',k:'w'+kid(wa),c:$$('.c',wa).map((c,x)=>({n:kat(c),l:$$(`[data-f^="${x}-"]`,wa).map(b=>({f:b.dataset.f,p:txt(b),z:b.disabled}))}))}:{art:'schau',t:'Ein anderes Team wählt',s:'Danach dürfen alle buzzern.'};
  const ki=$('.kisten');if(ki&&(ki.querySelector('button:enabled')))return on?{art:'kisten',k:'k'+kid(ki),l:$$('button',ki).map(b=>b.disabled),s:txt($('#lt')),topf:txt($('#tp')),ctl:ctl()}:{art:'schau',t:'Ein anderes Team öffnet Kisten'};
  const w18=$('.wahl18');if(w18)return on?{art:'karten',k:'c'+kid(w18),l:$$('[data-f]',w18).map(b=>({f:b.dataset.f,t:txt(b.children[0]),p:txt(b.children[1])}))}:{art:'schau',t:'Ein anderes Team wählt eine Karte'};
  const es=letztes('.est');if(es&&eing()){const k='e'+kid(es),inp=[...es.querySelectorAll('input')].find(x=>x.id.slice(1)===String(i)||x.id==='er'+i);
+  if(inp?.dataset.z)return{art:'zaehl',k,q:frage(),t:inp.dataset.z,v:+inp.value||0,ab:ab.has(f)};
   if(inp){const r=inp.type==='range';return{art:r?'regler':'zahl',k,q:r?txt($('#stage h2')):frage()||txt($('#stage .pts')),max:r?+inp.max:0,v:inp.value,e:txt($('#stage .fact b')).replace(/\.$/,''),ab:ab.has(f),wir:r?'':geschickt(f,id)}}
-  const stk=es.querySelector(`.te[data-i="${i}"] .stk`);if(stk)return{art:'wahl',k,q:'Euer Einsatz',l:[...stk.children].map(txt),v:[...stk.children].findIndex(b=>b.getAttribute('aria-pressed')==='true'),best:1,ab:ab.has(f)}}
- const vo=letztes('.vote');if(vo&&!vo.dataset.nurhost&&eing()){const k='v'+kid(vo),o=$$(`[data-t="${i}"][data-o]`,vo);if(o.length){const an=$$('.ant div');return{art:'wahl',k,q:frage()||txt($('#stage h3')||$('#stage h2')),l:o.map((b,j)=>an[j]?txt($('b',an[j]))+'  '+txt(an[j]).slice(txt($('b',an[j])).length).trim():txt(b)),v:o.findIndex(b=>b.getAttribute('aria-pressed')==='true'),ab:ab.has(f)}}
-  const n=$(`[data-t="${i}"][data-n="1"]`,vo);if(n)return{art:'zaehl',k,q:frage(),t:vo.dataset.frage,v:+txt($('.ct',n.parentNode)),ab:ab.has(f)}}
+  const stk=es.querySelector(`.te[data-i="${i}"] .stk`);if(stk)return{art:'wahl',k,q:stk.dataset.q||'Euer Einsatz',l:[...stk.children].map(txt),v:[...stk.children].findIndex(b=>b.getAttribute('aria-pressed')==='true'),best:1,ab:ab.has(f)}}
+ const vo=letztes('.vote');if(vo&&!vo.dataset.nurhost&&eing()){const k='v'+kid(vo),o=$$(`[data-t="${i}"][data-o]`,vo);if(o.length){const an=$$('.ant div');return{art:'wahl',k,q:frage()||txt($('#stage h3')||$('#stage h2')),zu:o.map(b=>b.disabled?1:0),l:o.map((b,j)=>an[j]?txt($('b',an[j]))+'  '+txt(an[j]).slice(txt($('b',an[j])).length).trim():txt(b)),v:o.findIndex(b=>b.getAttribute('aria-pressed')==='true'),ab:ab.has(f)}}}
  if($('#stage .hub'))return{art:'studio',jk:$('#stage .jks')?MULT.filter(x=>G.teams[i].jk?.[x]).map(x=>({x,n:G.teams[i].jk[x],an:G.teams[i].j===x})):null,s:txt($('#stage .gleich h2'))};
  // Vorspann: Die Regeln stehen auch auf dem Handy, dann muss niemand vom Sofa aus Kleingedrucktes lesen
  const vs=$('#stage .intro ul,#stage .klist');if(vs){const l=$$('li',vs).map(txt);return on?{art:'dran',t:'Ihr seid dran!',s:'',l}:{art:'schau',t:txt($('#stage .intro h2,#stage .krone h2')),s:'',l}}
- if(on&&$('#stage .reveal,#stage .bumm,#stage .topl,#stage .sort[data-zu]'))return{art:'schau',t:'Schaut auf den Fernseher',s:'Dort steht, wie es ausgegangen ist.'};
+ if(on&&$('#stage .reveal,#stage .bumm,#stage .topl'))return{art:'schau',t:'Schaut auf den Fernseher',s:'Dort steht, wie es ausgegangen ist.'};
  if(on)return{art:'dran',t:'Ihr seid dran!',s:'Was zu tun ist, steht am Fernseher.'};
  return{art:'schau',t:'Schaut auf den Fernseher'}}
 const geschickt=(f,id)=>{const x=abVon.get(f);return x&&x.id!==id&&HD.has(x.id)?`${hname(x.id)} hat «${x.v}» für euch abgeschickt. Ihr könnt noch ändern.`:''};
@@ -170,7 +169,7 @@ function nachricht(id,m){const d=HD.get(id);if(!d||!m||typeof m!=='object')retur
  if(m.t==='b'){if(mehr&&$('#stage .pad')&&id!==spielt(i))return;H.letzter=mehr?hname(id):'';H.letzteFig=mehr?d.fig:null;for(const c of[...DR])c(i);H.letzter='';H.letzteFig=null;return}
  const f=feld(i,id);if(m.t==='jk'&&f.art==='studio'){jokerUm(i,+m.x);return neu()}
  if(m.k!==undefined&&m.k!==f.k)return;
- if((f.art==='text'||f.art==='zahl')&&m.t===f.art){topf(ideen,F,f.k).m.set(id,String(m.v||'').trim().slice(0,60));neu()}
+ if((f.art==='text'||f.art==='zahl')&&m.t===f.art&&!f.einzeln){topf(ideen,F,f.k).m.set(id,String(m.v||'').trim().slice(0,60));neu()}
  if(f.viele){if(['abcd','liste','wahl','wette'].includes(m.t))m={...m,t:'tipp'};const t=topf(tipps,F,f.k);
   if(m.t==='tipp'){if(f.art==='wette'&&(f.es||[]).includes(m.e)&&m.v===undefined){t.e=m.e;if(f.v>=0)festlegen(i,f,f.v,id);return neu()}
    if(!Number.isInteger(m.v)||!f.l?.[m.v]||f.l[m.v].z||(f.v>=0&&['abcd','liste'].includes(f.art)))return;
@@ -185,9 +184,8 @@ function nachricht(id,m){const d=HD.get(id);if(!d||!m||typeof m!=='object')retur
  if(m.t==='text'&&f.art==='text'){const v=String(m.v||'').slice(0,80);if(m.ab){H.text.w[F]=v;abVon.set(F,{id,v});fertig(i)}else if(!mehr||abVon.get(F)?.id===id)H.text.w[F]=v;else if(!ab.has(F)){const e=entw.get(F)||new Map();entw.set(F,e);e.set(id,v);H.text.w[F]=[...e.values()].sort((a,b)=>b.length-a.length)[0]}return}
  if(m.t==='zahl'&&f.art==='zahl'){if(mehr&&!m.ab&&ab.has(F)&&abVon.get(F)?.id!==id)return;if(m.ab)abVon.set(F,{id,v:String(m.v||'').slice(0,24)});const e=[...letztes('.est').querySelectorAll('input')].find(x=>x.id.slice(1)===String(i));if(e){e.value=String(m.v||'').slice(0,24);e.classList.add('geheim');if(m.ab)fertig(i)}return}
  if(m.t==='regler'&&f.art==='regler'){const e=$('#er'+i);e.value=+m.v||0;e.dispatchEvent(new Event('input'));if(m.ab)fertig(i);return neu()}
- if(m.t==='wahl'&&f.art==='wahl'){const s=letztes('.est')?.querySelector(`.te[data-i="${i}"] .stk`);const einsatz=s&&!letztes('.vote'),bs=einsatz?[...s.children]:$$(`[data-t="${i}"][data-o]`,letztes('.vote'));const b=bs[m.v];if(!b)return;if(!s)b.closest('.vt').classList.add('verdeckt');b.click();if(m.ab||!s)fertig(i);return neu()}
- if(m.t==='zaehl'&&f.art==='zaehl'){if(m.d)$(`[data-t="${i}"][data-n="${m.d>0?1:-1}"]`,letztes('.vote'))?.click();if(m.ab)fertig(i);return neu()}
- if(m.t==='sort'&&f.art==='sort'&&Array.isArray(m.l)){const L=$('.sort'),ks=[...L.children],n=m.l.map(x=>ks.find(k=>k.dataset.x===String(x)));if(new Set(n).size===ks.length&&n.every(Boolean)){L.append(...n);S.klick()}if(m.ab)$('#ctl .p')?.click();return}
+ if(m.t==='wahl'&&f.art==='wahl'){const s=letztes('.est')?.querySelector(`.te[data-i="${i}"] .stk`);const einsatz=s&&!letztes('.vote'),bs=einsatz?[...s.children]:$$(`[data-t="${i}"][data-o]`,letztes('.vote'));const b=bs[m.v];if(!b||b.disabled)return;if(!s)b.closest('.vt').classList.add('verdeckt');b.click();if(m.ab||!s)fertig(i);return neu()}
+ if(m.t==='zaehl'&&f.art==='zaehl'){const e=[...letztes('.est').querySelectorAll('input')].find(x=>x.id.slice(1)===String(i));if(!e)return;e.classList.add('geheim');e.value=Math.max(0,Math.min(20,(+e.value||0)+(m.d>0?1:m.d<0?-1:0)));if(m.ab)fertig(i);return neu()}
  if(m.t==='feld'&&['wand','kisten','karten'].includes(f.art)){const b=$$('#stage [data-f]').find(b=>b.dataset.f===String(m.f));if(b&&!b.disabled)b.click();return neu()}}
 /* Übersicht mit QR-Code */
 const url=()=>{const a=store.get('netz',null);return`http://${netz.includes(a)?a:netz[0]||location.hostname}:${location.port||80}`};

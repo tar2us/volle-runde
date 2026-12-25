@@ -73,6 +73,6 @@ async function raten({ans,fact='',zeigen,raus=new Set(),...rest}){
  await weiter();dran(-1);return s?.t===undefined?null:s}
 
 // Steht die Lösung schon da? Dann ist es zu spät für den Turbo
-const aufgeloest=()=>!!H?.laut||!!$('#stage :is(.reveal,.ri,.fa,.bumm,.win,.haelt),#stage .tuer.auf,#stage .sort[data-zu]');
+const aufgeloest=()=>!!H?.laut||!!$('#stage :is(.reveal,.ri,.fa,.bumm,.win,.haelt),#stage .tuer.auf,#stage .rhe.loest');
 // Uhr für ein Team, das allein dran ist. Hat es Extrazeit bereit, läuft sie am Ende weiter
 function uhrFuer(i,sek,ende){let u=uhr(sek,()=>{if(!mitNachschlag([i]).length)return ende();u=uhr(EXTRA,ende)});return{get rest(){return u.rest},stopp(){u.stopp()},weg(){u.weg()}}}

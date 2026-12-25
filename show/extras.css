@@ -57,3 +57,7 @@
 #sw:has(.setup){scrollbar-width:thin}
 /* Finale: freie Stufen für die Banane, grosses Bild im Duell */
 .treppe .frei{cursor:pointer;outline:3px dashed var(--gelb);outline-offset:-4px}.kbild.gr{width:min(34vh,46vw)!important;height:auto!important}
+/* Reihenfolge und Topliste gleichzeitig */
+.rhe{list-style:none;margin:0;padding:0;display:grid;gap:calc(var(--u)*.7);width:min(100%,calc(var(--u)*64))}.rhe li{display:grid;grid-template-columns:2em 1fr auto;gap:.6em;align-items:center;background:var(--paper);color:var(--ink);border-radius:14px;padding:.28em .8em .28em .4em;font:max(18px,calc(var(--u)*2.5))/1.15 var(--f);text-align:left;animation:in .35s backwards;animation-delay:calc(var(--d)*.07s)}.rhe b{background:var(--ink);color:var(--paper);border-radius:10px;text-align:center;font-weight:400;line-height:1.7}.rhe small{font:700 max(15px,calc(var(--u)*1.7)) Figtree,sans-serif}.rhe.loest li{animation:none}.rhe.loest li:not(.ri){opacity:.45}.rhe .ri{background:var(--gelb);animation:jub .45s 1!important}
+.rhw{display:flex;gap:3px;justify-content:center;margin:4px 0}.rhw i{font:400 max(16px,calc(var(--u)*1.9))/1.5 var(--f);width:1.5em;border-radius:7px;background:rgb(43 15 30/.14)}.rhw i.ok{background:#1c8a4e;color:#fff}
+.tz.mehr{background:var(--paper);color:var(--ink)}.tz small svg{width:max(24px,calc(var(--u)*2.6));vertical-align:middle;overflow:visible}.vt .seg button:disabled{opacity:.3}

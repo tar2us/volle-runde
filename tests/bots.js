@@ -7,13 +7,14 @@ window.bots=(n,opt={})=>{const pro=opt.pro||1;BOT.ws.forEach(w=>{w.zu=1;w.close(
   if(f.art==='buzz'){if(f.aus)return;const p=f.spiel?.55:.012;if(Math.random()<p)send({t:'b'});return}
   if(f.art==='simon'){naechst=j+150/speed;const richtig=Math.random()<.93;send({t:'simon',k,v:window.FOLGE&&richtig?FOLGE[f.n]:R(4)});return}
   if(f.viele&&f.art!=='verteil'){const da=f.v>=0&&f.art!=='wette';if(da||(f.art==='wette'&&f.v>=0))return;naechst=j+(200+R(700))/speed;const du=f.tipps.find(t=>t.du),an=f.tipps.filter(t=>!t.du);BOT.tipp=(BOT.tipp||0)+1;if(!du){const o=f.l.map((x,q)=>x.z?-1:q).filter(q=>q>=0);send({t:'tipp',k,v:o[R(o.length)]})}else if(an.length&&Math.random()<.5)send({t:'tipp',k,v:an[R(an.length)].v});else if(Math.random()<.15){BOT.fix=(BOT.fix||0)+1;send({t:'fix',k})}return}
+  if(f.nb&&Math.random()<.03){BOT.nein=(BOT.nein||0)+1;send({t:'nein'});return}
   if(getan===key&&f.art!=='malen'){if(f.art==='text'&&/Wahrheit|steht schon/.test(f.hin||'')){}else return}
   naechst=j+(300+R(1200))/speed;
   switch(f.art){
    case'laut':send({t:'laut',v:f.s<2?'gesagt':Math.random()<.55?'ja':'nein'});getan=key;break;
    case'abcd':send({t:'abcd',k,v:R(f.l.length)});getan=key;break;
    case'liste':{const o=f.l.map((x,q)=>x.z?-1:q).filter(q=>q>=0);send({t:'liste',k,v:o[R(o.length)]});getan=key;break}
-   case'verteil':{const v=f.l.map(()=>0),fr=R(f.l.length);for(let q=0;q<f.n;q++){let t;do t=R(f.l.length);while(t===fr);v[t]++}send({t:'vert',k,v});send({t:'vert',k,v,ab:1});getan=key;break}
+   case'verteil':{const v=f.l.map(()=>0);for(let q=0;q<f.n;q++){let t;do t=R(f.l.length);while(v[t]>=f.mx);v[t]++}send({t:'vert',k,v});send({t:'vert',k,v,ab:1});getan=key;break}
    case'wette':send({t:'wette',k,v:R(6),e:f.es[R(3)]});getan=key;break;
    case'text':send({t:'text',k,v:['Quatsch mit Sosse','Ein Dachs auf dem Velo','Schoggi','Zürich','Hund','42','Banane','Rot','Goethe','Angela Merkel'][R(10)]+(R(2)?'':' '+R(99)),ab:1});getan=key;break;
    case'zahl':send({t:'zahl',k,v:String(10**R(5)+R(50)),ab:1});getan=key;break;
