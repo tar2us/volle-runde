@@ -281,7 +281,7 @@ async function mehrOderWeniger(){const fr=zieh('mehr',N(5,8,10)),n=fr.length;
 | Was | Wo | Pflicht? |
 | --- | --- | --- |
 | Name, Farbe, Regeln | `SPIELE` in `start.js`, vor `eure` | ja |
-| Bild, Feld 120 × 120 | `ico` in `werkzeuge/zeichnen/spielbilder.js`, dann `node werkzeuge/zeichnen/bogen.js --nur spiele` | ja |
+| Bild, Feld 120 × 120 | `BILD` in `show/bilder.js` für den normalen Look, `ico` in `werkzeuge/zeichnen/spielbilder.js` für die anderen, dann `node werkzeuge/zeichnen/bogen.js --nur spiele` | ja |
 | Standardprogramm | `WAHL` in `start.js`, für 18+ `WAHL18` (`heiss.js`), für den Gaming-Abend `MIXL.games` (`optionen.js`) | ja, hier oder in `MIXL` |
 | Spielmischung «Mitmachen», «Nur Quiz», «Bild und Ton» | `MIXL` in `optionen.js` | ja, hier oder in `WAHL` |
 | Geschätzte Dauer | `DAUER` in `optionen.js`: Runden bei kurz, normal und Omega, Sekunden pro Runde, `1` wenn jedes Team einzeln dran ist | ja |
@@ -370,8 +370,9 @@ Bei mehreren Handys gilt so der letzte Tipp. Soll das Team gemeinsam einloggen, 
 ## Neues Symbol
 
 1. In `werkzeuge/zeichnen/symbole.js` hinten anhängen: Teile auf 120 × 120, jedes mit Farbname, Pfad und Art. Farbnamen stehen in `material.js`, dort hat jeder Look seine eigenen Töne.
-2. `node werkzeuge/zeichnen/bogen.js` rendert die Bögen aller Looks und schreibt `show/plaetze.js`.
-3. Im Code `sy('name')` verwenden, in Texten fürs Handy `:name:`.
+2. Für den normalen Look dasselbe Symbol in `werkzeuge/zeichnen/studio/` eigens zeichnen, im Strich von `vorbild.js`. Ohne eigene Zeichnung dient die Vorlage von oben.
+3. `node werkzeuge/zeichnen/bogen.js` rendert die Bögen aller Looks und schreibt `show/plaetze.js`.
+4. Im Code `sy('name')` verwenden, in Texten fürs Handy `:name:`.
 
 ## Neuer Look
 

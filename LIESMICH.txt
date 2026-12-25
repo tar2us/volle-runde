@@ -125,7 +125,7 @@ DIE NEUEN SPIELE
 - Spielhölle: sieben neue Minispiele, vom Tresorknacker bis zum Farbecho.
 
 ANDERES AUSSEHEN
-- Oben am Fernseher auf «Look» klicken: Abendshow, Pixel oder Scherenschnitt.
+- Oben am Fernseher auf «Look» klicken: Normal, Pixel oder Scherenschnitt.
   Der Game Master wechselt am Handy unter «Ton und Look». Das geht jederzeit,
   Punkte und Fragen bleiben.
 - Nur Fragen über Games? Bei den Spielen «Gaming-Abend» wählen.
@@ -194,4 +194,4 @@ GUT ZU WISSEN
 Die Fotos stammen von Wikimedia Commons, siehe Bildnachweis.txt.
 Enthaltene freie Software: qrcode-generator (Kazuhiko Arase, MIT),
 NoSleep.js (Rich Tibbett, MIT). Schriften unter der SIL Open Font License:
-Bagel Fat One, Figtree, Abril Fatface, Jersey 10, Besley, Londrina Solid, Josefin Sans.
+Bagel Fat One, Figtree, Abril Fatface, Jersey 10, Londrina Solid, Josefin Sans.

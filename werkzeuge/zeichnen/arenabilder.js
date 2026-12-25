@@ -1,10 +1,10 @@
 // Bilder für die Arena: node arenabilder.js [look …]. Ergebnis je Look: <look>-himmel, -fern, -mittel, -boden (960 × 540, waagrecht nahtlos) und <look>-arena mit den Figuren
-// Aufteilung von -arena: zwei Reihen Hühner (Flügel unten, Flügel oben) in den zehn Teamfarben, darunter Pfosten, Schneeball und Drohne. Die Masse stehen auch in show/arena.js
+// Aufteilung von -arena: zwei Reihen Hühner (Flügel unten, Flügel oben) in den zehn Teamfarben, darunter Pfosten, Schneeball und Drohne, im normalen Look dazu erschrockene Hühner. Die Masse stehen auch in show/arena.js
 const path = require('path'), schuss = require('./schuss'), { DEFS, male } = require('./material'), { HUHN, kreis, ell, rr } = require('./formen');
 const ZIEL = path.join(__dirname, '../../show/looks'), W = 1280, H = 720, PI = Math.PI;
 const P = (d, f, x = '') => `<path d="${d}" fill="${f}" ${x}/>`, R = (x, y, w, h, r, f, a = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${a}/>`;
 const TEAM = [['#ef3e42', '#b8232f'], ['#3b82f6', '#1f56b8'], ['#35b36b', '#1f7d47'], ['#ffd23f', '#d99a12'], ['#a86be0', '#7a43ad'], ['#ff8fb1', '#cf5c82'], ['#ff8a1f', '#c4610a'], ['#2ed3dc', '#1494a0'], ['#9a5b2e', '#6e3d1b'], ['#dfe4ee', '#a4adc0']];
-const TON = { studio: [['#cf2436', '#8c1025'], ['#2a6db4', '#1a467a'], ['#2b8a57', '#195f3c'], ['#f2b73c', '#c67a1c'], ['#8450ae', '#5a3180'], ['#f09aa2', '#c4666f'], ['#ea7728', '#b35313'], ['#3cb0a9', '#217a75'], ['#8f5230', '#613319'], ['#f0e2c4', '#c2ae88']], schnitt: [['#d23c47', '#9c2440'], ['#2f6f9f', '#1e4d78'], ['#3a8a5e', '#276042'], ['#f2b635', '#d28e22'], ['#7f4f9a', '#59356e'], ['#f2a08f', '#c97563'], ['#ee7b3e', '#bb5822'], ['#4aa5a3', '#2f7674'], ['#7d4531', '#552c1f'], ['#eadfca', '#bfae92']] };
+const TON = { schnitt: [['#d23c47', '#9c2440'], ['#2f6f9f', '#1e4d78'], ['#3a8a5e', '#276042'], ['#f2b635', '#d28e22'], ['#7f4f9a', '#59356e'], ['#f2a08f', '#c97563'], ['#ee7b3e', '#bb5822'], ['#4aa5a3', '#2f7674'], ['#7d4531', '#552c1f'], ['#eadfca', '#bfae92']] };
 const hoehe = (b, l, x) => b + l.reduce((s, [a, k, p]) => s + a * Math.sin(2 * PI * k * x / W + p), 0);
 const huegel = (b, l) => { let d = `M-40 ${H + 40}`; for (let x = -40; x <= W + 40; x += 10) d += `L${x} ${hoehe(b, l, x).toFixed(1)}`; return d + `L${W + 40} ${H + 40}z`; };
 // Alles, was über den rechten Rand ragt, links nochmals: sonst sieht man die Naht
@@ -12,7 +12,7 @@ const naht = f => f(0) + f(-W) + f(W);
 const tanne = (x, y, h) => { const w = h * .46, k = h / 100; let d = `M${x} ${y - h}`; for (let i = 1; i <= 5; i++) d += `L${x + w * .5 * (i / 5) * 1.05} ${y - h + h * .17 * i}L${x + w * .5 * (i / 5) * .55} ${y - h + h * .17 * i - 2 * k}`; d += `L${x + 5 * k} ${y - 12 * k}V${y + 6}H${x - 5 * k}V${y - 12 * k}`; for (let i = 5; i >= 1; i--) d += `L${x - w * .5 * (i / 5) * .55} ${y - h + h * .17 * i - 2 * k}L${x - w * .5 * (i / 5) * 1.05} ${y - h + h * .17 * i}`; d += 'z'; for (let i = 2; i <= 5; i++) { const yy = y - h + h * .17 * i - 9 * k; d += `M${x} ${yy - 5 * k}l${3 * k} ${5 * k}l${-3 * k} ${5 * k}l${-3 * k} ${-5 * k}z`; } return d; };
 const steinbock = (x, y, k) => `<path transform="translate(${x} ${y}) scale(${k})" d="M0 0V-15C-4-17-4-25 3-28H25C31-29 33-34 36-39C31-47 21-53 9-50C21-59 37-55 42-43L48-40L55-35C55-31 49-30 44-31C42-24 39-18 35-15V0H31V-12H8V0z"/>`;
 const L1 = [[60, 1, 0], [26, 2, 1]], L2 = [[30, 2, 1.5], [12, 3, 0]];
-// Abendland mit Sonne, Chalets und Bäumen. Dieselben Formen in den Farben von Abendshow, Nachtclub und Pixel
+// Abendland mit Sonne, Chalets und Bäumen. Dieselben Formen in den Farben von Nachtclub und Pixel. Der normale Look steht in studio/arena.js
 const land = (f, filter = 'filter="url(#lack)"') => ({
   himmel: () => R(0, 0, W, H, 0, f.h[0]) + f.h.slice(1).map((c, i) => P(kreis(860, 560, [760, 640, 520, 400, 285, 180][i]), c)).join('') + Array.from({ length: 34 }, (_, i) => `<circle cx="${(i * 197) % W}" cy="${(i * 89) % 260}" r="${1.4 + i % 3 * .8}" fill="#fff" opacity="${.35 + i % 4 * .12}"/>`).join(''),
   fern: () => P(huegel(470, L1), f.f[0]) + P(huegel(484, L1), f.f[1]) + naht(q => [180, 820].map(x => `<g transform="translate(${x + q} ${hoehe(470, L1, x) - 74})">${P('M0 80V22L46-8L92 22V80z', f.haus[0])}${P('M-12 28L46-14L104 28L96 36L46 0L-4 36z', f.haus[1])}${R(18, 42, 18, 18, 3, f.licht)}${R(56, 42, 18, 18, 3, f.licht)}</g>`).join('')),
@@ -21,7 +21,7 @@ const land = (f, filter = 'filter="url(#lack)"') => ({
   zaun: () => `${P(rr(22, 6, 76, 520, 10), '#2b0f1e')}<g filter="url(#lack)">${P(rr(22, 2, 76, 520, 10), f.z[0])}</g>${Array.from({ length: 9 }, (_, i) => P(`M22 ${50 + i * 60}l76 -34v26l-76 34z`, f.z[1])).join('')}<g filter="url(#lack)">${P(rr(8, 2, 104, 36, 14), f.z[2])}</g>`
 });
 const BILD = {
-  studio: land({ h: ['#1f0f33', '#3d1546', '#6d1748', '#a51c3c', '#d8502f', '#f2a53a', '#ffe6b0'], f: ['#57173f', '#451236'], haus: ['#2e0f33', '#7a1f4a'], licht: '#ffd45c', m: '#280c2c', stamm: '#8f4c28', baum: ['#125846', '#1f7a5c'], b: ['#8c1025', '#ffe9a8', '#d8962a'], z: ['#fff3da', '#c21d2f', '#f2b73c'] }),
+  studio: require('./studio/arena'),
   club: land({ h: ['#16020a', '#2e0616', '#4d0a22', '#7a0f2c', '#a8152f', '#e0405a', '#ffc2b3'], f: ['#2a0311', '#1f020d'], haus: ['#12010a', '#4d0a22'], licht: '#ff5c80', m: '#12010a', stamm: '#c17f1e', baum: ['#5c0030', '#7a0f3a'], b: ['#16020a', '#ffdf8c', '#c17f1e'], z: ['#2a0311', '#e0113f', '#f0b642'] }),
   pixel: land({ h: ['#0b0b22', '#14143c', '#1e1a5a', '#3a1f7a', '#7a1f8a', '#e3125f', '#ffd23f'], f: ['#1c1c5e', '#14144a'], haus: ['#0b0b22', '#8a4dff'], licht: '#b6ff2e', m: '#0b0b30', stamm: '#5b2e10', baum: ['#00796f', '#5fae00'], b: ['#2230d6', '#36e0ff', '#1c3fae'], z: ['#eef0ff', '#e3125f', '#ffd23f'] }, ''),
   schnitt: {
@@ -40,7 +40,13 @@ const Z = 132;
   for (const m of w.length ? w : ['studio', 'schnitt', 'club', 'pixel']) {
     const B = BILD[m], EB = ['himmel', 'fern', 'mittel', 'boden'], px = m === 'pixel', figuren = [];
     (TON[m] || TEAM).forEach(([c, d], i) => [false, true].forEach((hoch, r) => figuren.push([i * Z, r * Z, Z, male(m, HUHN(c, d, hoch), 8, 6, 114)])));
-    const teile = [[0, 2 * Z, 120, 480, `<svg width="120" height="480" viewBox="0 0 120 480">${B.zaun()}</svg>`], [140, 2 * Z, 100, 100, male(m, BALL, 6, 4, 88)], [260, 2 * Z, 140, 120, male(m, DROHNE, 12, 0, 116)]];
+    let teile = [[0, 2 * Z, 120, 480, `<svg width="120" height="480" viewBox="0 0 120 480">${B.zaun()}</svg>`], [140, 2 * Z, 100, 100, male(m, BALL, 6, 4, 88)], [260, 2 * Z, 140, 120, male(m, DROHNE, 12, 0, 116)]];
+    // Der normale Look hat eigene Zeichnungen und dazu jedes Huhn erschrocken: ab 420, 264 in Reihen zu sechs
+    if (m === 'studio') {
+      const g = (s, t) => `<g transform="${t}"><g filter="url(#rand-studio)">${s}</g></g>`; figuren.length = 0;
+      TEAM.forEach((f, i) => [0, 1].forEach(r => figuren.push([i * Z, r * Z, Z, g(B.huhn(f, r), 'translate(8 6) scale(.95)')])));
+      teile = [teile[0], [140, 2 * Z, 100, 100, g(B.ball(), 'translate(6 4) scale(.7333)')], [260, 2 * Z, 140, 120, g(B.drohne(), 'translate(3 2) scale(.957)')], ...TEAM.map((f, i) => [420 + i % 6 * Z, (2 + (i / 6 | 0)) * Z, Z, Z, g(B.huhn(f, 2), 'translate(8 6) scale(.95)')])];
+    }
     let h = '', js = '', y = 0; const auf = [];
     if (px) {
       // Ebenen auf 240 × 135 zusammenrechnen, danach ohne Glättung vergrössern

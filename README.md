@@ -2,7 +2,7 @@
 
 Eine Quizshow für den Spieleabend: Der PC zeigt sie am Fernseher, die Handys sind Buzzer, Zeichenblock und Fernsteuerung. Alles läuft im eigenen WLAN, ohne Internet, Konto oder App.
 
-Drei Looks zum Umschalten: Abendshow, Pixel und Scherenschnitt. Dazu ein eigener Modus ab 18 mit eigenen Fragen und eigenem Look.
+Drei Looks zum Umschalten: Normal, Pixel und Scherenschnitt. Dazu ein eigener Modus ab 18 mit eigenen Fragen und eigenem Look.
 
 ## Spielen
 
@@ -28,4 +28,4 @@ Mit [Claude Code](https://claude.com/claude-code) geht es am einfachsten: Reposi
 
 - Fotos von Wikimedia Commons, Urheber und Lizenzen in [Bildnachweis.txt](Bildnachweis.txt)
 - Logos aus Simple Icons (CC0). Die Marken gehören ihren Inhabern.
-- qrcode-generator (Kazuhiko Arase, MIT), NoSleep.js (Rich Tibbett, MIT), Schriften unter der SIL Open Font License (Bagel Fat One, Figtree, Abril Fatface, Jersey 10, Besley, Londrina Solid, Josefin Sans)
+- qrcode-generator (Kazuhiko Arase, MIT), NoSleep.js (Rich Tibbett, MIT), Schriften unter der SIL Open Font License (Bagel Fat One, Figtree, Abril Fatface, Jersey 10, Londrina Solid, Josefin Sans)

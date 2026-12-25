@@ -219,7 +219,7 @@ Am Handy: `vrh_team`, `vrh_name`, `vrh_figur`, `vrh_gm`, `vrh_tab`, `vrh_rauf`.
 
 Look und Inhalt sind getrennt:
 
-- **Look** (`look`: `abend`, `pixel` oder `schnitt`) ist nur das Kleid. `setzeLook()` in `modus.js` zieht alles Sichtbare um, `lookUm()` macht es mit Vorhang. `lookJetzt()` liefert zusätzlich `club`, sobald 18+ läuft. `gam` heisst: Pixel-Look.
+- **Look** (`look`: `studio`, `pixel` oder `schnitt`) ist nur das Kleid. `setzeLook()` in `modus.js` zieht alles Sichtbare um, `lookUm()` macht es mit Vorhang. `lookJetzt()` liefert zusätzlich `club`, sobald 18+ läuft. `gam` heisst: Pixel-Look.
 - **Inhalt**: `modus` ist `normal` oder `heiss`. Ist nur das Thema «Games» gewählt (`nurGames()`), kommen alle Fragen und Spielnamen aus `DATENG` und `HG`. `spielM` ist der Inhalt des laufenden Spiels. `ih()` und `ig()` fragen danach, `tx(normal, heiss, games)` wählt den Text.
 - Beim Wechsel zu 18+ gibt es neue Fragen ab dem nächsten Spiel. Wer 18+ verlässt, beendet das Spiel sofort.
 
@@ -228,12 +228,11 @@ Bilder, alles unter `show/looks/` mit dem Look als Vorsilbe:
 | Datei | Inhalt | Zeichnet |
 | --- | --- | --- |
 | `-symbole`, `-klein` | Bogen mit allen Symbolen, 160 und 64 Punkte | `bogen.js` |
-| `-spiele` | ein Bild pro Spiel | `bogen.js` |
-| `-kulisse` | Hintergrund aus Licht und Schatten, die Farbe kommt von `--g` | `kulissen.js`, Abendshow in `variete.js` |
-| `-rahmen`, `-tafel`, `-korn` | nur Abendshow: Rahmen zum Dehnen und Filz | `variete.js` über `kulissen.js` |
-| `-maskottchen` | der Charakter des Looks | `maskottchen.js`, Baron Jeton in `baron.js` |
+| `-spiele` | ein Bild pro Spiel, nicht im normalen Look | `bogen.js` |
+| `-kulisse` | Hintergrund aus Licht und Schatten, die Farbe kommt von `--g` | `kulissen.js` |
+| `-maskottchen` | der Charakter des Looks | `maskottchen.js` |
 | `-himmel`, `-fern`, `-mittel`, `-boden`, `-arena` | Ebenen und Figuren der Arena | `arenabilder.js` |
-| `-held`, `-vorschau` | Startseite und Look-Auswahl | `helden.js`, von Hand |
+| `-held`, `-vorschau` | Startseite und Look-Auswahl | `helden.js` (nur Scherenschnitt), Vorschau von Hand |
 
 Die Skripte liegen in `werkzeuge/zeichnen` und brauchen Node 22 und Chrome. `show/plaetze.js` schreibt `bogen.js`.
 
@@ -242,8 +241,12 @@ Die Skripte liegen in `werkzeuge/zeichnen` und brauchen Node 22 und Chrome. `sho
 - **Arena:** `arenabild.js` baut Ebenen und Leinwand (`arenaAuf()`), lädt alles vor (`arenaLaden()`) und zeichnet mit `figur()`, `klotz()` und `schrift()`. Gerechnet wird immer auf 480 × 270.
 - **Schriften:** `--f` für Titel und Knöpfe, `--l` für Fragen und Lesetext, beide je Look in `looks.css`. Die Dateien liegen in `show/schriften` und werden erst geladen, wenn ein Look sie braucht. `show/schrift.css` gleicht mit `size-adjust` die Grössen an.
 - **Teamfarben:** `FARBEN` bleibt dieselbe Liste, `farbenUm()` in `show.js` rückt sie in den Ton des Looks (`FARBL`). Die Hühner der Arena haben dieselben Töne in `arenabilder.js`.
-- **Abendshow:** Material «Lack» in `material.js`: Der Schatten ist die Farbe mit sich selbst multipliziert, darüber liegt eine scharfe Lichtkante (`glanz`), die mit einer Maske ausläuft. `messing` ist eine eigene Farbe. Bühne und Rahmen stehen in `variete.js`. `-rahmen` (Karten) und `-tafel` (Antworttafel, Holz mit Messing) sind Bilder zum Dehnen für `border-image`, `-korn` sind die Fasern des Filzes. Seitenvorhänge und Raffung bleiben schmal, damit kein Text darüber läuft.
-- **Hinter dem Text steht alles still:** `#rings` bewegt sich nicht, Konfetti fliegt auf Ebene −1. Vorne sind nur Jetons, Rauch und Reaktionen.
+- **Normaler Look (`studio`):** das Fernsehstudio der Siebziger aus Version 1.3: flache Flächen, harte Schattenkanten, Ringe Ton in Ton. Farben und Formen stehen in `show.css`, Ergänzungen in `studio.css`. Er kommt fast ohne fertige Bilder aus, das meiste sind lebendige Zeichnungen:
+  - Symbole: `werkzeuge/zeichnen/studio/`. Den Strich legen die Helfer in `stil.js` fest, sechs Vorbilder stehen in `vorbild.js`. Den dunklen Umriss setzt `bogen.js`. Fehlt ein Symbol, nimmt es die Vorlage aus `symbole.js`.
+  - Spielbilder: `BILD` in `bilder.js`, `bilder-a.js` und `bilder-b.js`, Bewegungsklassen `a-…` in `bilder.css`.
+  - Baron Jeton und die Startseite: `held.js`, `held.css`.
+  - Bewegung: `leben.js` und `leben.css` (Bühne), `finale.css` (Rad, Finale, Siegerehrung), `arena.css` (Arena, Minispiele), `handy.css` (Handy).
+- **Hinter dem Text bewegt sich nichts Helles:** `#rings` darf nur im normalen Look wandern, Ton in Ton, und steht bei einer Frage still. Konfetti fliegt auf Ebene −1. Vorne sind nur Jetons, Rauch und Reaktionen.
 - **Kleid:** Karten, Knöpfe und Farben je Look stehen in `looks.css`, für Fernseher und Handy (`.fon`). Pixel und 18+ haben ihre Grundfarben in `gaming.css` und `heiss.css`.
 
 ## Flüssig bleiben

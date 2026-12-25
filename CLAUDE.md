@@ -25,7 +25,7 @@ Quizshow für den Spieleabend. Der PC zeigt `show/index.html` am Fernseher, die 
 - **18+ bleibt getrennt:** Solche Inhalte nur in `daten18.js` und `heiss.js`.
 - **Keine Emojis in der Oberfläche:** Symbole sind selbst gezeichnet und kommen mit `sy('name')`, siehe «Looks und 18+» in `docs/AUFBAU.md`. Nur in Rätseln über Emojis sind sie erlaubt.
 - **Look und Inhalt bleiben getrennt:** Ein Look ändert nie Regeln, Punkte oder Fragen, und jede Szene muss in allen vier Looks lesbar sein. Hinter Text bewegt sich nichts Helles. Schriften nur über `var(--f)` (Titel) und `var(--l)` (Lesetext), nie fest.
-- **Abendshow glänzt, aber nicht überall:** Lack, Messing und Lampen haben scharfe Lichtkanten von oben links, Samt, Karton und Filz bleiben matt. Kein Kissen-Effekt auf jeder Form, keine weissen Sticker-Ränder, keine Lichtstrahlen, kein Knallpink.
+- **Der normale Look bleibt der von 1.3:** flach, bunt, harte Schattenkanten, dieselbe Hand wie die Jeton-Figuren. Kein Glanz, kein Leuchten, keine Verläufe, kein Gold, Holz oder Samt, keine weissen Sticker-Ränder. Drei aufwendige Neuentwürfe sind daran gescheitert. Neu sein dürfen Symbole, Bilder und Bewegung.
 - **Runden knackig halten**, und jedes Spiel muss sich vorzeitig beenden lassen.
 
 ## Aufbau von `show/`
@@ -40,6 +40,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | `spiele.js`, `neu.js`, `gleichzeitig.js`, `neu2.js`, `arena.js`, `stoerung.js` | die Spiele |
 | `gaming.js`, `heiss.js`, `modus.js` | Gamingwelt mit Boss und Lootbox, 18+, Umschalten von Look und 18+ |
 | `symbole.js`, `plaetze.js`, `looks.css`, `looks/` | Looks, Symbole (`sy()`), Maskottchen. Gezeichnet in `werkzeuge/zeichnen` |
+| `studio.css`, `leben.*`, `bilder*.*`, `held.*`, `finale.css`, `arena.css`, `handy.css` | der normale Look: lebendige Spielbilder, Baron Jeton, Bewegung |
 | `schrift.css`, `schriften/` | Schriften, je Look eine für Titel und eine für Lesetext |
 | `arenabild.js` | Ebenen und Sprites der Arena |
 | `vorgaben.js` | Einstellungen, Items und Ereignisse als Daten, auch vom Handy gelesen |
@@ -72,7 +73,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 - Text aus Daten oder von Handys immer mit `esc()` ins HTML setzen.
 - Fragen mit `zieh(topf, anzahl)` holen, das vermeidet Wiederholungen.
 
-**Neues Spiel:** Funktion schreiben, in `SPIELE` in `start.js` mit Regeln eintragen, Bild in `werkzeuge/zeichnen/spielbilder.js` zeichnen und `bogen.js` laufen lassen, in `WAHL` (18+ `WAHL18`) aufnehmen, bei Bedarf Handyregeln in `RG` in `handy.js`, Spielmischung in `MIXL` in `optionen.js`, Name für den Gaming-Abend in `HG`.
+**Neues Spiel:** Funktion schreiben, in `SPIELE` in `start.js` mit Regeln eintragen, Bild in `show/bilder.js` und für die anderen Looks in `werkzeuge/zeichnen/spielbilder.js` zeichnen, dann `bogen.js` laufen lassen, in `WAHL` (18+ `WAHL18`) aufnehmen, bei Bedarf Handyregeln in `RG` in `handy.js`, Spielmischung in `MIXL` in `optionen.js`, Name für den Gaming-Abend in `HG`.
 
 **Neue Fragen (den Katalog nie in den Kontext laden!):**
 

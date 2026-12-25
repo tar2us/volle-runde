@@ -4,21 +4,25 @@ Versionen nach dem Muster gross.mittel.klein: gross für Umbauten, mittel für n
 
 ## 1.5.0 (2026-12-25)
 
-Die Show hat ein neues Gesicht. Kein Symbol ist mehr ein Emoji, und das Aussehen lässt sich jederzeit wechseln.
+Der bunte Look aus dem Fernsehstudio bleibt, aber fast alles darin ist neu gezeichnet und bewegt sich besser. Kein Symbol ist mehr ein Emoji, und das Aussehen lässt sich jederzeit wechseln.
 
-Looks:
+Der normale Look:
 
-- Drei Looks zur Wahl: Abendshow (Varieté-Bühne mit Samt, Messing und Spieltisch), Pixel (Arcade-Halle) und Scherenschnitt (Papier, Berge und Abendrot). Umschalten geht oben am Fernseher, in der Einrichtung unter «Stimmung» oder am Handy des Game Masters, auch mitten im Spiel. Punkte, Spiele und Fragen bleiben
-- 18+ hat seinen eigenen Look, den Nachtclub
-- Jeder Look bringt Kulisse, Rad, Karten, Knöpfe, Schrift, Handyansicht und einen runden Buzzer mit
-- 97 Symbole und 45 Spielbilder sind selbst gezeichnet und in jedem Look aus einem anderen Material: Lack, Papier, Pixel oder Gold
-- Jeder Look hat seine eigene Schrift, auch für Fragen und kleine Texte: Besley, Pixelschrift, Londrina Solid oder Josefin Sans. Die Teamfarben passen sich dem Ton an
-- Hinter dem Text bewegt sich nichts mehr: Lichtkegel und Schnee sind weg, Konfetti fliegt hinter Namen und Karten durch
-- Jeder Look hat sein eigenes Maskottchen: Baron Jeton, Captain Combo, Meister Reineke und bei 18+ Luzi Fair. Es führt durch die Einführung, taucht als Überraschung auf und ist als Reaktion auf dem Handy dabei
+- Alle 97 Symbole von Hand neu gezeichnet, im selben Strich wie eure Jeton-Figuren
+- Die Spielbilder sind kleine Trickfilme statt Standbilder
+- Baron Jeton, ein Jeton mit Hut und Monokel, ist das neue Maskottchen. Er führt durch die Einführung, redet, staunt und lüftet den Hut
+- Neue Bewegung überall: Szenenwechsel, Fragen, Auflösung, Punkte, Rad, Finale und Siegerehrung
+- Arena, Minispiele und Handyseite neu gezeichnet
+- Hinter dem Text bewegt sich nichts Helles mehr: Lichtkegel und Schnee sind weg, Konfetti fliegt hinter Namen und Karten durch
+
+Zwei weitere Looks zum Umschalten:
+
+- Pixel (Arcade-Halle) und Scherenschnitt (Papier, Berge und Abendrot), jeder mit eigener Kulisse, Schrift, Handyansicht und eigenem Maskottchen. 18+ hat seinen eigenen Look, den Nachtclub
+- Umschalten geht oben am Fernseher, in der Einrichtung unter «Stimmung» oder am Handy des Game Masters, auch mitten im Spiel. Punkte, Spiele und Fragen bleiben
 
 Spiele:
 
-- Alle sechs Arena-Spiele neu gezeichnet: Landschaften mit Tiefe, fertige Figuren statt Rechtecke. In Rennen, Turmbau, Sumo, Schlangen und Schneeballhagel laufen eure eigenen Figuren mit
+- In Rennen, Turmbau, Sumo, Schlangen und Schneeballhagel laufen eure eigenen Figuren mit
 - Bosskampf und Lootbox gibt es jetzt in jedem Look
 - Aus dem Kuhrennen ist ein Pferderennen mit Jockeys geworden
 
@@ -29,7 +33,7 @@ Games statt Gaming Edition:
 
 Unter der Haube:
 
-- Die Zeichenvorlagen liegen in `werkzeuge/zeichnen`. Ein neues Symbol wird einmal gezeichnet und in allen Looks gerendert
+- Die Zeichenvorlagen liegen in `werkzeuge/zeichnen`, die lebendigen Zeichnungen in `show/bilder*.js` und `show/held.js`
 - Geladen wird immer nur der aktive Look
 - Das Glücksrad dreht flüssig: in der Messung 57 statt 30 Bilder pro Sekunde
 

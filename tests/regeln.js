@@ -171,19 +171,24 @@ const REGELN = {
     await schnell(() => knopf('Nächste Runde'));
     soll('drei, zwei und eine Stufe', [0, 1, 2].map(stufe), [6, 5, 4]);
   },
-  // Spielbilder sind Ausschnitte aus einem Bogen. Fehlt der Zuschnitt, erscheinen alle auf einmal und verdecken den Bildschirm
+  // Im normalen Look ist jedes Spielbild eine eigene Zeichnung, sonst ein Ausschnitt aus einem Bogen. Fehlt der Zuschnitt, erscheinen alle auf einmal und verdecken den Bildschirm
   async spielbilder_zugeschnitten() {
     neueShow(3); for (const l of ['studio', 'pixel', 'schnitt']) {
       setzeLook(l); buehne(`<div class="intro"><div class="pic">${pic('pferde')}</div><div><h2>Test</h2></div></div>`); await bis(() => $('.intro .pic svg')?.getBoundingClientRect().width > 60, 3);
-      const b = $('.intro .pic svg'), i = b.querySelector('image'), r = b.getBoundingClientRect(); soll(l + ': Zuschnitt am Bild', /^inset\(/.test(getComputedStyle(i).clipPath), true); stimmt(l + ': Bild ist sichtbar und kleiner als die halbe Bühne, Breite ' + Math.round(r.width), r.width > 60 && r.width < innerWidth * .5);
+      const b = $('.intro .pic svg'), i = b.querySelector('image'), r = b.getBoundingClientRect(); if (l === 'studio') soll('studio: Zeichnung statt Bogen', [!i, b.childElementCount > 0], [true, true]); else soll(l + ': Zuschnitt am Bild', /^inset\(/.test(getComputedStyle(i).clipPath), true); stimmt(l + ': Bild ist sichtbar und kleiner als die halbe Bühne, Breite ' + Math.round(r.width), r.width > 60 && r.width < innerWidth * .5);
     }
-    for (const id of [...Object.keys(SPB), 'krone']) { const t = document.createElement('template'); t.innerHTML = id === 'krone' ? symB(id) : pic(id); const i = t.content.querySelector('image'), q = (i.style.clipPath.match(/[\d.]+px/g) || []).map(parseFloat), z = [q[0], q[1] ?? q[0], q[2] ?? q[0], q[3] ?? q[1] ?? q[0]], B = +i.getAttribute('width'), H = +i.getAttribute('height'); soll(id + ': genau ein Feld bleibt', [Math.round(B - z[1] - z[3]), Math.round(H - z[0] - z[2])], [120, 120]); }
+    for (const id of Object.keys(SPB)) if (!/18$/.test(id)) stimmt('studio: Zeichnung für ' + id, !!BILD[id] || !SPIELE.some(s => s.id === id && s.nur !== 'heiss'));
+    setzeLook('pixel'); for (const id of [...Object.keys(SPB), 'krone']) { const t = document.createElement('template'); t.innerHTML = id === 'krone' ? symB(id) : pic(id); const i = t.content.querySelector('image'), q = (i.style.clipPath.match(/[\d.]+px/g) || []).map(parseFloat), z = [q[0], q[1] ?? q[0], q[2] ?? q[0], q[3] ?? q[1] ?? q[0]], B = +i.getAttribute('width'), H = +i.getAttribute('height'); soll(id + ': genau ein Feld bleibt', [Math.round(B - z[1] - z[3]), Math.round(H - z[0] - z[2])], [120, 120]); }
     setzeLook('studio');
   },
-  // Heller Text vor bewegtem Weiss ist unlesbar: Die Kulisse steht still, Konfetti fliegt hinter dem Text
+  // Heller Text vor bewegtem Weiss ist unlesbar. Im normalen Look dürfen die Ringe Ton in Ton wandern, solange der Text auf beiden Tönen gut lesbar ist und bei einer Frage alles steht
   async hintergrund_still() {
-    neueShow(3); for (const l of ['studio', 'pixel', 'schnitt']) { setzeLook(l); buehne('<h1>Test</h1>'); await ms(120); soll(l + ': bewegt sich hinter dem Text', document.getAnimations().filter(a => a.effect.target.id === 'rings').length, 0); }
-    stimmt('Kein Schnee hinter dem Text', !$('#schnee')); konfetti(40); await ms(60); soll('Konfetti liegt hinten', getComputedStyle($('#conf')).zIndex, '-1'); setzeLook('studio');
+    const hell = f => { const c = document.createElement('canvas').getContext('2d'); c.fillStyle = f; c.fillRect(0, 0, 1, 1); const [r, g, b] = [...c.getImageData(0, 0, 1, 1).data].map(v => (v /= 255) <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4); return .2126 * r + .7152 * g + .0722 * b; };
+    const kontrast = (a, b) => { const [x, y] = [hell(a), hell(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); }, laufen = () => document.getAnimations().filter(a => a.effect.target?.id === 'rings' && a.playState === 'running').length;
+    neueShow(3); for (const l of ['pixel', 'schnitt']) { setzeLook(l); buehne('<h1>Test</h1>'); await ms(120); soll(l + ': bewegt sich hinter dem Text', laufen(), 0); }
+    setzeLook('studio'); for (const g of ['orange', 'petrol', 'pink', 'gelb', 'beere', 'nacht']) { buehne('<h1>Test</h1>', g); await ms(30); const s = getComputedStyle(document.body), v = n => s.getPropertyValue(n).trim(), k = Math.min(kontrast(v('--t'), v('--g')), kontrast(v('--t'), v('--g2'))); stimmt(`studio ${g}: Text lesbar auf beiden Tönen, Kontrast ${k.toFixed(1)}`, k >= 4.5); }
+    buehne('<div class="card"><p class="q">Frage?</p></div>', 'beere'); await ms(120); soll('studio: bei einer Frage steht der Hintergrund', laufen(), 0);
+    stimmt('Kein Schnee hinter dem Text', !$('#schnee')); konfetti(40); await ms(60); soll('Konfetti liegt hinten', getComputedStyle($('#conf')).zIndex, '-1');
   },
   async finale_banane() {
     neueShow(3, { ev: .45, items: 0 }, 'normal'); G.teams.forEach((t, i) => t.p = [2000, 1000, 0][i]);
