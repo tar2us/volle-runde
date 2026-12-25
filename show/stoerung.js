@@ -30,13 +30,12 @@ const STOER={
 // Lässt ein Bild auf der Leinwand c in ms Millisekunden klar werden. Rückgabe: anhalten, mit true sofort ganz scharf
 function stoerLauf(c,q,arten,ms){const W=c.width,H=c.height,x=c.getContext('2d'),A=arten.map((k,i)=>({d:STOER[k],b:i<arten.length-1?lwd(W,H):null}));let g=q;if(q.width!==W||q.height!==H){g=lwd(W,H);g.getContext('2d').drawImage(q,0,0,W,H)}for(const a of A)a.z=a.d.neu(g);let t=0,l=performance.now(),raf,aus=false,lm=0;
  const mal=s=>{let u=g;for(const a of A){const z=a.b?a.b.getContext('2d'):x;z.clearRect(0,0,W,H);a.d.mal(z,u,s,a.z,W,H);u=a.b}};mal(0);
- const f=n=>{if(aus||!c.isConnected)return;if(!offen())t+=Math.max(0,Math.min(250,n-l))*speed;l=n;if(n-lm>32){lm=n;mal(Math.min(1,t/ms))}raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f);
+ const f=n=>{if(aus||!c.isConnected)return;if(!offen()&&!pausiert)t+=Math.max(0,Math.min(250,n-l))*speed;l=n;if(n-lm>32){lm=n;mal(Math.min(1,t/ms))}raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f);
  return klar=>{aus=true;cancelAnimationFrame(raf);if(klar){x.clearRect(0,0,W,H);x.drawImage(g,0,0)}}}
 const stoerName=l=>l.map(k=>STOER[k].n).join(', ');
 // Gemeinsamer Ablauf: Bild zeigen, buzzern, auflösen. hole(r) liefert Motiv und Störungen
 async function bildRaten(n,hole,farben){for(let r=0;r<n;r++){zaehl(r+1,n);let m;try{m=await hole(r)}catch(e){if(e===ABBR)throw e;console.error(e);continue}Ton.musik('tempo');buehne(`<p class="pts"><span id="up">250</span> Punkte</p><canvas class="stb" width="${m.c.width}" height="${m.c.height}" style="--v:${m.c.width/m.c.height}" role="img" aria-label="Gestörtes Bild"></canvas><p class="fact" id="tip" style="min-height:1.5em"><b>${esc(m.kopf)}</b>, ${esc(stoerName(m.ar))}</p>`,farben[r%farben.length]);
- const stop=stoerLauf($('.stb'),m.c,m.ar,30000);let t=0,p=250;const b=await buzzer({sek:34,tick(){t+=.1*speed;const q=Math.max(50,250-Math.floor(t/6)*50);if(q!==p){p=q;$('#up').textContent=p;S.tick()}if(t>19&&!$('#tip').dataset.t){$('#tip').dataset.t=1;$('#tip').innerHTML='<b>Tipp:</b> '+esc(m.tip);S.wusch()}}});stop();Ton.musik(null);
- await antwortRunde(b,{pts:p,ans:m.a,zeigen(){stop(true);$('.stb').classList.add('fertig');$('#tip').textContent=m.tip}})}}
+ const stop=stoerLauf($('.stb'),m.c,m.ar,30000);let t=0,p=250;await raten({sek:34,musik:'tempo',tick(){t+=.1*speed;const q=Math.max(50,250-Math.floor(t/6)*50);if(q!==p){p=q;$('#up').textContent=p;S.tick()}if(t>19&&!$('#tip').dataset.t){$('#tip').dataset.t=1;$('#tip').innerHTML='<b>Tipp:</b> '+esc(m.tip);S.wusch()}},wert:()=>p,ans:m.a,zeigen(){stop(true);$('.stb').classList.add('fertig');$('#tip').textContent=m.tip}})}}
 const GEOM=['pixel','lupe','streifen','kacheln','ringe','strudel','loecher','unscharf'],reihum=(l,n)=>{const o=[];while(o.length<n)o.push(...mix(l));return o};
 /* Bildstörung mit echten Fotos */
 async function pixel2(){const n=N(4,7,10),a=reihum(GEOM,n),k=reihum(['Ort','Essen','Tier','Ding'],n);await bildRaten(n,async r=>({...await MOTIV.foto(zieh('fotos',1,f=>f.k===k[r]&&(r>=n/2||f.d<3))[0]),ar:[a[r]]}),['pink','petrol','orange','beere'])}
@@ -45,4 +44,4 @@ async function logoAlarm(){const n=N(4,7,10),l=zieh('logos',n).sort((a,b)=>a.d-b
 /* Bildersalat: alles durcheinander, immer zwei Störungen zugleich */
 async function bilderSalat(){const n=N(4,7,10),w=reihum(['foto','logo','flagge','foto','emoji'],n),a=reihum(GEOM.filter(x=>x!=='unscharf'),n);await bildRaten(n,async r=>{const t=w[r],q=zieh({foto:'fotos',logo:'logos',flagge:'flaggen',emoji:'pixel'}[t],1,x=>!x.d||x.d<3)[0];return{...await MOTIV[t](q),ar:[mix(['grau','negativ','unscharf'])[0],a[r]]}},['nacht','orange','petrol','beere'])}
 // Eine Auswahlfrage zu einem Foto, für das Finale
-async function bildFrage(){try{const f=zieh('fotos',1,x=>x.d<3)[0],m=await MOTIV.foto(f),o=mix([f.n,...mix(FOTOS.filter(x=>x.k===f.k&&x.n!==f.n)).slice(0,3).map(x=>x.n)]);return{cat:'Gestörtes Bild',q:'Was ist das?',o,c:o.indexOf(f.n),bild:m.c,fact:f.t}}catch(e){if(e===ABBR)throw e;console.error(e);return null}}
+async function bildFrage(){try{const f=zieh('fotos',1,x=>x.d<3)[0],m=await MOTIV.foto(f),o=mix([f.n,...mix(FOTOS.filter(x=>x.k===f.k&&x.n!==f.n)).slice(0,3).map(x=>x.n)]);return{cat:'Gestörtes Bild',q:'Was ist das?',o,a:f.n,c:o.indexOf(f.n),bild:m.c,fact:f.t}}catch(e){if(e===ABBR)throw e;console.error(e);return null}}

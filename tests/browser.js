@@ -6,6 +6,7 @@
 //   --spiele tempo,kuh   nur diese Spiele, «finale» geht auch
 //   --alles              in Gaming und 18+ auch die Spiele, die es in jeder Edition gibt
 //   --pro 2              so viele Handys pro Team (Vorgabe 1)
+//   --regeln [a,b]       prüft Regeln und Punkte aus tests/regeln.js
 //   --ton                nimmt auf, was der Browser wirklich ausgibt, und klickt dabei wie ein Mensch
 //   --tempo              misst Bilder pro Sekunde, statt zu spielen
 //   --port 8092          Port der Show, der übernächste gehört den Testdateien. So laufen mehrere Tests gleichzeitig
@@ -14,7 +15,7 @@ const { spawn } = require('child_process'), fs = require('fs'), http = require('
 const wurzel = path.join(__dirname, '..'), warte = ms => new Promise(r => setTimeout(r, ms));
 const arg = (n, vor) => { const i = process.argv.indexOf('--' + n); return i < 0 ? vor : process.argv[i + 1]; };
 const PORT = +arg('port', 8092), DATEIEN = PORT + 2;
-const nurTempo = process.argv.includes('--tempo'), nurTon = process.argv.includes('--ton');
+const nurTempo = process.argv.includes('--tempo'), nurTon = process.argv.includes('--ton'), nurRegeln = process.argv.includes('--regeln');
 
 /* Browser suchen: Umgebungsvariable CHROME oder die üblichen Orte */
 function browserPfad() {
@@ -53,9 +54,11 @@ function pcBot(handys) {
       if (o.length && !o.some(x => x.getAttribute('aria-pressed') === 'true')) o[R(o.length)].click();
       const e = document.querySelector(['e', 'h', 'w', 's'].map(x => `#stage .est #${x}${i}`).join());
       if (e && !e.value) { e.focus(); e.value = String(1 + R(9)); e.dispatchEvent(new Event('input', { bubbles: true })); e.blur(); }
-      if (R(5) === 0) document.querySelector(`#stage [data-t="${i}"][data-n="1"]`)?.click();
-      const v = document.querySelector(`.fvt [data-i="${i}"][data-d="1"]`);
-      if (v && document.querySelector('#fr' + i)?.textContent !== 'fertig') v.click();
+      // Reihenfolge: Buchstaben in zufälliger Folge
+      const q = document.querySelector('#q' + i);
+      if (q && !q.value) { q.value = [...'ABCDE'].sort(() => Math.random() - .5).join(''); q.dispatchEvent(new Event('input', { bubbles: true })); q.dispatchEvent(new FocusEvent('focusout', { bubbles: true })); }
+      const v = [...document.querySelectorAll(`.fvt [data-i="${i}"][data-d="1"]`)];
+      if (v.length && document.querySelector('#fr' + i)?.textContent !== 'fertig') v[R(v.length)].click();
       if (document.querySelector('.pads') && R(3) === 0) taste(i);
       if (buzzLive && R(50) === 0) taste(i);
     }
@@ -88,11 +91,37 @@ async function durchspielen(oeffne) {
       const e = await s.js(`(async()=>{teams(${+arg('teams', 4)},'kurz');G.teams.forEach((t,i)=>t.p=i*300);let f='';finale().catch(e=>f=String(e));const bis=Date.now()+100000;while(G.phase!=='ende'&&!f&&Date.now()<bis)await wt(300);return f||G.phase})()`);
       if (e !== 'ende') { schlecht++; console.error(`  FEHLER Finale, ${n} Handys: ${e}`); }
     }
+    // Einführung: Am PC steht niemand, sie muss von allein bis zum Schluss kommen
+    if ((!nur || nur.includes('einfuehrung')) && ed === 'normal') {
+      const e = await s.js(`(async()=>{teams(${+arg('teams', 4)},'kurz');BOT.halt=1;const wege=[],knopf=t=>[...document.querySelectorAll('#ctl button')].find(b=>b.textContent.startsWith(t));let f='';const alt=G;einfuehrung().catch(e=>f=String(e.stack||e));await wt(400);knopf('Los gehts').click();
+        const bis=Date.now()+170000;while(!knopf('Etwas nochmals')&&!f&&Date.now()<bis){const w=document.querySelector('#where').textContent;if(w!==wege.at(-1))wege.push(w);await wt(100)}
+        const da=!!knopf('Etwas nochmals');if(da){knopf('Show starten').click();await wt(900)}BOT.halt=0;return JSON.stringify({f,da,wege,phase:G.phase,studio:!!document.querySelector('.hub'),punkte:G.teams.map(t=>t.p),uebung,wo:document.querySelector('#where').textContent})})()`);
+      const r = JSON.parse(e);
+      if (r.f || !r.da || !r.studio || r.uebung || r.punkte.some(Boolean) || r.wege.length < 8) { schlecht++; console.error(`  FEHLER Einführung, ${n} Handys: ${e}`); } else console.log(`        Einführung mit ${n} Handys: ${r.wege.length} Stationen`);
+    }
     const log = [...s.fehler, ...await s.js('BOT.log')];
     if (log.length) { schlecht++; console.error(`  FEHLER in der Konsole (${ed}, ${n} Handys):\n    ${[...new Set(log)].slice(0, 5).join('\n    ')}`); }
     console.log(`${ed.padEnd(7)} ${n} Handys: ${liste.length} Spiele in ${Math.round((Date.now() - start) / 1000)} s`);
     await s.zu();
   }
+  return schlecht;
+}
+
+/* Jede Regel für sich, in einem eigenen Tab */
+async function regeln(oeffne) {
+  const wahl = arg('regeln'), nur = wahl && !wahl.startsWith('--') ? wahl.split(',') : null;
+  let schlecht = 0;
+  const frisch = async () => { const s = await oeffne(); await s.js(`(async()=>{await new Promise(r=>{const s=document.createElement('script');s.src='http://localhost:${DATEIEN}/regeln.js';s.onload=r;document.head.append(s)})})()`); return s; };
+  let s = await frisch();
+  for (const n of nur || await s.js('Object.keys(REGELN)')) {
+    const r = (await s.js(`regelTest(['${n}'])`))[n], gut = r === 'ok';
+    if (!gut) schlecht++;
+    console.log(`${gut ? 'gut   ' : 'FEHLER'} ${n}${gut ? '' : '\n         ' + r.join('\n         ')}`);
+    // Eine hängende Regel läuft im Tab weiter und stört die nächsten
+    if (!gut && r.some(x => x.startsWith('hängt'))) { await s.zu(); s = await frisch(); }
+  }
+  if (s.fehler.length) { schlecht++; console.error([...new Set(s.fehler)].slice(0, 5).join('\n')); }
+  await s.zu();
   return schlecht;
 }
 
@@ -139,7 +168,8 @@ async function ton(oeffne) {
   console.log(`${await s.js('navigator.userAgent')}\nTonspuren am Tab: ${spuren}`);
   await hoere('Vor dem ersten Klick: still', 1000, false);
   await klick('#neu'); await hoere('Neue Show, Fanfare', 2500);
-  await klick('#los'); await hoere('Studio, Musik', 4000);
+  // Beim ersten Mal fragt die Show, ob jemand die Einführung braucht
+  await klick('#los'); await klick('[data-a=los]'); await hoere('Studio, Musik', 4000);
   await klick('[data-w=rad]'); await hoere('Rad dreht', 5000);
   await s.js('abbruch();Ton.ruhe();selbsttest()'); await klick('[data-a=ton]'); await warte(6000);
   const urteil = await s.js("document.querySelector('#urteil').textContent.trim().slice(0,60)");
@@ -178,7 +208,7 @@ async function ton(oeffne) {
       if (!await s.js('typeof SPIELE!=="undefined"')) throw new Error('Die Show lädt nicht. Fehler: ' + (s.fehler[0] || 'keiner gemeldet'));
       return s;
     };
-    const schlecht = await (nurTempo ? tempo : nurTon ? ton : durchspielen)(oeffne);
+    const schlecht = await (nurTempo ? tempo : nurTon ? ton : nurRegeln ? regeln : durchspielen)(oeffne);
     if (!nurTempo) console.log(schlecht ? `${schlecht} Fehler.` : 'Alles gut.');
     code = schlecht ? 1 : 0;
   } catch (e) { console.error(e); }

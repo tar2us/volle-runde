@@ -32,7 +32,7 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 | Felder | Bedeutung |
 | --- | --- |
 | `wer`, `stand` | Wer bist du? Das Handy meldet Team, Name und Figur. Passt `stand` nicht zu seiner Version, lädt es sich neu |
-| `m`, `gm`, `teams`, `ich`, `feld`, `tasche`, `stop`, `wo`, `knapp`, `fern`, `regie`, manchmal `bild` | Der ganze Zustand für dieses Handy. `feld` ist der Bildschirm, `tasche` sind die Items, `fern` und `regie` hat nur der Game Master |
+| `m`, `gm`, `teams`, `ich`, `feld`, `tasche`, `stop`, `wo`, `knapp`, `cd`, `fluche`, `fern`, `regie`, manchmal `bild` | Der ganze Zustand für dieses Handy. `feld` ist der Bildschirm, `tasche` sind die Items, `cd` ist das 3-2-1 vor der Auflösung, `fluche` sind die verfluchten Teams, `fern` und `regie` hat nur der Game Master |
 | `st` | Striche vom Mitmalen: `{k, s}` mit `v`, oder `leer`, `zur`, `alles` |
 | `fx` | Angriff eines anderen Teams: `{k, ms, von}`. `effekt()` in `telefon.js` macht daraus Störungen, die Buzzern, Wählen, Tippen und Zeichnen erschweren |
 
@@ -49,7 +49,10 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 | `vert`, `sort`, `zaehl` | `k, v, ab` / `k, l, ab` / `k, d, ab` | Jetons, Reihenfolge, plus oder minus eins |
 | `mal` | `k` und `s`, `leer`, `zur`, `tausch` oder `fer` | Zeichnen |
 | `feld`, `ctl` | `k, f` / `k, n, l` | Feld auf der Bühne, Knopf der Bedienleiste |
-| `jk`, `item`, `emo`, `stopp` | `x` / `id, z` / `v` / | Joker, Item, Emoji, Stimme fürs Beenden |
+| `laut` | `v` | Nach dem Buzzern: `gesagt`, dann `ja` oder `nein` |
+| `knopf` | `k` | Einführung: «Ich bin da!», «Verstanden» |
+| `nein`, `erw` | / `f` | Wort der Tickenden Bombe ablehnen, ein verfluchtes Team erwischt |
+| `item`, `emo`, `stopp` | `id, z` / `v` / | Item, Emoji, Stimme fürs Beenden |
 | `gm` | `an, auto, n` | Game Master werden oder abgeben |
 | `set`, `pkt`, `ton`, `ed`, `regeln`, `fuer`, `ev`, `geb`, `ende`, `f` | `k, v` / `f, d` / `k` / `v` / / `f` / `k` / `f` / `v` / `n, l` | nur Game Master: Einstellung, Punkte, Ton, Edition, Regeln zeigen, für ein Team tippen, Ereignis bestellen, Item schenken, beenden, Knopf drücken |
 
@@ -61,7 +64,7 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 - `modi`, `modiG`, `modi18`: gewählte Spiele pro Edition. `fertig`, `fertigG`, `fertig18`: schon gespielte.
 - `opt`: geänderte Einstellungen. Lesen immer mit `opt('name')`, das kennt auch die Vorgaben aus `OPT0`.
 - `sicher`: Sicherung vor dem laufenden Spiel. `naechst`, `platz`, `insider`, `evAlt`, `evPause`: Kleinkram für den Ablauf.
-- `teams[i]`: `n` Name, `p` Punkte, `k` Taste (vergibt `tasten()` aus dem Namen, `kf` heisst von Hand gewählt), `f` Farbe, `fig` Figuren, `j` gesetzter Joker, `jk` Joker im Vorrat, `it` Items, `fx` laufende Wirkungen, `s` Statistik für die Auszeichnungen.
+- `teams[i]`: `n` Name, `p` Punkte, `k` Taste (vergibt `tasten()` aus dem Namen, `kf` heisst von Hand gewählt), `f` Farbe, `fig` Figuren, `jk` Joker im Vorrat, `it` Items, `fx` laufende Wirkungen, `s` Statistik für die Auszeichnungen.
 
 `i` ist die Platznummer eines Teams in `G.teams`, `f` die Farbe von 0 bis 9 (`FARBEN`, höchstens `MAXT` Teams). **Handys kennen Teams nur als `f`**, die Show rechnet mit `i`.
 
@@ -71,7 +74,8 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 | --- | --- |
 | `H.spiel` | eigene Bildschirme: `feld(i,id)` und `an(i,m,id)`, freiwillig `solo`, `blatt`, `richtig`, `pruef`. `handyRunde()` erledigt das |
 | `H.text` | `{k, w}`: alle tippen einen Text, `w` sammelt pro Farbe |
-| `H.geheim`, `H.solo` | Begriff nur für das Handy von Team i |
+| `H.geheim`, `H.solo` | Begriff nur für das Handy von Team i. `raten:1`: Die anderen buzzern derweil, `nb`: dieses Team rät mit |
+| `H.laut` | Ein Team antwortet laut und prüft sich danach selbst, setzt `lautAntwort()` |
 | `H.richtig`, `H.schaetz` | Lösung für den Spickzettel. Nach der Frage wieder `null` |
 
 Nach einer Änderung an `H`, die man nicht auf der Bühne sieht: `H.neu()`.
@@ -80,11 +84,11 @@ Nach einer Änderung an `H`, die man nicht auf der Bühne sieht: `H.neu()`.
 
 `show()` wechselt zwischen `studio()` und `spielen(id)`, bis das Finale kommt. `spielen()` macht der Reihe nach:
 
-1. `sichern()` merkt sich Punkte, Joker und Items in `G.sicher`.
-2. Gesetzte Joker und Endspurt landen in `faktor`, `spielM` friert die Edition ein.
-3. `zufall()` spielt vielleicht ein Ereignis. Danach wird nochmals gesichert.
+1. `sichern()` merkt sich Punkte, Joker und Items in `G.sicher`. `spielM` friert die Edition ein.
+2. `jokerWahl()`: Das Spiel steht fest, alle setzen gleichzeitig und verdeckt.
+3. `zufall()` spielt vielleicht ein Ereignis. Danach wird nochmals gesichert, und erst dann ist der Joker weg.
 4. Vorspann mit `regelText()` und «Los gehts». Dann läuft `s.f()`, das eigentliche Spiel.
-5. Aufräumen: Musik, Uhr, Tasten, `H`, `faktor`, `regel`. Das Spiel kommt in die Liste `fertig`.
+5. Aufräumen: Musik, Uhr, Tasten, `H`, `faktor`, `jokR`, `regel`. Das Spiel kommt in die Liste `fertig`.
 6. `abrechnen()` (Kopfgeld, Bündnis, Nachschub), dann der Zwischenstand.
 
 **Abbrechen:** Jede Wartestelle ist ein Versprechen aus `P((res,off)=>…)`. `abbruch()` hält alle an und wirft `ABBR`. Der Fehler wandert durch das Spiel bis zu `spielen()`, dort ist Schluss.
@@ -99,13 +103,40 @@ Nach einer Änderung an `H`, die man nicht auf der Bühne sieht: `H.neu()`.
 
 Alles geht durch `punkte(i, p, {still, ohneJ, schild})`. Zurück kommt, was wirklich gebucht wurde.
 
-- **Plus:** `mitJ(i,p)` rechnet `p × (1 + faktor[i])`, der Turbo verdoppelt. `faktor` zählt zusammen: Joker ×3 bringt 2, eine Goldene Runde 1, zusammen ×4. Danach nehmen Robin Hood und der Taschendieb ihren Teil.
-- **Minus:** mal `regel.minus` bei Hochspannung. Ein Schutzschild fängt es ab.
-- `ohneJ:1` umgeht das alles, für Geschenke, Korrekturen und Ereignisse. Mit `schild:1` hilft der Schild trotzdem.
+- **Plus:** `mitJ(i,p)` rechnet `p × (1 + faktor[i])`, dazu kommt der Joker aus `jokR[i]`, der Turbo verdoppelt. Alles zählt zusammen: Joker ×3 bringt 2, eine Goldene Runde 1, zusammen ×4. Der Joker hört auf, sobald sein Deckel aus `JDECKEL` erreicht ist. Danach nehmen Robin Hood und der Taschendieb ihren Teil.
+- **Minus:** mal `regel.minus` bei Hochspannung.
+- `ohneJ:1` umgeht das alles, für Geschenke, Korrekturen und Ereignisse. Mit `schild:1` fängt der Schutzschild es ab. Eigene Fehler fängt er nie ab.
 - `still:1` lässt den Münzklang weg, wenn mehrere Teams zugleich Punkte bekommen.
 - Vor dem Buchen eine Zahl anzeigen? Mit `num(mitJ(i,p))`, sonst stimmt sie mit Joker nicht.
 - `regel` hält Sonderregeln für genau ein Spiel: `dunkel`, `minus`, `robin`, `beute`, `kopf`, `bund`.
+- Hilfe für Teams, die hinten liegen, geht immer an `hintere(a)`, die hintere Hälfte. Bekäme nur der letzte Platz etwas, würde es sich lohnen, absichtlich zurückzufallen.
 - Minispiele zahlen über `preise()`, das Zwischenspiel setzt dafür `preisF=.5`.
+
+## Einführung
+
+`einfuehrung()` in `einfuehrung.js` läuft statt einer Show, mit denselben Teams und Einstellungen. Solange `uebung` gilt, speichert `save()` nichts, und `weiter()` drückt sich nach 14 Sekunden selbst.
+
+- Jede Station ist eine `async`-Funktion in `STATIONEN`. `an()` blendet sie aus, wenn das Extra abgeschaltet ist, `m` ist der Satz für den Merkzettel.
+- `sag(text, kurz, html)` zeigt Heidi mit Sprechblase und wartet, bis jedes Team am Handy «Verstanden» tippt. `blase(text)` ändert nur die Sprechblase.
+- Geübt wird mit den Bausteinen der Show: `uebFrage()` (Eingaberunde), `rateSchritt()`, `malRunde()`, `jokerWahl()`, `muhAlarm()`, `treppe()`.
+- Überspringen ist ein normaler Abbruch mit `ABBR`, danach räumt `uebRaeumen()` auf.
+
+## Buzzern
+
+Steht in `runde.js`. Falsch heisst: Nur dieses Team ist raus, die anderen raten mit der Restzeit weiter. Darum darf die Lösung nicht auf den Fernseher.
+
+1. `buzzer()` wartet auf das schnellste Team. Bilder und Zeichnungen stehen danach still, solange `pausiert` gilt.
+2. `lautAntwort()`: fünf Sekunden für die Antwort. Dann steht die Lösung auf dem Handy dieses Teams, und es urteilt selbst. Nach 30 Sekunden ohne Urteil gilt es als falsch. Das letzte Team ohne Konkurrenz sieht sie am Fernseher.
+3. Richtig: Punkte. Falsch: halber Wert weg, weiter bei 1.
+
+Hat das Team kein Handy, hilft ein Game Master ohne Team. Fehlt auch der, steht die Lösung am Fernseher, die Frage ist vorbei, und alle anderen bekommen 50 Punkte.
+
+| Funktion | Wofür |
+| --- | --- |
+| `raten({ans, fact, wert, sek, …})` | ganze Frage samt Auflösung und «Weiter» |
+| `rateSchritt({…})` | nur das Buzzern, das Spiel löst selbst auf. `lohn` und `strafe` ersetzen die Punkte, zum Beispiel durch Stufen |
+| `countdown(sek, fn)` | das 3-2-1, wenn alle geantwortet haben |
+| `mitNachschlag(teams)`, `uhrFuer(i, sek, fn)` | Extrazeit für ein Team |
 
 ## Wie der Handy-Bildschirm entsteht
 
@@ -119,20 +150,19 @@ Die meisten Spiele wissen nichts von Handys. `roh(i,id)` in `handy.js` schaut au
 
 | Auf der Bühne | Handy |
 | --- | --- |
-| `.buzzed` | Wer gerade antwortet |
 | `.pads`, `.pad[data-p]` | Minispiel: ein Handy pro Team spielt |
-| `.sort`, `.wand`, `.kisten`, `.wahl18` | Sortieren, Felder, Kisten, Karten, nur für das Team an der Reihe |
+| `.wand`, `.kisten`, `.wahl18` | Felder, Kisten, Karten, nur für das Team an der Reihe |
 | `.est` mit `input` (Kennung ein Buchstabe und die Teamnummer, `e0`) | Zahl eintippen, Einheit aus dem ersten `.fact b` |
 | `.est` mit `input type=range` (`er0`) oder `.te[data-i] .stk` | Einsatz wählen |
 | `.vote` mit `[data-t][data-o]` | Auswahl, Texte aus den Knöpfen oder aus `.ant div` |
-| `.vote[data-frage]` mit `[data-n]` | Zählen |
-| `.hub` | Studio mit Jokern |
+| `.est` mit `input[data-z]` | Zählen mit plus und minus, `data-z` ist die Frage |
+| `.hub` | Studio |
 | `.intro ul`, `.klist` | Regeln |
 | `.reveal`, `.bumm`, `.topl` | «Schaut auf den Fernseher» statt «Ihr seid dran!» |
 
 - Die Frage kommt aus dem ersten `.q` ohne `aria-label`. Das Blitzduell nutzt `aria-label`, damit das Handy nichts verrät.
-- `.est` und `.vote` gelten nur, solange ein Knopf unten genau einen Text aus `EING` trägt: «Auflösen», «Abstimmen», «Wetten schliessen», «Schätzungen stehen», «Stimmt so», «Einsätze stehen», «Angriff!», «Punkte verteilen». Ein neuer Text gehört dort hinein, sonst bleibt das Handy leer.
-- `data-nurhost` an einer `.vote` heisst: nur PC und Regie dürfen klicken. `data-zu` an `.sort` heisst: fertig.
+- `.est` und `.vote` gelten nur, solange ein Knopf unten genau einen Text aus `EING` trägt: «Auflösen», «Abstimmen», «Joker stehen», «Wetten schliessen», «Schätzungen stehen», «Stimmt so», «Einsätze stehen», «Angriff!», «Punkte verteilen». Ein neuer Text gehört dort hinein, sonst bleibt das Handy leer.
+- `data-nurhost` an einer `.vote` heisst: nur PC und Regie dürfen klicken.
 - Tippt ein Handy, klickt oder füllt `nachricht()` das passende Element auf der Bühne. Der Code des Spiels merkt keinen Unterschied.
 - Ein `MutationObserver` ruft `neu()` auf, sobald sich etwas ändert. `schub()` fasst 25 ms zusammen und schickt nur, was für dieses Handy anders ist.
 
@@ -160,7 +190,7 @@ Ist ein Fenster offen (`offen()`), steht die Show still. Das klappt nur mit den 
 | `buzzer({tick})` | `tick` kommt alle 100 ms, nicht während der Pause |
 | `sleep(ms)` | nur für kurze Auftritte. Läuft bei offenem Fenster weiter, lässt sich aber abbrechen |
 
-- Läuft eine Uhr ab, muss es weitergehen: `uhr(45, zeitUm)` drückt den Hauptknopf. Bei `alleWaehlen()` ist der gesperrt, bis alle gewählt haben. Dort zuerst freigeben, siehe das Beispiel in ERWEITERN.md.
+- Läuft eine Uhr ab, muss es weitergehen: `uhr(45, zeitUm)` drückt den Hauptknopf. Bei `alleWaehlen()` ist der gesperrt, bis alle gewählt haben. Dort die Uhr mit `{sek:20}` mitgeben.
 - `mitPC(sek)` gibt 15 Sekunden mehr pro Team ohne Handy, weil diese nacheinander tippen.
 - Eigene Zeiten durch `speed` teilen, sonst dauern die Tests ewig. `uhr`, `sleep`, `bilder` und `schleife` machen das selbst, `nach` nicht.
 
