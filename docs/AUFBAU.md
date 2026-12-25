@@ -243,9 +243,9 @@ Die Skripte liegen in `werkzeuge/zeichnen` und brauchen Node 22 und Chrome. `sho
 - **Teamfarben:** `FARBEN` bleibt dieselbe Liste, `farbenUm()` in `show.js` rückt sie in den Ton des Looks (`FARBL`). Die Hühner der Arena haben dieselben Töne in `arenabilder.js`.
 - **Normaler Look (`studio`):** das Fernsehstudio der Siebziger aus Version 1.3: flache Flächen, harte Schattenkanten, Ringe Ton in Ton. Farben und Formen stehen in `show.css`, Ergänzungen in `studio.css`. Er kommt fast ohne fertige Bilder aus, das meiste sind lebendige Zeichnungen:
   - Symbole: `werkzeuge/zeichnen/studio/`. Den Strich legen die Helfer in `stil.js` fest, sechs Vorbilder stehen in `vorbild.js`. Den dunklen Umriss setzt `bogen.js`. Fehlt ein Symbol, nimmt es die Vorlage aus `symbole.js`.
-  - Spielbilder: `BILD` in `bilder.js`, `bilder-a.js` und `bilder-b.js`, Bewegungsklassen `a-…` in `bilder.css`.
-  - Baron Jeton und die Startseite: `held.js`, `held.css`.
-  - Bewegung: `leben.js` und `leben.css` (Bühne), `finale.css` (Rad, Finale, Siegerehrung), `arena.css` (Arena, Minispiele), `handy.css` (Handy).
+  - Spielbilder: `BILD` in `bilder.js`, `bilder-a.js` und `bilder-b.js`, die späteren Dateien überschreiben die früheren. Jedes Bild hat einen Gag von drei bis fünf Sekunden mit Pause, die Ruhelage ist das fertige Bild. Bewegungsklassen `a-…` in `bilder.css`, eigene mit `ba-` und `bb-`. Umrisse sind gezeichnet, nie mit `filter`, sonst ruckelt es.
+  - Baron Jeton und die Startseite: `held.js`, `held.css`. `heldLebt('froh')` liefert ihn als Zeichnung, `heldTut('staunen')` lässt jeden sichtbaren eine Regung spielen, `heldTut('rede', text)` bewegt den Mund. Zeichnet jemand ihn um, `bogen.js studio` laufen lassen, denn das kleine Symbol kommt aus derselben Zeichnung.
+  - Bewegung: `normalLook()` fragt, ob dieser Look gilt. `leben.js` und `leben.css` (Bühne), `finale.css` (Rad, Finale, Siegerehrung), `arena.css` (Arena, Minispiele), `handy.css` (Handy). Text ist nach höchstens 700 ms lesbar, und kein Ablauf wartet auf eine Bewegung.
 - **Hinter dem Text bewegt sich nichts Helles:** `#rings` darf nur im normalen Look wandern, Ton in Ton, und steht bei einer Frage still. Konfetti fliegt auf Ebene −1. Vorne sind nur Jetons, Rauch und Reaktionen.
 - **Kleid:** Karten, Knöpfe und Farben je Look stehen in `looks.css`, für Fernseher und Handy (`.fon`). Pixel und 18+ haben ihre Grundfarben in `gaming.css` und `heiss.css`.
 
