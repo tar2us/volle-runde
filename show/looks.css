@@ -93,3 +93,24 @@ vr-s{display:inline-block;width:1.3em;height:1.3em;vertical-align:-.32em;backgro
 #rings{inset:-3%;animation:kulisse 26s ease-in-out infinite alternate}@keyframes kulisse{to{transform:translate(-.9%,-.7%) scale(1.025)}}
 .l-pixel #rings{inset:0;animation:none;image-rendering:pixelated}.l-schnitt #rings::before,.l-schnitt #rings::after{display:none}
 @media(prefers-reduced-motion:reduce){#rings{animation:none}}
+
+/* Handy: Kulisse hinter allem, Karten und Knöpfe im Material des Looks, runder Buzzer */
+.fon{--rk:0 4px 0 rgb(0 0 0/.35)}.fon::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--kul) center bottom/auto 100% no-repeat,radial-gradient(ellipse at 50% 42%,var(--g2),var(--g) 78%)}
+.fon.l-abend{--g:#4a0a24;--g2:#a51f45}.fon.l-schnitt{--g:#35123f;--g2:#a04460;--r:9px}.fon.l-pixel{--g:#07071a;--g2:#2230d6}.fon.l-club{--g:#1c020b;--g2:#6d0c2c;--f:"Abril Fatface",Georgia,serif}.fon.malt::after,.fon.tregie::after{background:var(--g)}
+.fon.l-schnitt,.fon.l-abend,.fon.l-club{background:var(--g)}
+/* Buzzer: Die ganze Fläche zählt, zu sehen ist ein runder Knopf */
+.fon #bz{background:none;box-shadow:none;position:relative;isolation:isolate;display:grid;place-items:center;min-height:54dvh;text-shadow:0 3px 0 rgb(0 0 0/.28);font-size:min(52px,13vw)}
+.fon #bz::before,.fon #bz::after{content:"";position:absolute;left:50%;top:50%;width:min(80vw,50dvh);aspect-ratio:1;border-radius:50%;translate:-50% -50%;z-index:-2}
+.fon #bz::before{background:var(--rz,#fff7ea);box-shadow:0 14px 0 var(--ru,#2b0f1e),0 24px 34px rgb(0 0 0/.5)}
+.fon #bz::after{z-index:-1;width:min(64vw,40dvh);background:radial-gradient(ellipse 62% 38% at 42% 20%,rgb(255 255 255/.62),transparent 70%),radial-gradient(circle at 50% 116%,rgb(0 0 0/.42),transparent 58%),var(--c);box-shadow:0 0 0 5px rgb(0 0 0/.28),0 11px 0 rgb(0 0 0/.34);transition:transform .06s,box-shadow .06s}
+.fon #bz.an{box-shadow:none;filter:none}.fon #bz.an::after{transform:translateY(9px);box-shadow:0 0 0 5px rgb(0 0 0/.28),0 2px 0 rgb(0 0 0/.34)}
+.fon.l-abend #bz::before{--rz:conic-gradient(#fff0bd,#c78422,#ffdf8e,#a5641a,#fff0bd,#c78422,#ffdf8e,#a5641a,#fff0bd);--ru:#4a1a10}.fon.l-club #bz::before{--rz:conic-gradient(#ffe9b0,#a8691a,#ffd98c,#8f5514,#ffe9b0,#a8691a,#ffd98c,#8f5514,#ffe9b0);--ru:#16020a;box-shadow:0 14px 0 #16020a,0 0 60px rgb(255 31 85/.65)}
+.fon.l-schnitt #bz::before{--ru:#dcc199}.fon.l-schnitt #bz::after{background:var(--c);box-shadow:0 0 0 6px #7d2352,0 8px 14px 5px rgb(37 8 31/.5)}.fon.l-schnitt #bz.an::after{box-shadow:0 0 0 6px #7d2352,0 2px 4px rgb(37 8 31/.5)}
+.fon.l-pixel #bz::before,.fon.l-pixel #bz::after{border-radius:0;clip-path:polygon(0 25%,8% 25%,8% 8%,25% 8%,25% 0,75% 0,75% 8%,92% 8%,92% 25%,100% 25%,100% 75%,92% 75%,92% 92%,75% 92%,75% 100%,25% 100%,25% 92%,8% 92%,8% 75%,0 75%)}.fon.l-pixel #bz::before{--rz:#eef0ff;filter:drop-shadow(0 12px 0 #0b0b22)}.fon.l-pixel #bz::after{background:linear-gradient(rgb(255 255 255/.4) 0 12%,transparent 12% 84%,rgb(0 0 0/.35) 84%),var(--c)}
+/* Knöpfe und Karten */
+.fon.l-abend :is(.o,.fe,.lp,.sort li,.karte,.itl){background:linear-gradient(#fffaf0,#ffe7c0);box-shadow:inset 0 0 0 2px #e7ab3c,0 4px 0 #5a2f0d}.fon.l-abend .tw,.fon.l-abend .o.tf{background:linear-gradient(rgb(255 255 255/.28),transparent 45%,rgb(0 0 0/.18)),var(--c);box-shadow:inset 0 0 0 2px rgb(255 240 200/.55),0 4px 0 rgb(0 0 0/.35)}.fon.l-abend .o[aria-pressed=true]:not(.tf),.fon.l-abend .fe.ge{background:linear-gradient(#ffe391,#f5b02e)}
+.fon.l-abend .abcd{border-color:#efb33a;background:linear-gradient(#0f6049,#07382b)}.fon.l-abend .abcd button+button{border-color:rgb(239 179 58/.65)}.fon.l-abend #kopf{box-shadow:0 3px 0 #efb33a,0 6px 14px rgb(0 0 0/.4);position:relative;z-index:1}
+.fon.l-schnitt :is(.o,.fe,.lp,.sort li,.karte,.itl,.tw){box-shadow:0 3px 0 rgb(220 193 153/.8),0 7px 13px rgb(37 8 31/.45)}.fon.l-schnitt .tw,.fon.l-schnitt .o.tf{box-shadow:0 7px 13px rgb(37 8 31/.45)}.fon.l-schnitt .abcd{background:#3a1440}.fon.l-schnitt :is(#beutel,#menu,.fe,.ver>div,.ver button){border-radius:8px}
+.fon.l-club :is(.o,.fe,.lp,.sort li,.karte,.itl){box-shadow:inset 0 0 0 2px #dca03a,0 4px 0 rgb(0 0 0/.5)}.fon.l-club .abcd{border-color:#dca03a;background:linear-gradient(#5a0c28,#1c020b)}.fon.l-pixel .abcd{background:#0b0b22}.fon.l-pixel :is(#beutel,#menu,.itl,.emos button){border-radius:0}
+.fon .emos button{background:none}.fon .emos vr-s{width:64px;height:64px;vertical-align:middle}.fon .itl i vr-s{width:54px;height:54px}.fon .step .b{line-height:1;padding:0}
+.fon.l-abend::after,.fon.l-club::after{background-position:center top,0 0;background-size:auto 118%,auto}
