@@ -292,8 +292,20 @@ const REGELN = {
     p[1].s({ t: 'wahl', k: g.k, v: 0, ab: 1 }); await drueck('Los gehts', 8);
     soll('Joker verbraucht', [G.teams[0].jk[3], G.teams[1].jk[3]], [0, 1]);
     punkte(0, 150); punkte(1, 150); soll('×3', punkteJetzt(), [450, 150, 0]);
-    punkte(0, 150); punkte(0, 150); soll('höchstens 700 extra', G.teams[0].p, 450 + 1150 - 450);
+    punkte(0, 150); punkte(0, 150); soll('noch unter der Grenze', G.teams[0].p, 1350); punkte(0, 500); soll('höchstens 1500 extra', G.teams[0].p, 950 + 1500);
     abbruch(); await ms(300);
+  },
+  async joker_ohne_grenze() {
+    neueShow(2, { jd5: 0 }); jokR[0] = { m: 4, rest: jDeckel(5) }; hud(); punkte(0, 2000); soll('×5 ohne Grenze', G.teams[0].p, 10000); soll('Eigene Grenze', (G.opt.jd2 = 1200, jDeckel(2)), 1200); jokR = {};
+  },
+  async joker_blind() {
+    neueShow(2, { j2: 1, jwann: 'rad', folge: 'rad' }); G.modi = ['blitz', 'tempo']; G.fertig = []; const p = [await handy(0), await handy(1)];
+    let id = null; studio().then(x => id = x, e => fehler.push(String(e))); await drueck('Rad drehen'); const g = await p[0].art('wahl');
+    stimmt('Spiel ist schon bekannt', !/Blitzduell|Tempoquiz/.test($('#stage').textContent)); stimmt('Rad dreht schon', !$('#rad'));
+    p[0].s({ t: 'wahl', k: g.k, v: 1, ab: 1 }); p[1].s({ t: 'wahl', k: g.k, v: 0, ab: 1 });
+    await schnell(() => id); stimmt('Kein Spiel gezogen: ' + id, ['blitz', 'tempo'].includes(id));
+    spielen(id).catch(e => { if (e !== ABBR) fehler.push(String(e)); }); await drueck('Los gehts', 5);
+    soll('Joker gilt, ohne nochmals zu fragen', [jokR[0]?.m, jokR[1]?.m, G.teams[0].jk[2], G.teams[1].jk[2]], [1, undefined, 0, 1]); abbruch(); await ms(300);
   },
   async joker_zurueck() {
     neueShow(2, { j2: 1 }); const p = [await handy(0), await handy(1)];

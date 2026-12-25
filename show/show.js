@@ -78,10 +78,11 @@ const tm=i=>$(`.tm[data-t="${i}"]`);
 let faktor={};// Joker und Goldene Runde geben je einmal den Wert dazu
 // Der Turbo verdoppelt, bringt aber höchstens 300 extra. Sonst entscheidet er mit Jokern zusammen den ganzen Abend
 // Auch ein Joker hat einen Deckel: Er zählt mehrfach, bis so viele Punkte extra zusammen sind. jokR[i] = {m: Mal minus 1, rest: was noch geht}
-const JDECKEL={2:400,3:700,5:1000};let jokR={};
+// Die Grenze steht in den Einstellungen, 0 heisst: keine
+const jDeckel=m=>opt('jd'+m)||Infinity;let jokR={};
 const malX=i=>1+(faktor[i]||0)+(jokR[i]?.rest>0?jokR[i].m:0);
 const mitJ=(i,p)=>{if(p<=0)return p;const j=jokR[i],b=Math.round(p*(1+(faktor[i]||0))+(j?Math.min(p*j.m,j.rest):0));return G.teams[i].fx?.turbo?b+Math.min(b,300):b};
-function punkte(i,p,{still,ohneJ,schild}={}){if(!p)return 0;const fx=G.teams[i].fx||{};if(ohneJ&&schild&&p<0&&fx.schild){delete fx.schild;badges();toast(`Schutzschild! ${G.teams[i].n} verliert nichts.`);S.ding();return 0}if(!ohneJ){if(p>0){const j=jokR[i],roh=p;p=mitJ(i,p);if(j?.rest>0){j.rest-=Math.min(roh*j.m,j.rest);if(j.rest<=0){toast(`Der Joker von ${G.teams[i].n} ist ausgereizt: ${num(JDECKEL[j.m+1])} Punkte extra.`);const d=$('.dj',tm(i));if(d)malX(i)>1?d.textContent=malX(i)+'×':d.remove()}}if(fx.turbo){delete fx.turbo;badges()}
+function punkte(i,p,{still,ohneJ,schild}={}){if(!p)return 0;const fx=G.teams[i].fx||{};if(ohneJ&&schild&&p<0&&fx.schild){delete fx.schild;badges();toast(`Schutzschild! ${G.teams[i].n} verliert nichts.`);S.ding();return 0}if(!ohneJ){if(p>0){const j=jokR[i],roh=p;p=mitJ(i,p);if(j?.rest>0){j.rest-=Math.min(roh*j.m,j.rest);if(j.rest<=0){toast(`Der Joker von ${G.teams[i].n} ist ausgereizt: ${num(jDeckel(j.m+1))} Punkte extra.`);const d=$('.dj',tm(i));if(d)malX(i)>1?d.textContent=malX(i)+'×':d.remove()}}if(fx.turbo){delete fx.turbo;badges()}
   // Robin Hood und Taschendieb: Ein Teil der Pluspunkte landet bei einem anderen Team
   const ab=(z,x)=>{x=Math.round(x/10)*10;if(x>0&&z>=0&&z!==i){p-=x;setTimeout(()=>{if(G.teams[z])punkte(z,x,{still:1,ohneJ:1})},700/speed)}return x};
   if(regel.robin?.[0]===i){const l=regel.robin[1],x=p/3/l.length;for(const z of l)regel.beute=(regel.beute||0)+ab(z,x)}if(fx.blut!=null&&p>=100){const z=G.teams.findIndex(t=>t.f===fx.blut);delete fx.blut;const x=ab(z,Math.min(p/2,200));if(z>=0){toast(`${G.teams[z].n} klaut ${G.teams[i].n} ${x} Punkte!`);badges()}}}

@@ -7,10 +7,11 @@ const STATIONEN=[
  {id:'antwort',i:sy('haken'),n:'Antworten',f:stAntwort,m:'Antwort antippen. Haben alle geantwortet, läuft 3, 2, 1.'},
  {id:'buzz',i:sy('glocke'),n:'Buzzern',f:stBuzz,m:'Drücken, laut antworten, dann am Handy selbst prüfen. Falsch? Nur ihr seid raus.'},
  {id:'spiele',i:sy('palette'),n:'Spielarten',f:stSpiele,m:'Jedes Spiel erklärt sich vor dem Start selbst. «Spiel beenden» geht immer.'},
- {id:'joker',i:sy('karte'),n:'Joker',f:stJoker,an:()=>MULT.some(m=>opt('j'+m)),m:'Heimlich setzen, sobald feststeht, welches Spiel kommt.'},
+ {id:'joker',i:sy('karte'),n:'Joker',f:stJoker,an:()=>MULT.some(m=>opt('j'+m)),get m(){return blind()?'Blind setzen, bevor das Rad dreht.':'Heimlich setzen, sobald feststeht, welches Spiel kommt.'}},
  {id:'items',i:sy('sack'),n:'Items',f:stItems,an:()=>!!opt('items'),m:'Rucksack oben am Handy: Item auf ein Team ziehen, jederzeit während eines Spiels.'},
  {id:'ueber',i:sy('wuerfel'),n:'Überraschungen',f:stUeber,an:()=>opt('ev')>0,m:'Können vor jedem Spiel auftauchen. Lest kurz, was sich ändert.'},
  {id:'finale',i:sy('krone'),n:'Finale',f:stFinale,an:()=>opt('finale')==='krone',m:'Eine, zwei oder drei Stufen riskieren. Bananen überspringen.'}];
+const blind=()=>opt('jwann')==='rad'&&opt('folge')!=='reihe';
 const stationen=()=>STATIONEN.filter(s=>!s.an||s.an());
 
 /* Bühne mit dem Maskottchen: oben die Stationen, daneben die Sprechblase */
@@ -125,15 +126,15 @@ async function stSpiele(){
 
 /* 5 Joker */
 async function stJoker(){
- await sag('Mit einem <b>Joker</b> zählen eure Pluspunkte ein ganzes Spiel lang mehrfach. Ihr setzt ihn <b>heimlich</b>, sobald feststeht, welches Spiel kommt. Jetzt gleich üben:','Ein Joker vervielfacht eure Punkte in einem Spiel.','','gelb');
+ await sag(`Mit einem <b>Joker</b> zählen eure Pluspunkte ein ganzes Spiel lang mehrfach. Ihr setzt ihn <b>heimlich</b>, ${blind()?'noch bevor das Rad dreht':'sobald feststeht, welches Spiel kommt'}. Jetzt gleich üben:`,'Ein Joker vervielfacht eure Punkte in einem Spiel.','','gelb');
  G.teams.forEach(t=>t.jk={2:1,3:0,5:0});
- const w=await jokerWahl(sp('tempo'),'tempo'),l=w.map((x,i)=>x?i:-1).filter(i=>i>=0);
- l.forEach(i=>jokR[i]={m:1,rest:JDECKEL[2]});hud();
+ const w=await(blind()?jokerWahl():jokerWahl(sp('tempo'),'tempo')),l=w.map((x,i)=>x?i:-1).filter(i=>i>=0);
+ l.forEach(i=>jokR[i]={m:1,rest:jDeckel(2)});hud();
  spricht(l.length?`Joker gesetzt: <b>${namen(l)}</b>! Unten steht jetzt ×2. Ob sich das lohnt?`:'Niemand traut sich? Dann eben ohne. Die Frage kommt trotzdem:','','gelb');
  const gut=await uebFrage({q:'Wie viele Seiten hat ein Würfel?',o:['Drei','Fünf','Sechs','Kommt auf den Würfel an'],c:2}),gl=l.filter(i=>gut.includes(i));
  jokR={};G.teams.forEach(t=>t.jk={2:0,3:0,5:0});
- blase(gl.length?`Mit Joker gab es <b>200 statt 100</b> Punkte: ${namen(gl)}. Ein Joker bringt höchstens ${num(JDECKEL[2])} extra, danach ist er ausgereizt.`:'Zwölf wären es. Setzt den Joker dort, wo ihr stark seid. Ist er weg, ist er weg.');
- await sleep(400);hud();await verstanden('Setzt Joker bei Spielen, in denen ihr stark seid.')}
+ blase(gl.length?`Mit Joker gab es <b>200 statt 100</b> Punkte: ${namen(gl)}. ${opt('jd2')?`Ein ×2 bringt höchstens ${num(jDeckel(2))} extra, danach ist er ausgereizt.`:''}`:blind()?'Sechs wären es. Blind gesetzt braucht ihr auch Glück. Ist der Joker weg, ist er weg.':'Sechs wären es. Setzt den Joker dort, wo ihr stark seid. Ist er weg, ist er weg.');
+ await sleep(400);hud();await verstanden(blind()?'Den Joker setzt ihr blind, bevor das Rad dreht.':'Setzt Joker bei Spielen, in denen ihr stark seid.')}
 
 /* 6 Items: Alle tippen denselben Satz ab und stören dabei die anderen */
 async function stItems(){
