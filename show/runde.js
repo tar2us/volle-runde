@@ -24,10 +24,10 @@ function mitNachschlag(wer){const l=wer.filter(nachschlag);if(l.length){S.tock()
 let pausiert=false;// Bilder und Zeichnungen stehen still, während jemand antwortet
 const LAUT=5;// Sekunden für die Antwort
 // Liefert {ok, offen}. offen: Die Lösung stand schon am Fernseher, weil niemand sie geheim lesen konnte
-async function lautAntwort(i,{ans,w,letzte,auf}){
- const geheim=!letzte&&(hDa(i)||!!H?.gmFrei()),n=esc(G.teams[i].n),plus=`+${num(mitJ(i,w))}`;
+async function lautAntwort(i,{ans,w,letzte,auf,ort='#stage',einheit}){
+ const geheim=!letzte&&(hDa(i)||!!H?.gmFrei()),n=esc(G.teams[i].n),plus='+'+(einheit?einheit(w):num(mitJ(i,w)));
  pausiert=true;dran(i);
- const bz=add(`<div class="buzzed" ${st(i)}>${av(i,'yes')}${n}</div>`),wie=add('<p class="fact" id="bzt"><b>Sagt eure Antwort laut!</b></p>');
+ const bz=add(`<div class="buzzed" ${st(i)}>${av(i,'yes')}${n}</div>`,ort),wie=add('<p class="fact" id="bzt"><b>Sagt eure Antwort laut!</b></p>',ort);
  try{
   await P((res,off)=>{const u=uhr(LAUT,()=>res());off(()=>{u.weg();if(H){H.laut=null;H.neu()}});
    if(H){H.laut={t:i,s:1,an:v=>v==='gesagt'&&res()};H.neu()}
@@ -46,16 +46,18 @@ async function lautAntwort(i,{ans,w,letzte,auf}){
 
 // Lässt buzzern, bis jemand richtig liegt, die Zeit um ist oder alle raus sind.
 // wert: Punkte im Moment des Buzzerns, raus: gesperrte Teams (wird ergänzt), auf: zeigt die Lösung am Fernseher, still und fort: anhalten und weitermachen
+// lohn und strafe ersetzen Punkte und Strafpunkte, im Finale sind es Stufen
 // Liefert null, {t, w, offen} mit dem Siegerteam oder {offen: true}, wenn die Lösung nach einem Fehler schon dasteht
-async function rateSchritt({sek,tick,aufl,wert,ans,raus,auf,fort,still,musik,malus=.5}){
+async function rateSchritt({sek,tick,aufl,wert,ans,raus,auf,fort,still,musik,malus=.5,lohn,strafe,ort,einheit}){
  const T=G.teams.length;let rest=sek;
  while(raus.size<T){
   if(musik)Ton.musik(musik);
   const b=await buzzer({sek:rest,gesperrt:raus,aufl,tick});Ton.musik(null);if(!b)return null;still?.();
-  const w=wert(),letzte=raus.size+1>=T,{ok,offen:da}=await lautAntwort(b.t,{ans:typeof ans==='function'?ans():ans,w,letzte,auf});
-  if(ok){S.gut();punkte(b.t,w);stat(b.t,'ok');konfetti(40);return{t:b.t,w,offen:da}}
+  const w=wert(),letzte=raus.size+1>=T,{ok,offen:da}=await lautAntwort(b.t,{ans:typeof ans==='function'?ans():ans,w,letzte,auf,ort,einheit});
+  if(ok){S.gut();lohn?lohn(b.t,w):punkte(b.t,w);stat(b.t,'ok');konfetti(40);return{t:b.t,w,offen:da}}
   raus.add(b.t);S.mies();laune(b.t,'sad');stat(b.t,'nein');
-  if(malus&&opt('malus')){punkte(b.t,-Math.round(w*malus));
+  if(strafe)await strafe(b.t);
+  else if(malus&&opt('malus')){punkte(b.t,-Math.round(w*malus));
    // Ohne Handy endet die Frage hier. Damit niemand den anderen absichtlich Fragen verbrennt, bekommen sie etwas zum Trost
    if(da&&!letzte)G.teams.forEach((_,j)=>j!==b.t&&punkte(j,50,{still:1,ohneJ:1}))}
   if(da)return{offen:true};

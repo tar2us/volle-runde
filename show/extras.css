@@ -55,3 +55,5 @@
 /* Weiter zu den Einzelheiten */
 .mehrb{display:flex;justify-content:space-between;width:100%;margin-top:18px;min-height:50px;padding:0 20px;border-radius:14px;background:rgb(43 15 30/.08);font-weight:700;font-size:17px;align-items:center;text-align:left}.mehrb:hover{background:rgb(43 15 30/.14)}
 #sw:has(.setup){scrollbar-width:thin}
+/* Finale: freie Stufen für die Banane, grosses Bild im Duell */
+.treppe .frei{cursor:pointer;outline:3px dashed var(--gelb);outline-offset:-4px}.kbild.gr{width:min(34vh,46vw)!important;height:auto!important}
