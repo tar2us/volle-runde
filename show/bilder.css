@@ -9,3 +9,5 @@
 @keyframes a-wackel{0%,58%,100%{transform:none}64%,76%,88%{transform:rotate(var(--w))}70%,82%,94%{transform:rotate(calc(var(--w)*-1))}}@keyframes a-blink{50%{opacity:0}}
 @keyframes a-funkel{0%,100%{transform:scale(0) rotate(-40deg)}45%{transform:scale(1.1)}60%{transform:scale(1) rotate(12deg)}}@keyframes a-zieh{to{transform:translateX(var(--w))}}@keyframes a-zwinker{0%,90%,100%{transform:none}95%{transform:scaleY(.08)}}
 .spar .bild *{animation:none!important}
+/* Das Bild hat seinen eigenen Gag, darum wiegt es nicht noch als Ganzes */
+.intro .pic .bild,.gleich .bild{animation:none}
