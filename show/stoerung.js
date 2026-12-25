@@ -1,8 +1,5 @@
 // Gestörte Bilder: Fotos, Logos, Flaggen und Emojis, die langsam klar werden. Jede Störung lässt sich mit jeder anderen kombinieren
 DATEN.fotos=FOTOS;DATEN.logos=LOGOS;
-Object.assign(ico,{
- logo:`<rect x="8" y="8" width="104" height="104" rx="20" fill="#fff7ea"/><path d="M60 24l11 23 25 3-18 18 4 25-22-12-22 12 4-25-18-18 25-3z" fill="#e4264f"/><path d="M8 60h104M60 8v104" stroke="#2b0f1e" stroke-width="5" stroke-dasharray="9 7"/>`,
- misch:`<rect x="6" y="20" width="108" height="78" rx="14" fill="#2b0f1e"/><rect x="16" y="30" width="88" height="58" rx="5" fill="#0b5c63"/><path d="M16 42h60v9H16zM40 60h64v9H40zM16 76h44v8H16z" fill="#ffc93c"/><path d="M76 42h28v9H76zM16 60h24v9H16zM60 76h44v8H60z" fill="#e4264f"/><path d="M44 20L30 4M76 20L90 4" stroke="#2b0f1e" stroke-width="6" stroke-linecap="round"/>`});
 Object.assign(HG,{logo:{n:'Markenzeichen'},misch:{n:'Glitch-Party'}});
 const lwd=(w,h=w)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
 const ladeBild=src=>new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>j(new Error('Bild fehlt: '+src.slice(0,60)));i.src=src});

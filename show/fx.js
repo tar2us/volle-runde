@@ -21,7 +21,7 @@ function kf(n){if(n-kl0<12){kr=requestAnimationFrame(kf);return}const d=Math.min
   else if(k.t==='r'){cx.fillStyle=k.c;cx.beginPath();cx.arc(k.x,k.y,k.s,0,7);cx.fill();if(Math.random()<.7)neu.push({t:'f',x:k.x,y:k.y,vx:(Math.random()-.5),vy:2+Math.random(),g:.05,dr:.96,c:'#ffc93c',s:2,l:18,a:18})}
   else if(k.t==='j')jeton(k.x,k.y,k.s,k.r,k.c,Math.cos(k.r*2.3));
   else if(k.t==='w'){cx.globalAlpha=.35*Math.min(1,k.l/40);cx.fillStyle=k.c;cx.beginPath();cx.arc(k.x,k.y,k.s*(1.6-k.l/k.a*.7),0,7);cx.fill();cx.globalAlpha=1}
-  else if(k.t==='e'){cx.globalAlpha=Math.min(1,k.l/45);cx.font=`${k.s}px "Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif`;cx.textAlign='center';cx.fillText(k.e,k.x+Math.sin(k.l*.06+k.p)*26,k.y);cx.globalAlpha=1}}
+  else if(k.t==='e'){cx.globalAlpha=Math.min(1,k.l/45);const b=bogenDa.get(`looks/${lookJetzt()}-symbole.webp`),n=SYM[k.e];if(b?.complete&&b.width)cx.drawImage(b,n%10*160,(n/10|0)*160,160,160,k.x+Math.sin(k.l*.06+k.p)*26-k.s*.6,k.y-k.s,k.s*1.2,k.s*1.2);cx.globalAlpha=1}}
  ks=neu;if(ks.length)kr=requestAnimationFrame(kf);else{kr=0;cx.clearRect(0,0,cv.width,cv.height);cv.hidden=true}}
 /* Bühne: Blende, Blitz, Wackeln */
 function kurz(id,html,ms,stil=''){$('#'+id)?.remove();if(RUHIG.matches)return null;const e=document.createElement('div');e.id=id;e.setAttribute('aria-hidden','true');e.style.cssText=stil;e.innerHTML=html;document.body.append(e);setTimeout(()=>e.remove(),ms);return e}

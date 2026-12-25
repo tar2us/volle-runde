@@ -1,15 +1,23 @@
-// Wahl der Edition: Normal, Gaming oder 18+
+// Look und 18+. Der Look (LOOKS in symbole.js) ist nur das Kleid und gilt für diesen PC. 18+ ist ein eigener Inhalt und bringt seinen eigenen Look mit
 let volljaehrig=false;
 function frage18(cb){if(volljaehrig)return cb(true);let ja=false;ueber(`<h2>Nur für Erwachsene</h2><p style="margin-top:.7em">Im 18+-Modus geht es um Sex, Lust und Liebe. Alle im Raum müssen mindestens 18 sein und Lust darauf haben. Passen ist jederzeit erlaubt.</p><div class="row"><button class="b p" data-a="ja">Wir sind alle über 18</button><button class="b" data-a="zu">Lieber nicht</button></div>`,a=>{ja=a==='ja';zu()});zuFn=()=>{if(ja)volljaehrig=true;cb(ja)}}
-function setzeModus(m){modus=m;heiss=m==='heiss';gam=m==='gaming';if(heiss)$('#stage').classList.remove('zensur');Ton.setModus(m);if(G.phase==='show'){G.modus=m;save()}boden(grund);for(const[id,x]of[['#bNorm','normal'],['#bGam','gaming'],['#bHot','heiss']])$(id).setAttribute('aria-checked',x===m);document.title={normal:'Volle Runde Quizshow',gaming:'Volle Runde Gaming',heiss:'Volle Runde 18+'}[m];
+// Zieht alles um, was gerade zu sehen ist: Farben, Schrift, Figuren und Bilder
+function kleid(){gam=!heiss&&look==='pixel';const l=lookJetzt();bogenLaden(l,'symbole','spiele','kulisse');Ton.setModus(heiss?'heiss':gam?'gaming':'normal');boden(grund);$('#bHot').setAttribute('aria-pressed',heiss);$('#bLook').hidden=heiss;$('#bLook').innerHTML=`Look: <b>${LOOKS[look].n}</b>`;document.title=heiss?'Volle Runde 18+':'Volle Runde Quizshow';
  avNeu();for(const e of $$('[data-chip]:not([data-av])')){const[i,k]=e.dataset.chip.split('|'),t=document.createElement('template');t.innerHTML=chip(+i,k);const n=t.content.firstChild;for(const a of['x','y','width','height','overflow'])if(e.hasAttribute(a))n.setAttribute(a,e.getAttribute(a));e.replaceWith(n)}
- for(const e of $$('[data-pic]')){const t=document.createElement('template');t.innerHTML=pic(e.dataset.pic);e.replaceWith(t.content.firstChild)}fitS()}
-let toT=0;function toast(t){$('#toast')?.remove();const e=document.createElement('div');e.id='toast';e.textContent=t;document.body.append(e);clearTimeout(toT);toT=setTimeout(()=>e.remove(),4200)}
+ for(const e of $$('[data-pic]')){const t=document.createElement('template'),k=e.dataset.pic;t.innerHTML=e.dataset.sym===undefined?pic(k):symB(k);e.replaceWith(t.content.firstChild)}fitS()}
+function setzeModus(m){modus=m;heiss=m==='heiss';if(heiss)$('#stage').classList.remove('zensur');if(G.phase==='show'){G.modus=m;save()}kleid()}
+function setzeLook(l){if(!LOOKS[l])return;look=l;store.set('look',l);kleid()}
+let toT=0;function toast(t){$('#toast')?.remove();const e=document.createElement('div');e.id='toast';e.innerHTML=syT(t);document.body.append(e);clearTimeout(toT);toT=setTimeout(()=>e.remove(),4200)}
 // Der Inhalt eines laufenden Spiels bleibt, ausser wenn 18+ verlassen wird: Dann verschwindet er sofort
-function wechsle(m){const vor=modus;setzeModus(m);if(neuMalen)neuMalen();else if(imSpiel){if(spielM==='heiss'&&m!=='heiss')abbruch();else if(spielM!==m)toast({normal:'Normale',gaming:'Gaming-',heiss:'Heisse '}[m].trim()+(m==='gaming'?'Fragen':' Fragen')+' gibt es ab dem nächsten Spiel')}else if(imFinale){if(spielM==='heiss'&&m!=='heiss'){wechsel=true;abbruch()}}else if(vor==='heiss')$('#stage').classList.add('zensur')}
-function umschalten(m){const ruhig=matchMedia('(prefers-reduced-motion:reduce)').matches;$('#vor')?.remove();$('#toast')?.remove();
- if(heiss||m==='normal'||ruhig){wechsle(m);m==='gaming'?S.level():S.wusch();return}
- const e=document.createElement('div');e.id='vor';e.dataset.m=m;const h=m==='heiss';e.className=h?'samt':'pix';if(!h){const n=Array.from({length:18*10},(_,i)=>i);e.innerHTML=n.map(i=>`<i style="animation-delay:${((i%18)/18*.34+Math.random()*.16).toFixed(2)}s"></i>`).join('')+'<b>Level lädt</b>'}document.body.append(e);h?S.vorhang():S.level();
- setTimeout(()=>{if(e.isConnected)wechsle(m)},820);setTimeout(()=>{if(e.isConnected){e.remove();h?S.pfiff():S.muenze();konfetti(70)}},1720)}
-function klickModus(m){Ton.init();const v=$('#vor'),lief=v?.dataset.m;v?.remove();if(lief===m&&modus!==m)return;const ziel=modus===m?'normal':m;if(ziel===modus)return;ziel==='heiss'?frage18(ja=>ja&&umschalten('heiss')):umschalten(ziel)}
-$('#bNorm').onclick=()=>klickModus('normal');$('#bGam').onclick=()=>klickModus('gaming');$('#bHot').onclick=()=>klickModus('heiss');
+function wechsle(m){const vor=modus;setzeModus(m);if(neuMalen)neuMalen();else if(imSpiel){if(spielM==='heiss'&&m!=='heiss')abbruch();else if(spielM!==inhalt())toast(m==='heiss'?'Heisse Fragen gibt es ab dem nächsten Spiel':'Normale Fragen gibt es ab dem nächsten Spiel')}else if(imFinale){if(spielM==='heiss'&&m!=='heiss'){wechsel=true;abbruch()}}else if(vor==='heiss')$('#stage').classList.add('zensur')}
+// Der Umzug selbst: je Look ein eigener Vorhang, gewechselt wird, solange er zu ist
+function vorhang(art,tun,danach){$('#vor')?.remove();$('#toast')?.remove();if(matchMedia('(prefers-reduced-motion:reduce)').matches){tun();return}
+ const e=document.createElement('div');e.id='vor';e.className=art;if(art==='pix'){const n=Array.from({length:18*10},(_,i)=>i);e.innerHTML=n.map(i=>`<i style="animation-delay:${((i%18)/18*.34+Math.random()*.16).toFixed(2)}s"></i>`).join('')+'<b>Level lädt</b>'}if(art==='papier')e.innerHTML='<i></i><i></i><i></i>';
+ document.body.append(e);art==='pix'?S.level():art==='papier'?S.wusch():S.vorhang();setTimeout(()=>{if(e.isConnected)tun()},820);setTimeout(()=>{if(e.isConnected){e.remove();danach?.()}},1720)}
+function umschalten(m){if(m==='heiss')vorhang('samt',()=>wechsle(m),()=>{S.pfiff();konfetti(70)});else{$('#vor')?.remove();wechsle(m);S.wusch()}}
+function lookUm(l){if(heiss||!LOOKS[l]||l===look)return;bogenLaden(l,'symbole','spiele','kulisse');vorhang({abend:'gold',pixel:'pix',schnitt:'papier'}[l],()=>{setzeLook(l);if(neuMalen)neuMalen()},()=>{l==='pixel'?S.muenze():S.ding();konfetti(50)})}
+function klickModus(m){Ton.init();const v=$('#vor'),lief=v?.classList.contains('samt');v?.remove();if(lief&&m==='heiss'&&modus!==m)return;const ziel=modus===m?'normal':m;if(ziel===modus)return;ziel==='heiss'?frage18(ja=>ja&&umschalten('heiss')):umschalten(ziel)}
+// Auswahl mit Vorschau
+function lookWahl(){Ton.init();ueber(`<h2>Welcher Look?</h2><div class="looks">${Object.entries(LOOKS).map(([k,l])=>`<button data-a="${k}" aria-pressed="${k===look}"><img src="looks/${k}-vorschau.webp" alt="" width="320" height="180"><b>${l.n}</b><small>${l.t}</small></button>`).join('')}</div><p class="sm">Das ändert nur das Aussehen. Spiele, Fragen und Punkte bleiben, auch mitten im Spiel.</p><div class="row"><button class="b" data-a="zu">Schliessen</button></div>`,a=>{zu();lookUm(a)});$('#over').firstElementChild?.classList.add('breit')}
+$('#bLook').onclick=lookWahl;$('#bHot').onclick=()=>klickModus('heiss');
+{const l=store.get('look','abend');look=LOOKS[l]?l:'abend'}

@@ -20,7 +20,7 @@ for (const f of da) fehler.push(`Foto ohne Eintrag in fotos.js: ${f}`);
 const version = fs.readFileSync(path.join(__dirname, '..', 'VERSION'), 'utf8').trim(), stand = /STAND='([^']+)'/.exec(lies('vorgaben.js'))?.[1];
 if (version !== stand) fehler.push(`VERSION ist ${version}, aber STAND in vorgaben.js ist ${stand}. Beide müssen gleich sein`);
 // Ruckler vermeiden: Masken und Filter auf Dauerbewegungen rechnet der PC für jedes Bild neu
-for (const f of ['show.css', 'neu.css', 'extras.css', 'gaming.css', 'heiss.css', 'pult.css']) for (const [, wahl, regel] of lies(f).matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+for (const f of ['show.css', 'neu.css', 'extras.css', 'gaming.css', 'heiss.css', 'pult.css', 'looks.css']) for (const [, wahl, regel] of lies(f).matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
   if (/infinite/.test(regel) && /clip-path:|mask:/.test(regel)) fehler.push(`${f}: ${wahl.trim().slice(-60)} bewegt sich dauernd und hat clip-path oder mask. Das ruckelt, besser ein fertiges Bild nehmen`);
 }
 if (fehler.length) { console.error(fehler.join('\n')); process.exit(1); }

@@ -1,0 +1,53 @@
+/* Looks: Symbole, Kulissen und das Kleid der Karten, Knöpfe und Teams. Gilt für Fernseher und Handy.
+   l-abend, l-pixel, l-schnitt sind wählbar, l-club gehört zu 18+. Farben von Pixel und 18+ stehen in gaming.css und heiss.css */
+.l-abend{--sym:url(looks/abend-klein.webp);--symg:url(looks/abend-symbole.webp);--kul:url(looks/abend-kulisse.webp)}
+.l-schnitt{--sym:url(looks/schnitt-klein.webp);--symg:url(looks/schnitt-symbole.webp);--kul:url(looks/schnitt-kulisse.webp)}
+.l-pixel{--sym:url(looks/pixel-klein.webp);--symg:url(looks/pixel-symbole.webp);--kul:url(looks/pixel-kulisse.webp)}
+.l-club{--sym:url(looks/club-klein.webp);--symg:url(looks/club-symbole.webp);--kul:url(looks/club-kulisse.webp)}
+/* Ein Symbol ist etwas grösser als die Schrift und sitzt auf der Zeile. Wo es gross steht, kommt es aus dem grossen Bogen */
+vr-s{display:inline-block;width:1.3em;height:1.3em;vertical-align:-.32em;background:var(--sym) 0 0/1000% auto no-repeat;flex:none}
+:is(.evi,.pinf,.mixe,.schalt,.loch,.treppe u,.itl,#geist,.eis,.emos,.stabt,#pl) vr-s{background-image:var(--symg)}
+/* Kulisse hinter allem. Die Farbe kommt von --g */
+#rings{background:var(--kul) center bottom/cover no-repeat,radial-gradient(ellipse at 50% 38%,var(--g2),var(--g) 72%)!important}
+
+/* Abendshow: Samt, Gold und Spieltisch */
+.l-abend{--ink:#2b0f1e;--paper:#fff6e4;--hot:#d2173f;--gelb:#ffc93c;--rand:linear-gradient(180deg,#fff0bd,#efb33a 40%,#ad6a17 60%,#ffdc83);--gold:#efb33a}
+.l-abend.g-orange{--g:#7c0f2b;--g2:#c9264a;--t:#fff3dc}.l-abend.g-petrol{--g:#07402f;--g2:#128060;--t:#fff3dc}.l-abend.g-pink{--g:#7d1552;--g2:#c93a7c;--t:#fff3dc}
+.l-abend.g-gelb{--g:#d07a12;--g2:#ffc748;--t:#2b0f1e}.l-abend.g-beere{--g:#3a0d3b;--g2:#7f2468;--t:#fff3dc}.l-abend.g-nacht{--g:#120a24;--g2:#3d1c52;--t:#fff3dc}
+.l-abend:not(.g-gelb) :focus-visible{outline-color:var(--gelb)}.l-abend .card :focus-visible{outline-color:var(--hot)}
+.l-abend h1{color:#ffd977;text-shadow:0 .02em 0 #fff2c2,0 .055em 0 #b26d17,0 .09em 0 #5d1022,0 .13em .12em rgb(0 0 0/.45)}.l-abend.g-gelb h1{color:#fff6e4;text-shadow:0 .055em 0 #a81540,0 .09em 0 #4a0a1f,0 .13em .12em rgb(0 0 0/.35)}
+.l-abend:not(.g-gelb) h2{text-shadow:0 .06em 0 rgb(0 0 0/.35)}.l-abend :is(.card,.wm,#over) h2{text-shadow:none!important}
+.l-abend .card{border:max(3px,calc(var(--u)*.42)) solid transparent;background:linear-gradient(#fffaf0,#ffebc9) padding-box,var(--rand) border-box;box-shadow:0 0 0 max(2px,calc(var(--u)*.22)) #3a0c1c,0 calc(var(--u)*.9) calc(var(--u)*2) rgb(20 4 14/.45)}
+.l-abend .setup .card{border-width:4px;box-shadow:0 0 0 2px #3a0c1c,0 10px 22px rgb(20 4 14/.4)}
+.l-abend .reveal{background:linear-gradient(#ffe391,#f5b02e) padding-box,linear-gradient(#fffaf0,#d98a1c) border-box}.l-abend.g-gelb .reveal{background:linear-gradient(#e83a5c,#a81238) padding-box,var(--rand) border-box}
+.l-abend .b{background:linear-gradient(#fffdf6,#ffe3b4);box-shadow:inset 0 0 0 2px #e7ab3c,inset 0 3px 0 2px #fff,0 5px 0 #6d3d10,0 9px 14px rgb(20 4 14/.35)}
+.l-abend .b:hover{box-shadow:inset 0 0 0 2px #e7ab3c,inset 0 3px 0 2px #fff,0 7px 0 #6d3d10,0 12px 16px rgb(20 4 14/.35)}.l-abend .b:active{box-shadow:inset 0 0 0 2px #e7ab3c,0 1px 0 #6d3d10}
+.l-abend .b.p{background:linear-gradient(#ff5d79,#d2173f 55%,#a30f30);color:#fff;box-shadow:inset 0 0 0 2px #ffcf6a,inset 0 3px 0 2px rgb(255 255 255/.45),0 5px 0 #5c0a1e,0 9px 14px rgb(20 4 14/.4)}
+.l-abend .b.p:hover{box-shadow:inset 0 0 0 2px #ffcf6a,inset 0 3px 0 2px rgb(255 255 255/.45),0 7px 0 #5c0a1e,0 12px 16px rgb(20 4 14/.4)}.l-abend .b.ok{background:linear-gradient(#36b874,#1c7d46)}.l-abend .b.no{background:linear-gradient(#e0445a,#9c1128)}
+.l-abend #hud{background:linear-gradient(#431229,#1f0914);box-shadow:inset 0 3px 0 #efb33a,inset 0 5px 0 #6d3d10}
+.l-abend .tm{background:linear-gradient(rgb(255 255 255/.13),rgb(255 255 255/.03));box-shadow:inset 0 0 0 1.5px rgb(239 179 58/.45)}.l-abend .tm.on{background:var(--c);box-shadow:0 0 0 3px #fff3dc,0 0 0 6px #efb33a,0 8px 18px rgb(0 0 0/.5)}
+.l-abend :is(.te,.vt,.tile,.hint:not(.ph),.sort li,.kk,.spk,.bereit .karte){background:linear-gradient(#fffaf0,#ffebc9);box-shadow:0 0 0 2px #e0a235,0 6px 12px rgb(20 4 14/.32)}.l-abend .te.win{background:linear-gradient(#ffe391,#f5b02e)}.l-abend .te.bust{background:#40202f}.l-abend .tile.odd{background:linear-gradient(#ff5d79,#b81238)}
+.l-abend .sort li.ok{background:#1c8a4e}.l-abend .sort li.no{background:#b3182f}.l-abend .sort li.drag{background:var(--gelb)}
+.l-abend .ant.neu{border-color:transparent;background:radial-gradient(ellipse at 50% 0,#12664f,#07382b) padding-box,var(--rand) border-box;box-shadow:0 0 0 calc(var(--u)*.5) #4a1a10,0 calc(var(--u)*1.1) calc(var(--u)*2.4) rgb(20 4 14/.5)}
+.l-abend .wand button{background:linear-gradient(#fffaf0,#ffe3b4);box-shadow:inset 0 0 0 2px #e7ab3c,0 4px 0 #6d3d10}.l-abend .wand button:hover:enabled{background:linear-gradient(#ff5d79,#b81238)}.l-abend .wand .c{background:linear-gradient(#ffe391,#f0a92b);box-shadow:0 3px 0 #8a4d12}
+.l-abend .bar{background:rgb(0 0 0/.34);box-shadow:inset 0 0 0 2px rgb(239 179 58/.55)}.l-abend .bar i{background:linear-gradient(rgb(255 255 255/.35),transparent 45%,rgb(0 0 0/.2)),var(--c)}
+.l-abend .left button{border-color:rgb(239 179 58/.75)}.l-abend .pad{box-shadow:0 0 0 2px #e0a235,0 6px 12px rgb(20 4 14/.35)}
+.l-abend #clock{background:conic-gradient(#ffcf4f var(--d,360deg),rgb(0 0 0/.4) 0);box-shadow:0 0 0 3px #3a0c1c,0 0 0 6px #efb33a}.l-abend .wheel svg .birn circle{filter:none}
+.l-abend .treppe>i{background:linear-gradient(90deg,rgb(255 255 255/.14),transparent 30%,rgb(0 0 0/.18)),linear-gradient(#d5294f,#7c0f2b);box-shadow:inset 0 max(5px,calc(var(--u)*.75)) 0 #ffd66b,inset 0 max(7px,calc(var(--u)*1)) 0 #a8691a}.l-abend .treppe>i:nth-child(even){background:linear-gradient(90deg,rgb(255 255 255/.14),transparent 30%,rgb(0 0 0/.18)),linear-gradient(#b81e44,#640a22)}
+.l-abend .treppe>i.top{background:linear-gradient(90deg,rgb(255 255 255/.4),transparent 40%),linear-gradient(#ffdf7e,#c9821d)}
+
+/* Auswahl der Looks */
+#over .card.breit{width:min(100%,980px)}.looks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:18px 0 12px}
+.looks button{text-align:left;border-radius:16px;padding:8px 8px 12px;border:4px solid transparent;background:rgb(0 0 0/.06)}.looks button:hover{border-color:rgb(0 0 0/.2)}.looks button[aria-pressed=true]{border-color:var(--hot)}
+.looks img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:rgb(0 0 0/.12)}.looks b{display:block;font:400 24px/1.1 var(--f);margin:10px 6px 2px}.looks small{display:block;margin:0 6px;font-size:15px}
+@media(max-width:760px){.looks{grid-template-columns:minmax(0,1fr)}}
+/* Umzug zwischen den Looks: nur transform, das Bild dahinter wird getauscht, solange alles zu ist */
+#vor.gold,#vor.papier{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}
+#vor.gold::before,#vor.gold::after{content:"";position:absolute;top:0;bottom:0;width:51%;background:linear-gradient(transparent 60%,rgb(0 0 0/.45)),repeating-linear-gradient(91deg,#6d0c24 0,#c9264a 46px,#8f1233 92px,#4a0818 130px,#6d0c24 150px);box-shadow:0 0 0 8px #efb33a;animation:vl 1.7s cubic-bezier(.6,0,.3,1) both}#vor.gold::before{left:0;--x:-104%}#vor.gold::after{right:0;--x:104%}
+#vor.papier i{position:absolute;left:-10%;right:-10%;top:-12%;height:135%;background:#f4a56c;border-radius:50% 50% 0 0/14% 9% 0 0;box-shadow:0 -10px 24px rgb(37 8 31/.45);--x:0;animation:vp 1.7s cubic-bezier(.5,0,.25,1) both}#vor.papier i:nth-child(2){background:#c04663;border-radius:50% 50% 0 0/8% 15% 0 0;animation-delay:.07s}#vor.papier i:nth-child(3){background:#5f1d4e;border-radius:50% 50% 0 0/12% 10% 0 0;animation-delay:.14s}
+@keyframes vp{0%{transform:translateY(112%)}42%,56%{transform:none}100%{transform:translateY(-125%)}}
+@media(prefers-reduced-motion:reduce){#vor{display:none}}
+.l-abend #clock{margin-top:8px}
+.l-abend :is(.mixe,.lang,.schalt) button{background:linear-gradient(#fff,#fff3dc);border-color:#e0a235;box-shadow:0 3px 0 rgb(109 61 16/.35)}.l-abend :is(.mixe,.lang) [aria-pressed=true]{background:linear-gradient(#e83a5c,#a81238);border-color:#ffd66b;box-shadow:0 0 0 3px #a81238,0 4px 8px rgb(20 4 14/.35)}.l-abend .schalt [aria-checked=false]{background:none;box-shadow:none}
+.l-abend .stabs button{background:rgb(255 250 235/.5);box-shadow:inset 0 0 0 2px rgb(109 61 16/.35)}.l-abend .stabs [aria-selected=true]{background:linear-gradient(#e83a5c,#a81238);box-shadow:inset 0 0 0 2px #ffd66b}
+.l-abend .treppe{box-shadow:0 0 0 3px #efb33a,0 12px 26px rgb(0 0 0/.4)}

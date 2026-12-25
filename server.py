@@ -144,13 +144,11 @@ class Anfrage(BaseHTTPRequestHandler):
             return self.antwort(200, 'application/json', json.dumps({'adressen': adressen(), 'port': self.server.server_port, 'stand': STAND}).encode())
         name = {'/': 'index.html' if self.lokal() else 'handy.html', '/handy': 'handy.html'}.get(pfad, pfad.lstrip('/'))
         endung = os.path.splitext(name)[1]
-        bild = name.startswith('bilder/') and endung == '.webp'     # Fotos liegen in einem eigenen Ordner
-        fragen = name.startswith('fragen/') and endung == '.js'     # Fragenpakete ebenso
-        voll = os.path.join(ORDNER, name[:6], name[7:]) if bild or fragen else os.path.join(ORDNER, name)
-        if bild:
-            name = name[7:]
-        if fragen:
-            name = name[7:]
+        # Fotos, Looks und Fragenpakete liegen in je einem eigenen Ordner, tiefer geht es nicht
+        ordner, _, rest = name.partition('/')
+        voll = os.path.join(ORDNER, name)
+        if rest and {'bilder': '.webp', 'looks': '.webp', 'fragen': '.js'}.get(ordner) == endung:
+            voll, name = os.path.join(ORDNER, ordner, rest), rest
         if '/' in name or '\\' in name or ':' in name or endung not in TYP or not os.path.isfile(voll):
             return self.antwort(404, 'text/plain; charset=utf-8', b'Nicht gefunden')
         with open(voll, 'rb') as f:

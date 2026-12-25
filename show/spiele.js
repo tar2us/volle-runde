@@ -4,24 +4,12 @@ const alle=f=>G.teams.forEach((_,i)=>f(i));
 // Nach dieser Runde aufhören: Die nächste Runde beginnt dann gar nicht erst
 let schlussNach=false;const zaehl=(i,n)=>{if(schlussNach&&i>1)throw ABBR;wo(`${aktuell.n}, Runde ${i} von ${n}`)};
 let aktuell={n:''};
-const ico={ // kleine Bühnenbilder pro Spiel
- bust:`<circle cx="60" cy="60" r="52" fill="#e4264f"/><circle cx="60" cy="60" r="45" fill="none" stroke="#fff7ea" stroke-width="11" stroke-dasharray="23.56 23.56"/><circle cx="60" cy="60" r="33" fill="#ffc93c"/><path d="M62 38L46 64h12l-4 20 20-28H61z" fill="#2b0f1e"/>`,
- wand:[0,1,2].map(r=>[0,1,2].map(c=>`<rect x="${8+c*36}" y="${8+r*36}" width="31" height="31" rx="7" fill="${r==0?'#ffc93c':r==1&&c==1?'#e4264f':'#fff7ea'}"/>`).join('')).join(''),
- blitz:`<ellipse cx="60" cy="92" rx="52" ry="18" fill="#2b0f1e"/><ellipse cx="60" cy="84" rx="52" ry="18" fill="#fff7ea"/><path d="M26 74q0-42 34-42t34 42q-34 20-68 0z" fill="#e4264f"/><path d="M38 60q4-18 18-20" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/>`,
- echt:`<rect x="6" y="22" width="60" height="80" rx="12" fill="#1c8a4e" transform="rotate(-8 36 62)"/><path d="M22 62l12 13 22-28" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="58" y="18" width="56" height="80" rx="12" fill="#b3182f" transform="rotate(9 86 58)"/><path d="M74 46l24 26M98 46l-24 26" stroke="#fff" stroke-width="10" stroke-linecap="round"/>`,
- reihe:[90,72,54,36].map((w,i)=>`<rect x="12" y="${14+i*25}" width="${w}" height="19" rx="9" fill="${['#e4264f','#ffc93c','#fff7ea','#35b36b'][i]}"/>`).join('')+`<path d="M108 20v72m-9-12l9 14 9-14" stroke="#2b0f1e" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
- wer:`<circle cx="60" cy="44" r="30" fill="#ff9fb8"/><path d="M8 116q4-40 52-40t52 40z" fill="#ff9fb8"/><path d="M48 36q0-12 13-12t13 12q0 8-9 12-4 2-4 8" fill="none" stroke="#2b0f1e" stroke-width="7" stroke-linecap="round"/><circle cx="61" cy="66" r="4.5" fill="#2b0f1e"/>`,
- emoji:`<circle cx="42" cy="46" r="36" fill="#ffc93c"/><path d="M26 40q5-9 10 0M48 40q5-9 10 0M26 54q16 18 32 0" stroke="#2b0f1e" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="82" cy="80" r="32" fill="#e4264f"/><path d="M66 74h12M86 74h12M72 94q10-9 20 0" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/>`,
- raus:`<circle cx="32" cy="34" r="22" fill="#fff7ea"/><circle cx="32" cy="88" r="22" fill="#fff7ea"/><circle cx="86" cy="88" r="22" fill="#fff7ea"/><rect x="70" y="6" width="42" height="42" rx="8" fill="#e4264f" transform="rotate(16 91 27)"/>`,
- umriss:`<rect x="4" y="10" width="112" height="100" rx="18" fill="#fff7ea"/><path d="M38 22l20 4 6 14 26 34-4 8-10-4-4 18-8-2 2-14-24-24-18-10-2-16z" fill="#2b0f1e"/><circle cx="36" cy="84" r="8" fill="#e4264f"/>`,
- ohr:`<ellipse cx="34" cy="94" rx="20" ry="14" fill="#2b0f1e" transform="rotate(-18 34 94)"/><ellipse cx="92" cy="80" rx="20" ry="14" fill="#2b0f1e" transform="rotate(-18 92 80)"/><path d="M50 90V24l58-14v66" stroke="#2b0f1e" stroke-width="9" fill="none" stroke-linejoin="round"/><path d="M50 40l58-14" stroke="#e4264f" stroke-width="12"/>`,
- hoelle:`<rect x="10" y="30" width="100" height="70" rx="26" fill="#2b0f1e"/><path d="M36 52v26M23 65h26" stroke="#fff7ea" stroke-width="10" stroke-linecap="round"/><circle cx="78" cy="74" r="9" fill="#e4264f"/><circle cx="96" cy="58" r="9" fill="#ffc93c"/><path d="M60 30V14h18" stroke="#2b0f1e" stroke-width="6" fill="none"/>`,
- verbot:`<path d="M10 14h100v68H58l-24 24V82H10z" fill="#fff7ea" stroke="#fff7ea" stroke-width="8" stroke-linejoin="round"/><path d="M30 36h60M30 56h40" stroke="#2b0f1e" stroke-width="8" stroke-linecap="round"/><path d="M20 92L104 8" stroke="#e4264f" stroke-width="13" stroke-linecap="round"/>`,
- buehne:`<path d="M6 8h108v98H6z" fill="#e4264f"/><path d="M20 8q-2 60 20 74 0-50 20-74 20 24 20 74 22-14 20-74z" fill="#ffc93c"/><ellipse cx="60" cy="100" rx="44" ry="12" fill="#fff7ea"/>`,
- euch:`<circle cx="60" cy="60" r="18" fill="#ffc93c"/>${[0,72,144,216,288].map(a=>`<g transform="rotate(${a} 60 60)"><rect x="53" y="4" width="14" height="32" rx="7" fill="#fff7ea"/><path d="M52 40l8 9 8-9z" fill="#e4264f"/></g>`).join('')}`,
- eure:`<path d="M60 106S8 74 8 40q0-26 25-28 18 0 27 18 9-18 27-18 25 2 25 28 0 34-52 66z" fill="#e4264f"/><path d="M48 40q0-12 13-12t13 12q0 8-9 12-4 2-4 8" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="61" cy="72" r="4.5" fill="#fff"/>`,
- finale:`<path d="M30 14h60v30q0 30-30 34-30-4-30-34z" fill="#ffc93c"/><path d="M30 22H12q0 28 24 30M90 22h18q0 28-24 30" fill="none" stroke="#ffc93c" stroke-width="8"/><path d="M54 78h12v16H54zM36 94h48v14H36z" fill="#ffc93c"/><path d="M60 26l5 11 12 1-9 8 3 12-11-7-11 7 3-12-9-8 12-1z" fill="#e4264f"/>`};
-const pic=id=>`<svg viewBox="0 0 120 120" aria-hidden="true" data-pic="${id}">${(heiss&&ico18[id])||(gam&&icoG[id])||ico[id]}</svg>`;
+// Bild zu einem Spiel aus dem Bogen des Looks. Minispiele nehmen ein Symbol
+const PICS={mi_stopp:'uhr',mi_reflex:'blitz',mi_wolke:'glanz',mi_sturm:'hand',mi_farbe:'palette',mi_ballon:'knaller',mi_takt:'note',mi_einundzwanzig:'karte',mi_merk:'hirn'};
+const lookJetzt=()=>heiss?'club':look;
+// Ein Symbol gross, als Bild zum Skalieren
+const symB=y=>pic(y,y);
+const pic=(id,y=PICS[id])=>{const n=y?SYM[y]:SPB[id]??SPB.hoelle,[s,w,r]=y?[10,'symbole',SYR]:[7,'spiele',Math.ceil(Object.keys(SPB).length/7)];return`<svg viewBox="${n%s*120} ${(n/s|0)*120} 120 120" aria-hidden="true" data-pic="${id}" ${y===id?'data-sym':''}><image href="looks/${lookJetzt()}-${w}.webp" width="${s*120}" height="${r*120}"/></svg>`};
 
 /* 1 Bust! */
 // Liest 1'000, 1.000.000, 1 000, 2,5 und 2.5

@@ -14,8 +14,10 @@ function tasten(l=G.teams){const W=n=>{const w=String(n).toUpperCase().normalize
 const viele=()=>G.teams.length>6,jeTeam=(a,b,c)=>(viele()?1:N(a,b,c))*G.teams.length;
 const legende=()=>`<p class="lgd">${G.teams.map((t,i)=>`<span ${st(i)}><b>${esc(t.k)}</b>${esc(t.n)}</span>`).join('')}</p>`;
 let G={teams:[],laenge:'normal',modi:[],fertig:[],insider:'',phase:'start'};
-let heiss=false,gam=false,modus='normal';// heiss = Look; ih() = Inhalt, der beim Start eines Spiels eingefroren wird
-let spielM=null;const im=()=>spielM??modus,ih=()=>im()==='heiss',ig=()=>im()==='gaming',tx=(a,b,c)=>ih()?b:ig()&&c!==undefined?c:a;
+let heiss=false,gam=false,modus='normal';// heiss und gam = Aussehen (18+, Pixel). modus = normal oder heiss. ih() und ig() = Inhalt, der beim Start eines Spiels eingefroren wird
+// Ist nur das Thema «Games» gewählt, kommen alle Fragen und Namen aus der Gamingwelt
+const nurGames=()=>{const a=opt('themaus');return!a.includes('games')&&a.length>=Object.keys(THEMEN).length-1},inhalt=()=>modus==='heiss'?'heiss':nurGames()?'gaming':'normal';
+let spielM=null;const im=()=>spielM??inhalt(),ih=()=>im()==='heiss',ig=()=>im()==='gaming',tx=(a,b,c)=>ih()?b:ig()&&c!==undefined?c:a;
 // Handys (nur in der WLAN-Version, sonst bleibt H leer)
 let H=null;const DR=new Set(),mitH=()=>!!H?.alle(),hDa=i=>!!H?.da(i);
 let speed=1; // für Testläufe
@@ -43,12 +45,12 @@ function chip(i,mood='ok'){if(heiss)return chip18(i,mood);if(gam)return chipG(i,
  `<path d="M50 62q-6-7-15-2-4 4-8 1 3 9 12 8 7 0 11-4 4 4 11 4 9 1 12-8-4 3-8-1-9-5-15 2z" fill="${D}"/>`,
  `<path d="M26 14l-3-22 14 11L50-12l13 15 14-11-3 22z" fill="#ffd23f" stroke="${D}" stroke-width="3" stroke-linejoin="round"/>`,
  `<path d="M50 6L28-8q-7 12 0 24zM50 6L72-8q7 12 0 24z" fill="#8d1b4c" stroke="${D}" stroke-width="3" stroke-linejoin="round"/><circle cx="50" cy="6" r="6" fill="#ff5c8a" stroke="${D}" stroke-width="3"/>`,...HUETE][i];
- return `<svg viewBox="0 0 100 100" aria-hidden="true" data-chip="${i}|${mood}"><circle cx="50" cy="54" r="44" fill="${D}"/><circle cx="50" cy="50" r="44" fill="${c}"/><circle cx="50" cy="50" r="38.5" fill="none" stroke="#fff7ea" stroke-width="9" stroke-dasharray="20.16 20.16"/><circle cx="50" cy="50" r="33" fill="${c}"/><circle cx="50" cy="50" r="33" fill="#fff" opacity=".22"/>${i===0&&mood!=='sad'?'':eyes}${i===3?'':mouth}${ex}</svg>`}
+ return `<svg viewBox="0 0 100 100" aria-hidden="true" data-chip="${i}|${mood}"><circle cx="50" cy="54" r="44" fill="${D}"/><circle cx="50" cy="50" r="44" fill="${c}"/><circle cx="50" cy="50" r="38.5" fill="none" stroke="#fff7ea" stroke-width="9" stroke-dasharray="20.16 20.16"/><circle cx="50" cy="50" r="33" fill="${c}"/><circle cx="50" cy="50" r="33" fill="#fff" opacity=".22"/><path d="M6 50a44 44 0 0 0 88 0q-6 32-44 32T6 50z" fill="#14040e" opacity=".2"/><path d="M12 40Q18 12 50 9q22 0 32 15Q66 14 46 17T12 40z" fill="#fff" opacity=".42"/>${i===0&&mood!=='sad'?'':eyes}${i===3?'':mouth}${ex}</svg>`}
 const st=i=>`style="--c:${FARBEN[G.teams[i].f][0]};--ci:${FARBEN[G.teams[i].f][1]}"`,av=(i,m='ok')=>{const t=G.teams[i],a=`data-av="${i}|${m}"`;return t.fig?.length?figGruppe(t.fig,FARBEN[t.f][0],m,a):chip(t.f,m).replace('<svg ','<svg '+a+' ')};
 // Neue Figuren überall dort einsetzen, wo das Team schon zu sehen ist
 function avNeu(i){for(const e of $$('[data-av]')){const[j,m]=e.dataset.av.split('|');if(i!==undefined&&+j!==i||!G.teams[j])continue;const t=document.createElement('template');t.innerHTML=av(+j,m);const n=t.content.firstChild;for(const a of['x','y','width','height'])if(e.hasAttribute(a))n.setAttribute(a,e.getAttribute(a));e.replaceWith(n)}}
 /* Bühne */
-let grund='orange';function boden(g){document.body.className='g-'+g+(heiss?' heiss':gam?' gaming':'')+(regel.dunkel?' dunkel':'')+(probe?' probe':'');grund=g}
+let grund='orange';function boden(g){document.body.className='g-'+g+' l-'+(heiss?'club':look)+(heiss?' heiss':gam?' gaming':'')+(regel.dunkel?' dunkel':'')+(probe?' probe':'');grund=g}
 function buehne(html,g){if(g&&g!==grund){blende(getComputedStyle(document.body).getPropertyValue('--g').trim());boden(g)}else if(g)boden(g);document.documentElement.classList.toggle('frage',/class="(q|bahn)"|id="up"/.test(html));const s=$('#stage');s.classList.remove('zensur');s.innerHTML=html;s.scrollTop=0;return s}
 function add(html,sel='#stage'){const t=document.createElement('template');t.innerHTML=html.trim();const e=t.content.firstElementChild;$(sel).append(e);e.scrollIntoView?.({block:'nearest'});return e}
 // Passt jede Szene in den Bildschirm ein, damit am Fernseher niemand scrollen muss

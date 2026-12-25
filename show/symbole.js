@@ -1,0 +1,16 @@
+// Looks und Symbole, für Fernseher und Handy. Gezeichnet werden sie von werkzeuge/zeichnen, die Plätze in den Bögen stehen in plaetze.js
+const LOOKS={
+ abend:{n:'Abendshow',t:'Bühne, Gold und Glühbirnen'},
+ pixel:{n:'Pixel',t:'Arcade-Halle wie früher'},
+ schnitt:{n:'Scherenschnitt',t:'Papier, Berge und Abendrot'}};
+// Der Look ist nur das Kleid. Was gespielt wird, steht in `modus`. 18+ hat immer seinen eigenen Look
+let look='abend';
+// Ein Symbol im Text, so gross wie die Schrift. Unbekannte Namen geben nichts aus
+const SYR=Math.ceil(Object.keys(SYM).length/10);
+const sy=n=>SYM[n]===undefined?'':`<vr-s aria-hidden="true" style="background-position:${(SYM[n]%10*100/9).toFixed(3)}% ${((SYM[n]/10|0)*100/(SYR-1)).toFixed(3)}%"></vr-s>`;
+// Text mit Symbolen: «:banane:» wird zum Bild. Alles andere bleibt Text, darum auch für Eingaben sicher
+const syT=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]).replace(/:([a-z]+):/g,(a,n)=>sy(n)||a);
+// Bögen im Voraus laden, damit beim ersten Auftritt nichts ruckelt
+const bogenDa=new Map();const bogenLaden=(l,...w)=>Promise.all(w.map(x=>{const p=`looks/${l}-${x}.webp`;if(!bogenDa.has(p)){const b=new Image();b.src=p;bogenDa.set(p,b)}return bogenDa.get(p).decode?.().catch(()=>{})}));
+// Feste Beschriftungen in der Seite: data-sy="handy" setzt das Symbol davor
+for(const e of document.querySelectorAll('[data-sy]'))e.insertAdjacentHTML('afterbegin',sy(e.dataset.sy)+' ');

@@ -23,7 +23,7 @@ const seite = html => {
   welt.innerWidth = 1280; welt.innerHeight = 720; welt.devicePixelRatio = 1;
   const skripte = [...lies(html).matchAll(/<script src="([^"]+)"/g)].map(m => m[1]).filter(f => !/qrcode|nosleep/.test(f));
   const holen = html === 'index.html'
-    ? '({SPIELE,ico,icoG,ico18:typeof ico18==="undefined"?{}:ico18,WAHL,WAHLG,WAHL18,MIXL,MIXE,HG,H18,mini,miniG,mini18,ITEMS,EREIG,EVW,HANDYI,OPTS,OPT0,STILE,AMGERAET,ARENA,DAUER,PREISG,PREIS18,DATEN,DATENG,DATEN18,N,NAMEN,FARBEN,quellen:{zufall:String(zufall),einsetzen:String(einsetzen),preise:String(preisListe)}})'
+    ? '({SPIELE,SPB,SYM,PICS,WAHL,WAHL18,MIXL,MIXE,HG,H18,mini,miniG,mini18,ITEMS,EREIG,EVW,HANDYI,OPTS,OPT0,STILE,AMGERAET,ARENA,DAUER,PREISG,PREIS18,DATEN,DATENG,DATEN18,N,NAMEN,FARBEN,quellen:{zufall:String(zufall),einsetzen:String(einsetzen),preise:String(preisListe)}})'
     : '({ART,EINGABE,MF,MD,EMO})';
   return vm.runInNewContext(skripte.map(lies).join('\n;\n') + '\n;' + holen, welt, { filename: html });
 };
@@ -33,19 +33,19 @@ const ids = new Set(S.SPIELE.map(s => s.id)), alleQuellen = fs.readdirSync(show)
 /* Spiele */
 const doppelt = S.SPIELE.map(s => s.id).filter((id, i, l) => l.indexOf(id) !== i);
 muss(!doppelt.length, `Kennung doppelt in SPIELE: ${doppelt}`);
-const listen = { WAHL: S.WAHL, WAHLG: S.WAHLG, WAHL18: S.WAHL18, MIXL: S.MIXL }, vorkommen = new Set(Object.values(listen).flatMap(l => Object.values(l).flat()));
+const listen = { WAHL: S.WAHL, WAHL18: S.WAHL18, MIXL: S.MIXL }, vorkommen = new Set(Object.values(listen).flatMap(l => Object.values(l).flat()));
 for (const s of S.SPIELE) {
   const w = `Spiel «${s.id}»`;
   muss(typeof s.f === 'function', `${w}: f ist keine Funktion`);
   muss(s.n && s.r?.length && s.r.every(x => typeof x === 'string' && x.trim()), `${w}: Name oder Regeln fehlen (n, r)`);
-  muss(S.ico[s.id] || S.icoG[s.id] || S.ico18[s.id], `${w}: Symbol fehlt in ico`);
+  muss(S.SPB[s.id] !== undefined || S.SYM[S.PICS[s.id]] !== undefined, `${w}: Bild fehlt, in werkzeuge/zeichnen/spielbilder.js zeichnen und bogen.js laufen lassen`);
   muss(s.g, `${w}: Hintergrundfarbe g fehlt`);
   if (!s.mini && s.id !== 'eure') muss(S.DAUER[s.id]?.length >= 4, `${w}: geschätzte Dauer fehlt in DAUER (optionen.js)`);
   if (!s.mini && s.id !== 'eure') muss(vorkommen.has(s.id), `${w}: steht in keiner Auswahl (WAHL, WAHLG, WAHL18 oder MIXL) und käme nie dran`);
 }
 for (const [name, l] of Object.entries(listen)) for (const [k, v] of Object.entries(l)) for (const id of v) muss(ids.has(id), `${name}.${k}: Spiel «${id}» gibt es nicht`);
 for (const [name, l] of Object.entries(listen)) {
-  const nur = { WAHL: undefined, WAHLG: 'gaming', WAHL18: 'heiss' };
+  const nur = { WAHL: undefined, WAHL18: 'heiss' };
   if (!(name in nur)) continue;
   for (const id of Object.values(l).flat()) { const s = S.SPIELE.find(x => x.id === id); muss(!s?.nur || s.nur === nur[name], `${name}: «${id}» gehört nur in die Edition ${s?.nur}`); }
 }

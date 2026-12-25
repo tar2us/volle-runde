@@ -26,7 +26,7 @@ async function handy(i, n = 'P' + i) {
   return h;
 }
 function neueShow(T, opt = {}, laenge = 'kurz') {
-  G = { teams: NAMEN.slice(0, T).map((n, i) => ({ n, f: i, k: '', p: 0, j: 0, s: {} })), laenge, modi: ['blitz'], modi18: [], modiG: [], fertig: ['x'], fertig18: [], fertigG: [], insider: '', phase: 'show', modus, opt: { ev: 0, items: 1, istart: 0, inach: 'aus', j2: 0, j3: 0, ...opt } };
+  G = { teams: NAMEN.slice(0, T).map((n, i) => ({ n, f: i, k: '', p: 0, j: 0, s: {} })), laenge, modi: ['blitz'], modi18: [], fertig: ['x'], fertig18: [], insider: '', phase: 'show', modus, opt: { ev: 0, items: 1, istart: 0, inach: 'aus', j2: 0, j3: 0, ...opt } };
   tasten(); ausruesten(); hud();
 }
 const knopf = t => [...document.querySelectorAll('#ctl button')].find(b => b.textContent.includes(t) && !b.disabled);

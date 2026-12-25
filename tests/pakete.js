@@ -1,7 +1,7 @@
 // Prüft die Fragenpakete: node tests/pakete.js. Mit einem Thema als Argument kommen dessen Fragen zur Durchsicht
 const vm=require('vm'),fs=require('fs'),path=require('path'),show=path.join(__dirname,'..','show'),lies=f=>fs.readFileSync(path.join(show,f),'utf8');
-const pakete=fs.readdirSync(path.join(show,'fragen')).filter(f=>!['themen.js','auswahl.js'].includes(f)).map(f=>'fragen/'+f),c={};
-vm.runInNewContext(['daten.js','daten2.js','daten3.js','daten4.js','vorgaben.js','fragen/themen.js',...pakete].map(lies).join('\n;\n')+';this.D=DATEN;this.T=THEMEN',c);
+const pakete=fs.readdirSync(path.join(show,'fragen')).filter(f=>!['themen.js','auswahl.js'].includes(f)).map(f=>'fragen/'+f),c={document:{querySelectorAll:()=>[]},Image:class{}};
+vm.runInNewContext(['daten.js','daten2.js','daten3.js','daten4.js','plaetze.js','symbole.js','vorgaben.js','fragen/themen.js',...pakete].map(lies).join('\n;\n')+';this.D=DATEN;this.T=THEMEN',c);
 const Q=[...c.D.quiz],fehler=[],warn=[],norm=s=>s.toLowerCase().replace(/[^a-zäöüéèàç0-9 ]/g,' ').split(/\s+/).filter(w=>w.length>3&&!/^(welche[rsnm]?|heisst|wird|wurde|eine[rsnm]?|nennt|dieser|viele|kommt|land|stadt)$/.test(w));
 const da=new Map();for(const x of Q){const n=x.q.toLowerCase();if(da.has(n))fehler.push('Doppelt: '+x.q);da.set(n,x);
  if(!x.q||x.o.length!==4||x.o.some(o=>!o)||new Set(x.o.map(o=>o.toLowerCase())).size!==4)fehler.push('Antworten: '+x.q);if(![1,2,3].includes(x.h))fehler.push('Stufe: '+x.q);

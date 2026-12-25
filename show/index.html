@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="pult.css">
 <link rel="stylesheet" href="neu.css">
 <link rel="stylesheet" href="extras.css">
+<link rel="stylesheet" href="looks.css">
 </head>
 <body class="g-orange">
 <div id="rings" aria-hidden="true"></div>
@@ -20,10 +21,10 @@
   <button id="bHome" class="lnk">Volle Runde</button>
   <span id="where" aria-live="polite"></span>
   <span class="sp"></span>
-  <span class="wm" role="radiogroup" aria-label="Edition"><button id="bNorm" role="radio" aria-checked="true">Normal</button><button id="bGam" role="radio" aria-checked="false">Gaming</button><button id="bHot" role="radio" aria-checked="false">18+</button></span>
+  <span class="wm"><button id="bLook" title="Aussehen der Show wechseln">Look</button><button id="bHot" aria-pressed="false" title="Eigene Fragen und Spiele für Erwachsene">18+</button></span>
   <button id="bRules" class="ic" hidden>Regeln</button>
   <button id="bSkip" class="ic" title="Auch mit der Esc-Taste" hidden>Spiel beenden</button>
-  <button id="bLaut" class="ic" hidden>🔇 Für Ton hier klicken</button>
+  <button id="bLaut" class="ic" hidden data-sy="stumm">Für Ton hier klicken</button>
   <button id="bStim" class="ic" aria-pressed="false" title="Liest die Fragen vor" hidden>Stimme aus</button>
   <button id="bMus" class="ic" aria-pressed="true">Musik an</button>
   <button id="bSnd" class="ic" aria-pressed="true">Ton an</button>
@@ -41,6 +42,8 @@
 <script src="flaggen.js"></script>
 <script src="logos.js"></script>
 <script src="fotos.js"></script>
+<script src="plaetze.js"></script>
+<script src="symbole.js"></script>
 <script src="vorgaben.js"></script>
 <script src="fragen/themen.js"></script>
 <script src="fragen/schweiz.js"></script>

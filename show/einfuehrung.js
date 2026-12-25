@@ -4,14 +4,14 @@
 let uebEnde=false;// «Einführung beenden» statt nur die Station überspringen
 const HEIDI=()=>kuhSvg('#fff7ea','#8a5a33');
 const STATIONEN=[
- {id:'da',i:'📱',n:'Dabei sein',f:stDa,m:'Handy verbinden, Team antippen. Ohne Handy gilt die Taste im Kreis.'},
- {id:'antwort',i:'✅',n:'Antworten',f:stAntwort,m:'Antwort antippen. Haben alle geantwortet, läuft 3, 2, 1.'},
- {id:'buzz',i:'🔔',n:'Buzzern',f:stBuzz,m:'Drücken, laut antworten, dann am Handy selbst prüfen. Falsch? Nur ihr seid raus.'},
- {id:'spiele',i:'🎨',n:'Spielarten',f:stSpiele,m:'Jedes Spiel erklärt sich vor dem Start selbst. «Spiel beenden» geht immer.'},
- {id:'joker',i:'🃏',n:'Joker',f:stJoker,an:()=>MULT.some(m=>opt('j'+m)),m:'Heimlich setzen, sobald feststeht, welches Spiel kommt.'},
- {id:'items',i:'🎒',n:'Items',f:stItems,an:()=>!!opt('items'),m:'Rucksack oben am Handy: Item auf ein Team ziehen, jederzeit während eines Spiels.'},
- {id:'ueber',i:'🎲',n:'Überraschungen',f:stUeber,an:()=>opt('ev')>0,m:'Können vor jedem Spiel auftauchen. Lest kurz, was sich ändert.'},
- {id:'finale',i:'👑',n:'Finale',f:stFinale,an:()=>opt('finale')==='krone',m:'Eine, zwei oder drei Stufen riskieren. Bananen überspringen.'}];
+ {id:'da',i:sy('handy'),n:'Dabei sein',f:stDa,m:'Handy verbinden, Team antippen. Ohne Handy gilt die Taste im Kreis.'},
+ {id:'antwort',i:sy('haken'),n:'Antworten',f:stAntwort,m:'Antwort antippen. Haben alle geantwortet, läuft 3, 2, 1.'},
+ {id:'buzz',i:sy('glocke'),n:'Buzzern',f:stBuzz,m:'Drücken, laut antworten, dann am Handy selbst prüfen. Falsch? Nur ihr seid raus.'},
+ {id:'spiele',i:sy('palette'),n:'Spielarten',f:stSpiele,m:'Jedes Spiel erklärt sich vor dem Start selbst. «Spiel beenden» geht immer.'},
+ {id:'joker',i:sy('karte'),n:'Joker',f:stJoker,an:()=>MULT.some(m=>opt('j'+m)),m:'Heimlich setzen, sobald feststeht, welches Spiel kommt.'},
+ {id:'items',i:sy('sack'),n:'Items',f:stItems,an:()=>!!opt('items'),m:'Rucksack oben am Handy: Item auf ein Team ziehen, jederzeit während eines Spiels.'},
+ {id:'ueber',i:sy('wuerfel'),n:'Überraschungen',f:stUeber,an:()=>opt('ev')>0,m:'Können vor jedem Spiel auftauchen. Lest kurz, was sich ändert.'},
+ {id:'finale',i:sy('krone'),n:'Finale',f:stFinale,an:()=>opt('finale')==='krone',m:'Eine, zwei oder drei Stufen riskieren. Bananen überspringen.'}];
 const stationen=()=>STATIONEN.filter(s=>!s.an||s.an());
 
 /* Bühne mit Heidi: oben die Stationen, daneben die Sprechblase */
@@ -110,7 +110,7 @@ async function stBuzz(){
 /* 4 Spielarten: Übersicht, dann einmal zeichnen und ein Minispiel */
 async function stSpiele(){
  const V=['krakel','buehne','verbot','post','karten','spruch','euch','nie'],M=['hoelle','arena','kuh','bombe','loot'],P0=G[mk()]||[],zeig=l=>P0.filter(l).slice(0,3).map(id=>sp(id).k||sp(id).n).join(', ');
- const S4=[['🧠','Alle gleichzeitig','Wissen, schätzen, sortieren, lügen',zeig(x=>!V.includes(x)&&!M.includes(x)&&!BUZZG.has(x)&&!/^(mi|ar)_/.test(x))],['🔔','Buzzern','Wer es zuerst weiss, drückt',zeig(x=>BUZZG.has(x))],['🎭','Mitmachen','Zeichnen, vorspielen, erzählen',zeig(x=>V.includes(x))],['🕹️','Minispiele','Ein Knopf, viel Gefühl',zeig(x=>M.includes(x)||/^(mi|ar)_/.test(x))]];
+ const S4=[[sy('hirn'),'Alle gleichzeitig','Wissen, schätzen, sortieren, lügen',zeig(x=>!V.includes(x)&&!M.includes(x)&&!BUZZG.has(x)&&!/^(mi|ar)_/.test(x))],[sy('glocke'),'Buzzern','Wer es zuerst weiss, drückt',zeig(x=>BUZZG.has(x))],[sy('masken'),'Mitmachen','Zeichnen, vorspielen, erzählen',zeig(x=>V.includes(x))],[sy('joystick'),'Minispiele','Ein Knopf, viel Gefühl',zeig(x=>M.includes(x)||/^(mi|ar)_/.test(x))]];
  await sag('Ein Abend besteht aus vielen kurzen Spielen. Die <b>Regeln</b> stehen jedes Mal kurz davor, am Fernseher und am Handy. Es gibt vier Sorten:','Vor jedem Spiel stehen kurz die Regeln.',
   `<div class="sorten">${S4.map(([i,n,t,h],d)=>`<div style="--d:${d}"><i>${i}</i><b>${n}</b><span>${t}</span>${h?`<small>Heute: ${esc(h)}</small>`:''}</div>`).join('')}</div>`,'beere');
  // Zeichnen: Teams mit Handy zuerst, sonst mit der Maus am PC
@@ -141,15 +141,15 @@ async function stItems(){
  const SATZ='Zehn zahme Ziegen ziehen Zucker',aus=opt('iaus'),A=mix(['tinte','kopf','schrumpf','salat'].filter(k=>!aus.includes(k)));
  G.teams.forEach((t,i)=>t.it=[A.length&&G.teams.some((_,j)=>j!==i&&hDa(j))?A[i%A.length]:'fluch']);badges();
  const hd=G.teams.some((_,i)=>hDa(i));
- await sag(`Jedes Team hat einen <b>Rucksack 🎒</b> mit Items. ${hd?'Am Handy oben antippen, das Item <b>auf ein anderes Team ziehen</b>, loslassen.':'Klickt unten auf euer Team und wählt das Item aus.'} Das geht jederzeit, während ein Spiel läuft.`,'Oben am Handy ist euer Rucksack 🎒.','','nacht');
- heidi(hd?'Aufgabe: Tippt den Satz ab <b>und</b> greift jemanden an. Viel Vergnügen!':'Aufgabe: Belegt ein anderes Team mit einem Fluch. Unten auf euer Team klicken!',`${hd?`<div class="card"><p class="cat">Abtippen</p><p class="q" aria-label="Satz">${SATZ}</p></div>`:''}${bereit(i=>hDa(i)?'🎒 ⌨️':'🎒')}`,'nacht');
+ await sag(`Jedes Team hat einen <b>Rucksack ${sy('sack')}</b> mit Items. ${hd?'Am Handy oben antippen, das Item <b>auf ein anderes Team ziehen</b>, loslassen.':'Klickt unten auf euer Team und wählt das Item aus.'} Das geht jederzeit, während ein Spiel läuft.`,'Oben am Handy ist euer Rucksack :sack:.','','nacht');
+ heidi(hd?'Aufgabe: Tippt den Satz ab <b>und</b> greift jemanden an. Viel Vergnügen!':'Aufgabe: Belegt ein anderes Team mit einem Fluch. Unten auf euer Team klicken!',`${hd?`<div class="card"><p class="cat">Abtippen</p><p class="q" aria-label="Satz">${SATZ}</p></div>`:''}${bereit(i=>hDa(i)?sy('sack')+' '+sy('tastatur'):sy('sack'))}`,'nacht');
  const text=G.teams.map(()=>false),weg=i=>!G.teams[i].it.length,fertig=i=>weg(i)&&(text[i]||!hDa(i));Ton.musik('tempo');
  await P((res,off)=>{
   const k='eit'+nr(),u=uhr(75,()=>res());off(()=>u.weg());
-  if(H){H.spiel={feld:i=>!hDa(i)?null:fertig(i)?{art:'schau',sp:1,t:'Geschafft!',s:'Schaut zu, wie die anderen leiden.'}:{art:'text',sp:1,einzeln:1,k:k+text[i],q:text[i]?'Und jetzt angreifen!':'Tippt ab: '+SATZ,hin:weg(i)?'Item eingesetzt! Tippt jetzt den Satz fertig ab.':'Oben auf 🎒 tippen und das Item auf ein Team ziehen.'},
+  if(H){H.spiel={feld:i=>!hDa(i)?null:fertig(i)?{art:'schau',sp:1,t:'Geschafft!',s:'Schaut zu, wie die anderen leiden.'}:{art:'text',sp:1,einzeln:1,k:k+text[i],q:text[i]?'Und jetzt angreifen!':'Tippt ab: '+SATZ,hin:weg(i)?'Item eingesetzt! Tippt jetzt den Satz fertig ab.':'Oben auf :sack: tippen und das Item auf ein Team ziehen.'},
    an(i,m){if(m.t!=='text'||!m.ab||text[i])return;if(weit(eng(String(m.v||'').slice(0,60)),eng(SATZ))<5){text[i]=true;S.klick()}else{S.mies();toast(`${G.teams[i].n}: Fast! Vergleicht nochmals.`)}}};H.neu();off(()=>{H.spiel=null;H.neu()})}
   const iv=setInterval(()=>{for(const f in HITZ)delete HITZ[f];/* hier darf jedes Team mehrmals getroffen werden */
-   alle(i=>{const e=$(`[data-b="${i}"]`);if(!e)return;$('i',e).textContent=[weg(i)?'':'🎒',hDa(i)&&!text[i]?'⌨️':''].join(' ').trim();e.classList.toggle('ok',fertig(i))});
+   alle(i=>{const e=$(`[data-b="${i}"]`);if(!e)return;$('i',e).innerHTML=[weg(i)?'':sy('sack'),hDa(i)&&!text[i]?sy('tastatur'):''].join(' ').trim();e.classList.toggle('ok',fertig(i))});
    if(G.teams.every((_,i)=>fertig(i)))res()},200);off(()=>clearInterval(iv));
   const c=$('#ctl');c.innerHTML='<button class="b">Genug gelitten</button>';c.firstChild.onclick=()=>res();off(()=>c.innerHTML='')});
  Ton.musik(null);S.lacher();G.teams.forEach(t=>{t.it=[];t.fx={}});for(const f in EISZ)delete EISZ[f];badges();
@@ -164,7 +164,7 @@ async function stUeber(){
 
 /* 8 Finale: eine kurze Treppe mit einer Bananensperre */
 async function stFinale(){
- const ST=7,feld={3:'🍌',4:'🍌'},pos=G.teams.map(()=>2),TR=treppe(ST,feld,pos,G.teams.map(()=>0)),e=G.teams.map(()=>1);
+ const ST=7,feld={3:'banane',4:'banane'},pos=G.teams.map(()=>2),TR=treppe(ST,feld,pos,G.teams.map(()=>0)),e=G.teams.map(()=>1);
  const szene=(text,html='')=>{buehne(`${leiste()}<div class="krone uebt">${TR.html()}<div class="kp" id="kp2"><div class="hei"><div class="heik">${HEIDI()}</div><div class="blase"><p>${text}</p></div></div>${html}</div></div>`,'nacht');TR.stelle();rede(text)};
  szene('Ganz am Schluss geht es um die <b>Krone</b>. Alle steigen eine Treppe hoch, und eure Punkte vom Abend geben euch Vorsprung.');S.fanfare();Ton.musik('finale');
  await verstanden('Im Finale steigt ihr eine Treppe hoch zur Krone.');
@@ -172,7 +172,7 @@ async function stFinale(){
  await verstanden('Eine Stufe ist sicher. Drei Stufen falsch kosten drei.');
  szene(`Achtung, auf Stufe 3 und 4 liegen <b>Bananen</b>. Wer darauf landet, rutscht zwei Stufen runter. <b>Drüberspringen geht.</b> Wie viel riskiert ihr?`);
  if(mitH()){const k='efi'+nr(),w=G.teams.map(()=>-1);$('#kp2').insertAdjacentHTML('beforeend',bereit());
-  await handyRunde({sek:30,l:'Einsätze stehen',feld:i=>({art:'liste',k,q:'Wie viele Stufen riskiert ihr?',l:[1,2,3].map(z=>({t:z>1?z+' Stufen':'1 Stufe',s:`richtig: Stufe ${2+z}${feld[2+z]?' 🍌':''}, falsch: ${KVERL[z-1]?'Stufe '+Math.max(0,2-KVERL[z-1]):'stehen bleiben'}`})),v:w[i]}),an(i,m,f){if(f||m.t!=='liste'||![0,1,2].includes(m.v))return false;w[i]=m.v;e[i]=m.v+1;return true}})}
+  await handyRunde({sek:30,l:'Einsätze stehen',feld:i=>({art:'liste',k,q:'Wie viele Stufen riskiert ihr?',l:[1,2,3].map(z=>({t:z>1?z+' Stufen':'1 Stufe',s:`richtig: Stufe ${2+z}${feld[2+z]?' :banane:':''}, falsch: ${KVERL[z-1]?'Stufe '+Math.max(0,2-KVERL[z-1]):'stehen bleiben'}`})),v:w[i]}),an(i,m,f){if(f||m.t!=='liste'||![0,1,2].includes(m.v))return false;w[i]=m.v;e[i]=m.v+1;return true}})}
  else(await alleWaehlen(['1','2','3'],'Einsätze stehen',{sek:25})).forEach((z,i)=>{if(z!==null)e[i]=z+1});
  $$('.kf').forEach(f=>f.insertAdjacentHTML('beforeend',`<u class="ein">${e[+f.dataset.i]}</u>`));S.jetons();$('#kp2 .bereit')?.remove();
  blase('Die Einsätze stehen. Jetzt noch richtig antworten:');
@@ -211,10 +211,10 @@ async function uebSchluss(){
  const mx=Math.max(...G.teams.map(t=>t.p)),s=G.teams.map((_,i)=>i).filter(i=>G.teams[i].p===mx);uebStand.jetzt='';
  heidi(`Das wars, ihr könnt jetzt alles! Das <b>goldene Glöckchen</b> für die Übung geht an ${namen(s)}. Punkte bringt es keine.`,`<div class="merk">${stationen().map((x,d)=>`<div style="--d:${d}"><i>${x.i}</i><p><b>${x.n}:</b> ${x.m}</p></div>`).join('')}</div>`,'orange');
  S.fanfare();S.glocken();konfetti(150);
- if(H){H.spiel={feld:i=>({art:'schau',sp:1,t:s.includes(i)?'🔔 Das goldene Glöckchen!':'Fertig geübt!',s:'Jetzt gilt es ernst. Viel Spass!'}),an(){}};H.neu()}
+ if(H){H.spiel={feld:i=>({art:'schau',sp:1,t:s.includes(i)?':glocke: Das goldene Glöckchen!':'Fertig geübt!',s:'Jetzt gilt es ernst. Viel Spass!'}),an(){}};H.neu()}
  try{return await wahl([{v:'zur',l:'Zur Einrichtung'},{v:'uebersicht',l:'Etwas nochmals üben'},{v:'show',l:'Show starten',c:'p',k:' '}])}finally{if(H){H.spiel=null;H.neu()}}}
 async function einfuehrung(){
- store.set('einf',1);uebung=true;uebEnde=false;uebStand={jetzt:'',da:new Set()};neuMalen=null;G.phase='show';G.teams.forEach(t=>{t.p=500;t.s={}});uebRaeumen();spielM=modus;imSpiel=true;
+ store.set('einf',1);uebung=true;uebEnde=false;uebStand={jetzt:'',da:new Set()};neuMalen=null;G.phase='show';G.teams.forEach(t=>{t.p=500;t.s={}});uebRaeumen();spielM=inhalt();imSpiel=true;
  const knopfAlt=$('#bSkip').innerHTML;$('#bSkip').textContent='Überspringen';
  aktuell={n:'Einführung',r:['Heidi erklärt, danach macht ihr es selbst.','Nichts davon zählt für die Show.']};let w='';
  try{for(;;){
