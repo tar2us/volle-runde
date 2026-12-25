@@ -35,7 +35,7 @@ const SPIELE = {
   tempo: p => alle.forEach(i => { let s = 0; for (let q = 0; q < 9; q++) if (r() < .2 + k[i] * .9) p[i] += (50 + (r() * 6 | 0) * 10 + (++s > 2 ? 50 : 0)) * (q > 7 ? 2 : 1); else s = 0; }),
   // Höchstens sechs Jetons pro Tür, 20 Punkte pro Jeton und Runde
   fall: jeder(x => { let j = 10, s = 0; [2, 3, 3, 4, 4].forEach(t => { const v = Math.min(6, j), g = r() < (t < 3 ? .4 : t < 4 ? .25 : .15) + x * .7 ? v : r() < .5 ? j - v : 0; s += g * 20; j = g || 2; }); return s; }),
-  flunker: mal(4, p => { const n = Math.max(4, Math.min(T + 1, 6)); alle.forEach(i => { if (r() < .15 + k[i] * .5) p[i] += 200; else { const z = r() * (n - 1) | 0; if (z < T && z !== i) p[z] += 100; } }); }),
+  flunker: mal(4, p => { const n = Math.max(4, Math.min(T + 1, 6)); alle.forEach(i => { if (r() < .15 + k[i] * .5) p[i] += 200; else { const z = r() * (n - 1) | 0; if (z < T && z !== i) p[z] += T > 6 ? 50 : 100; } }); }),
   krakel: p => alle.forEach(t => { if (r() < .85) { const z = mix(alle.filter(i => i !== t)).sort((a, b) => k[b] + r() - k[a] - r())[0]; p[z] += [300, 200, 150][r() * 3 | 0]; p[t] += 150; } }),
   post: p => alle.forEach(i => { let z; do z = r() * T | 0; while (z === i); p[z] += 150; }),
   bombe: mal(7, p => { const d = alle.map(i => ({ i, v: r() * (1.3 - k[i]) })).sort((a, b) => b.v - a.v)[0].i; alle.forEach(i => p[i] += i === d ? -100 : 100); }),

@@ -54,9 +54,11 @@ function pcBot(handys) {
       if (o.length && !o.some(x => x.getAttribute('aria-pressed') === 'true')) o[R(o.length)].click();
       const e = document.querySelector(['e', 'h', 'w', 's'].map(x => `#stage .est #${x}${i}`).join());
       if (e && !e.value) { e.focus(); e.value = String(1 + R(9)); e.dispatchEvent(new Event('input', { bubbles: true })); e.blur(); }
-      if (R(5) === 0) document.querySelector(`#stage [data-t="${i}"][data-n="1"]`)?.click();
-      const v = document.querySelector(`.fvt [data-i="${i}"][data-d="1"]`);
-      if (v && document.querySelector('#fr' + i)?.textContent !== 'fertig') v.click();
+      // Reihenfolge: Buchstaben in zufälliger Folge
+      const q = document.querySelector('#q' + i);
+      if (q && !q.value) { q.value = [...'ABCDE'].sort(() => Math.random() - .5).join(''); q.dispatchEvent(new Event('input', { bubbles: true })); q.dispatchEvent(new FocusEvent('focusout', { bubbles: true })); }
+      const v = [...document.querySelectorAll(`.fvt [data-i="${i}"][data-d="1"]`)];
+      if (v.length && document.querySelector('#fr' + i)?.textContent !== 'fertig') v[R(v.length)].click();
       if (document.querySelector('.pads') && R(3) === 0) taste(i);
       if (buzzLive && R(50) === 0) taste(i);
     }
