@@ -85,7 +85,7 @@ Nach einer Änderung an `H`, die man nicht auf der Bühne sieht: `H.neu()`.
 `show()` wechselt zwischen `studio()` und `spielen(id)`, bis das Finale kommt. `spielen()` macht der Reihe nach:
 
 1. `sichern()` merkt sich Punkte, Joker und Items in `G.sicher`. `spielM` friert die Edition ein.
-2. `jokerWahl()`: Das Spiel steht fest, alle setzen gleichzeitig und verdeckt.
+2. `jokerWahl()`: Das Spiel steht fest, alle setzen gleichzeitig und verdeckt. Mit `jwann: 'rad'` fragt `studio()` schon vor dem Drehen und legt das Ergebnis in `blindJ`.
 3. `zufall()` spielt vielleicht ein Ereignis. Danach wird nochmals gesichert, und erst dann ist der Joker weg.
 4. Vorspann mit `regelText()` und «Los gehts». Dann läuft `s.f()`, das eigentliche Spiel.
 5. Aufräumen: Musik, Uhr, Tasten, `H`, `faktor`, `jokR`, `regel`. Das Spiel kommt in die Liste `fertig`.
@@ -103,7 +103,7 @@ Nach einer Änderung an `H`, die man nicht auf der Bühne sieht: `H.neu()`.
 
 Alles geht durch `punkte(i, p, {still, ohneJ, schild})`. Zurück kommt, was wirklich gebucht wurde.
 
-- **Plus:** `mitJ(i,p)` rechnet `p × (1 + faktor[i])`, dazu kommt der Joker aus `jokR[i]`, der Turbo verdoppelt. Alles zählt zusammen: Joker ×3 bringt 2, eine Goldene Runde 1, zusammen ×4. Der Joker hört auf, sobald sein Deckel aus `JDECKEL` erreicht ist. Danach nehmen Robin Hood und der Taschendieb ihren Teil.
+- **Plus:** `mitJ(i,p)` rechnet `p × (1 + faktor[i])`, dazu kommt der Joker aus `jokR[i]`, der Turbo verdoppelt. Alles zählt zusammen: Joker ×3 bringt 2, eine Goldene Runde 1, zusammen ×4. Der Joker hört auf, sobald sein Deckel erreicht ist (`jDeckel(m)`, Einstellungen `jd2`, `jd3`, `jd5`, 0 heisst ohne). Danach nehmen Robin Hood und der Taschendieb ihren Teil.
 - **Minus:** mal `regel.minus` bei Hochspannung.
 - `ohneJ:1` umgeht das alles, für Geschenke, Korrekturen und Ereignisse. Mit `schild:1` fängt der Schutzschild es ab. Eigene Fehler fängt er nie ab.
 - `still:1` lässt den Münzklang weg, wenn mehrere Teams zugleich Punkte bekommen.
