@@ -1,7 +1,7 @@
 // Einstellungen, Spielmischungen, Items und Ereignisse als reine Daten. Diese Datei lesen der Fernseher und das Handy des Game Masters
 // Gleich wie in der Datei VERSION, tests/pruefe.js vergleicht
-const STAND='1.4.0';
-const OPT0={mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,spurt:0,stufe:1,items:1,istart:2,inach:'letzte',einb:0,iaus:[],ev:.45,hilfe:1,evaus:[],fx:'auto',laut:.2};
+const STAND='1.4.1';
+const OPT0={mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,jd2:800,jd3:1500,jd5:2500,jwann:'spiel',spurt:0,stufe:1,items:1,istart:2,inach:'letzte',einb:0,iaus:[],ev:.45,hilfe:1,evaus:[],fx:'auto',laut:.2};
 // g = Gruppe, k = Schlüssel, v = Auswahl [Wert, Text], h = Hilfe, wenn = nur zeigen, falls die andere Einstellung an ist
 const OPTS=[
  {g:'Ablauf',i:'🎬',l:[
@@ -12,9 +12,13 @@ const OPTS=[
   {k:'stufe',n:'Schwierigkeit der Arena',v:[[0,'Locker'],[1,'Schwer'],[2,'Albtraum']],h:'Die Arena sind Arcade-Spiele mit einer einzigen Taste.'},
   {k:'finale',n:'Finale',v:[['krone','Kampf um die Krone'],['alt','Einsätze setzen'],['aus','Kein Finale']]}]},
  {g:'Joker',i:'🃏',l:[
-  {k:'j2',n:'Joker ×2 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']],h:'Steht das Spiel fest, setzen alle heimlich. Pluspunkte zählen dann mehrfach: ×2 bringt höchstens 400 extra, ×3 höchstens 700, ×5 höchstens 1’000.'},
+  {k:'j2',n:'Joker ×2 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']],h:'Alle setzen heimlich. Im gewählten Spiel zählen die Pluspunkte dann mehrfach.'},
   {k:'j3',n:'Joker ×3 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']]},
   {k:'j5',n:'Joker ×5 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']]},
+  {k:'jwann',n:'Wann setzt ihr den Joker?',v:[['spiel','Sobald das Spiel feststeht'],['rad','Blind, bevor das Rad dreht']],h:'Blind gilt nur fürs Glücksrad. Tippt ihr ein Spiel direkt an oder spielt ihr der Reihe nach, kennt ihr es beim Setzen schon.'},
+  {k:'jd2',n:'×2 bringt höchstens',v:[[400,'400'],[800,'800'],[1200,'1’200'],[0,'Ohne Grenze']],wenn:'j2',h:'So viele Punkte extra pro Spiel. Danach zählt alles wieder einfach.'},
+  {k:'jd3',n:'×3 bringt höchstens',v:[[700,'700'],[1500,'1’500'],[2500,'2’500'],[0,'Ohne Grenze']],wenn:'j3'},
+  {k:'jd5',n:'×5 bringt höchstens',v:[[1000,'1’000'],[2500,'2’500'],[4000,'4’000'],[0,'Ohne Grenze']],wenn:'j5'},
   {k:'spurt',n:'Endspurt',v:[[0,'Aus'],[1,'Letztes Spiel ×2'],[2,'Letzte zwei ×2']],h:'Am Schluss zählen alle Pluspunkte doppelt.'}]},
  {g:'Items',i:'🎒',l:[
   {k:'items',n:'Items zum Einsetzen',v:[[1,'An'],[0,'Aus']],h:'Kleine Hilfen und Gemeinheiten. Einsetzen, während ein Spiel läuft: am Handy oder am PC mit einem Klick auf euer Team.'},
@@ -48,7 +52,7 @@ const zeitText=m=>m<80?`etwa ${Math.max(10,Math.round(m/5)*5)} Min.`:`etwa ${Str
 const SCHALT={
  items:{n:'Items',i:'🎒',t:'Angriffe und Hilfen direkt vom Handy',an:{items:1},aus:{items:0}},
  ev:{n:'Überraschungen',i:'🎲',t:'Vor manchen Spielen passiert etwas Verrücktes',an:{ev:.45},aus:{ev:0}},
- joker:{n:'Joker',i:'🃏',t:'Heimlich setzen, sobald das Spiel feststeht',an:{j2:2,j3:1},aus:{j2:0,j3:0,j5:0}},
+ joker:{n:'Joker',i:'🃏',t:'Heimlich setzen, dann zählen eure Punkte mehrfach',an:{j2:2,j3:1},aus:{j2:0,j3:0,j5:0}},
  finale:{n:'Grosses Finale',i:'👑',t:'Die Krone entscheidet. Aus: nur die Punkte',an:{finale:'krone'},aus:{finale:'aus'}},
  hilfe:{n:'Aufholhilfe',i:'💨',t:'Wer weit hinten liegt, hat öfter Glück',an:{hilfe:1},aus:{hilfe:0}},
  malus:{n:'Strafpunkte',i:'🙊',t:'Falsch buzzern kostet Punkte',an:{malus:1},aus:{malus:0}}};

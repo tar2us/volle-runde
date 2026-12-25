@@ -53,6 +53,8 @@ SO LÄUFT DER ABEND
   jederzeit über «Menü».
 - Joker: Sobald feststeht, welches Spiel kommt, setzt ihr heimlich einen.
   Dann zählen dort alle Pluspunkte mehrfach, bis der Joker ausgereizt ist.
+  Unter «Alles einzeln einstellen» wählt ihr die Grenze selbst, oder ihr
+  setzt blind, bevor das Rad dreht.
 - Buzzern: Sagt die Antwort laut, dann zeigt nur euer Handy die Lösung. Ihr
   tippt selbst an, ob ihr richtig wart. Falsch? Dann seid nur ihr raus, und
   die anderen dürfen weiterraten. Verratet also nichts!

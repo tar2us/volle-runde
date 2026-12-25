@@ -2,6 +2,12 @@
 
 Versionen nach dem Muster gross.mittel.klein: gross für Umbauten, mittel für neue Spiele und Funktionen, klein für Korrekturen.
 
+## 1.4.1 (2026-12-25)
+
+- Joker lohnen sich mehr: ×2 bringt bis 800 Punkte extra statt 400, ×3 bis 1’500 statt 700, ×5 bis 2’500 statt 1’000
+- Die Grenze lässt sich für jeden Joker einzeln einstellen oder ganz abschalten
+- Neue Einstellung «Wann setzt ihr den Joker?»: sobald das Spiel feststeht oder blind, bevor das Rad dreht
+
 ## 1.4.0 (2026-12-25)
 
 Nach einer Analyse aller Spiele, Items und Ereignisse: weniger warten, keine Taktik mehr, die nur nervt, und mehr Entscheidungen, die zählen. Dazu eine Einführung für alle, die zum ersten Mal spielen.
