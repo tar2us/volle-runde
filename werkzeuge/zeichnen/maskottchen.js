@@ -1,22 +1,10 @@
 // Das Maskottchen: je Look ein eigener Spielercharakter, gezeichnet auf 240 × 270. node maskottchen.js [look …] schreibt show/looks/<look>-maskottchen.webp
-// MASK[look] = { hinten, kopf, vorne }: Nur der Kopf dient als Symbol «held», siehe bogen.js
+// MASK[look] = { hinten, kopf, vorne }: Nur der Kopf dient als Symbol «held», siehe bogen.js. Baron Jeton (abend) hat kein Gesicht, er steht in baron.js
 const { kreis: K, ell: E, rr: R } = require('./formen'), { stern } = require('./symbole');
 const dreh = (x, y, w, h, g) => { const a = g * Math.PI / 180, c = Math.cos(a), s = Math.sin(a), p = (u, v) => `${(x + u * c - v * s).toFixed(1)} ${(y + u * s + v * c).toFixed(1)}`; return `M${p(-w / 2, -h / 2)}L${p(w / 2, -h / 2)}L${p(w / 2, h / 2)}L${p(-w / 2, h / 2)}z`; };
 const ring = (x, y, r, i, n, breit) => Array.from({ length: n }, (_, k) => { const a = k * 2 * Math.PI / n + .2, b = a + breit, p = (q, w) => `${(x + q * Math.cos(w)).toFixed(1)} ${(y + q * Math.sin(w)).toFixed(1)}`; return `M${p(r, a)}A${r} ${r} 0 0 1 ${p(r, b)}L${p(i, b)}A${i} ${i} 0 0 0 ${p(i, a)}z`; }).join('');
 const herz = (x, y, k) => `M${x} ${y + 9 * k}C${x - 13 * k} ${y - 1 * k} ${x - 9 * k} ${y - 12 * k} ${x} ${y - 4 * k}C${x + 9 * k} ${y - 12 * k} ${x + 13 * k} ${y - 1 * k} ${x} ${y + 9 * k}z`, pik = (x, y, k) => `M${x} ${y - 11 * k}C${x + 3 * k} ${y - 4 * k} ${x + 11 * k} ${y} ${x + 9 * k} ${y + 5 * k}C${x + 7 * k} ${y + 9 * k} ${x + 3 * k} ${y + 8 * k} ${x + 1.5 * k} ${y + 6 * k}L${x + 3.5 * k} ${y + 11 * k}H${x - 3.5 * k}L${x - 1.5 * k} ${y + 6 * k}C${x - 3 * k} ${y + 8 * k} ${x - 7 * k} ${y + 9 * k} ${x - 9 * k} ${y + 5 * k}C${x - 11 * k} ${y} ${x - 3 * k} ${y - 4 * k} ${x} ${y - 11 * k}z`;
 const MASK = {
-  // Baron Jeton: Pokerchip mit Zylinder, Monokel und gezwirbeltem Schnauz
-  abend: {
-    hinten: [['dunkel', 'M100 200V238M140 200V238', 'l12'], ['dunkel', 'M74 254Q74 238 94 236H108V254zM132 236H146Q166 238 166 254H132z'], ['weiss', 'M92 234H109V243H90zM131 234H148L150 243H131z'],
-      ['braun', 'M212 130V254', 'l7'], ['messing', 'M212 246V255', 'l7.500'], ['messing', K(212, 122, 11)], ['dunkel', 'M182 158Q206 160 210 172', 'l12'], ['weiss', K(211, 170, 12.5)],
-      ['dunkel', 'M58 160Q30 166 30 138', 'l12'], ['blau', dreh(14, 96, 36, 52, -34)], ['weiss', dreh(28, 88, 36, 52, -14)], ['weiss', dreh(46, 90, 36, 52, 8)], ['rot', herz(26, 88, 1.1), 'd'], ['dunkel', pik(48, 92, 1.1), 'd'], ['weiss', K(32, 126, 13)]],
-    kopf: [['rot', K(120, 138, 76)], ['weiss', ring(120, 138, 75, 58, 8, .4), 'd'], ['messing', K(120, 138, 59)], ['creme', K(120, 138, 54)], ['rosa', E(80, 143, 9.500, 6.500), 'd'], ['rosa', E(167, 146, 7, 6), 'd'],
-      ['weiss', E(98, 124, 13, 15)], ['weiss', E(144, 124, 15, 16)], ['dunkel', K(101, 127, 6.5), 'd'], ['dunkel', K(146, 127, 6.5), 'd'], ['weiss', K(103.500, 124, 2.2), 'd'], ['weiss', K(148.500, 124, 2.2), 'd'], ['dunkel', 'M82 108Q96 100 110 109', 'l6.500'], ['dunkel', 'M128 98Q148 86 166 101', 'l6.500'],
-      ['dunkel', 'M144 103a21 21 0 1 1 -.1 0', 'l9'], ['messing', 'M144 103a21 21 0 1 1 -.1 0', 'l5.500'], ['weiss', 'M130 117Q134 108 143 107', 'l2.500'], ['messing', 'M164 132Q182 156 170 184', 'l3'], ['rot', 'M104 172Q120 180 138 171Q134 188 121 188T104 172z'],
-      ['dunkel', 'M120 154C110 144 92 146 85 156C79 164 68 162 66 152C60 172 80 181 98 172C108 168 116 164 120 159C124 164 132 168 142 172C160 181 180 172 174 152C172 162 161 164 155 156C148 146 130 144 120 154z'],
-      ['dunkel', 'M82 74L68 6Q112 -14 158 -4L162 62Q118 52 82 74z'], ['rot', 'M78 55L82 74Q118 52 162 62L161 43Q116 34 78 55z'], ['dunkel', 'M52 84Q116 38 190 66Q200 80 186 84Q122 64 70 98Q52 98 52 84z'], ['weiss', dreh(146, 44, 21, 29, 12)], ['dunkel', pik(146, 44, .75), 'd']],
-    vorne: [['rot', 'M120 208L86 190Q78 210 88 226zM120 208L154 190Q162 210 152 226z'], ['messing', R(110, 197, 20, 22, 7)]]
-  },
   // Captain Combo: Held aus der Spielhalle mit Laserschwert, Schild und Umhang
   pixel: {
     hinten: [['rot', 'M70 122Q34 190 40 250L88 236L120 250L152 236L200 250Q206 190 170 122z'], ['blauD', R(84, 204, 30, 42, 5)], ['blauD', R(126, 204, 30, 42, 5)], ['gelb', R(72, 238, 44, 20, 5)], ['gelb', R(124, 238, 44, 20, 5)],
@@ -44,8 +32,8 @@ const alle = m => [...MASK[m].hinten, ...MASK[m].kopf, ...MASK[m].vorne];
 module.exports = { MASK, alle };
 if (require.main === module) (async () => {
   const path = require('path'), schuss = require('./schuss'), { DEFS, male } = require('./material'), w = process.argv.slice(2), ZIEL = path.join(__dirname, '../../show/looks'), B = 264, H = 306;
-  for (const m of w.length ? w : Object.keys(MASK)) {
-    const bild = m === 'abend' ? male(m, alle(m), 22, 32, 113) : male(m, alle(m), 12, 30, 120), out = path.join(ZIEL, m + '-maskottchen.webp');
+  for (const m of w.length ? w : ['abend', ...Object.keys(MASK)]) {
+    const bild = m === 'abend' ? require('./baron').baron(-19, 26, 1.28) : male(m, alle(m), 12, 30, 120), out = path.join(ZIEL, m + '-maskottchen.webp');
     if (m === 'pixel') await schuss(`<!doctype html><body style="margin:0"><canvas id="c" width="${B * 2}" height="${H * 2}" style="display:block"></canvas>`, [{ out, x: 0, y: 0, w: B * 2, h: H * 2, quality: 100 }], `(${async (s, b, h) => {
       const G = 4, i = new Image(); i.src = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${b * 2}" height="${h * 2}" viewBox="0 0 ${b} ${h}" shape-rendering="crispEdges">${s}</svg>`); await i.decode();
       const c = document.createElement('canvas'); c.width = b * 2; c.height = h * 2; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(i, 0, 0); const d = x.getImageData(0, 0, b * 2, h * 2).data, z = document.querySelector('#c').getContext('2d'), U = G * 2 - 2;

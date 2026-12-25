@@ -231,7 +231,7 @@ Bilder, alles unter `show/looks/` mit dem Look als Vorsilbe:
 | `-spiele` | ein Bild pro Spiel | `bogen.js` |
 | `-kulisse` | Hintergrund aus Licht und Schatten, die Farbe kommt von `--g` | `kulissen.js`, Abendshow in `variete.js` |
 | `-rahmen`, `-tafel`, `-korn` | nur Abendshow: Rahmen zum Dehnen und Filz | `variete.js` über `kulissen.js` |
-| `-maskottchen` | der Charakter des Looks | `maskottchen.js` |
+| `-maskottchen` | der Charakter des Looks | `maskottchen.js`, Baron Jeton in `baron.js` |
 | `-himmel`, `-fern`, `-mittel`, `-boden`, `-arena` | Ebenen und Figuren der Arena | `arenabilder.js` |
 | `-held`, `-vorschau` | Startseite und Look-Auswahl | `helden.js`, von Hand |
 
