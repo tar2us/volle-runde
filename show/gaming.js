@@ -4,20 +4,20 @@ const PREISG={'Schnellster Finger':'Ping 0 ms','Goldenes Augenmass':'Aimbot-Verd
 // «Ohrwurm» spielt dieselben Hits wie im normalen Modus, aber als 8-Bit-Version, dazu die russische Volksweise aus Tetris
 DATENG.lieder=[...LIEDER,['Korobeiniki, die Tetris-Melodie','Russisches Volkslied aus dem 19. Jahrhundert',150,'E5 B4:.5 C5:.5 D5 C5:.5 B4:.5 A4 A4:.5 C5:.5 E5 D5:.5 C5:.5 B4:1.5 C5:.5 D5 E5 C5 A4 A4:2']];
 const HG={
-bust:{n:'Highscore',r:['Setzt Jetons, dann kommt eine Schätzfrage aus der Gamingwelt.','Am nächsten dran: doppelter Einsatz. Ab vier Teams gewinnt auch Platz zwei seinen Einsatz.','Zu weit daneben oder nichts geschrieben: Bust, der Einsatz ist weg.']},
+bust:{n:'Highscore',r:['Eine Schätzfrage aus der Gamingwelt für alle. Jedes Team tippt verdeckt eine Zahl.','Danach setzt ihr Jetons, je nachdem, wie sicher ihr seid. Am nächsten dran: doppelter Einsatz. Ab vier Teams gewinnt auch Platz zwei seinen Einsatz.','Zu weit daneben oder nichts geschrieben: Bust, der Einsatz ist weg.']},
 wand:{n:'Questlog',r:['Ein Team wählt eine Quest, dann dürfen alle buzzern.','Wer richtig antwortet, wählt als Nächstes. Irgendwo steckt ein Doppel-Jeton.',FL]},
 blitz:{n:'Speedrun',f:()=>blitz(zieh('blitz',N(6,10,15))),r:['Any %: Die Frage erscheint Buchstabe für Buchstabe.','Der Buzzer stoppt den Text sofort. Richtig gibt 150 Punkte.',FL]},
 echt:{n:'Patchnotes',r:['Stimmt die Meldung, oder ist sie ein Fake?','Jedes Team wählt verdeckt: echt oder Fake.','Pro Treffer 100 Punkte, ab drei in Folge gibt es Extrapunkte.']},
-reihe:{n:'Inventar',r:['Ein Team sortiert fünf Gegenstände richtig ein.','50 Sekunden Zeit, 80 Punkte pro richtigem Platz.','Alles richtig gibt 200 Punkte extra.']},
+reihe:{n:'Inventar',r:['Alle Teams sortieren gleichzeitig dieselben fünf Gegenstände.','40 Sekunden Zeit. Alles richtig gibt 300 Punkte.','Für jedes vertauschte Paar gibt es 50 weniger.']},
 wer:{n:'Charakterwahl',r:['Fünf Hinweise zu einer Figur, einem Game oder einem Gegenstand.','Früh buzzern bringt 400 Punkte, ganz am Schluss noch 100.',FL]},
 emoji:{n:'Cheatcode',r:['Welches Game oder welcher Begriff steckt hinter den Emojis?','Buzzern und Lösung laut sagen: 200 Punkte ohne Tipp, 100 mit Tipp.',FL]},
 raus:{n:'Der Hochstapler',r:['Drei gehören zur Crew, einer tut nur so.','Buzzert, nennt den Hochstapler und begründet ihn. Nur dann gibt es 200 Punkte.',FL]},
 umriss:{n:'Weltkarte',r:['Kachel für Kachel lichtet sich der Nebel über einem Land.','Je früher ihr buzzert, desto mehr Punkte. Dazu kommt eine Bonusfrage zu einem Game aus diesem Land.',FL]},
 ohr:{n:'Soundtest',r:['Bekannte Hits, geschrumpft auf 8 Bit.','300 Punkte nach wenigen Tönen, 100 nach der ganzen Melodie.',FL]},
 hoelle:{n:'Bonuslevel',r:['Schnelle Minispiele, alle gleichzeitig.','Pro Team spielt eine Person mit der Team-Taste.','Platz eins bringt 200 Punkte, dahinter gibt es weniger.']},
-verbot:{n:'Voicechat',r:['Erklärt in 60 Sekunden so viele Gaming-Begriffe wie möglich.','Die fünf verbotenen Wörter sind stummgeschaltet.','80 Punkte pro Begriff, ein verbotenes Wort kostet einen.']},
-buehne:{n:'Emote',r:['Pantomime, Zeichnen oder Geräusche, der Zufall entscheidet.','Das eigene Team hat 60 Sekunden zum Raten. Zu schwer? Einmal dürft ihr den Begriff tauschen.','Zwischen 200 und 500 Punkte, je nach Tempo.']},
-euch:{n:'Party-Voting',r:['Zu wem passt es am besten? Jedes Team wählt das Team, in dem diese Person sitzt.','Wer mit der Mehrheit stimmt, holt 100 Punkte. Eine passende Geschichte dazu bringt 100 extra.','Klappt auch, wenn ihr euch erst seit heute Abend kennt.']},
+verbot:{n:'Voicechat',r:['Erklärt in 60 Sekunden so viele Gaming-Begriffe wie möglich.','Die fünf verbotenen Wörter sind stummgeschaltet.','80 Punkte pro Begriff, ein verbotenes Wort kostet einen.','Nur eine Person im Team? Dann rät das Nachbarteam mit und bekommt die Hälfte.']},
+buehne:{n:'Emote',r:['Pantomime, Zeichnen oder Geräusche, der Zufall entscheidet.','Eine Person spielt vor, alle anderen Teams buzzern: 300 bis 150 Punkte, je früher, desto mehr. Falsch? Dann seid ihr für diesen Begriff raus.','Erkennt es jemand, bekommt auch das vorspielende Team 150.']},
+euch:{n:'Party-Voting',r:['Zu wem passt es am besten? Jedes Team wählt das Team, in dem diese Person sitzt.','Ab drei Teams könnt ihr nicht euch selbst wählen. Wer mit der Mehrheit stimmt, holt 100 Punkte. Eine passende Geschichte dazu bringt 100 extra.','Klappt auch, wenn ihr euch erst seit heute Abend kennt.']},
 tempo:{n:'Quick Match'},fall:{n:'Lavaboden'},flunker:{n:'Trollrunde'},krakel:{n:'Paint Royale'},post:{n:'Lost in Translation'},bombe:{n:'Bombe gelegt'},top:{n:'Leaderboard'},flagge:{n:'Capture the Flag'},pixel:{n:'Grafik kaputt'},kuh:{n:'Cow Kart'}};
 const NURG=[
 {id:'boss',nur:'gaming',n:'Bosskampf',g:'petrol',f:()=>boss(),r:['Alle gemeinsam gegen einen Boss. Jede richtige Antwort macht Schaden.','Wählt Antwort 1 bis 4. Richtig bringt 50, 100 oder 150 Punkte.','Fällt der Boss, bevor die Runden um sind, bekommen alle 200 Punkte extra.']},

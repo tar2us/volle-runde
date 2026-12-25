@@ -6,7 +6,7 @@ Quizshow für den Spieleabend. Der PC zeigt `show/index.html` am Fernseher, die 
 
 - Starten: `python server.py` (öffnet den Browser, Port ab 8080; mit `--still` ohne Browser, `PORT=8093` wählt den Port)
 - Prüfen, nach jeder Änderung: `node tests/pruefe.js`, `node tests/fragen.js` (alle Fragen), `node tests/pakete.js` (Fragenpakete) und `node tests/spiele.js` (ist alles überall eingetragen?)
-- Durchspielen im echten Browser: `node tests/browser.js`, gezielt mit `--spiele tempo,kuh --handys 0,4`. Tempo messen, vorher und nachher: `node tests/browser.js --tempo`. Kommt wirklich Ton heraus: `node tests/browser.js --ton`
+- Durchspielen im echten Browser: `node tests/browser.js`, gezielt mit `--spiele tempo,kuh --handys 0,4`. Tempo messen, vorher und nachher: `node tests/browser.js --tempo`. Kommt wirklich Ton heraus: `node tests/browser.js --ton`. Stimmen Regeln und Punkte: `node tests/browser.js --regeln`, einzelne mit `--regeln turbo,topliste`. Wer eine Regel ändert, ändert auch ihre Prüfung in `tests/regeln.js`
 - Rezepte zum Erweitern: `docs/ERWEITERN.md`. Innenleben: `docs/AUFBAU.md`. Vor neuen Spielen, Fragen, Items oder Ereignissen lesen
 - Fertiges Programm (PyInstaller): baut `.github/workflows/programm.yml` bei jedem Tag `v*`, geprüft mit `tests/programm.py`. Python bleibt für die Entwicklung.
 - Mit virtuellen Handys durchspielen: siehe `tests/README.md`
@@ -32,8 +32,9 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | Datei | Inhalt |
 | --- | --- |
 | `show.js` | Kern: Zustand `G`, Bühne, Knöpfe, Punkte, Uhr, Buzzer, Abbruch |
+| `runde.js` | Buzzern mit einer Chance für die anderen, 3-2-1 vor der Auflösung, Extrazeit |
 | `start.js` | Liste `SPIELE`, Startseite, Studio mit Rad, Ablauf eines Spiels, Siegerehrung |
-| `spiele.js`, `neu.js`, `neu2.js`, `arena.js`, `stoerung.js` | die Spiele |
+| `spiele.js`, `neu.js`, `gleichzeitig.js`, `neu2.js`, `arena.js`, `stoerung.js` | die Spiele |
 | `gaming.js`, `heiss.js`, `modus.js` | Editionen Gaming und 18+, Umschalten |
 | `vorgaben.js` | Einstellungen, Items und Ereignisse als Daten, auch vom Handy gelesen |
 | `optionen.js`, `chaos.js`, `krone.js` | Einrichtung, Items und Ereignisse, Finale |
@@ -54,7 +55,8 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 - Neulinge mitdenken: Auf jedem Bild muss klar sein, wer jetzt was womit tut. Kurze Hinweise unter den Knöpfen mit `hinweis()`, Tasten der Teams ohne Handy mit `tastenText()`.
 - Regeltexte zeigt `regelText()`, im Vorspann erscheinen sie auch auf dem Handy. Ändert sich ein Spiel, auch `SPIELE`, `HG`, `H18` und `RG` prüfen.
 - Ton: Musik rechnet `ton.js` voraus und spielt sie als Ganzes ab. Neue Klänge kurz halten, denn sie entstehen live. Spiele nach Gehör ziehen `Ton.verzug` ab.
-- Buzzer: `buzzer()` und `antwortRunde()`. Eingaben am Handy: `handyRunde()` in `neu.js`.
+- Buzzer: `raten()` oder `rateSchritt()` in `runde.js`. Wer falsch liegt, ist raus, die anderen raten weiter. Darum darf die Lösung bis dahin nur auf dem Handy des Teams stehen, das gebuzzert hat. Eingaben am Handy: `handyRunde()` in `neu.js`, mit `pc` auch für Teams ohne Handy.
+- Keine falschen Anreize: Nichtstun, wildes Buzzern und absichtliches Zurückfallen dürfen sich nie lohnen. Haben alle geantwortet, läuft ein 3-2-1. Jede Eingabe hat eine Uhr.
 - Zwei bis zehn Teams (`MAXT`). Ist jedes Team einzeln dran, die Rundenzahl mit `jeTeam()` bestimmen. Neue Spiele auch in `DAUER` in `optionen.js` eintragen.
 - Angriffe am Handy: `effekt()` in `telefon.js`. Ein neuer muss Buzzern, Auswählen, Tippen und Zeichnen schwerer machen.
 - Zeiten durch `speed` teilen, damit die Tests schnell laufen.

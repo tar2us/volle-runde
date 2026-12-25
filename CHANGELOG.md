@@ -2,6 +2,53 @@
 
 Versionen nach dem Muster gross.mittel.klein: gross für Umbauten, mittel für neue Spiele und Funktionen, klein für Korrekturen.
 
+## 1.4.0 (2026-12-25)
+
+Nach einer Analyse aller Spiele, Items und Ereignisse: weniger warten, keine Taktik mehr, die nur nervt, und mehr Entscheidungen, die zählen.
+
+Buzzern und Tempo:
+
+- Falsch gebuzzert: Nur dieses Team ist raus und verliert die Hälfte. Die anderen raten mit der Restzeit weiter. Die Lösung steht darum nur auf dem Handy des Teams, das gebuzzert hat, und es urteilt selbst
+- Zeichnungen und Bilder stehen still, während jemand antwortet
+- Haben alle geantwortet, zählt die Show 3, 2, 1 und löst auf. Das gilt auch, wenn Teams am PC spielen
+- Tempoquiz mit fünf bis sieben Sekunden, je nach Länge der Antworten. «Echt oder erfunden?» und der Bosskampf haben eine Uhr
+- Mit mehreren Handys pro Team kann reihum immer nur eines buzzern, abschaltbar
+
+Spiele:
+
+- Reihenfolge: Alle sortieren gleichzeitig dieselbe Liste, danach kommt die Auflösung Karte für Karte
+- Topliste: Alle füllen gleichzeitig ihre eigene Liste. Was nur ein Team findet, zählt doppelt
+- Bust: zuerst schätzen, dann setzen
+- Falltür: beginnt mit zwei Türen, höchstens sechs Jetons pro Tür, bezahlt wird jede Runde
+- Bühne frei: Alle anderen Teams raten per Buzzer, und wer vorspielt, verdient mit
+- «Wer von euch?»: Jedes Team zählt gleich viel. Ab drei Teams kann man sich nicht selbst wählen
+- Tickende Bombe: Unbeteiligte Teams lehnen ein Wort am Handy ab
+- Wortverbot: Wer allein im Team ist, holt das Nachbarteam dazu. Ein Abbruch kostet keine Punkte mehr
+- Flunkerrunde mit höchstens sechs Antworten, Stille Post mit Punkten nur fürs Abstimmen
+- Kuhrennen: Die Quoten sind fair. Anfeuern hilft, bringt aber keinen sicheren Gewinn mehr
+- 18+: «Ich hab noch nie» fragt zuerst heimlich nach der eigenen Zahl. Passen bei «Wahrheit oder Wagnis» kostet mit Strafpunkten 50
+
+Finale:
+
+- Längere Treppe. Falsch kostet keine, eine oder drei Stufen
+- Bananen bleiben liegen, bis jemand ausrutscht, zwei hintereinander sind eine Sperre. Das hinterste Team legt vor jeder Runde eine neue
+- Beim gestörten Bild wird gebuzzert, und nur das erste richtige Team steigt
+- Das Handy zeigt beim Einsatz, wo man landet und was dort liegt
+
+Joker, Items und Überraschungen:
+
+- Joker setzt ihr heimlich, sobald das Spiel feststeht. Sie bringen höchstens 400, 700 oder 1’000 Punkte extra
+- Aufholhilfe geht an die hintere Hälfte statt nur an den letzten Platz
+- Extrazeit liegt bereit, bis die Uhr abläuft. Der Turbo geht nur vor der Lösung, der Schutzschild fängt keine eigenen Fehler mehr ab
+- Fluch: Wer ihn vergisst, wird am Handy erwischt und verliert 50 Punkte
+- Kopfgeld wird geteilt. Im Zwangsbündnis behalten alle ihre Punkte, das beste Bündnis bekommt etwas extra
+
+Sonst:
+
+- Die Einrichtung schrumpft nicht mehr, sondern scrollt. «Alles einzeln einstellen» hat eine eigene Seite
+- Hinweis, wenn die Teams sehr verschieden viele Handys haben. Ab sechs Teams enthält das bunte Programm weniger Buzzerspiele
+- `node tests/browser.js --regeln` prüft Regeln und Punkte in der laufenden Show
+
 ## 1.3.0 (2026-12-25)
 
 Fragen:

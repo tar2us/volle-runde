@@ -41,7 +41,12 @@ VOR DEM START EINSTELLEN
 SO LÄUFT DER ABEND
 - Figur: Jede Person bastelt sich am Handy eine eigene. Ändern geht
   jederzeit über «Menü».
-- Joker: vor einem Spiel setzen, dann zählen dort alle Pluspunkte mehrfach.
+- Joker: Sobald feststeht, welches Spiel kommt, setzt ihr heimlich einen.
+  Dann zählen dort alle Pluspunkte mehrfach, bis der Joker ausgereizt ist.
+- Buzzern: Sagt die Antwort laut, dann zeigt nur euer Handy die Lösung. Ihr
+  tippt selbst an, ob ihr richtig wart. Falsch? Dann seid nur ihr raus, und
+  die anderen dürfen weiterraten. Verratet also nichts!
+- Haben alle geantwortet, zählt die Show 3, 2, 1 und löst von allein auf.
 - Items: Der gelbe Rucksack oben am Handy. Zieht ein Item auf ein Team und
   lasst es dort los, auch mitten in der Runde. Antippen geht auch.
 - Angriffe erschweren, was das andere Team gerade tut: Der Buzzer rennt
@@ -51,9 +56,11 @@ SO LÄUFT DER ABEND
   zurück, kommen eher solche, die den Abstand verkleinern.
 - Im Studio dreht ihr das Rad oder tippt ein Spiel direkt an.
 - Finale «Kampf um die Krone»: Eure Punkte geben Vorsprung auf der Treppe.
-  Vor jeder Frage riskiert ihr eine, zwei oder drei Stufen. Tiefer als euren
-  Start fallt ihr nie. Wer oben steht, bekommt die Kronenfrage, und die
-  entscheidet den Abend.
+  Vor jeder Frage riskiert ihr eine, zwei oder drei Stufen. Falsch kostet
+  keine, eine oder drei. Auf der Treppe liegen Bananen und Raketen. Sie
+  zählen, wenn ihr darauf landet, drüberspringen geht. Das hinterste Team
+  legt vor jeder Runde eine Banane. Beim gestörten Bild wird gebuzzert.
+  Wer oben steht, bekommt die Kronenfrage, und die entscheidet den Abend.
 - Zwischenspiel (Taste Z): Der Spielautomat zieht ein schnelles Minispiel
   mit halben Preisen. Gut, wenn jemand Nachschub holt.
 - Nach dem Finale: «Revanche mit denselben Teams» startet gleich die nächste.
@@ -73,14 +80,19 @@ MEHRERE HANDYS PRO TEAM
 - Texte und Schätzungen: Ihr seht, was die anderen gerade schreiben, und
   könnt es übernehmen. Es zählt, was zuletzt abgeschickt wurde.
 - Zeichnen: Alle im Team malen gleichzeitig auf demselben Bild.
+- Sind eure Teams verschieden gross? Unter «Alles einzeln einstellen» gibt es
+  «Reihum eines pro Team». Dann buzzert immer nur ein Handy.
 - Minispiele, Arena, Wortverbot und Bühne frei: Es ist immer ein Handy dran,
   beim nächsten Mal das nächste. So bleibt es fair.
 - Spiel beenden geht auch am Handy über «Menü»: Sobald mehr als die Hälfte
   der Handys dafür ist, ist Schluss. Der Game Master darf es allein.
 
 DIE NEUEN SPIELE
-- Tempoquiz: vier Antworten, wer schnell tippt, holt mehr.
-- Falltür: Jetons auf Antworten verteilen, falsche Klappen gehen auf.
+- Tempoquiz: vier Antworten, fünf bis sieben Sekunden. Wer schnell tippt,
+  holt mehr.
+- Reihenfolge: Alle sortieren gleichzeitig dieselben fünf Karten.
+- Falltür: Jetons auf Antworten verteilen, falsche Klappen gehen auf. Was
+  übrig bleibt, zahlt jede Runde aus.
 - Flunkerrunde: Lügen erfinden und die Wahrheit finden.
 - Krakelmeister: Auf dem Handy zeichnen, am Fernseher raten. Mit Radierer.
 - Stille Post: zeichnen, beschreiben, zeichnen. Braucht drei Teams mit Handy.
@@ -88,8 +100,11 @@ DIE NEUEN SPIELE
   Danach stimmt ihr ab, welches Team am besten war.
 - Wer von euch? Haben alle Teams Handys, stimmt jede Person geheim ab. Sonst
   wählt jedes Team, in welchem Team die gesuchte Person sitzt.
-- Tickende Bombe: Wort sagen, buzzern, weitergeben.
-- Topliste: Wer nennt etwas, das auf der Liste steht?
+- Tickende Bombe: Wort sagen, buzzern, weitergeben. Passt ein Wort nicht,
+  lehnen es die Unbeteiligten am Handy ab.
+- Topliste: Alle füllen gleichzeitig ihre eigene Liste. Was nur ihr findet,
+  zählt doppelt.
+- Bühne frei: Eine Person spielt vor, alle anderen Teams buzzern.
 - Das grosse Kuhrennen: wetten, dann die eigene Kuh anfeuern.
 - Flaggen-Alarm und Logo-Alarm: zerlegt und grau, wird langsam klar.
 - Bildstörung: echte Fotos, verpixelt, verdreht oder viel zu nah.

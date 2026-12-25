@@ -184,7 +184,7 @@ Drei Stellen. Fehlt das Gewicht in `EVW`, stürzt die Auswahl ab. Beispiel «Los
 ```js
  losbude:()=>1.2,
 ```
-3. `chaos.js`, in `zufall()` vor ` else if(k==='jackpot')`. `T` ist die Zahl der Teams, `E` und `L` sind die Namen des ersten und letzten Platzes:
+3. `chaos.js`, in `zufall()` vor ` else if(k==='jackpot')`. `T` ist die Zahl der Teams, `E` und `L` sind die Namen des ersten und letzten Platzes. Hilft das Ereignis Teams, die hinten liegen, dann allen aus `hintere(a)`:
 ```js
  else if(k==='losbude'){const i=Math.random()*T|0;await evKarte(k,`Das Los fällt auf ${tn(i)}: 100 Punkte!`,'orange');punkte(i,100,{ohneJ:1});S.kasse()}
 ```
@@ -194,12 +194,12 @@ Ausprobieren: am Handy als Game Master «Ereignis vor dem nächsten Spiel», ode
 ## 7. Einstellung
 
 Nur `vorgaben.js` und die Stelle, an der sie wirkt. PC, Handy des Game Masters und Speichern gehen von allein. Beispiel: Bedenkzeit nach dem Buzzern.
-1. In `OPT0` der Standard: `denkzeit:10`
+1. In `OPT0` der Standard: `denkzeit:5`
 2. In `OPTS` bei der passenden Gruppe. `v` sind Paare aus Wert und Text, `h` die Hilfe, `wenn:'items'` zeigt sie nur, falls Items an sind:
 ```js
-  {k:'denkzeit',n:'Zeit nach dem Buzzern',v:[[5,'5 Sekunden'],[10,'10 Sekunden'],[20,'20 Sekunden']],h:'So lange darf man überlegen, bevor die Antwort als falsch gilt.'},
+  {k:'denkzeit',n:'Zeit nach dem Buzzern',v:[[5,'5 Sekunden'],[10,'10 Sekunden'],[20,'20 Sekunden']],h:'So lange darf man überlegen, bevor die Lösung kommt.'},
 ```
-3. Verwenden, hier in `antwortRunde()` in `show.js`: `uhr(10,` wird zu
+3. Verwenden, hier in `lautAntwort()` in `runde.js`: `uhr(LAUT,` wird zu
 ```js
 uhr(opt('denkzeit'),
 ```
@@ -309,7 +309,7 @@ mehr:{n:'Noob oder Pro'}
 const k='me'+nr(),w=G.teams.map(()=>null);
 await handyRunde({sek:15,richtig:f.c,feld:i=>({art:'abcd',k,q:f.q,l:f.o,v:w[i]??-1}),an(i,m,fertig,rest){if(fertig||m.t!=='abcd'||!f.o[m.v])return false;w[i]=m.v;return true}});
 ```
-`rest` ist die Restzeit von 1 bis 0. `richtig` braucht der Spickzettel. **Buzzern** geht mit zwei Zeilen: `const b=await buzzer({sek:25});await antwortRunde(b,{pts:200,ans:f.a,fact:f.fact});`
+`rest` ist die Restzeit von 1 bis 0. `richtig` braucht der Spickzettel. Mit `kurz:1` dauert das 3-2-1 nur eine Sekunde, und Angriffe treffen höchstens eine Frage. **Buzzern** geht mit einer Zeile: `await raten({sek:25,musik:'tempo',wert:()=>200,ans:f.a,fact:f.fact});` Wer falsch liegt, ist raus, die anderen raten weiter. Mehr dazu in AUFBAU.md.
 
 ## 11. Klang und Musik
 

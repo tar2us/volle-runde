@@ -101,12 +101,14 @@ async function durchspielen(oeffne) {
 async function regeln(oeffne) {
   const wahl = arg('regeln'), nur = wahl && !wahl.startsWith('--') ? wahl.split(',') : null;
   let schlecht = 0;
-  const s = await oeffne();
-  await s.js(`(async()=>{await new Promise(r=>{const s=document.createElement('script');s.src='http://localhost:${DATEIEN}/regeln.js';s.onload=r;document.head.append(s)})})()`);
+  const frisch = async () => { const s = await oeffne(); await s.js(`(async()=>{await new Promise(r=>{const s=document.createElement('script');s.src='http://localhost:${DATEIEN}/regeln.js';s.onload=r;document.head.append(s)})})()`); return s; };
+  let s = await frisch();
   for (const n of nur || await s.js('Object.keys(REGELN)')) {
     const r = (await s.js(`regelTest(['${n}'])`))[n], gut = r === 'ok';
     if (!gut) schlecht++;
     console.log(`${gut ? 'gut   ' : 'FEHLER'} ${n}${gut ? '' : '\n         ' + r.join('\n         ')}`);
+    // Eine hängende Regel läuft im Tab weiter und stört die nächsten
+    if (!gut && r.some(x => x.startsWith('hängt'))) { await s.zu(); s = await frisch(); }
   }
   if (s.fehler.length) { schlecht++; console.error([...new Set(s.fehler)].slice(0, 5).join('\n')); }
   await s.zu();

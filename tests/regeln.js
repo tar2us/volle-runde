@@ -64,8 +64,7 @@ const REGELN = {
   },
   async buzzer_ohne_handy() {
     neueShow(3);
-    G.teams[1].jk = { 2: 0, 3: 1, 5: 0 }; G.teams[1].j = 3;
-    await start('blitz');
+    await start('blitz'); jokR[1] = { m: 2, rest: 700 };
     await bis(() => buzzLive); taste(0);
     await drueck('Antwort gesagt'); stimmt('Lösung fehlt am Fernseher', !!$('#stage .reveal'));
     await drueck('Falsch'); await ms(200);
@@ -199,6 +198,114 @@ const REGELN = {
     soll('falsch zwei runter, richtig drei hoch, sonst nichts', [0, 1, 2].map(i => stufe(i) - vor[i]), [-2, 3, 0]);
     soll('Punkte bleiben im Finale gleich', punkteJetzt(), [0, 0, 0]);
   },
+  async reihenfolge() {
+    neueShow(3); const p = [await handy(0), await handy(1)];
+    await start('reihe'); await p[0].art('sort'); await p[1].art('sort');
+    soll('Alle haben dieselbe Liste', p[0].z.feld.l.map(x => x.t), p[1].z.feld.l.map(x => x.t));
+    const g = p[0].z.feld, start0 = g.l.map(x => x.x), bst = l => l.map(x => 'ABCDE'[start0.indexOf(String(x))]).join('');
+    p[0].s({ t: 'sort', k: g.k, l: ['0', '1', '2', '3', '4'], ab: 1 });
+    p[1].s({ t: 'sort', k: g.k, l: ['1', '0', '2', '3', '4'], ab: 1 }); await ms(500);
+    stimmt('Wartet nicht auf das Team am PC', !$('#cd'));
+    const q = $('#q2'); q.focus(); q.value = bst([4, 3, 2, 1, 0]); q.dispatchEvent(new Event('input', { bubbles: true })); q.dispatchEvent(new FocusEvent('focusout', { bubbles: true }));
+    stimmt('Kein Countdown, obwohl alle fertig sind', !!await bis(() => $('#cd'), 1));
+    stimmt('Antwort am PC bleibt sichtbar', q.classList.contains('geheim'));
+    await schnell(() => knopf('Nächste Reihe'));
+    soll('perfekt, ein Paar vertauscht, genau verkehrt', punkteJetzt(), [300, 250, 0]);
+  },
+  async reihenfolge_nichts_getan() {
+    neueShow(2); const p = [await handy(0), await handy(1)];
+    await start('reihe'); await p[0].art('sort'); p[0].s({ t: 'sort', k: p[0].z.feld.k, l: ['0', '1', '2', '3', '4'], ab: 1 });
+    await schnell(() => knopf('Nächste Reihe'), 25); soll('Nichtstun bringt nichts', punkteJetzt(), [300, 0]);
+  },
+  async topliste() {
+    neueShow(3); const p = [await handy(0), await handy(1), await handy(2)];
+    await start('top'); await p[0].art('text'); const T = p[0].z.feld.q, L = DATEN.top.find(x => x.t === T).l;
+    const tippe = async (h, v) => { const k = h.z.feld.k; h.s({ t: 'text', k, v, ab: 1 }); await bis(() => h.z.feld.k !== k || h.z.feld.art !== 'text', 2); };
+    await tippe(p[0], L[0][0]); await tippe(p[0], L[1][0]); await tippe(p[1], L[0][0]);
+    stimmt('Fernseher verrät Treffer', !$('.topl').textContent.includes(L[0][0]));
+    await tippe(p[1], L[0][0]); stimmt('Doppelt kostet ein Leben: ' + p[1].z.feld.wir, /noch 3/.test(p[1].z.feld.wir));
+    for (let q = 0; q < 3; q++) await tippe(p[2], 'Xyzzyqwertz ' + 'qwx'[q]);
+    soll('Nach drei Fehlern raus', p[2].z.feld.t, 'Ihr seid raus');
+    await drueck('Auflösen'); await schnell(() => knopf('Fertig'));
+    soll('allein 100, geteilt 50', punkteJetzt(), [150, 50, 0]);
+  },
+  async falltuer() {
+    neueShow(2); const p = [await handy(0), await handy(1)];
+    await start('fall'); const g = await p[0].art('verteil');
+    soll('Zuerst zwei Türen, höchstens sechs', [g.l.length, g.mx], [2, 6]);
+    p[0].s({ t: 'vert', k: g.k, v: [10, 0], ab: 1 }); await ms(200); soll('Zehn auf einer Tür', p[0].z.feld.v, [0, 0]);
+    const c = H.spiel.richtig, v = c ? [4, 6] : [6, 4]; p[0].s({ t: 'vert', k: g.k, v, ab: 1 }); p[1].s({ t: 'vert', k: g.k, v: [...v].reverse(), ab: 1 });
+    await schnell(() => knopf('Weiter')); soll('20 Punkte pro Jeton, jede Runde', punkteJetzt(), [120, 80]);
+  },
+  async bust_zuerst_schaetzen() {
+    neueShow(2); const p = [await handy(0), await handy(1)];
+    await start('bust'); const g = await p[0].art('zahl'); const f = DATEN.bust.find(x => x.q === $('#stage .q').textContent);
+    p[0].s({ t: 'zahl', k: g.k, v: String(f.a), ab: 1 }); p[1].s({ t: 'zahl', k: g.k, v: String(f.a * 9), ab: 1 });
+    const e = await p[0].art('wahl', 8); stimmt('Schätzung steht beim Setzen auf dem Handy', /Eure Schätzung/.test(e?.q)); soll('Fernseher verrät keine Schätzung', $$('.te .v').map(x => x.textContent), ['?', '?']);
+    await ms(700); stimmt('Setzen wird übersprungen', p[0].z.feld.art === 'wahl');
+    p[0].s({ t: 'wahl', k: e.k, v: 2, ab: 1 }); p[1].s({ t: 'wahl', k: p[1].z.feld.k, v: 0, ab: 1 });
+    await schnell(() => knopf('Nächste Frage')); soll('150 gesetzt und gewonnen, 50 verloren', punkteJetzt(), [300, -50]);
+  },
+  async bombe_ablehnen() {
+    neueShow(4); const p = [await handy(0), await handy(1), await handy(2), await handy(3)];
+    await start('bombe'); await drueck('Zünden'); await bis(() => p.some(h => h.z.feld.art === 'buzz'));
+    const d = p.findIndex(h => h.z.feld.art === 'buzz'), z = i => p[(d + i) % 4]; await ms(500);
+    z(0).s({ t: 'b' }); await bis(() => z(1).z.feld.art === 'buzz');
+    soll('Ablehnen dürfen nur Unbeteiligte', [0, 1, 2, 3].map(i => !!z(i).z.feld.nb), [false, false, true, true]);
+    z(2).s({ t: 'nein' }); await ms(200); stimmt('Eine Stimme von zwei reicht schon', z(1).z.feld.art === 'buzz');
+    z(3).s({ t: 'nein' }); stimmt('Bombe geht nicht zurück', !!await bis(() => z(0).z.feld.art === 'buzz', 2));
+  },
+  async wer_von_euch() {
+    neueShow(3); const p = [await handy(0, 'A1'), await handy(0, 'A2'), await handy(0, 'A3'), await handy(1, 'B1'), await handy(2, 'C1')];
+    await start('euch'); const g = await p[0].art('leute'), j = n => g.l.findIndex(x => x.n.startsWith(n)), wahl = (h, n) => h.s({ t: 'leute', k: g.k, v: j(n) });
+    soll('Eigenes Team gesperrt', g.l.map(x => !!x.zu), [true, true, true, false, false]);
+    wahl(p[0], 'A2'); await ms(200); soll('Für sich selbst stimmen', p[0].z.feld.v, -1);
+    wahl(p[0], 'B1'); wahl(p[1], 'B1'); wahl(p[2], 'B1'); wahl(p[3], 'C1'); wahl(p[4], 'B1');
+    await schnell(() => knopf('Geschichte')); stimmt('B1 gewinnt nicht: ' + $('#eus').textContent, $('#eus').textContent.startsWith('B1'));
+    soll('Volle Punkte für Teams, die richtig liegen', punkteJetzt(), [150, 0, 150]);
+  },
+  async grosses_team_ueberstimmt_nicht() {
+    neueShow(4); const p = [await handy(0, 'A1'), await handy(0, 'A2'), await handy(0, 'A3'), await handy(1, 'B1'), await handy(2, 'C1'), await handy(3, 'D1')];
+    await start('euch'); const g = await p[0].art('leute'), wahl = (h, n) => h.s({ t: 'leute', k: g.k, v: g.l.findIndex(x => x.n.startsWith(n)) });
+    [['B1', 0], ['B1', 1], ['B1', 2], ['C1', 3], ['D1', 4], ['C1', 5]].forEach(([n, i]) => wahl(p[i], n));
+    await schnell(() => knopf('Geschichte')); stimmt('Drei Handys aus einem Team schlagen zwei Teams: ' + $('#eus').textContent, $('#eus').textContent.startsWith('C1'));
+  },
+  async joker_mit_deckel() {
+    neueShow(3, { j2: 1, j3: 1 }); G.teams[2].jk = { 2: 0, 3: 0, 5: 0 }; const p = [await handy(0), await handy(1), await handy(2)];
+    spielen('blitz').catch(e => { if (e !== ABBR) fehler.push(String(e)); });
+    const g = await p[0].art('wahl'); soll('Auswahl', g.l, ['Keiner', '×2', '×3']); stimmt('Team ohne Joker wählt mit', p[2].z.feld.art !== 'wahl');
+    p[0].s({ t: 'wahl', k: g.k, v: 2, ab: 1 }); await ms(200); stimmt('Fernseher verrät den Joker', !$('.vt').classList.contains('offen') && $('.vt').classList.contains('verdeckt'));
+    p[1].s({ t: 'wahl', k: g.k, v: 0, ab: 1 }); await drueck('Los gehts', 8);
+    soll('Joker verbraucht', [G.teams[0].jk[3], G.teams[1].jk[3]], [0, 1]);
+    punkte(0, 150); punkte(1, 150); soll('×3', punkteJetzt(), [450, 150, 0]);
+    punkte(0, 150); punkte(0, 150); soll('höchstens 700 extra', G.teams[0].p, 450 + 1150 - 450);
+    abbruch(); await ms(300);
+  },
+  async joker_zurueck() {
+    neueShow(2, { j2: 1 }); const p = [await handy(0), await handy(1)];
+    spielen('blitz').catch(e => { if (e !== ABBR) fehler.push(String(e)); });
+    const g = await p[0].art('wahl'); p[0].s({ t: 'wahl', k: g.k, v: 1, ab: 1 }); p[1].s({ t: 'wahl', k: g.k, v: 0, ab: 1 });
+    await bis(() => knopf('Los gehts'), 8); abbruch(); await ms(300); soll('Vor dem Start abgebrochen', G.teams[0].jk[2], 1);
+  },
+  async ereignisse() {
+    neueShow(4); hud(); const setz = r => { G.teams.forEach((t, i) => t.p = [1000, 800, 600, 200][i]); regel = r; return punkteJetzt(); };
+    let vor = setz({ kopf: 0 }); [100, 200, 200, 0].forEach((x, i) => punkte(i, x)); abrechnen(vor); soll('Kopfgeld geteilt', punkteJetzt().map((x, i) => x - vor[i]), [100, 350, 350, 0]);
+    vor = setz({ bund: [[0, 3], [1, 2]] }); [300, 100, 100, 0].forEach((x, i) => punkte(i, x)); abrechnen(vor); soll('Bündnis behält Punkte', punkteJetzt().map((x, i) => x - vor[i]), [450, 100, 100, 150]);
+    vor = setz({ robin: [0, [2, 3]] }); punkte(0, 300); await ms(900); soll('Robin Hood an die hintere Hälfte', punkteJetzt().map((x, i) => x - vor[i]), [200, 0, 50, 50]);
+  },
+  async einer_buzzert() {
+    neueShow(2, { einb: 1 }); const p = [await handy(0, 'A1'), await handy(0, 'A2'), await handy(1)];
+    await start('blitz'); await bis(() => p[0].z.feld.art === 'buzz' || p[1].z.feld.art === 'buzz'); await ms(150);
+    const x = p[0].z.feld.art === 'buzz' ? 0 : 1; soll('Nur ein Handy hat den Buzzer', p[1 - x].z.feld.art, 'schau');
+    p[1 - x].s({ t: 'b' }); await ms(200); stimmt('Das andere buzzert trotzdem', !$('.buzzed')); p[x].s({ t: 'b' }); stimmt('Buzzer geht nicht', !!await bis(() => $('.buzzed'), 2));
+  },
+  async buehne_frei() {
+    neueShow(3); const p = [await handy(0), await handy(1), await handy(2)];
+    await start('buehne'); await drueck('Begriff aufs Handy'); const g = await p[0].art('geheim'); await drueck('Bereit');
+    await p[1].art('buzz'); stimmt('Vorspielende sehen den Begriff nicht mehr', p[0].z.feld.art === 'geheim');
+    p[1].s({ t: 'b' }); await p[1].art('laut'); p[1].s({ t: 'laut', v: 'gesagt' }); await bis(() => p[1].z.feld.s === 2); soll('Begriff zum Prüfen', p[1].z.feld.a, g.w);
+    p[1].s({ t: 'laut', v: 'ja' }); await bis(() => $('#stage .reveal')); await ms(200); soll('300 fürs Erkennen, 150 fürs Vorspielen', punkteJetzt(), [150, 300, 0]);
+  },
   async uhr_bei_echt() {
     neueShow(2); const p = [await handy(0), await handy(1)];
     await start('echt'); await p[0].art('wahl'); stimmt('Uhr fehlt', !!$('#clock'));
@@ -213,7 +320,7 @@ window.regelTest = async nur => {
   window.ehrung = async () => {};
   for (const n of nur || Object.keys(REGELN)) {
     fehler = []; speed = 1;
-    await Promise.race([REGELN[n]().catch(e => fehler.push('Absturz: ' + (e.stack || e))), ms(45000).then(() => fehler.push('hängt'))]);
+    let uhr0; await Promise.race([REGELN[n]().catch(e => fehler.push('Absturz: ' + (e.stack || e))), new Promise(r => uhr0 = setTimeout(() => { fehler.push(`hängt bei «${$('#where').textContent}», Knöpfe: ${$('#ctl').textContent}, Handys: ${offeneHandys.map(h => h.z?.feld?.art)}`); r(); }, 40000))]); clearTimeout(uhr0);
     speed = 1; abbruch(); for (const h of offeneHandys.splice(0)) { clearInterval(h.puls); h.ws.close(); }
     await ms(500); $('#ctl').innerHTML = ''; aus[n] = fehler.length ? fehler : 'ok';
   }
