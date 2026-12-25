@@ -4,7 +4,7 @@ const path = require('path'), schuss = require('./schuss'), { DEFS, male } = req
 const ZIEL = path.join(__dirname, '../../show/looks'), W = 1280, H = 720, PI = Math.PI;
 const P = (d, f, x = '') => `<path d="${d}" fill="${f}" ${x}/>`, R = (x, y, w, h, r, f, a = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${a}/>`;
 const TEAM = [['#ef3e42', '#b8232f'], ['#3b82f6', '#1f56b8'], ['#35b36b', '#1f7d47'], ['#ffd23f', '#d99a12'], ['#a86be0', '#7a43ad'], ['#ff8fb1', '#cf5c82'], ['#ff8a1f', '#c4610a'], ['#2ed3dc', '#1494a0'], ['#9a5b2e', '#6e3d1b'], ['#dfe4ee', '#a4adc0']];
-const TON = { abend: [['#cf2436', '#8c1025'], ['#2a6db4', '#1a467a'], ['#2b8a57', '#195f3c'], ['#f2b73c', '#c67a1c'], ['#8450ae', '#5a3180'], ['#f09aa2', '#c4666f'], ['#ea7728', '#b35313'], ['#3cb0a9', '#217a75'], ['#8f5230', '#613319'], ['#f0e2c4', '#c2ae88']], schnitt: [['#d23c47', '#9c2440'], ['#2f6f9f', '#1e4d78'], ['#3a8a5e', '#276042'], ['#f2b635', '#d28e22'], ['#7f4f9a', '#59356e'], ['#f2a08f', '#c97563'], ['#ee7b3e', '#bb5822'], ['#4aa5a3', '#2f7674'], ['#7d4531', '#552c1f'], ['#eadfca', '#bfae92']] };
+const TON = { studio: [['#cf2436', '#8c1025'], ['#2a6db4', '#1a467a'], ['#2b8a57', '#195f3c'], ['#f2b73c', '#c67a1c'], ['#8450ae', '#5a3180'], ['#f09aa2', '#c4666f'], ['#ea7728', '#b35313'], ['#3cb0a9', '#217a75'], ['#8f5230', '#613319'], ['#f0e2c4', '#c2ae88']], schnitt: [['#d23c47', '#9c2440'], ['#2f6f9f', '#1e4d78'], ['#3a8a5e', '#276042'], ['#f2b635', '#d28e22'], ['#7f4f9a', '#59356e'], ['#f2a08f', '#c97563'], ['#ee7b3e', '#bb5822'], ['#4aa5a3', '#2f7674'], ['#7d4531', '#552c1f'], ['#eadfca', '#bfae92']] };
 const hoehe = (b, l, x) => b + l.reduce((s, [a, k, p]) => s + a * Math.sin(2 * PI * k * x / W + p), 0);
 const huegel = (b, l) => { let d = `M-40 ${H + 40}`; for (let x = -40; x <= W + 40; x += 10) d += `L${x} ${hoehe(b, l, x).toFixed(1)}`; return d + `L${W + 40} ${H + 40}z`; };
 // Alles, was über den rechten Rand ragt, links nochmals: sonst sieht man die Naht
@@ -21,7 +21,7 @@ const land = (f, filter = 'filter="url(#lack)"') => ({
   zaun: () => `${P(rr(22, 6, 76, 520, 10), '#2b0f1e')}<g filter="url(#lack)">${P(rr(22, 2, 76, 520, 10), f.z[0])}</g>${Array.from({ length: 9 }, (_, i) => P(`M22 ${50 + i * 60}l76 -34v26l-76 34z`, f.z[1])).join('')}<g filter="url(#lack)">${P(rr(8, 2, 104, 36, 14), f.z[2])}</g>`
 });
 const BILD = {
-  abend: land({ h: ['#1f0f33', '#3d1546', '#6d1748', '#a51c3c', '#d8502f', '#f2a53a', '#ffe6b0'], f: ['#57173f', '#451236'], haus: ['#2e0f33', '#7a1f4a'], licht: '#ffd45c', m: '#280c2c', stamm: '#8f4c28', baum: ['#125846', '#1f7a5c'], b: ['#8c1025', '#ffe9a8', '#d8962a'], z: ['#fff3da', '#c21d2f', '#f2b73c'] }),
+  studio: land({ h: ['#1f0f33', '#3d1546', '#6d1748', '#a51c3c', '#d8502f', '#f2a53a', '#ffe6b0'], f: ['#57173f', '#451236'], haus: ['#2e0f33', '#7a1f4a'], licht: '#ffd45c', m: '#280c2c', stamm: '#8f4c28', baum: ['#125846', '#1f7a5c'], b: ['#8c1025', '#ffe9a8', '#d8962a'], z: ['#fff3da', '#c21d2f', '#f2b73c'] }),
   club: land({ h: ['#16020a', '#2e0616', '#4d0a22', '#7a0f2c', '#a8152f', '#e0405a', '#ffc2b3'], f: ['#2a0311', '#1f020d'], haus: ['#12010a', '#4d0a22'], licht: '#ff5c80', m: '#12010a', stamm: '#c17f1e', baum: ['#5c0030', '#7a0f3a'], b: ['#16020a', '#ffdf8c', '#c17f1e'], z: ['#2a0311', '#e0113f', '#f0b642'] }),
   pixel: land({ h: ['#0b0b22', '#14143c', '#1e1a5a', '#3a1f7a', '#7a1f8a', '#e3125f', '#ffd23f'], f: ['#1c1c5e', '#14144a'], haus: ['#0b0b22', '#8a4dff'], licht: '#b6ff2e', m: '#0b0b30', stamm: '#5b2e10', baum: ['#00796f', '#5fae00'], b: ['#2230d6', '#36e0ff', '#1c3fae'], z: ['#eef0ff', '#e3125f', '#ffd23f'] }, ''),
   schnitt: {
@@ -37,7 +37,7 @@ const BALL = [['weiss', kreis(60, 60, 50)], ['blauH', ell(74, 80, 15, 9), 'd'], 
 const Z = 132;
 (async () => {
   const w = process.argv.slice(2);
-  for (const m of w.length ? w : ['abend', 'schnitt', 'club', 'pixel']) {
+  for (const m of w.length ? w : ['studio', 'schnitt', 'club', 'pixel']) {
     const B = BILD[m], EB = ['himmel', 'fern', 'mittel', 'boden'], px = m === 'pixel', figuren = [];
     (TON[m] || TEAM).forEach(([c, d], i) => [false, true].forEach((hoch, r) => figuren.push([i * Z, r * Z, Z, male(m, HUHN(c, d, hoch), 8, 6, 114)])));
     const teile = [[0, 2 * Z, 120, 480, `<svg width="120" height="480" viewBox="0 0 120 480">${B.zaun()}</svg>`], [140, 2 * Z, 100, 100, male(m, BALL, 6, 4, 88)], [260, 2 * Z, 140, 120, male(m, DROHNE, 12, 0, 116)]];

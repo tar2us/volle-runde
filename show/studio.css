@@ -1,0 +1,9 @@
+/* Der normale Look: das Fernsehstudio der Siebziger. Farben, Schriften und Formen stehen in show.css und neu.css, hier nur, was dazukommt */
+.l-studio{--f:"Bagel Fat One","Arial Rounded MT Bold",system-ui,sans-serif;--l:Figtree,system-ui,sans-serif}
+/* Ringe Ton in Ton: Sie dürfen langsam wandern, weil sich dabei nichts Helles hinter den Text schiebt. Bei einer Frage stehen sie still */
+.l-studio #rings{inset:-10%;animation:ringe 24s ease-in-out infinite alternate}@keyframes ringe{to{transform:translate(-3.5%,-3%) scale(1.09)}}
+.frage .l-studio #rings{animation-play-state:paused}.spar .l-studio #rings{animation:none}
+/* Umzug in diesen Look: Kreise wachsen aus der Ecke */
+#vor.kreise{position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}#vor.kreise i{position:absolute;right:-20vmax;bottom:-20vmax;width:290vmax;height:290vmax;margin:-125vmax;border-radius:50%;background:#e4264f;animation:kreis 1.7s cubic-bezier(.6,0,.3,1) both}
+#vor.kreise i:nth-child(2){background:#ffc93c;animation-delay:.05s}#vor.kreise i:nth-child(3){background:#ff9fb8;animation-delay:.1s}#vor.kreise i:nth-child(4){background:#0b5c63;animation-delay:.15s}#vor.kreise i:nth-child(5){background:#f4772e;animation-delay:.2s}
+@keyframes kreis{0%{transform:scale(0)}42%,58%{transform:none;opacity:1}100%{transform:none;opacity:0}}

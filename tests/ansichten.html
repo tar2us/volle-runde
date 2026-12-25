@@ -4,7 +4,7 @@
 const P=new URLSearchParams(location.search),B=+P.get('b')||390,H=+P.get('h')||780,K=+P.get('k')||.5,nur=P.get('nur')?.split(',');
 const F=['#ef3e42','#3b82f6','#35b36b','#ffd23f','#a86be0','#ff8fb1','#ff8a1f','#2ed3dc','#9a5b2e','#dfe4ee'],N=['Die Besserwisser','Team Intuition','Die Joker','Halbwissen AG','Die Glückspilze','Letzte Reihe','Fondue-Fraktion','Die Chaoten','Sofa-Profis','Team Kanapee'];
 const T=n=>N.slice(0,n).map((x,i)=>({f:i,n:x,c:F[i],ci:[3,5,6,7,9].includes(i)?'#2b0f1e':'#fff',da:+(i<2)}));
-const LK=P.get('look')||'abend';
+const LK=P.get('look')||'studio';
 const msg=(feld,o={})=>({m:{pixel:'gaming',club:'heiss'}[LK]||'normal',lk:LK,gm:null,teams:T(o.t||4),ich:o.ohne?null:{f:0,p:'1’200',pl:2,x2:0,roh:1200,n:'Mia',fl:o.fl||''},tasche:o.ta||[],stop:null,wo:'Runde 2 von 6',feld:o.ohne?null:feld,fern:null,regie:null,bild:'',fluche:o.fluche||[],cd:0});
 const I=['tinte','eis','turbo','spick','blut','fluch','zeit'].map((k,i)=>({k,g:k==='zeit'?'Gerade läuft keine Uhr':'',z:['tinte','eis','blut','fluch'].includes(k)?[1,2,3]:null})),q='Welches Tier gibt am meisten Milch pro Tag?',L4=['Die Kuh','Das Zwergkaninchen','Der Blauwal','Die Ziege'];
 const A={team4:[null,{ohne:1}],team10:[null,{ohne:1,t:10}],lobby:[{art:'lobby',setup:true}],schau:[{art:'schau',t:'Schaut auf den Fernseher'}],dran:[{art:'dran',t:'Ihr seid dran!',s:'Sagt eure Antwort laut.'}],buzz:[{art:'buzz',k:'b',s:''}],pad:[{art:'buzz',k:'p',spiel:1,s:'3 Punkte'}],

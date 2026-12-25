@@ -9,7 +9,7 @@ const FIGT=(()=>{const D='#2b0f1e',W='#fff7ea',G='#ffc93c',R='#e4264f',
  herz=(x,y,g,c)=>`<path transform="translate(${x} ${y}) scale(${g})" d="M0 9S-10 2-10-4q0-5 5-5 4 0 5 4 1-4 5-4 5 0 5 5 0 6-10 13z" fill="${c}"/>`;
  return{
  koerper:[
-  ['Jeton',c=>`${o(50,54,44)}${o(50,50,44,c)}<circle cx="50" cy="50" r="38.5" fill="none" stroke="${W}" stroke-width="9" stroke-dasharray="20.16 20.16"/>${o(50,50,33,c)}<circle cx="50" cy="50" r="33" fill="#fff" opacity=".22"/><g class="gz" opacity="0"><path d="M94 50A44 44 0 0 1 12.500 73A50 50 0 0 0 86 25A44 44 0 0 1 94 50z" fill="#3a0416" opacity=".26"/><circle cx="50" cy="50" r="33" fill="none" stroke="#3a0416" stroke-width="1.600" opacity=".3"/><path d="M12.500 41A39 39 0 0 1 38 13.500" fill="none" stroke="#fff" stroke-width="3.400" stroke-linecap="round" opacity=".85"/><path d="M45 12Q47 11.500 49 11.500" fill="none" stroke="#fff" stroke-width="3.400" stroke-linecap="round" opacity=".85"/></g>`],
+  ['Jeton',c=>`${o(50,54,44)}${o(50,50,44,c)}<circle cx="50" cy="50" r="38.5" fill="none" stroke="${W}" stroke-width="9" stroke-dasharray="20.16 20.16"/>${o(50,50,33,c)}<circle cx="50" cy="50" r="33" fill="#fff" opacity=".22"/>`],
   ['Klecks',k('M50 8C74 6 94 26 92 52c-2 14 4 22-4 32-10 12-26 4-38 6s-30 6-38-8c-6-12 2-20 0-32C10 26 26 9 50 8z')],
   ['Geist',k('M12 48a38 40 0 0 1 76 0v44l-13-9-12 9-13-9-13 9-12-9-13 9z')],
   ['Würfel',k('M24 12h52q12 0 12 12v52q0 12-12 12H24q-12 0-12-12V24q0-12 12-12z',o(24,24,4,W)+o(76,24,4,W)+o(24,76,4,W)+o(76,76,4,W))],

@@ -3,7 +3,7 @@
 //   --handys 0,4         mit wie vielen virtuellen Handys (Vorgabe 0,2,4)
 //   --teams 4            wie viele Teams, zwei bis zehn (Vorgabe 4)
 //   --edition normal     normal, games (nur Fragen über Games), heiss oder alle (Vorgabe alle)
-//   --look schnitt       abend, pixel oder schnitt (Vorgabe abend, bei games pixel). 18+ hat seinen eigenen
+//   --look schnitt       studio, pixel oder schnitt (Vorgabe studio, bei games pixel). 18+ hat seinen eigenen
 //   --spiele tempo,pferde   nur diese Spiele, «finale» geht auch
 //   --alles              bei Games und 18+ auch die Spiele, die es in jeder Edition gibt
 //   --pro 2              so viele Handys pro Team (Vorgabe 1)
@@ -79,7 +79,7 @@ async function durchspielen(oeffne) {
   for (const ed of editionen) for (const n of arg('handys', '0,2,4').split(',').map(Number)) {
     const s = await oeffne(), start = Date.now();
     const ids = await s.js(`(async()=>{${VORBEREITEN}
-      store.set('fx','spar');sparen();if('${ed}'==='heiss')setzeModus('heiss');else setzeLook('${arg('look', ed === 'games' ? 'pixel' : 'abend')}');if('${ed}'==='games')BOT.opt={...BOT.opt,mix:'games',themaus:ohneGames()};Ton.init();speed=12;teams(${+arg('teams', 4)},'kurz');BOT.ohneItems=1;if(${n})bots(${n},{pro:${+arg('pro', 1)}});await wt(1500);(${pcBot})(${n});regie();
+      store.set('fx','spar');sparen();if('${ed}'==='heiss')setzeModus('heiss');else setzeLook('${arg('look', ed === 'games' ? 'pixel' : 'studio')}');if('${ed}'==='games')BOT.opt={...BOT.opt,mix:'games',themaus:ohneGames()};Ton.init();speed=12;teams(${+arg('teams', 4)},'kurz');BOT.ohneItems=1;if(${n})bots(${n},{pro:${+arg('pro', 1)}});await wt(1500);(${pcBot})(${n});regie();
       return SPIELE.filter(s=>('${ed}'==='normal'?!s.nur:'${ed}'==='games'?['boss','loot'].includes(s.id)||${process.argv.includes('--alles')}&&!s.nur&&!s.mini:s.nur==='${ed}'||${process.argv.includes('--alles')}&&!s.nur&&!s.mini)&&s.id!=='eure'&&!/^ar_/.test(s.id)&&gehtJetzt(s.id)).map(s=>s.id)})()`);
     const liste = nur ? ids.filter(i => nur.includes(i)) : ids;
     for (const id of liste) {

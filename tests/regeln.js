@@ -173,17 +173,17 @@ const REGELN = {
   },
   // Spielbilder sind Ausschnitte aus einem Bogen. Fehlt der Zuschnitt, erscheinen alle auf einmal und verdecken den Bildschirm
   async spielbilder_zugeschnitten() {
-    neueShow(3); for (const l of ['abend', 'pixel', 'schnitt']) {
+    neueShow(3); for (const l of ['studio', 'pixel', 'schnitt']) {
       setzeLook(l); buehne(`<div class="intro"><div class="pic">${pic('pferde')}</div><div><h2>Test</h2></div></div>`); await bis(() => $('.intro .pic svg')?.getBoundingClientRect().width > 60, 3);
       const b = $('.intro .pic svg'), i = b.querySelector('image'), r = b.getBoundingClientRect(); soll(l + ': Zuschnitt am Bild', /^inset\(/.test(getComputedStyle(i).clipPath), true); stimmt(l + ': Bild ist sichtbar und kleiner als die halbe Bühne, Breite ' + Math.round(r.width), r.width > 60 && r.width < innerWidth * .5);
     }
     for (const id of [...Object.keys(SPB), 'krone']) { const t = document.createElement('template'); t.innerHTML = id === 'krone' ? symB(id) : pic(id); const i = t.content.querySelector('image'), q = (i.style.clipPath.match(/[\d.]+px/g) || []).map(parseFloat), z = [q[0], q[1] ?? q[0], q[2] ?? q[0], q[3] ?? q[1] ?? q[0]], B = +i.getAttribute('width'), H = +i.getAttribute('height'); soll(id + ': genau ein Feld bleibt', [Math.round(B - z[1] - z[3]), Math.round(H - z[0] - z[2])], [120, 120]); }
-    setzeLook('abend');
+    setzeLook('studio');
   },
   // Heller Text vor bewegtem Weiss ist unlesbar: Die Kulisse steht still, Konfetti fliegt hinter dem Text
   async hintergrund_still() {
-    neueShow(3); for (const l of ['abend', 'pixel', 'schnitt']) { setzeLook(l); buehne('<h1>Test</h1>'); await ms(120); soll(l + ': bewegt sich hinter dem Text', document.getAnimations().filter(a => a.effect.target.id === 'rings').length, 0); }
-    stimmt('Kein Schnee hinter dem Text', !$('#schnee')); konfetti(40); await ms(60); soll('Konfetti liegt hinten', getComputedStyle($('#conf')).zIndex, '-1'); setzeLook('abend');
+    neueShow(3); for (const l of ['studio', 'pixel', 'schnitt']) { setzeLook(l); buehne('<h1>Test</h1>'); await ms(120); soll(l + ': bewegt sich hinter dem Text', document.getAnimations().filter(a => a.effect.target.id === 'rings').length, 0); }
+    stimmt('Kein Schnee hinter dem Text', !$('#schnee')); konfetti(40); await ms(60); soll('Konfetti liegt hinten', getComputedStyle($('#conf')).zIndex, '-1'); setzeLook('studio');
   },
   async finale_banane() {
     neueShow(3, { ev: .45, items: 0 }, 'normal'); G.teams.forEach((t, i) => t.p = [2000, 1000, 0][i]);

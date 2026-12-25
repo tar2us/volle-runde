@@ -1,0 +1,2 @@
+/* Handy im normalen Look */
+.l-studio{--sym:url(looks/studio-klein.webp);--symg:url(looks/studio-symbole.webp)}.fon.l-studio{background:var(--ink)}

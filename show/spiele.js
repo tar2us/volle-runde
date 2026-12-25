@@ -6,10 +6,10 @@ let schlussNach=false;const zaehl=(i,n)=>{if(schlussNach&&i>1)throw ABBR;wo(`${a
 let aktuell={n:''};
 // Bild zu einem Spiel aus dem Bogen des Looks. Minispiele nehmen ein Symbol
 const PICS={mi_stopp:'uhr',mi_reflex:'blitz',mi_wolke:'glanz',mi_sturm:'hand',mi_farbe:'palette',mi_ballon:'knaller',mi_takt:'note',mi_einundzwanzig:'karte',mi_merk:'hirn'};
-const lookJetzt=()=>heiss?'club':look,held=()=>HELD[lookJetzt()],heldBild=()=>`<svg viewBox="0 0 264 306" aria-hidden="true" data-held><image href="looks/${lookJetzt()}-maskottchen.webp" width="264" height="306"/></svg>`;
+const lookJetzt=()=>heiss?'club':look,held=()=>HELD[lookJetzt()],heldBild=()=>lookJetzt()==='studio'?heldLebt():`<svg viewBox="0 0 264 306" aria-hidden="true" data-held><image href="looks/${lookJetzt()}-maskottchen.webp" width="264" height="306"/></svg>`;
 // Ein Symbol gross, als Bild zum Skalieren
 const symB=y=>pic(y,y);
-const pic=(id,y=PICS[id])=>{const n=y?SYM[y]:SPB[id]??SPB.hoelle,[s,w,r]=y?[10,'symbole',SYR]:[7,'spiele',Math.ceil(Object.keys(SPB).length/7)];const x=n%s*120,z=(n/s|0)*120;/* Der Bogen enthält alle Bilder. Zugeschnitten wird am Bild selbst, denn viele Stellen setzen overflow:visible */return`<svg viewBox="${x} ${z} 120 120" aria-hidden="true" data-pic="${id}" ${y===id?'data-sym':''}><image href="looks/${lookJetzt()}-${w}.webp" width="${s*120}" height="${r*120}" style="clip-path:inset(${z}px ${s*120-x-120}px ${r*120-z-120}px ${x}px)"/></svg>`};
+const pic=(id,y=PICS[id])=>{if(!y&&lookJetzt()==='studio')return`<svg viewBox="0 0 120 120" aria-hidden="true" class="bild" data-pic="${id}">${BILD[id]||BILD.hoelle}</svg>`;const n=y?SYM[y]:SPB[id]??SPB.hoelle,[s,w,r]=y?[10,'symbole',SYR]:[7,'spiele',Math.ceil(Object.keys(SPB).length/7)];const x=n%s*120,z=(n/s|0)*120;/* Der Bogen enthält alle Bilder. Zugeschnitten wird am Bild selbst, denn viele Stellen setzen overflow:visible */return`<svg viewBox="${x} ${z} 120 120" aria-hidden="true" data-pic="${id}" ${y===id?'data-sym':''}><image href="looks/${lookJetzt()}-${w}.webp" width="${s*120}" height="${r*120}" style="clip-path:inset(${z}px ${s*120-x-120}px ${r*120-z-120}px ${x}px)"/></svg>`};
 
 /* 1 Bust! */
 // Liest 1'000, 1.000.000, 1 000, 2,5 und 2.5

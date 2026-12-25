@@ -1,6 +1,6 @@
 // Hintergründe der Looks: node kulissen.js [look …]. Ergebnis: show/looks/<look>-kulisse.webp
 // Alles aus Schwarz und Weiss mit Durchsicht, die Farbe kommt von --g. So passt eine Kulisse zu allen sechs Farbwelten. Nur Gold und Neon sind fest
-const path = require('path'), fs = require('fs'), schuss = require('./schuss'), { DEFS } = require('./material'), V = require('./variete'), { kreis, rr } = require('./formen');
+const path = require('path'), fs = require('fs'), schuss = require('./schuss'), { DEFS } = require('./material'), { kreis, rr } = require('./formen');
 const ZIEL = path.join(__dirname, '../../show/looks'), W = 1920, H = 1080, PI = Math.PI;
 const P = (d, f, x = '') => `<path d="${d}" fill="${f}" ${x}/>`, sw = a => `rgb(20 4 14/${a})`, ws = a => `rgb(255 250 235/${a})`;
 const huegel = (b, l) => { let d = `M-40 ${H + 40}`; for (let x = -40; x <= W + 40; x += 10) d += `L${x} ${hoehe(b, l, x).toFixed(1)}`; return d + `L${W + 40} ${H + 40}z`; };
@@ -13,7 +13,6 @@ const steinbock = (x, y, k) => `<path transform="translate(${x} ${y}) scale(${k}
 const FILTER = `<svg width="0" height="0" style="position:absolute"><defs><filter id="weich" x="-10%" y="-5%" width="120%" height="110%"><feGaussianBlur stdDeviation="7"/></filter><filter id="leucht" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="11"/></filter><radialGradient id="glut"><stop offset="0" stop-color="#ffdf8c" stop-opacity=".75"/><stop offset="1" stop-color="#ffb938" stop-opacity="0"/></radialGradient><linearGradient id="goldw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffeaa8"/><stop offset=".45" stop-color="#eeb23c"/><stop offset="1" stop-color="#b8741a"/></linearGradient><radialGradient id="kegel" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#fff6dc" stop-opacity=".5"/><stop offset="1" stop-color="#fff6dc" stop-opacity="0"/></radialGradient><linearGradient id="nachunten" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14040e" stop-opacity="0"/><stop offset="1" stop-color="#14040e" stop-opacity=".5"/></linearGradient></defs></svg>`;
 
 const KULISSE = {
-  abend: V.buehne, // steht in variete.js
   // Scherenschnitt: Sonne, Bergketten, Steinböcke, Tannen, oben eine Spitzenbordüre
   schnitt() {
     const A = [[40, 1, 1], [20, 3, 2]], B = [[34, 1, 4], [18, 2, 1]], C = [[26, 2, 2.4], [12, 3, .3]], D = [[14, 2, 1], [7, 5, 2]], g = 'filter="url(#papg)"';
@@ -57,15 +56,10 @@ function pixelhalle() {
 }
 (async () => {
   fs.mkdirSync(ZIEL, { recursive: true }); const w = process.argv.slice(2);
-  for (const m of w.length ? w : ['abend', 'schnitt', 'club', 'pixel']) {
-    const out = path.join(ZIEL, m + '-kulisse.webp'), a = [{ out, x: 0, y: 0, w: W, h: H, quality: m === 'pixel' ? 100 : m === 'abend' ? 72 : 78 }], kopf = `<!doctype html><meta charset="utf-8"><body style="margin:0;width:${W}px;height:${H}px">`;
+  for (const m of w.length ? w : ['schnitt', 'club', 'pixel']) {
+    const out = path.join(ZIEL, m + '-kulisse.webp'), a = [{ out, x: 0, y: 0, w: W, h: H, quality: m === 'pixel' ? 100 : 78 }], kopf = `<!doctype html><meta charset="utf-8"><body style="margin:0;width:${W}px;height:${H}px">`;
     if (m === 'pixel') await schuss(`${kopf}<canvas id="k" width="${W}" height="${H}"></canvas>`, a, `(${pixelhalle})()`);
-    if (m === 'abend') {
-      // Rahmen zum Dehnen und die Fasern des Filzes, ein nahtloses Muster
-      await schuss(`${kopf}<svg style="position:absolute;left:0;top:0" width="480" height="480">${V.rahmen('karte')}</svg><svg style="position:absolute;left:500px;top:0" width="480" height="480">${V.rahmen('tafel')}</svg><svg style="position:absolute;left:1000px;top:0" width="256" height="256"><filter id="f" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="2" seed="9" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 .05 0 0 0 0 .02 0 0 0 0 .02 0 4.4 0 0 -2.5"/><feComponentTransfer><feFuncA type="linear" slope=".2"/></feComponentTransfer></filter><rect width="256" height="256" filter="url(#f)"/></svg>`,
-        [{ out: path.join(ZIEL, 'abend-rahmen.webp'), x: 0, y: 0, w: 480, h: 480, quality: 90 }, { out: path.join(ZIEL, 'abend-tafel.webp'), x: 500, y: 0, w: 480, h: 480, quality: 90 }, { out: path.join(ZIEL, 'abend-korn.webp'), x: 1000, y: 0, w: 256, h: 256, quality: 70 }]);
-    }
-    if (m !== 'pixel') await schuss(`${kopf}${DEFS}${FILTER}${V.DEFS}<svg style="position:absolute;left:0;top:0" width="${W}" height="${H}">${KULISSE[m]()}</svg>`, a);
+    if (m !== 'pixel') await schuss(`${kopf}${DEFS}${FILTER}<svg style="position:absolute;left:0;top:0" width="${W}" height="${H}">${KULISSE[m]()}</svg>`, a);
   }
   process.exit(0);
 })().catch(e => { console.error(e); process.exit(1); });
