@@ -8,7 +8,7 @@ Quizshow für den Spieleabend. Der PC zeigt `show/index.html` am Fernseher, die 
 - Prüfen, nach jeder Änderung: `node tests/pruefe.js`, `node tests/fragen.js` (alle Fragen), `node tests/pakete.js` (Fragenpakete) und `node tests/spiele.js` (ist alles überall eingetragen?)
 - Durchspielen im echten Browser: `node tests/browser.js`, gezielt mit `--spiele tempo,pferde --handys 0,4 --look schnitt`. Tempo messen, vorher und nachher: `node tests/browser.js --tempo`. Kommt wirklich Ton heraus: `node tests/browser.js --ton`. Stimmen Regeln und Punkte: `node tests/browser.js --regeln`, einzelne mit `--regeln turbo,topliste`. Wer eine Regel ändert, ändert auch ihre Prüfung in `tests/regeln.js`
 - Rezepte zum Erweitern: `docs/ERWEITERN.md`. Innenleben: `docs/AUFBAU.md`. Vor neuen Spielen, Fragen, Items oder Ereignissen lesen
-- Fertiges Programm (PyInstaller): baut `.github/workflows/programm.yml` bei jedem Tag `v*`, geprüft mit `tests/programm.py`. Python bleibt für die Entwicklung.
+- Fertiges Programm (PyInstaller): baut `.github/workflows/programm.yml` bei jedem Tag `v*`, geprüft mit `tests/programm.py` (vorher testen: `python tests/programm.py server.py`). Python bleibt für die Entwicklung.
 - Mit virtuellen Handys durchspielen: siehe `tests/README.md`
 - Punkteverteilung nachrechnen: `node tests/balance.js [Teams]`. Wer Punkte im Spiel ändert, ändert sie auch dort. Der Vorsprung des besten Teams soll überall ähnlich gross sein (0.5 bis 1.5)
 - Alle Handyansichten auf einen Blick: `tests/ansichten.html`
