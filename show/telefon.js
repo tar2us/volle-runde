@@ -33,7 +33,7 @@ let tippt=null;// Angefangener Text, falls die Seite neu aufgebaut wird
 const ART={
  schau:f=>`<p class="gross">${esc(f.t)}</p>${f.s?`<p>${esc(f.s)}</p>`:''}${f.nb?kn(esc(f.nb),'data-nein','no'):''}${regeln(f.l)}`,
  // Einführung: ein einziger grosser Knopf
- knopf:f=>`<p class="gross">${esc(f.t)}</p>${f.s?`<p>${esc(f.s)}</p>`:''}${f.b?kn(esc(f.b),'data-knopf','p riese'):''}`,
+ knopf:f=>`<p class="${f.t.length>30?'q lang':'gross'}">${esc(f.t)}</p>${f.s?`<p>${esc(f.s)}</p>`:''}${f.b?kn(esc(f.b),'data-knopf','p riese'):''}`,
  dran:f=>`<p class="gross huepf">${esc(f.t)}</p>${f.s?`<p>${esc(f.s)}</p>`:''}${regeln(f.l)}`,
  // Laut antworten, dann selbst urteilen. Die Lösung sieht nur dieses Team
  laut:f=>f.s<2?`<p class="gross huepf">Sagt eure Antwort laut!</p><p>Erst danach antippen. Dann seht nur ihr die Lösung.</p>${kn('Gesagt, Lösung zeigen','data-la="gesagt"','p')}`:`<p>Die Lösung ist</p><div class="karte"><p class="wort">${esc(f.a)}</p></div><p>Habt ihr das gesagt?</p><div class="rh zwei">${kn('Richtig, '+esc(f.p),'data-la="ja"','ok')}${kn('Falsch','data-la="nein"','no')}</div><p class="klein">Falsch? Dann verratet nichts, die anderen raten weiter.</p>`,
@@ -41,7 +41,7 @@ const ART={
  ende:()=>'<p class="gross">Das wars!</p><p>Schaut auf den Fernseher.</p>',
  lobby:f=>`<p class="gross">Ihr seid dabei!</p><p>Gleich geht es los.</p>${f.setup?`<label>Teamname<input id="nam" maxlength="18" autocomplete="off" enterkeyhint="done" value="${esc(Z.teams.find(t=>t.f===Z.ich.f)?.n)}"></label>`:''}`,
  buzz:f=>`<button id="bz" ${f.aus?'class="aus"':''} aria-label="${f.spiel?'Drücken':'Buzzer'}"><span>${esc(f.l||(f.spiel?'Drücken':'Buzzer'))}</span></button><p id="bs">${esc(f.s)}</p>`,
- wahl:f=>`${fr(f)}<div class="opt ${f.l.every(x=>x.length<7)?'kurz':''}" style="--b:${[2,4].includes(f.l.length)?40:28}%">${f.l.map((o,i)=>`<button class="o" data-o="${i}" aria-pressed="false" ${f.zu?.[i]?'disabled':''}>${esc(o)}${tps}</button>`).join('')}</div>${f.best?kn('Einsatz steht','data-ab','p'):fix(f)}<p class="st"></p>`,
+ wahl:f=>`${fr(f)}<div class="opt ${f.l.every(x=>x.length<7)?f.l.some(x=>x.length>4)?'kurz wort':'kurz':''}" style="--b:${[2,4].includes(f.l.length)?40:28}%">${f.l.map((o,i)=>`<button class="o" data-o="${i}" aria-pressed="false" ${f.zu?.[i]?'disabled':''}>${esc(o)}${tps}</button>`).join('')}</div>${f.best?kn('Einsatz steht','data-ab','p'):fix(f)}<p class="st"></p>`,
  zahl:f=>`${fr(f)}<label>Eure Schätzung${f.e?` (${esc(f.e)})`:''}<input id="z" inputmode="decimal" autocomplete="off" enterkeyhint="done" maxlength="24"></label><p class="les">&nbsp;</p><div id="ideen"></div>${kn('Abschicken','data-ab','p')}<p class="st"></p>`,
  text:f=>`${fr(f)}${f.bild?'<canvas id="bi" width="1000" height="1000" role="img" aria-label="Zeichnung"></canvas>':''}<p class="hin">${esc(f.hin)}</p><label>Eure Antwort<input id="z" autocomplete="off" autocapitalize="sentences" enterkeyhint="done" maxlength="90"></label><div id="ideen"></div>${kn('Abschicken','data-ab','p')}<p class="st"></p>`,
  regler:f=>`<p class="q">${esc(f.q)}</p><p class="gross" id="rw">${num(f.v)}</p><input id="r" type="range" min="0" max="${f.max}" step="50" value="${f.v}" aria-label="Einsatz"><div class="reihe">${[['Nichts',0],['Hälfte',Math.round(f.max/100)*50],['Maximum',f.max]].map(([l,v])=>kn(l,`data-r="${v}"`,'kl')).join('')}</div>${kn('Einsatz steht','data-ab','p')}<p class="st"></p>`,

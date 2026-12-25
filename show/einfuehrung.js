@@ -18,7 +18,7 @@ const stationen=()=>STATIONEN.filter(s=>!s.an||s.an());
 let uebStand={jetzt:'',da:new Set()};
 const leiste=()=>`<ol class="eiw">${stationen().map(s=>`<li class="${s.id===uebStand.jetzt?'jetzt':uebStand.da.has(s.id)?'da':''}"><i>${s.i}</i><span>${s.n}</span></li>`).join('')}</ol>`;
 function heidi(text,html='',g='petrol'){
- buehne(`${leiste()}<div class="hei"><div class="heik">${HEIDI()}</div><div class="blase"><p>${text}</p></div></div>${html}`,g);
+ buehne(`${leiste()}<div class="hei ${html?'':'allein'}"><div class="heik">${HEIDI()}</div><div class="blase"><p>${text}</p></div></div>${html}`,g);
  S.auf();rede(text)}
 const rede=text=>Stimme.an&&Stimme.sag(text.replace(/<[^>]+>/g,''),true);
 // Nur die Sprechblase ändern, der Rest der Szene bleibt
@@ -37,16 +37,18 @@ function verstanden(kurz,{l='Weiter',s=28}={}){return P((res,off)=>{
  off(onKey((e,inp)=>{if(!inp&&e.key===' '&&!e.repeat){e.preventDefault();res()}}))})}
 const sag=(text,kurz,html,g)=>{heidi(text,html,g);return verstanden(kurz)};
 
-/* Eine leichte Frage an alle, mit dem echten Ablauf. Liefert pro Team die Antwort oder -1 */
-async function uebFrage(f,sek=20){
- add(`<div class="card klein"><p class="q">${esc(f.q)}</p></div>`);add(antw(f.o));
+// Eine leichte Frage an alle, mit dem echten Ablauf. neben: im Finale steht sie rechts neben der Treppe. Liefert die Teams, die richtig lagen
+async function uebFrage(f,sek=20,neben=false){
+ const ort=neben?'#kp2':'#stage';
+ add(`<div class="card klein"><p class="q">${esc(f.q)}</p></div>`,ort);
+ add(neben?`<div class="kopt">${f.o.map((o,j)=>`<div data-j="${j}"><b>${j+1}</b><span>${esc(o)}</span><em></em></div>`).join('')}</div>`:antw(f.o),ort);S.auf();
  const w=G.teams.map(()=>-1);if(H)H.richtig=f.c;Ton.musik('tempo');
  if(mitH()){
-  add(bereit());const k='ef'+nr();
+  add(bereit(),ort);const k='ef'+nr();
   await handyRunde({sek,richtig:f.c,feld:i=>({art:'abcd',k,q:f.q,l:f.o,v:w[i]}),an(i,m,fertig){if(fertig||m.t!=='abcd'||!f.o[m.v])return false;w[i]=m.v;return true}})}
  else(await alleWaehlen(f.o.map((_,j)=>String(j+1)),undefined,{sek})).forEach((j,i)=>w[i]=j??-1);
  if(H)H.richtig=null;Ton.musik(null);$('.bereit')?.remove();
- const D=$$('.ant.neu>div');w.forEach((j,i)=>D[j]&&$('em',D[j]).insertAdjacentHTML('beforeend',`<span class="pop" ${st(i)}>${av(i)}</span>`));
+ const D=$$(neben?'.kopt>div':'.ant.neu>div');w.forEach((j,i)=>D[j]&&$('em',D[j]).insertAdjacentHTML('beforeend',`<span class="pop" ${st(i)}>${av(i)}</span>`));
  S.wirbel(.8);await sleep(1000);D.forEach((d,j)=>d.classList.add(j===f.c?'ri':'fa'));
  const gut=G.teams.map((_,i)=>i).filter(i=>w[i]===f.c);gut.length?S.gut():S.mies();
  alle(i=>gut.includes(i)?punkte(i,100,{still:1}):w[i]>=0&&laune(i,'sad'));
@@ -81,7 +83,7 @@ async function stAntwort(){
  heidi('Los, eine ganz schwere Frage:');
  const gut=await uebFrage({q:'Was sagt eine Kuh?',o:['Miau','Muh','Kikeriki','Kein Kommentar'],c:1},25);
  S.muh();await sleep(700);
- blase(`${gut.length===G.teams.length?'Alle richtig! Ich bin gerührt.':gut.length?`${namen(gut)} ${gut.length>1?'kennen':'kennt'} sich aus.`:'Niemand? Muh. Das üben wir nochmals.'} Habt ihr das <b>3, 2, 1</b> gesehen? Sobald alle geantwortet haben, geht es von allein weiter.`);
+ blase(`${gut.length===G.teams.length?'Alle richtig! Ich bin gerührt.':gut.length?`Richtig: <b>${namen(gut)}</b>.`:'Niemand? Muh. Das üben wir nochmals.'} Habt ihr das <b>3, 2, 1</b> gesehen? Sobald alle geantwortet haben, geht es von allein weiter.`);
  await verstanden('Haben alle geantwortet, zählt es 3, 2, 1. Niemand muss etwas drücken.')}
 
 /* 3 Buzzern: Das schnellste Team antwortet absichtlich falsch. Nur so sieht man, was dann passiert */
@@ -93,15 +95,15 @@ async function stBuzz(){
  // Heidi kommentiert, was gerade passiert
  const iv=setInterval(()=>{
   const l=H?.laut,s=l?l.s+'-'+l.t:raus.size?'r'+raus.size:'';if(s===alt||!$('.blase'))return;alt=s;
-  if(l?.s===1){erst=erst??l.t;blase(raus.size?`${tn(l.t)} ist dran. Diesmal bitte <b>richtig</b>!`:`${tn(l.t)} war am schnellsten. Sagt jetzt laut etwas <b>Falsches</b>!`)}
+  if(l?.s===1){erst=erst??l.t;blase(raus.size?`Jetzt ${tn(l.t)}: Diesmal bitte <b>richtig</b>!`:`Am schnellsten: ${tn(l.t)}! Sagt jetzt laut etwas <b>Falsches</b>.`)}
   else if(l?.s===2)blase(`Die Lösung steht nur auf dem Handy von ${tn(l.t)}. <b>Verratet nichts</b>, und seid ehrlich: Richtig oder falsch?`);
-  else if(raus.size)blase(`Nur ${namen([...raus])} ${raus.size>1?'sind':'ist'} raus${opt('malus')?' und verliert die Hälfte':''}. <b>Die anderen dürfen weiterraten.</b>`)},120);
+  else if(raus.size)blase(`Raus: ${namen([...raus])}${opt('malus')?', und die halben Punkte sind weg':''}. <b>Alle anderen dürfen weiterraten.</b>`)},120);
  let s=null;
  const auf=()=>{if(da)return;da=true;$('#clock')?.remove();add('<div class="card reveal klein"><p class="ans">Gelb</p></div>')};
  try{s=await rateSchritt({sek:40,aufl:'Weiter',musik:'tempo',raus,wert:()=>100,ans:'Gelb',auf})}finally{clearInterval(iv)}
  auf();Ton.musik(null);
  const f=[...raus];
- blase(s?.t!==undefined?f.length?`Perfekt gespielt! ${namen(f)} lag falsch, und ${tn(s.t)} bekam trotzdem noch eine Chance. Eine Frage zu verbrennen, bringt also nichts.`:`${tn(s.t)}, das war ja <b>richtig</b>! Streber. Merkt euch: Falsch heisst, nur ihr seid raus, die anderen raten weiter.`
+ blase(s?.t!==undefined?f.length?`Perfekt gespielt! Zuerst falsch, und trotzdem gab es noch Punkte für ${tn(s.t)}. Anderen eine Frage zu verbrennen, <b>bringt also nichts</b>.`:`Hoppla, das war ja <b>richtig</b>! Streber. Merkt euch: Falsch heisst, nur ihr seid raus, die anderen raten weiter.`
   :s?.offen?`So geht es ohne Handy: Die Lösung steht am Fernseher, darum ist die Frage nach einem Fehler vorbei. Die anderen bekommen einen kleinen Trost.`:'Niemand wollte richtig antworten? Macht nichts, das Prinzip ist klar.');
  await verstanden(opt('malus')?'Falsch gebuzzert: Ihr verliert die Hälfte und seid für diese Frage raus.':'Falsch gebuzzert: Ihr seid für diese Frage raus.')}
 
@@ -113,11 +115,11 @@ async function stSpiele(){
   `<div class="sorten">${S4.map(([i,n,t,h],d)=>`<div style="--d:${d}"><i>${i}</i><b>${n}</b><span>${t}</span>${h?`<small>Heute: ${esc(h)}</small>`:''}</div>`).join('')}</div>`,'beere');
  // Zeichnen: Teams mit Handy zuerst, sonst mit der Maus am PC
  const mitHd=G.teams.map((_,i)=>i).filter(i=>hDa(i)),t=mix(mitHd.length?mitHd:G.teams.map((_,i)=>i))[0],wort=mix(['Haus','Sonne','Fisch','Velo','Katze','Baum'])[0];
- await sag(`Zwei davon testen wir. Zuerst <b>zeichnet ${tn(t)}</b>${hDa(t)?' am Handy':' hier am PC'}. Alle anderen buzzern, sobald sie es erkennen.`,'Ein Team zeichnet, alle anderen buzzern.','','pink');
+ await sag(`Zwei davon testen wir. Zuerst wird <b>gezeichnet</b>, und zwar von ${tn(t)}${hDa(t)?' am Handy':' hier am PC'}. Alle anderen buzzern, sobald sie es erkennen.`,'Ein Team zeichnet, alle anderen buzzern.','','pink');
  dran(t);if(!hDa(t))await wortZeigen(wort);
  const r=await malRunde(t,{w:wort,sek:45,tausch:0});
  if(r.sieg!==undefined)punkte(t,150,{still:1});await sleep(900);dran(-1);
- await sag(r.sieg!==undefined?`${tn(r.sieg)} erkennt ein <b>${esc(r.w)}</b>. Dafür gibt es Punkte, <b>auch für die Kunst</b>. Schön zeichnen lohnt sich also.`:`Das war ein <b>${esc(r.w)}</b>. Moderne Kunst, sage ich immer.`,'Erkennt jemand das Bild, bekommen beide Teams Punkte.','','pink');
+ await sag(r.sieg!==undefined?`«${esc(r.w)}», erkannt von ${tn(r.sieg)}! Dafür gibt es Punkte, <b>auch für die Kunst</b>. Schön zeichnen lohnt sich also.`:`Gesucht war «${esc(r.w)}». Moderne Kunst, sage ich immer.`,'Erkennt jemand das Bild, bekommen beide Teams Punkte.','','pink');
  await sag('Jetzt ein <b>Minispiel</b>. Pro Team spielt eine Person mit einem einzigen Knopf. Der Ballon wächst: <b>Drückt, bevor er platzt.</b> Wer zuletzt aussteigt, gewinnt.','Drückt, bevor der Ballon platzt. Wer zuletzt aussteigt, gewinnt.','','pink');
  await mini.ballon.f();await sleep(2400);
  await sag(G.teams.some((_,i)=>hDa(i))?'Gefällt euch ein Spiel nicht? Unter <b>«Menü»</b> am Handy stimmt ihr ab, ob es endet. Dort kann auch jemand <b>Game Master</b> werden und alles vom Sofa aus steuern.':'Gefällt euch ein Spiel nicht? Oben auf <b>«Spiel beenden»</b> klicken. Niemand muss leiden.','Unter «Menü»: ein Spiel beenden oder Game Master werden.')}
@@ -128,10 +130,10 @@ async function stJoker(){
  G.teams.forEach(t=>t.jk={2:1,3:0,5:0});
  const w=await jokerWahl(sp('tempo'),'tempo'),l=w.map((x,i)=>x?i:-1).filter(i=>i>=0);
  l.forEach(i=>jokR[i]={m:1,rest:JDECKEL[2]});hud();
- heidi(l.length?`${namen(l)} ${l.length>1?'setzen':'setzt'} <b>×2</b>! Oben am Punktestand seht ihr es. Mal schauen, ob es sich lohnt:`:'Niemand traut sich? Dann eben ohne. Die Frage kommt trotzdem:','','gelb');
+ heidi(l.length?`Joker gesetzt: <b>${namen(l)}</b>! Unten steht jetzt ×2. Ob sich das lohnt?`:'Niemand traut sich? Dann eben ohne. Die Frage kommt trotzdem:','','gelb');
  const gut=await uebFrage({q:'Wie viele Beine haben drei Kühe?',o:['Drei','Zehn','Zwölf','Kommt auf die Kuh an'],c:2}),gl=l.filter(i=>gut.includes(i));
  jokR={};G.teams.forEach(t=>t.jk={2:0,3:0,5:0});
- blase(gl.length?`${namen(gl)} ${gl.length>1?'bekommen':'bekommt'} <b>200 statt 100</b> Punkte. Ein Joker bringt höchstens ${num(JDECKEL[2])} extra, danach ist er ausgereizt.`:'Zwölf wären es. Setzt den Joker dort, wo ihr stark seid. Ist er weg, ist er weg.');
+ blase(gl.length?`Mit Joker gab es <b>200 statt 100</b> Punkte: ${namen(gl)}. Ein Joker bringt höchstens ${num(JDECKEL[2])} extra, danach ist er ausgereizt.`:'Zwölf wären es. Setzt den Joker dort, wo ihr stark seid. Ist er weg, ist er weg.');
  await sleep(400);hud();await verstanden('Setzt Joker bei Spielen, in denen ihr stark seid.')}
 
 /* 6 Items: Alle tippen denselben Satz ab und stören dabei die anderen */
@@ -168,21 +170,21 @@ async function stFinale(){
  await verstanden('Im Finale steigt ihr eine Treppe hoch zur Krone.');
  szene('Vor jeder Frage riskiert ihr <b>eine, zwei oder drei Stufen</b>. Stimmt die Antwort, steigt ihr. Sonst kostet es:',`<div class="risk"><div><b>1</b>Stufe<small>falsch: stehen bleiben</small></div><div><b>2</b>Stufen<small>falsch: 1 zurück</small></div><div><b>3</b>Stufen<small>falsch: 3 zurück</small></div></div>`);
  await verstanden('Eine Stufe ist sicher. Drei Stufen falsch kosten drei.');
- szene(`Achtung, auf Stufe 3 und 4 liegen <b>Bananen</b>. Wer darauf landet, rutscht zwei Stufen runter. <b>Drüberspringen geht.</b> Wie viel riskiert ihr?${mitH()?'':''}`);
+ szene(`Achtung, auf Stufe 3 und 4 liegen <b>Bananen</b>. Wer darauf landet, rutscht zwei Stufen runter. <b>Drüberspringen geht.</b> Wie viel riskiert ihr?`);
  if(mitH()){const k='efi'+nr(),w=G.teams.map(()=>-1);$('#kp2').insertAdjacentHTML('beforeend',bereit());
   await handyRunde({sek:30,l:'Einsätze stehen',feld:i=>({art:'liste',k,q:'Wie viele Stufen riskiert ihr?',l:[1,2,3].map(z=>({t:z>1?z+' Stufen':'1 Stufe',s:`richtig: Stufe ${2+z}${feld[2+z]?' 🍌':''}, falsch: ${KVERL[z-1]?'Stufe '+Math.max(0,2-KVERL[z-1]):'stehen bleiben'}`})),v:w[i]}),an(i,m,f){if(f||m.t!=='liste'||![0,1,2].includes(m.v))return false;w[i]=m.v;e[i]=m.v+1;return true}})}
  else(await alleWaehlen(['1','2','3'],'Einsätze stehen',{sek:25})).forEach((z,i)=>{if(z!==null)e[i]=z+1});
- $$('.kf').forEach(f=>f.insertAdjacentHTML('beforeend',`<u class="ein">${e[+f.dataset.i]}</u>`));S.jetons();
+ $$('.kf').forEach(f=>f.insertAdjacentHTML('beforeend',`<u class="ein">${e[+f.dataset.i]}</u>`));S.jetons();$('#kp2 .bereit')?.remove();
  blase('Die Einsätze stehen. Jetzt noch richtig antworten:');
- const gut=await uebFrage({q:'Was wollt ihr heute gewinnen?',o:['Die Krone','Einen Staubsauger','Eine Kuh','Nichts, danke'],c:0});
- $$('#stage>.card,#stage>.ant').forEach(x=>x.classList.add('fertigf'));
+ const gut=await uebFrage({q:'Was wollt ihr heute gewinnen?',o:['Die Krone','Einen Staubsauger','Eine Kuh','Nichts, danke'],c:0},20,true);
+ await sleep(1100);$$('#kp2>.card,#kp2>.kopt').forEach(x=>x.remove());blase('Jetzt wird geklettert!');
  const rutsch=[];
  for(const i of G.teams.map((_,i)=>i)){
   if(!gut.includes(i)){if(KVERL[e[i]-1])await TR.gehe(i,-KVERL[e[i]-1]);continue}
   await TR.gehe(i,e[i]);await sleep(200);
-  if(feld[pos[i]]){rutsch.push(i);S.auf();toast(`${G.teams[i].n} rutscht auf der Banane aus!`);await sleep(900);$$('.treppe>i')[pos[i]].querySelector('u')?.remove();delete feld[pos[i]];await TR.gehe(i,-2)}}
+  if(feld[pos[i]]){rutsch.push(i);S.auf();toast(`Ausgerutscht: ${G.teams[i].n}!`);await sleep(900);$$('.treppe>i')[pos[i]].querySelector('u')?.remove();delete feld[pos[i]];await TR.gehe(i,-2)}}
  const drueber=gut.filter(i=>e[i]===3);await sleep(500);
- blase(drueber.length?`${namen(drueber)} ${drueber.length>1?'springen':'springt'} über beide Bananen. <b>Genau so geht das!</b>${opt('hilfe')?' Übrigens: Das hinterste Team legt vor jeder Runde eine neue.':''}`:`${rutsch.length?'Autsch! ':''}Mit <b>drei Stufen</b> wärt ihr über beide Bananen gesprungen. Schaut also immer, wo ihr landet.${opt('hilfe')?' Das hinterste Team legt vor jeder Runde eine neue.':''}`);
+ blase(drueber.length?`Über beide Bananen gesprungen: ${namen(drueber)}. <b>Genau so geht das!</b>${opt('hilfe')?' Übrigens: Das hinterste Team legt vor jeder Runde eine neue Banane.':''}`:`${rutsch.length?'Autsch! ':''}Mit <b>drei Stufen</b> wärt ihr über beide Bananen gesprungen. Schaut also immer, wo ihr landet.${opt('hilfe')?' Das hinterste Team legt vor jeder Runde eine neue Banane.':''}`);
  await verstanden('Schaut vor dem Einsatz, wo ihr landet.');
  const s=(drueber.length?mix(drueber):[...pos.keys()].sort((a,b)=>pos[b]-pos[a]))[0];
  szene(`Wer oben ankommt, bekommt die <b>Kronenfrage</b>. Richtig, und der Abend gehört euch! So wie ${tn(s)} jetzt, rein zu Übungszwecken.`);
@@ -213,6 +215,7 @@ async function uebSchluss(){
  try{return await wahl([{v:'zur',l:'Zur Einrichtung'},{v:'uebersicht',l:'Etwas nochmals üben'},{v:'show',l:'Show starten',c:'p',k:' '}])}finally{if(H){H.spiel=null;H.neu()}}}
 async function einfuehrung(){
  store.set('einf',1);uebung=true;uebEnde=false;uebStand={jetzt:'',da:new Set()};neuMalen=null;G.phase='show';G.teams.forEach(t=>{t.p=500;t.s={}});uebRaeumen();spielM=modus;imSpiel=true;
+ const knopfAlt=$('#bSkip').innerHTML;$('#bSkip').textContent='Überspringen';
  aktuell={n:'Einführung',r:['Heidi erklärt, danach macht ihr es selbst.','Nichts davon zählt für die Show.']};let w='';
  try{for(;;){
   if(w!=='show')w=await uebersicht();
@@ -224,6 +227,6 @@ async function einfuehrung(){
    uebStand.da.add(s.id);uebRaeumen();if(uebEnde)break}
   if(!uebEnde&&l.length>1){$('#bSkip').hidden=true;const x=await uebSchluss();if(x!=='uebersicht')w=x;if(w==='zur')break}}}
  catch(e){if(e!==ABBR)console.error(e);w='zur'}
- uebRaeumen();uebung=imSpiel=false;spielM=null;$('#bSkip').hidden=true;$('#hud').hidden=true;
+ uebRaeumen();uebung=imSpiel=false;spielM=null;$('#bSkip').innerHTML=knopfAlt;$('#bSkip').hidden=true;$('#hud').hidden=true;
  if(w==='show')return neueShow();
  setupTab=0;einrichten()}

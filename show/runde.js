@@ -64,7 +64,7 @@ async function rateSchritt({sek,tick,aufl,wert,ans,raus,auf,fort,still,musik,mal
    if(da&&!letzte)G.teams.forEach((_,j)=>j!==b.t&&punkte(j,50,{still:1,ohneJ:1}))}
   if(da)return{offen:true};
   if(raus.size>=T)return null;
-  toast(`${G.teams[b.t].n} liegt falsch. Die anderen dürfen weiterraten.`);rest=Math.max(b.rest,8);fort?.()}
+  if(!uebung)toast(`${G.teams[b.t].n} liegt falsch. Die anderen dürfen weiterraten.`);rest=Math.max(b.rest,8);fort?.()}
  return null}
 
 // Eine ganze Buzzerfrage mit Auflösung. Liefert {t, w} oder null
