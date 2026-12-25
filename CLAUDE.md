@@ -40,6 +40,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | `spiele.js`, `neu.js`, `gleichzeitig.js`, `neu2.js`, `arena.js`, `stoerung.js` | die Spiele |
 | `gaming.js`, `heiss.js`, `modus.js` | Gamingwelt mit Boss und Lootbox, 18+, Umschalten von Look und 18+ |
 | `symbole.js`, `plaetze.js`, `looks.css`, `looks/` | Looks, Symbole (`sy()`), Maskottchen. Gezeichnet in `werkzeuge/zeichnen` |
+| `schrift.css`, `schriften/` | Schriften, je Look eine für Titel und eine für Lesetext |
 | `arenabild.js` | Ebenen und Sprites der Arena |
 | `vorgaben.js` | Einstellungen, Items und Ereignisse als Daten, auch vom Handy gelesen |
 | `optionen.js`, `chaos.js`, `krone.js` | Einrichtung, Items und Ereignisse, Finale |
