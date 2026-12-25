@@ -97,8 +97,6 @@ body:not(.l-studio) #rings{background:var(--kul) center bottom/cover no-repeat,r
 .l-pixel :is(.intro,.klist,.hub) :is(li,p) b,.l-pixel .klist b{color:var(--gelb)}
 
 
- --elf:linear-gradient(#fffaee,#fbe8c5);--lack:linear-gradient(#d42c41,#b3192c 58%,#97122a);--gelack:linear-gradient(#ffdf86,#f2b73c 52%,#dd9728);
- --rk:0 0 0 1.5px #d8962a,0 0 0 3.5px var(--ink),0 6px 0 2px #1d060c,0 12px 18px rgb(16 2 7/.32)}
 
 
 
@@ -113,3 +111,6 @@ body:not(.l-studio) #rings{background:var(--kul) center bottom/cover no-repeat,r
 .fon.l-pixel :is(button,input,.b,.o,.karte,.gmk,.rkarte,.rkl,.zz button,.tps u,#stopp button,#mc .b){border-radius:0!important}.l-pixel :is(.jk,.kb,.tm,.ic,.lnk,.pinf,.evi,.rhe li){border-radius:0}
 /* Die Menüzeile und die Hinweise unten liegen in jedem Look auf dunklem Vorhang oder Wald, darum immer hell */
 .l-schnitt #top{color:#fff6e3;text-shadow:0 1px 2px #2b0f2e,0 0 4px #2b0f2e}.l-schnitt.g-gelb .wieb{color:#fff6e3;background:rgb(43 15 46/.78);border-radius:8px;padding:.35em .9em}.l-club #top{color:#fff0ec;text-shadow:0 1px 2px #16020a,0 0 4px #16020a}
+.fon.l-schnitt .b.tw{background:var(--c);color:var(--ci)}
+/* Kopfstand und Schrumpfstrahl: Der gezeichnete Knopf ist so klein wie die Fläche, die zählt */
+.fon:is(.fx-kopf,.fx-schrumpf) #bz::before{width:100%}.fon:is(.fx-kopf,.fx-schrumpf) #bz::after{width:80%}.fon.fx-kopf #bz{position:absolute;font-size:22px}.fon.fx-schrumpf #bz{font-size:15px}
