@@ -11,7 +11,7 @@ Buzzern und Tempo:
 - Falsch gebuzzert: Nur dieses Team ist raus und verliert die Hälfte. Die anderen raten mit der Restzeit weiter. Die Lösung steht darum nur auf dem Handy des Teams, das gebuzzert hat, und es urteilt selbst
 - Zeichnungen und Bilder stehen still, während jemand antwortet
 - Haben alle geantwortet, zählt die Show 3, 2, 1 und löst auf. Das gilt auch, wenn Teams am PC spielen
-- Tempoquiz mit fünf bis sieben Sekunden, je nach Länge der Antworten. «Echt oder erfunden?» und der Bosskampf haben eine Uhr
+- Tempoquiz mit fünf bis sieben Sekunden, je nach Länge der Antworten. Jede Eingabe hat jetzt eine Uhr, auch am PC. Niemand kann mehr alle aufhalten
 - Mit mehreren Handys pro Team kann reihum immer nur eines buzzern, abschaltbar
 
 Spiele:

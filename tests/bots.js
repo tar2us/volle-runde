@@ -6,7 +6,7 @@ window.bots=(n,opt={})=>{const pro=opt.pro||1;BOT.ws.forEach(w=>{w.zu=1;w.close(
  const iv=setInterval(()=>{if(w.readyState>1){clearInterval(iv);return}if(!z||!z.feld||!BOT.an||performance.now()<(w.eis||0))return;const f=z.feld,k=f.k,key=f.art+(k||'');const j=performance.now();if(z.tasche&&!BOT.ohneItems&&Math.random()<.004*speed){const u=z.tasche.filter(x=>!x.g);if(u.length){const x=u[R(u.length)];BOT.item=BOT.item||{};BOT.item[x.k]=(BOT.item[x.k]||0)+1;send({t:'item',id:x.k,z:x.z?x.z[R(x.z.length)]:undefined})}}if(j<naechst)return;
   if(f.art==='buzz'){if(f.aus)return;const p=f.spiel?.55:.012;if(Math.random()<p)send({t:'b'});return}
   if(f.art==='simon'){naechst=j+150/speed;const richtig=Math.random()<.93;send({t:'simon',k,v:window.FOLGE&&richtig?FOLGE[f.n]:R(4)});return}
-  if(f.viele&&f.art!=='verteil'){const da=f.v>=0&&f.art!=='wette';if(da||(f.art==='wette'&&f.v>=0))return;naechst=j+(200+R(700))/speed;const du=f.tipps.find(t=>t.du),an=f.tipps.filter(t=>!t.du);BOT.tipp=(BOT.tipp||0)+1;if(!du){const o=f.l.map((x,q)=>x.z?-1:q).filter(q=>q>=0);send({t:'tipp',k,v:o[R(o.length)]})}else if(an.length&&Math.random()<.5)send({t:'tipp',k,v:an[R(an.length)].v});else if(Math.random()<.15){BOT.fix=(BOT.fix||0)+1;send({t:'fix',k})}return}
+  if(f.viele&&f.art!=='verteil'){const da=f.v>=0&&f.art!=='wette';if(da||(f.art==='wette'&&f.v>=0))return;naechst=j+(200+R(700))/speed;const du=f.tipps.find(t=>t.du),an=f.tipps.filter(t=>!t.du);BOT.tipp=(BOT.tipp||0)+1;if(!du){const o=f.l.map((x,q)=>x.z||f.zu?.[q]?-1:q).filter(q=>q>=0);send({t:'tipp',k,v:o[R(o.length)]})}else if(an.length&&Math.random()<.5)send({t:'tipp',k,v:an[R(an.length)].v});else if(Math.random()<.15){BOT.fix=(BOT.fix||0)+1;send({t:'fix',k})}return}
   if(f.nb&&Math.random()<.03){BOT.nein=(BOT.nein||0)+1;send({t:'nein'});return}
   if(getan===key&&f.art!=='malen'){if(f.art==='text'&&/Wahrheit|steht schon/.test(f.hin||'')){}else return}
   naechst=j+(300+R(1200))/speed;
@@ -19,7 +19,7 @@ window.bots=(n,opt={})=>{const pro=opt.pro||1;BOT.ws.forEach(w=>{w.zu=1;w.close(
    case'text':send({t:'text',k,v:['Quatsch mit Sosse','Ein Dachs auf dem Velo','Schoggi','Zürich','Hund','42','Banane','Rot','Goethe','Angela Merkel'][R(10)]+(R(2)?'':' '+R(99)),ab:1});getan=key;break;
    case'zahl':send({t:'zahl',k,v:String(10**R(5)+R(50)),ab:1});getan=key;break;
    case'regler':send({t:'regler',k,v:R(f.max/50)*50,ab:1});getan=key;break;
-   case'wahl':send({t:'wahl',k,v:R(f.l.length),ab:1});getan=key;break;
+   case'wahl':{const o=f.l.map((_,q)=>f.zu?.[q]?-1:q).filter(q=>q>=0);send({t:'wahl',k,v:o[R(o.length)],ab:1})}getan=key;break;
    case'zaehl':send({t:'zaehl',k,d:1});send({t:'zaehl',k,ab:1});getan=key;break;
    case'sort':send({t:'sort',k,l:f.l.map(x=>x.x).sort(()=>Math.random()-.5),ab:1});getan=key;break;
    case'wand':{const l=f.c.flatMap(c=>c.l.filter(x=>!x.z));if(l.length)send({t:'feld',k,f:l[R(l.length)].f});break}
