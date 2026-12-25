@@ -123,5 +123,5 @@ $('#bFull').onclick=async()=>{try{document.fullscreenElement?await document.exit
 addEventListener('pointerdown',()=>Ton.init(),{once:true});
 // Nach einem Tastendruck soll die Leertaste nicht den zuletzt geklickten Knopf auslösen
 addEventListener('click',e=>{const b=e.target.closest('button');if(b&&e.detail>0&&!b.closest('#over'))b.blur()});
-const los=d=>{if(d&&d.teams?.length&&d.phase==='show'){G=d;save()}start()};
+const los=d=>{if(d&&d.teams?.length&&d.phase==='show'){G=d;save()}kleid();start()};
 window.claude?.hot?.snapshot?.(()=>G);window.claude?.hot?.ready?window.claude.hot.ready(los):los(window.claude?.hot?.data);

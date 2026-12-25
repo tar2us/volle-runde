@@ -50,7 +50,7 @@ const KULISSE = {
     s += Array.from({ length: 6 }, (_, i) => P(`M${i * 320 - 10} -30H${i * 320 + 330}V6Q${i * 320 + 160} 150 ${i * 320 - 10} 6z`, sw(.5), 'filter="url(#weich)"') + `<path d="M${i * 320} 4Q${i * 320 + 160} 140 ${i * 320 + 320} 4" stroke="url(#goldw)" stroke-width="6" fill="none"/>`).join('');
     const HZ = 'M60 104S10 72 10 40q0-24 24-26 17 0 26 17 9-17 26-17 24 2 24 26 0 32-50 64z', LP = 'M4 56Q34 22 60 40Q86 22 116 56Q90 98 60 98T4 56zM12 58Q42 50 60 60Q78 50 108 58';
     const neon = (d, x, y, k, f, dr = 0) => `<g transform="translate(${x} ${y}) rotate(${dr}) scale(${k})" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${d}" stroke="${f}" stroke-width="13" opacity=".75" filter="url(#leucht)"/><path d="${d}" stroke="${f}" stroke-width="6"/><path d="${d}" stroke="#fff3f0" stroke-width="2.4"/></g>`;
-    s += neon(HZ, 96, 250, 1.7, '#ff2f62', -9) + neon(LP, 1580, 220, 2, '#ff2f62', 8) + neon(HZ, 1650, 640, 1, '#ffb347', 12) + neon(HZ, 150, 640, .8, '#ffb347', -14);
+    s += `<g opacity=".62">${neon(HZ, 24, 330, 1.4, '#ff2f62', -9) + neon(LP, 1700, 640, 1.5, '#ff2f62', 8) + neon(HZ, 1770, 250, .9, '#ffb347', 12) + neon(HZ, 60, 700, .8, '#ffb347', -14)}</g>`;
     s += P('M-20 1016Q960 960 1940 1016V1100H-20z', sw(.6)) + `<path d="M-20 1016Q960 960 1940 1016" stroke="url(#goldw)" stroke-width="10" fill="none"/>`;
     return s;
   }
@@ -62,9 +62,9 @@ function pixelhalle() {
   for (let i = 0; i < 90; i++) R(`rgb(255 255 255/${.18 + r() * .5})`, r() * 320, r() * 110, 1, 1);
   for (let i = 0; i < 7; i++) { const a = r() * 310, b = r() * 80; R('rgb(255 255 255/.55)', a, b, 1, 3); R('rgb(255 255 255/.55)', a - 1, b + 1, 3, 1); }
   // Sonne mit Streifen
-  for (let y = 0; y < 60; y++) { if (y > 26 && y % 7 < (y - 22) / 9) continue; const w = Math.sqrt(900 - (y - 30) ** 2); R(y < 26 ? 'rgb(255 210 63/.55)' : 'rgb(255 122 176/.55)', 250 - w, 62 + y, 2 * w, 1); }
+  for (let y = 0; y < 60; y++) { if (y > 26 && y % 7 < (y - 22) / 9) continue; const w = Math.sqrt(900 - (y - 30) ** 2); R(y < 26 ? 'rgb(255 210 63/.78)' : 'rgb(255 122 176/.72)', 250 - w, 62 + y, 2 * w, 1); }
   // Zwei Reihen Hochhäuser, hinten heller
-  for (const [a, h0, h1, y0] of [[.2, 20, 52, 132], [.42, 12, 40, 140]]) for (let q = -4; q < 320;) { const w = 9 + r() * 16 | 0, h = h0 + r() * (h1 - h0) | 0; R(`rgb(5 5 30/${a})`, q, y0 - h, w, h + 10); if (r() > .6) R(`rgb(5 5 30/${a})`, q + w / 2, y0 - h - 7, 1, 7); for (let b = y0 - h + 3; b < y0 - 2; b += 4) for (let e = q + 2; e < q + w - 2; e += 3) if (r() > .62) R(r() > .5 ? 'rgb(182 255 46/.6)' : 'rgb(54 224 255/.55)', e, b, 1, 2); q += w + 1 + r() * 3; }
+  for (const [a, h0, h1, y0] of [[.2, 20, 52, 132], [.42, 12, 40, 140]]) for (let q = -4; q < 320;) { const w = 9 + r() * 16 | 0, h = h0 + r() * (h1 - h0) | 0; R(`rgb(5 5 30/${a})`, q, y0 - h, w, h + 10); if (r() > .6) R(`rgb(5 5 30/${a})`, q + w / 2, y0 - h - 7, 1, 7); for (let b = y0 - h + 3; b < y0 - 2; b += 4) for (let e = q + 2; e < q + w - 2; e += 3) if (r() > .62) R(r() > .5 ? 'rgb(182 255 46/.36)' : 'rgb(54 224 255/.34)', e, b, 1, 2); q += w + 1 + r() * 3; }
   // Boden als Gitter mit Fluchtpunkt
   R('rgb(5 5 30/.62)', 0, 140, 320, 40); R('rgb(227 18 95/.95)', 0, 140, 320, 1); for (let y = 143, d = 3; y < 180; y += d, d += 2) R('rgb(227 18 95/.6)', 0, y, 320, 1);
   p.fillStyle = 'rgb(227 18 95/.5)'; for (let i = -16; i <= 16; i++) for (let y = 141; y < 180; y++) p.fillRect(Math.round(160 + i * (6 + (y - 140) * .95)), y, 1, 1);
