@@ -130,7 +130,7 @@ ANDERES AUSSEHEN
 
 ES RUCKELT?
 - Die Show merkt meist selbst, wenn der PC nicht nachkommt, und hält dann
-  Hintergrund und Schnee still.
+  Hintergrund still.
 - Von Hand: «Neue Show», «Stimmung», «Alles einzeln einstellen», «Bild und
   Ton»: Dort die Effekte auf «Sparsam» stellen. Das geht auch in der Regie am
   Handy und gilt für diesen PC, bis ihr es wieder ändert.
@@ -191,4 +191,5 @@ GUT ZU WISSEN
 
 Die Fotos stammen von Wikimedia Commons, siehe Bildnachweis.txt.
 Enthaltene freie Software: qrcode-generator (Kazuhiko Arase, MIT),
-NoSleep.js (Rich Tibbett, MIT). Schriften unter der SIL Open Font License.
+NoSleep.js (Rich Tibbett, MIT). Schriften unter der SIL Open Font License:
+Bagel Fat One, Figtree, Abril Fatface, Jersey 10, Besley, Londrina Solid, Josefin Sans.

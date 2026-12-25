@@ -24,7 +24,8 @@ Quizshow für den Spieleabend. Der PC zeigt `show/index.html` am Fernseher, die 
 - **Mehrere Handys pro Team:** Das Team gibt eine gemeinsame Antwort ab und sieht vorher die Tipps der anderen.
 - **18+ bleibt getrennt:** Solche Inhalte nur in `daten18.js` und `heiss.js`.
 - **Keine Emojis in der Oberfläche:** Symbole sind selbst gezeichnet und kommen mit `sy('name')`, siehe «Looks und 18+» in `docs/AUFBAU.md`. Nur in Rätseln über Emojis sind sie erlaubt.
-- **Look und Inhalt bleiben getrennt:** Ein Look ändert nie Regeln, Punkte oder Fragen, und jede Szene muss in allen vier Looks lesbar sein.
+- **Look und Inhalt bleiben getrennt:** Ein Look ändert nie Regeln, Punkte oder Fragen, und jede Szene muss in allen vier Looks lesbar sein. Hinter Text bewegt sich nichts Helles. Schriften nur über `var(--f)` (Titel) und `var(--l)` (Lesetext), nie fest.
+- **Kein Hochglanz in der Abendshow:** flache Farben, Tintenstrich, Körnung. Keine Verläufe, kein Leuchten, keine weissen Sticker-Ränder.
 - **Runden knackig halten**, und jedes Spiel muss sich vorzeitig beenden lassen.
 
 ## Aufbau von `show/`

@@ -7,7 +7,7 @@ import base64, hashlib, json, os, queue, socket, struct, sys, threading, urllib.
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 ORDNER = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'show')
-TYP = {'.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.webp': 'image/webp'}
+TYP = {'.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.webp': 'image/webp', '.woff2': 'font/woff2'}
 MAXI = 200_000          # grösste erlaubte Nachricht in Bytes
 STILLE = 14             # Sekunden ohne Lebenszeichen, dann gilt ein Gerät als weg
 sperre = threading.RLock()
@@ -129,7 +129,7 @@ class Anfrage(BaseHTTPRequestHandler):
 
     def antwort(self, status, typ, d):
         marke = None
-        if typ == 'image/webp' and status == 200:   # Bilder darf der Browser behalten, er fragt nur nach, ob sie noch stimmen
+        if typ in ('image/webp', 'font/woff2') and status == 200:   # Bilder darf der Browser behalten, er fragt nur nach, ob sie noch stimmen
             marke = '"' + hashlib.sha1(d).hexdigest()[:16] + '"'
             if self.headers.get('If-None-Match') == marke:
                 status, d = 304, b''
@@ -154,7 +154,7 @@ class Anfrage(BaseHTTPRequestHandler):
         # Fotos, Looks und Fragenpakete liegen in je einem eigenen Ordner, tiefer geht es nicht
         ordner, _, rest = name.partition('/')
         voll = os.path.join(ORDNER, name)
-        if rest and {'bilder': '.webp', 'looks': '.webp', 'fragen': '.js'}.get(ordner) == endung:
+        if rest and {'bilder': '.webp', 'looks': '.webp', 'fragen': '.js', 'schriften': '.woff2'}.get(ordner) == endung:
             voll, name = os.path.join(ORDNER, ordner, rest), rest
         if '/' in name or '\\' in name or ':' in name or endung not in TYP or not os.path.isfile(voll):
             return self.antwort(404, 'text/plain; charset=utf-8', b'Nicht gefunden')

@@ -28,4 +28,4 @@ Mit [Claude Code](https://claude.com/claude-code) geht es am einfachsten: Reposi
 
 - Fotos von Wikimedia Commons, Urheber und Lizenzen in [Bildnachweis.txt](Bildnachweis.txt)
 - Logos aus Simple Icons (CC0). Die Marken gehören ihren Inhabern.
-- qrcode-generator (Kazuhiko Arase, MIT), NoSleep.js (Rich Tibbett, MIT), Schriften unter der SIL Open Font License
+- qrcode-generator (Kazuhiko Arase, MIT), NoSleep.js (Rich Tibbett, MIT), Schriften unter der SIL Open Font License (Bagel Fat One, Figtree, Abril Fatface, Jersey 10, Besley, Londrina Solid, Josefin Sans)

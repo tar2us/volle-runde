@@ -8,10 +8,12 @@ Die Show hat ein neues Gesicht. Kein Symbol ist mehr ein Emoji, und das Aussehen
 
 Looks:
 
-- Drei Looks zur Wahl: Abendshow (Samt, Gold und Spieltisch), Pixel (Arcade-Halle) und Scherenschnitt (Papier, Berge und Abendrot). Umschalten geht oben am Fernseher, in der Einrichtung unter «Stimmung» oder am Handy des Game Masters, auch mitten im Spiel. Punkte, Spiele und Fragen bleiben
+- Drei Looks zur Wahl: Abendshow (Varieté-Bühne, matt gedruckt wie alte Spielkarten), Pixel (Arcade-Halle) und Scherenschnitt (Papier, Berge und Abendrot). Umschalten geht oben am Fernseher, in der Einrichtung unter «Stimmung» oder am Handy des Game Masters, auch mitten im Spiel. Punkte, Spiele und Fragen bleiben
 - 18+ hat seinen eigenen Look, den Nachtclub
 - Jeder Look bringt Kulisse, Rad, Karten, Knöpfe, Schrift, Handyansicht und einen runden Buzzer mit
-- 97 Symbole und 45 Spielbilder sind selbst gezeichnet und in jedem Look aus einem anderen Material: Emaille, Papier, Pixel oder Gold
+- 97 Symbole und 45 Spielbilder sind selbst gezeichnet und in jedem Look aus einem anderen Material: Farbdruck, Papier, Pixel oder Gold
+- Jeder Look hat seine eigene Schrift, auch für Fragen und kleine Texte: Besley, Pixelschrift, Londrina Solid oder Josefin Sans. Die Teamfarben passen sich dem Ton an
+- Hinter dem Text bewegt sich nichts mehr: Lichtkegel und Schnee sind weg, Konfetti fliegt hinter Namen und Karten durch
 - Jeder Look hat sein eigenes Maskottchen: Baron Jeton, Captain Combo, Meister Reineke und bei 18+ Luzi Fair. Es führt durch die Einführung, taucht als Überraschung auf und ist als Reaktion auf dem Handy dabei
 
 Spiele:

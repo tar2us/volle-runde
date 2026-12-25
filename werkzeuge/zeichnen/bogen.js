@@ -8,6 +8,7 @@ const SP = 10, Z = 160, namen = Object.keys(S), reihen = Math.ceil(namen.length 
 const SPB = 7, ZB = 240;
 // Die Spielbilder sind in den Farben der Abendshow gezeichnet, andere Looks tauschen sie aus
 const TAUSCH = {
+  abend: { '#e4264f': '#cf3f31', '#ffc93c': '#ecb23f', '#fff7ea': '#fbf0d8', '#2b0f1e': '#3a1a20', '#0b5c63': '#336e66', '#ff9fb8': '#eda391', '#35b36b': '#4b8d56', '#1c8a4e': '#3f7a4a', '#f4772e': '#e27a38', '#ff9440': '#e89150', '#8d3fc4': '#835a94' },
   pixel: { '#e4264f': '#e3125f', '#ffc93c': '#ffd23f', '#fff7ea': '#eef0ff', '#2b0f1e': '#0b0b22', '#0b5c63': '#2230d6', '#ff9fb8': '#ff7ab0', '#35b36b': '#5fae00', '#1c8a4e': '#5fae00', '#f4772e': '#ff8a1f', '#ff9440': '#ff8a1f', '#8d3fc4': '#8a4dff' },
   schnitt: { '#e4264f': '#d23c47', '#ffc93c': '#f2b635', '#fff7ea': '#fff6e3', '#2b0f1e': '#2b0f2e', '#0b5c63': '#2f6f9f', '#ff9fb8': '#f2a08f', '#35b36b': '#3c8f62', '#1c8a4e': '#3c8f62', '#f4772e': '#ee7b3e', '#ff9440': '#ee7b3e', '#8d3fc4': '#7a4b94' }
 };

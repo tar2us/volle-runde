@@ -24,6 +24,10 @@ for (const f of ['show.css', 'neu.css', 'extras.css', 'gaming.css', 'heiss.css',
   if (/infinite/.test(regel) && /clip-path:|mask:/.test(regel)) fehler.push(`${f}: ${wahl.trim().slice(-60)} bewegt sich dauernd und hat clip-path oder mask. Das ruckelt, besser ein fertiges Bild nehmen`);
 }
 // Looks: jeder braucht alle Bilder, und die Oberfläche kommt ohne Emojis aus. Nur Rätsel über Emojis dürfen welche enthalten
+// Jede Schrift aus schrift.css liegt im Ordner, und jede im Ordner wird gebraucht
+const schriften = new Set([...lies('schrift.css').matchAll(/url\(schriften\/([\w-]+\.woff2)\)/g)].map(m => m[1]));
+for (const s of schriften) if (!fs.existsSync(path.join(__dirname, '../show/schriften', s))) fehler.push(`Schrift fehlt: ${s}`);
+for (const s of fs.readdirSync(path.join(__dirname, '../show/schriften'))) if (!schriften.has(s)) fehler.push(`Schrift wird nicht gebraucht: ${s}`);
 const looks = [...lies('symbole.js').matchAll(/^ (\w+):\{n:'/gm)].map(m => m[1]);
 if (looks.length < 3) fehler.push('LOOKS in symbole.js nicht gefunden, bitte diese Prüfung anpassen');
 for (const l of [...looks, 'club']) for (const b of ['symbole', 'klein', 'spiele', 'kulisse', 'maskottchen', 'arena', 'himmel', 'fern', 'mittel', 'boden', ...(l === 'club' ? [] : ['vorschau']), ...(['abend', 'schnitt'].includes(l) ? ['held'] : [])]) if (!fs.existsSync(path.join(show, 'looks', `${l}-${b}.webp`))) fehler.push(`Look «${l}»: show/looks/${l}-${b}.webp fehlt, siehe docs/AUFBAU.md`);

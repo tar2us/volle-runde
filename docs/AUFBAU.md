@@ -239,6 +239,10 @@ Die Skripte liegen in `werkzeuge/zeichnen` und brauchen Node 22 und Chrome. `sho
 - **Symbol im Text:** `sy('banane')`. In Texten, die ans Handy gehen oder durch `toast()` laufen, `:banane:` schreiben. Nie ein Emoji.
 - **Symbol als Bild:** `symB('kiste')`, Spielbild: `pic('tempo')`, Maskottchen: `heldBild()` und `held().n`.
 - **Arena:** `arenabild.js` baut Ebenen und Leinwand (`arenaAuf()`), lädt alles vor (`arenaLaden()`) und zeichnet mit `figur()`, `klotz()` und `schrift()`. Gerechnet wird immer auf 480 × 270.
+- **Schriften:** `--f` für Titel und Knöpfe, `--l` für Fragen und Lesetext, beide je Look in `looks.css`. Die Dateien liegen in `show/schriften` und werden erst geladen, wenn ein Look sie braucht. `show/schrift.css` gleicht mit `size-adjust` die Grössen an.
+- **Teamfarben:** `FARBEN` bleibt dieselbe Liste, `farbenUm()` in `show.js` rückt sie in den Ton des Looks (`FARBL`). Die Hühner der Arena haben dieselben Töne in `arenabilder.js`.
+- **Abendshow:** Material «Druck» in `material.js`: flache Farbe, Tintenstrich, leicht verrutscht, Körnung. In `looks.css` liegt dieselbe Körnung als `--k` auf Karten und Knöpfen. Keine Verläufe, kein Glanz.
+- **Hinter dem Text steht alles still:** `#rings` bewegt sich nicht, Konfetti fliegt auf Ebene −1. Vorne sind nur Jetons, Rauch und Reaktionen.
 - **Kleid:** Karten, Knöpfe und Farben je Look stehen in `looks.css`, für Fernseher und Handy (`.fon`). Pixel und 18+ haben ihre Grundfarben in `gaming.css` und `heiss.css`.
 
 ## Flüssig bleiben

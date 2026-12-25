@@ -45,7 +45,7 @@ module.exports = { MASK, alle };
 if (require.main === module) (async () => {
   const path = require('path'), schuss = require('./schuss'), { DEFS, male } = require('./material'), w = process.argv.slice(2), ZIEL = path.join(__dirname, '../../show/looks'), B = 264, H = 306;
   for (const m of w.length ? w : Object.keys(MASK)) {
-    const bild = male(m, alle(m), 12, 30, 120), out = path.join(ZIEL, m + '-maskottchen.webp');
+    const bild = m === 'abend' ? male(m, alle(m), 22, 32, 113) : male(m, alle(m), 12, 30, 120), out = path.join(ZIEL, m + '-maskottchen.webp');
     if (m === 'pixel') await schuss(`<!doctype html><body style="margin:0"><canvas id="c" width="${B * 2}" height="${H * 2}" style="display:block"></canvas>`, [{ out, x: 0, y: 0, w: B * 2, h: H * 2, quality: 100 }], `(${async (s, b, h) => {
       const G = 4, i = new Image(); i.src = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${b * 2}" height="${h * 2}" viewBox="0 0 ${b} ${h}" shape-rendering="crispEdges">${s}</svg>`); await i.decode();
       const c = document.createElement('canvas'); c.width = b * 2; c.height = h * 2; const x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(i, 0, 0); const d = x.getImageData(0, 0, b * 2, h * 2).data, z = document.querySelector('#c').getContext('2d'), U = G * 2 - 2;

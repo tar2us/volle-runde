@@ -2,9 +2,9 @@
 // Gespielt und gerechnet wird immer auf 480 × 270 Punkten, gezeichnet je nach Look feiner. Nichts hier ändert Regeln
 const AW=480,AH=270,arenaK=()=>gam?1:2.5;
 const ARF={// Farben je Look: Schrift, Akzent, Schatten, Hindernis, Hindernis hell, Tisch, Tischrand, Bahn dunkel und hell
- abend:{f:'"Bagel Fat One"',g:.8,akz:'#ffd66b',ink:'#2b0f1e',hin:'#e4264f',hell:'#ff9db0',tisch:['#12765a','#07382b'],rand:['#fff0bd','#c07d20'],bahn:['rgb(20 4 14/.5)','rgb(20 4 14/.34)']},
+ abend:{matt:1,f:'"Bagel Fat One"',g:.8,akz:'#ecb23f',ink:'#3a1a20',hin:'#c43a2e',hell:'#eda391',tisch:['#245a48','#245a48'],rand:['#ecb23f','#8f5634'],bahn:['rgb(58 26 32/.6)','rgb(58 26 32/.44)']},
  pixel:{f:'"Jersey 10"',g:1,akz:'#b6ff2e',ink:'#07071a',hin:'#e3125f',hell:'#ff7ab0',tisch:['#e8d9b5','#cbb988'],rand:['#e3125f','#8c0d40'],bahn:['rgb(7 7 26/.72)','rgb(7 7 26/.55)']},
- schnitt:{f:'"Abril Fatface"',g:.86,akz:'#fff0cb',ink:'#2b0f2e',hin:'#9c2440',hell:'#e4695b',tisch:['#fff1d6','#ecd2a6'],rand:['#c04663','#5f1d4e'],bahn:['rgb(95 29 78/.55)','rgb(95 29 78/.36)']},
+ schnitt:{f:'"Londrina Dick"',g:1,akz:'#fff0cb',ink:'#2b0f2e',hin:'#9c2440',hell:'#e4695b',tisch:['#fff1d6','#ecd2a6'],rand:['#c04663','#5f1d4e'],bahn:['rgb(95 29 78/.55)','rgb(95 29 78/.36)']},
  club:{f:'"Abril Fatface"',g:.86,akz:'#ffc2b3',ink:'#16020a',hin:'#e0113f',hell:'#ff9db0',tisch:['#4d0a22','#1c020b'],rand:['#ffe9b0','#a8691a'],bahn:['rgb(22 2 10/.62)','rgb(22 2 10/.44)']}},arf=()=>ARF[lookJetzt()];
 // Baut das Spielfeld. art: aussen (Landschaft), innen (nur der Himmel, abgedunkelt) oder tisch (Filz)
 function arenaAuf(name,art){tafeln.clear();buehne(`<div class="arena ${art}" role="img" aria-label="Spielfeld ${name}"><i class="himmel"></i>${art==='aussen'?'<i class="fern"></i><i class="mittel"></i><i class="boden"></i>':''}<canvas width="${AW*arenaK()}" height="${AH*arenaK()}"></canvas></div>${pads()}`,'nacht');return feld()}
@@ -25,7 +25,7 @@ const tafeln=new Map();function schrift(x,t,a,b,g=16,f='#fff',al='center'){const
 // Klotz mit Licht oben und Schatten unten, in Pixel mit harten Kanten
 function klotz(x,X,Y,w,h,f,r=3){const A=arf();if(gam){x.fillStyle=A.ink;x.fillRect(X-1,Y-1,w+2,h+2);x.fillStyle=f;x.fillRect(X,Y,w,h);x.fillStyle='rgb(255 255 255/.4)';x.fillRect(X,Y,w,2);x.fillStyle='rgb(0 0 0/.25)';x.fillRect(X,Y+h-2,w,2);return}
  r=Math.min(r,w/2,h/2);const p=(a,b,c,d,q)=>{x.beginPath();x.roundRect?x.roundRect(a,b,c,d,Math.max(0,q)):x.rect(a,b,c,d);x.fill()},pa=look==='schnitt'&&!heiss;x.fillStyle=pa?'rgb(37 8 31/.4)':A.ink;p(X-(pa?-.6:1.2),Y-(pa?-1.6:1.2),w+(pa?0:2.4),h+(pa?0:3.2),r+(pa?0:1.2));x.fillStyle=f;p(X,Y,w,h,r);
- if(!pa){x.fillStyle='rgb(255 255 255/.38)';p(X+1,Y+.8,w-2,Math.min(h*.34,4),r*.8);x.fillStyle='rgb(20 4 14/.24)';p(X+.5,Y+h-Math.min(h*.24,3),w-1,Math.min(h*.24,3),r*.8)}}
+ if(!pa){if(!A.matt){x.fillStyle='rgb(255 255 255/.38)';p(X+1,Y+.8,w-2,Math.min(h*.34,4),r*.8)}x.fillStyle='rgb(20 4 14/.24)';p(X+.5,Y+h-Math.min(h*.24,3),w-1,Math.min(h*.24,3),r*.8)}}
 // Die eigenen Figuren der Teams, einmal gerastert. Hüte ragen oben hinaus, darum ist das Bild höher als die Figur
 async function figBilder(){return Promise.all(G.teams.map(async(_,i)=>{const b=new Image(),m=gam?1.0:3.2;b.src='data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${Math.round(140*m)}" height="${Math.round(150*m)}" viewBox="0 0 140 150">${inSvg(av(i),20,42,100)}</svg>`);try{await b.decode()}catch{return null}return b}))}
 // Mitte des Körpers bei X, Y mit Radius r. d = Drehung, q = Stauchen

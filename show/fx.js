@@ -1,8 +1,10 @@
-// Effekte: Konfetti, Feuerwerk, fliegende Jetons, Szenenwechsel, Buzzer-Blitz, Schnee und die Stimme
+// Effekte: Konfetti, Feuerwerk, fliegende Jetons, Szenenwechsel, Buzzer-Blitz und die Stimme
 const HERZ=new Path2D('M0 8S-9 2-9-4q0-5 5-5 3 0 4 3 1-3 4-3 5 0 5 5 0 6-9 12z'),cv=$('#conf'),cx=cv.getContext('2d');cv.hidden=true;
 const RUHIG=matchMedia('(prefers-reduced-motion:reduce)');let ks=[],kr=0,kl0=0;
 const bunt=i=>heiss?['#ff1f55','#ff7a93','#c4002f','#ffc2b3'][i%4]:FARBEN[i%6][0];
-function teile(l){if(RUHIG.matches)return;cv.hidden=false;if(cv.width!==innerWidth||cv.height!==innerHeight){cv.width=innerWidth;cv.height=innerHeight}ks.push(...l);if(ks.length>1400)ks.splice(0,ks.length-1400);if(!kr){kl0=performance.now();kr=requestAnimationFrame(kf)}}
+// Konfetti und Feuerwerk liegen hinter Text und Karten, sonst verdecken sie Namen. Vorne fliegen nur Jetons, Rauch und Reaktionen
+let vorn=false;const ebene=()=>{const v=ks.some(k=>k.t==='z'||k.t==='w'||k.t==='e');if(v!==vorn)cv.classList.toggle('vorn',vorn=v)};
+function teile(l){if(RUHIG.matches)return;cv.hidden=false;if(cv.width!==innerWidth||cv.height!==innerHeight){cv.width=innerWidth;cv.height=innerHeight}ks.push(...l);if(ks.length>1400)ks.splice(0,ks.length-1400);ebene();if(!kr){kl0=performance.now();kr=requestAnimationFrame(kf)}}
 // Zwei Kanonen links und rechts unten
 function konfetti(n=120){const W=innerWidth,H=innerHeight,k=Math.min(1.5,Math.max(.75,H/900));teile(Array.from({length:Math.min(320,Math.round(n*(spar()?.5:1.25)))},(_,i)=>{const l=i%2?-1:1,s=(11+Math.random()*17)*k;const w=(-90+l*(14+Math.random()*34))*Math.PI/180;return{t:'k',x:l>0?-10:W+10,y:H*(.86+Math.random()*.1),vx:Math.cos(w)*s*(1.1+Math.random()*.5)*1.35,vy:Math.sin(w)*s*1.12,g:.36,dr:.984,r:Math.random()*6,vr:(Math.random()-.5)*.35,c:bunt(i),s:(6+Math.random()*9)*k,form:i%5}}))}
 function funken(x,y,n,c,kraft=8){teile(Array.from({length:n},(_,i)=>{const w=Math.random()*Math.PI*2,s=kraft*(.35+Math.random()*.8);return{t:'f',x,y,vx:Math.cos(w)*s,vy:Math.sin(w)*s,g:.12,dr:.955,c:Array.isArray(c)?c[i%c.length]:c||bunt(i),s:2+Math.random()*2.5,l:45+Math.random()*35,a:80}}))}
@@ -22,7 +24,7 @@ function kf(n){if(n-kl0<12){kr=requestAnimationFrame(kf);return}const d=Math.min
   else if(k.t==='j')jeton(k.x,k.y,k.s,k.r,k.c,Math.cos(k.r*2.3));
   else if(k.t==='w'){cx.globalAlpha=.35*Math.min(1,k.l/40);cx.fillStyle=k.c;cx.beginPath();cx.arc(k.x,k.y,k.s*(1.6-k.l/k.a*.7),0,7);cx.fill();cx.globalAlpha=1}
   else if(k.t==='e'){cx.globalAlpha=Math.min(1,k.l/45);const b=bogenDa.get(`looks/${lookJetzt()}-symbole.webp`),n=SYM[k.e];if(b?.complete&&b.width)cx.drawImage(b,n%10*160,(n/10|0)*160,160,160,k.x+Math.sin(k.l*.06+k.p)*26-k.s*.6,k.y-k.s,k.s*1.2,k.s*1.2);cx.globalAlpha=1}}
- ks=neu;if(ks.length)kr=requestAnimationFrame(kf);else{kr=0;cx.clearRect(0,0,cv.width,cv.height);cv.hidden=true}}
+ ks=neu;ebene();if(ks.length)kr=requestAnimationFrame(kf);else{kr=0;cx.clearRect(0,0,cv.width,cv.height);cv.hidden=true}}
 /* Bühne: Blende, Blitz, Wackeln */
 function kurz(id,html,ms,stil=''){$('#'+id)?.remove();if(RUHIG.matches)return null;const e=document.createElement('div');e.id=id;e.setAttribute('aria-hidden','true');e.style.cssText=stil;e.innerHTML=html;document.body.append(e);setTimeout(()=>e.remove(),ms);return e}
 const blitz2=c=>kurz('blz','',420,`background:${c}`);
@@ -39,8 +41,6 @@ function sparen(){const w=fxWahl();document.documentElement.classList.toggle('sp
 // Hilft das nicht, liegt es am Bildschirm (30 Hertz) oder am PC selbst. Dann bleiben die Effekte an
 (()=>{let schlecht=0,vorher=0,egal=0;const mess=()=>{if(performance.now()<egal||lahm&&!vorher||fxWahl()!=='auto'||document.hidden||RUHIG.matches)return void setTimeout(mess,4000);let n=0,t0=0;const f=t=>{if(document.hidden)return void setTimeout(mess,4000);t0=t0||t;if(t-t0<1500){n++;requestAnimationFrame(f);return}const r=n*1000/(t-t0);
   if(vorher){if(r<vorher*1.15){egal=performance.now()+6e5;/* in zehn Minuten nochmals schauen */lahm=false;sparen()}vorher=0}else{schlecht=r<40?schlecht+1:0;if(schlecht>1){schlecht=0;vorher=r;lahm=true;sparen()}}setTimeout(mess,vorher?1200:schlecht?300:5000)};requestAnimationFrame(f)};setTimeout(mess,1500)})();
-/* Schnee im Dezember und bis Dreikönig, hinter der Bühne */
-(()=>{const d=new Date(),m=d.getMonth();if(RUHIG.matches||!(m===11||m===0&&d.getDate()<7))return;const c=document.createElement('canvas');c.id='schnee';c.setAttribute('aria-hidden','true');$('#rings').after(c);const x=c.getContext('2d'),F=Array.from({length:70},()=>({x:Math.random(),y:Math.random(),r:1.2+Math.random()*3.4,v:.02+Math.random()*.045,p:Math.random()*6}));let l=0;const f=n=>{setTimeout(()=>requestAnimationFrame(f),25);c.hidden=heiss;if(document.hidden||heiss||spar())return;const d=Math.min(.1,(n-l)/1000);l=n;if(c.width!==innerWidth||c.height!==innerHeight){c.width=innerWidth;c.height=innerHeight}x.clearRect(0,0,c.width,c.height);x.fillStyle='#fff';for(const s of F){s.y+=s.v*d*2;s.p+=d;if(s.y>1.02){s.y=-.02;s.x=Math.random()}x.globalAlpha=.28+s.r*.12;const X=(s.x+Math.sin(s.p)*.012)*c.width,Y=s.y*c.height;if(gam)x.fillRect(X,Y,s.r*2,s.r*2);else{x.beginPath();x.arc(X,Y,s.r,0,7);x.fill()}}x.globalAlpha=1};requestAnimationFrame(f)})();
 /* Stimme: liest Fragen vor. Nur Stimmen, die auf dem Gerät liegen, damit nichts ins Internet geht */
 const Stimme=(()=>{const sy=window.speechSynthesis;let an=store.get('stimme',false),v=null,letzt='';if(!sy)return{da:false,an:false,sag(){},still(){},um(){}};
  const such=()=>{const l=sy.getVoices().filter(x=>x.localService&&/^de/i.test(x.lang));v=l.find(x=>/CH/i.test(x.lang))||l.find(x=>/katja|anna|stefan|conrad/i.test(x.name))||l[0]||null;const b=$('#bStim');if(b)b.hidden=!v};such();sy.addEventListener?.('voiceschanged',such);
