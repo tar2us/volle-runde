@@ -1,5 +1,5 @@
 // Bild und Ton prüfen: misst, wie flüssig die Show läuft, und zeigt, was der Ton macht. Öffnet mit F8 oder in den Einstellungen
-Ton.setLaut(opt('laut'));
+Ton.setLaut(store.get('laut', OPT0.laut));
 
 // Der Browser spielt erst Ton ab, wenn jemand am PC geklickt hat. Startet alles vom Handy aus, fehlt dieser Klick
 addEventListener('tonstatus', e => { $('#bLaut').hidden = !e.detail; });

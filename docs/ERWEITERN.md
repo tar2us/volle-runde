@@ -129,7 +129,7 @@ Dann ans Ende von `FOTOS` in `fotos.js`. Die bisher letzte Zeile braucht neu ein
 ```
 `f` ist der Dateiname ohne Endung (klein, ohne Umlaute und Leerschläge), `n` die Lösung, `k` genau `Ort`, `Essen`, `Tier` oder `Ding`, `t` der Tipp, `d` die Schwierigkeit. Zuletzt `Bildnachweis.txt` ergänzen, mit Windows-Zeilenenden: `Postauto: Dateiname.jpg, Urheberin, CC BY-SA 4.0`.
 
-**Logo:** aus [Simple Icons](https://simpleicons.org) das `d` des Pfads kopieren (Feld 24 × 24) und in `LOGOS` in `logos.js` einfügen. `c` ist die Farbe, `b` ein freiwilliger Hintergrund:
+**Logo:** aus [Simple Icons](https://simpleicons.org) das `d` des Pfads kopieren (Feld 24 × 24) und in `LOGOS` in `logos.js` einfügen. `c` ist die Farbe, `b` ein freiwilliger Hintergrund. Automarken bekommen `"k":"auto"`, Technik, Apps und Games `"k":"tech"`: Davon gibt es viele, darum begrenzt `logoWahl()` sie pro Runde:
 ```js
 {"n":"Beispiel AG","t":"Ein Dreieck auf Gelb","d":2,"c":"#111111","p":"M12 2 22 22H2z","b":"#ffc93c"},
 ```

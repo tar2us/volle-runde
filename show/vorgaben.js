@@ -31,7 +31,7 @@ const OPTS=[
   {k:'evaus',n:'Diese Ereignisse sind dabei',liste:'EREIG',wenn:'ev'}]},
  {g:'Bild und Ton',i:sy('glanz'),l:[
   {k:'fx',n:'Effekte am Fernseher',v:[['auto','Automatisch'],['voll','Volle Pracht'],['spar','Sparsam']],h:'«Sparsam» hält Hintergrund und Schnee still, falls es ruckelt.'},
-  {k:'laut',n:'Musik',v:[[.1,'Leise'],[.2,'Normal'],[.32,'Laut']]}]}];
+  {k:'laut',n:'Musik',v:[[0,'Aus'],[.1,'Leise'],[.2,'Normal'],[.32,'Laut']]}]}];
 // Diese Einstellungen gehören zum PC und nicht zur Show
 const AMGERAET=['fx','laut'];
 const STILE={

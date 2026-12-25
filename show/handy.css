@@ -63,6 +63,8 @@
 
 /* Buzzer: Die ganze Fläche zählt. --D ist der Durchmesser der Kappe, --H ihr Hub. */
 .fon.l-studio #bz{--D:min(78vw,42dvh,460px);--H:calc(var(--D)*.075);min-height:calc(var(--D)*1.5);margin:-6px;font-size:16px;text-shadow:none;overflow:visible;transition:none;color:var(--ci)}
+/* Tickende Bombe: Unter dem Knopf ist noch Platz für «Wort zählt nicht!» */
+.fon.l-studio .mitnb #bz{--D:min(74vw,37dvh,430px)}
 .fon.l-studio #bz>*,.fon.l-studio #bz::before,.fon.l-studio #bz::after{position:absolute;left:50%;top:57%;translate:-50% -50%}
 .fon.l-studio #bz::before{z-index:-3;width:calc(var(--D)*1.14);margin-top:var(--H);background:radial-gradient(circle closest-side,var(--tief) 0 87.500%,var(--ink) calc(87.500% + .7px)),var(--c);box-shadow:0 calc(var(--D)*.035) 0 rgb(0 0 0/.3)}
 .fon.l-studio #bz::after{z-index:-1;width:var(--D);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M30 71Q42 43 69 30' stroke='%23fff' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3Cpath d='M23 92v3' stroke='%23fff' stroke-width='9' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") 50%/100% no-repeat,radial-gradient(circle closest-side,rgb(255 255 255/.16) 0 80%,rgb(255 255 255/0) calc(80% + .7px)),var(--c);box-shadow:none;transition:transform .4s cubic-bezier(.3,2.6,.5,1)}

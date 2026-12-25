@@ -15,3 +15,5 @@
 #vor.kreise i:nth-child(2){background:#ff9fb8;--n:1}#vor.kreise i:nth-child(3){background:#ffc93c;--n:2}#vor.kreise i:nth-child(4){background:#e4264f;--n:3}#vor.kreise i:nth-child(5){background:#f4772e;border:9vmax dashed #fff7ea;--n:4}
 @keyframes herein{from{transform:translate(-128vmax,-14vmax) rotate(-100deg)}to{transform:none}}@keyframes hinaus{from{transform:none}to{transform:translate(128vmax,14vmax) rotate(100deg)}}
 #vor.kreise::after{content:"Volle Runde";position:absolute;inset:0;display:grid;place-items:center;font:calc(var(--u)*12)/1 "Bagel Fat One",sans-serif;color:#2b0f1e;animation:namen .62s .52s both}@keyframes namen{0%{transform:scale(0) rotate(-14deg)}32%{transform:scale(1.14,.92) rotate(3deg)}48%{transform:scale(.97,1.04) rotate(-2deg)}60%,82%{transform:rotate(-3deg)}100%{transform:scale(0) rotate(8deg)}}
+/* «Als Nächstes» und «Das letzte Spiel» über dem Spielbild */
+.l-studio .gleich>.cat{color:var(--ink);margin-bottom:calc(var(--u)*1.8)}

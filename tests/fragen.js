@@ -36,7 +36,7 @@ const FORM = {
   liebe: { haupt: 'n', min: 8, felder: { n: 'antwort', q: 'frage', a: 'antwort', hin: 'zusatz' } },
   herkunft: { haupt: 'n', min: 8, felder: { n: 'antwort', q: 'frage', a: 'antwort', fact: 'zusatz' } },
   flaggen: { haupt: 'n', min: 8, felder: { n: 'antwort', d: 'stufe', b: 'svg' } },
-  logos: { haupt: 'n', min: 10, felder: { n: 'antwort', t: 'zusatz', d: 'stufe', c: 'farbe', p: 'pfad', b: 'farbe?' } },
+  logos: { haupt: 'n', min: 10, felder: { n: 'antwort', t: 'zusatz', d: 'stufe', c: 'farbe', p: 'pfad', b: 'farbe?', k: 'logoart?' } },
   fotos: { haupt: 'n', min: 10, felder: { f: 'datei', n: 'antwort', k: 'kurz', t: 'zusatz', d: 'stufe' } },
   lieder: { haupt: '0', min: 7, felder: { 0: 'kurz', 1: 'kurz', 2: 'zahl', 3: 'noten' } }
 };
@@ -54,6 +54,7 @@ const ART = {
   liste: [x => Array.isArray(x) && x.length > 0, 'Die Liste ausfüllen, wie beim Eintrag darüber.'],
   emoji: [x => text(x) && /[\p{Extended_Pictographic}\p{Regional_Indicator}\u20e3]/u.test(x), 'Mindestens ein Emoji eintragen.'],
   farbe: [farbe, 'Eine Farbe wie #ffc72c eintragen.'],
+  logoart: [x => ['auto', 'tech'].includes(x), 'Bei Automarken "auto", bei Technik, Apps und Games "tech" eintragen. Sonst das Feld weglassen.'],
   datei: [x => text(x) && /^[a-z0-9-]+$/.test(x), 'Dateinamen ohne .webp eintragen, nur Kleinbuchstaben, Ziffern und Bindestrich.'],
   pfad: [x => text(x) && /^m[\d\s.,+\-a-z]+$/i.test(x), 'Der Umriss muss ein SVG-Pfad sein und mit M beginnen.'],
   svg: [x => text(x) && !/undefined|NaN/.test(x) && (x.match(/<\w[^>]*[^/]>/g) || []).length === (x.match(/<\//g) || []).length,

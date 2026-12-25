@@ -4,7 +4,7 @@ const Ton=(()=>{
  // bus: Ausgang der laufenden Musik. wunsch: was gerade laufen soll, auch wenn der Ton noch blockiert oder aus ist
  let bus=null,wunsch=null,bauAlt=null;
  // mess: hört am Ausgang mit. versuche: wie oft der Ton neu gestartet wurde, ohne dass er lief
- let mess=null,versuche=0,tonFehler='';const messB=new Float32Array(2048);
+ let mess=null,versuche=0,tonFehler='',vorbei=false;const messB=new Float32Array(2048);
  const pegel=()=>{if(!mess||ac.state!=='running')return 0;mess.getFloatTimeDomainData(messB);let m=0;for(const x of messB){if(x!==x)return NaN;const a=Math.abs(x);if(a>m)m=a}return m};
  /* Puffer in Sekunden. Ohne Angabe nimmt der Browser rund 10 ms, und unter Windows knackst es dann, sobald der PC viel zu tun hat.
     Meldet der Browser trotzdem Aussetzer, geht es eine Stufe höher. Die Stufe merkt sich der PC */
@@ -14,7 +14,7 @@ const Ton=(()=>{
  const sfxNeu=()=>{sfx=ac.createGain();sfx.gain.value=sndOn?.8:0;sfx.connect(master);sfx.connect(hall)};
  // Alle laufenden Klänge ausblenden, zum Beispiel wenn ein Spiel abgebrochen wird
  function ruhe(){stopp();if(!ac)return;const alt=sfx;alt.gain.setTargetAtTime(0,ac.currentTime,.05);setTimeout(()=>alt.disconnect(),500);sfxNeu()}
- function init(){if(ac){if(ac.state!=='running')ac.resume().catch(()=>{});return}const AC=window.AudioContext||window.webkitAudioContext;
+ function init(){if(vorbei)return;if(ac){if(ac.state!=='running')ac.resume().catch(()=>{});return}const AC=window.AudioContext||window.webkitAudioContext;
   // Klappt es mit dem grossen Puffer nicht, dann so, wie es der Browser am liebsten hat
   try{ac=versuche>1?new AC():new AC({latencyHint:PUFFER[stufeP]})}catch(e){try{ac=new AC()}catch(f){tonFehler=String(f.message||f);return}}
   ac.onstatechange=melde;ac.resume().catch(()=>{});
@@ -185,9 +185,11 @@ const Ton=(()=>{
  // Melodie: "E5:1 D5:.5 -:1", gibt Dauer zurück
  // Sexofon: Sägezahn durch Filter, von unten angeschliffen, mit Vibrato
  function sax(f,t,l){f/=2;const d=l*.98+.14,o=tone(f,t,d,{type:'sawtooth',v:.3,cut:1500,a:.05}),p=tone(f*1.003,t,d,{type:'square',v:.1,cut:1100,a:.06});if(!o)return[];const s=ac.currentTime+t;for(const x of[o,p]){x.o.frequency.setValueAtTime(f*.94,s);x.o.frequency.linearRampToValueAtTime(f,s+Math.min(.09,d/3));if(l>.4){const w=ac.createOscillator(),g=ac.createGain();w.frequency.value=5.4;g.gain.setValueAtTime(0,s);g.gain.linearRampToValueAtTime(f*.013,s+l*.7);w.connect(g);g.connect(x.o.frequency);w.start(s);w.stop(s+d)}}noise(t,Math.min(.1,d),{f:2400,v:.03});return[o,p]}
- let lead=[];function melodie(str,bpm=120,n=1e9,onNote){stopp();if(!ac)return 0;let t=.08,b=60/bpm*(hot?1.2:1);str.trim().split(/\s+/).slice(0,n).forEach((x,i)=>{const[a,d]=x.split(':'),l=(+d||1)*b;if(a!=='-'){const f=F(a);for(const o of hot?sax(f,t,l):chipM?[tone(f,t,Math.max(.06,l*.86),{type:'square',v:.2,cut:6000}),tone(f/2,t,Math.max(.06,l*.6),{type:'square',v:.08,cut:2500})]:[tone(f,t,l*.98+.16,{type:'triangle',v:.4}),tone(f*2,t,l*.5+.08,{type:'sine',v:.1}),tone(f*1.003,t,l*.7+.1,{type:'sawtooth',v:.07,cut:2600,cut2:600}),tone(f/2,t,l*.9,{type:'square',v:.05,cut:900})])o&&lead.push(o)}if(onNote)lead.push({t:setTimeout(()=>onNote(i),t*1000)});t+=l});return t}
+ let lead=[];function melodie(str,bpm=120,n=1e9,onNote){stopp();/* Unter einer Melodie zum Erraten läuft nie Hintergrundmusik */if(wunsch)musik(null);if(!ac)return 0;let t=.08,b=60/bpm*(hot?1.2:1);str.trim().split(/\s+/).slice(0,n).forEach((x,i)=>{const[a,d]=x.split(':'),l=(+d||1)*b;if(a!=='-'){const f=F(a);for(const o of hot?sax(f,t,l):chipM?[tone(f,t,Math.max(.06,l*.86),{type:'square',v:.2,cut:6000}),tone(f/2,t,Math.max(.06,l*.6),{type:'square',v:.08,cut:2500})]:[tone(f,t,l*.98+.16,{type:'triangle',v:.4}),tone(f*2,t,l*.5+.08,{type:'sine',v:.1}),tone(f*1.003,t,l*.7+.1,{type:'sawtooth',v:.07,cut:2600,cut2:600}),tone(f/2,t,l*.9,{type:'square',v:.05,cut:900})])o&&lead.push(o)}if(onNote)lead.push({t:setTimeout(()=>onNote(i),t*1000)});t+=l});return t}
  function stopp(){for(const x of lead){if(x.t)clearTimeout(x.t);else try{const t=ac.currentTime,g=x.g.gain,v=g.value;g.cancelScheduledValues(0);g.setValueAtTime(v,t);g.setTargetAtTime(0,t,.012);x.o.stop(t+.09)}catch(e){}}lead=[]}
- return{init,S:new Proxy(S,{get:(o,k)=>(...a)=>{for(const h of hooks)h(k,a);if(ac&&sndOn&&o[k]&&(ac.state==='running'||durfte()))o[k](...a)}}),hook:f=>hooks.push(f),musik,melodie,stopp,ruhe,leise,F,
+ // Für immer still: Die Show ist in einem anderen Fenster offen. Sonst spielt dieses hier seine Musik weiter, und drüben lässt sie sich nicht ausschalten
+ function schluss(){vorbei=true;musik(null);stopp();if(loop){clearInterval(loop.iv);loop=null}const alt=ac;ac=sfx=mus=null;try{alt?.close().catch(()=>{})}catch(e){}}
+ return{init,schluss,S:new Proxy(S,{get:(o,k)=>(...a)=>{for(const h of hooks)h(k,a);if(ac&&sndOn&&o[k]&&(ac.state==='running'||durfte()))o[k](...a)}}),hook:f=>hooks.push(f),musik,melodie,stopp,ruhe,leise,F,
   setM(v){musOn=v;if(!ac)return;mus.gain.setTargetAtTime(v?MV:0,ac.currentTime,.03);if(v){if(wunsch&&!loop)spiel()}else aus();melde()},setS(v){sndOn=v;if(sfx)sfx.gain.setTargetAtTime(v?.8:0,ac.currentTime,.02);melde()},
   // Lautstärke der Musik im Vergleich zu den Klängen
   setLaut(v){MV=v;if(mus&&musOn)mus.gain.setTargetAtTime(v,ac.currentTime,.05)},
