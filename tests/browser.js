@@ -136,8 +136,13 @@ async function tempo(oeffne) {
   await zeile('Rad dreht', `document.querySelector('[data-w=rad]').click()`);
   await zeile('Szenenwechsel', `abbruch();await wt(500);let k=0;window.IV=setInterval(()=>buehne('<h1>Szene</h1>',['beere','gelb','petrol','orange'][k++%4]),900)`);
   await s.js('clearInterval(IV)');
-  for (const id of ['tempo', 'flagge', 'pferde']) await zeile(sp(id), `abbruch();await wt(500);spielen('${id}').catch(()=>{});await wt(1500);document.querySelector('#ctl .p').click();await wt(1500);
-    if('${id}'==='pferde'){[0,1,2,3].forEach(i=>document.querySelector('[data-t="'+i+'"][data-o="0"]').click());await wt(300);document.querySelector('#ctl .p').click();await wt(4500)}`);
+  // Joker-Wahl und Vorspann wegklicken, bis die erste Frage steht
+  const bisFrage = `for(let i=0;i<14&&!document.querySelector('.q,#up,[data-t][data-o]:not(.jk *)');i++){document.querySelector('#ctl .p:not(:disabled)')?.click();await wt(500)}await wt(700);`;
+  for (const id of ['tempo', 'flagge', 'pferde']) {
+    await zeile(sp(id), `abbruch();await wt(500);spielen('${id}').catch(()=>{});await wt(900);${bisFrage}
+      if('${id}'==='pferde'){[0,1,2,3].forEach(i=>document.querySelector('[data-t="'+i+'"][data-o="0"]')?.click());await wt(300);document.querySelector('#ctl .p')?.click();await wt(4500)}`);
+    if (id === 'tempo') await zeile('Auflösung', `[0,1,2,3].forEach(i=>document.querySelector('[data-t="'+i+'"][data-o="'+i+'"]')?.click());await wt(300);document.querySelector('#ctl .p')?.click()`);
+  }
   function sp(id) { return { tempo: 'Tempoquiz', flagge: 'Flaggen-Alarm', pferde: 'Pferderennen' }[id]; }
   return 0;
 }
