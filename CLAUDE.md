@@ -41,6 +41,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | `gaming.js`, `heiss.js`, `modus.js` | Gamingwelt mit Boss und Lootbox, 18+, Umschalten von Look und 18+ |
 | `symbole.js`, `plaetze.js`, `looks.css`, `looks/` | Looks, Symbole (`sy()`), Maskottchen. Gezeichnet in `werkzeuge/zeichnen` |
 | `studio.css`, `leben.*`, `bilder*.*`, `held.*`, `finale.css`, `arena.css`, `handy.css` | der normale Look: lebendige Spielbilder, Baron Jeton, Bewegung |
+| `platz.css` | Platz auf dem Bildschirm in allen Looks: Teamleiste, Eingaben, randlose Bühnen. Wird als Letztes geladen |
 | `schrift.css`, `schriften/` | Schriften, je Look eine für Titel und eine für Lesetext |
 | `arenabild.js` | Ebenen und Sprites der Arena |
 | `vorgaben.js` | Einstellungen, Items und Ereignisse als Daten, auch vom Handy gelesen |
@@ -60,7 +61,8 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 - Eigene Wartestellen immer mit `P((res, off) => …)` bauen und in `off()` aufräumen. Nur so funktioniert «Spiel beenden». Dabei wird `ABBR` geworfen: nie verschlucken.
 - Punkte nur über `punkte(team, zahl)`, sonst wirken Joker, Items und Ereignisse nicht.
 - Läuft eine Uhr ab, muss etwas passieren: meistens `uhr(sek, zeitUm)`. Zeiten in Spielen mit `nach()` oder `bilder()` statt `setTimeout`, dann stehen sie bei offenem Fenster still.
-- Neulinge mitdenken: Auf jedem Bild muss klar sein, wer jetzt was womit tut. Kurze Hinweise unter den Knöpfen mit `hinweis()`, Tasten der Teams ohne Handy mit `tastenText()`.
+- Neulinge mitdenken: Auf jedem Bild muss klar sein, wer jetzt was womit tut. Kurze Hinweise unter den Knöpfen mit `hinweis()`, Die Tasten der Teams ohne Handy zeigt die Leiste von selbst.
+- Jedes Team steht nur einmal auf dem Bildschirm: in der Leiste unten (`#leiste`). Eingaben und Ergebnisse pro Team kommen mit `zellen()` genau über die Kachel, kurze Werte mit `pv(i, text)`. Nie eine zweite Teamliste auf die Bühne legen.
 - Ändert sich ein Grundablauf (Buzzern, Joker, Items, Finale), auch die Einführung in `einfuehrung.js` anpassen. `node tests/browser.js --spiele einfuehrung` spielt sie durch.
 - Regeltexte zeigt `regelText()`, im Vorspann erscheinen sie auch auf dem Handy. Ändert sich ein Spiel, auch `SPIELE`, `HG`, `H18` und `RG` prüfen.
 - Ton: Musik rechnet `ton.js` voraus und spielt sie als Ganzes ab. Neue Klänge kurz halten, denn sie entstehen live. Spiele nach Gehör ziehen `Ton.verzug` ab.

@@ -59,7 +59,7 @@ H={geheim:null,text:null,spiel:null,solo:null,laut:null,pruefFertig,
  tippen:i=>{const g=roh(i),t=tipps.get(G.teams[i].f);return g&&t&&t.k===g.k&&t.m.size&&['abcd','liste','wette'].includes(g.art)?{t:g.art,k:g.k,v:mehrheit(t.m.values()),e:t.e??g.e}:null},
  wer:i=>th(i).length>1?hname(spielt(i)):'',ctl:()=>ctl(),alle:()=>G.teams.length>0&&G.teams.every((_,i)=>da(i)),da,neu,regeln:s=>H.alle()&&(s.id!=='euch'||H.leute().length>2)?RG[s.id]:null,
  // Finale: Vorschlag anhand der getippten Antwort, entschieden wird am PC oder per Fernbedienung
- urteil(a,w){const el=$$('.vote').at(-1);if(!el)return;el.dataset.nurhost=1;neu();if(!w)return;G.teams.forEach((t,i)=>{const x=(w[t.f]||'').trim(),v=$$('.vt',el)[i],p=document.createElement('p');p.className='getippt';p.textContent=x?`«${x}»`:'keine Antwort';v.querySelector('b').after(p);$(`[data-t="${i}"][data-o="${passt(x,a)?0:1}"]`,el)?.click()});add('<p class="fact">Vorschlag der Show. Korrigiert, was nicht stimmt, dann verteilt die Punkte.</p>')}};
+ urteil(a,w){const el=$$('.vote').at(-1);if(!el)return;el.dataset.nurhost=1;neu();if(!w)return;G.teams.forEach((t,i)=>{const x=(w[t.f]||'').trim(),v=$$('.vt',el)[i],p=document.createElement('p');p.className='getippt';p.textContent=x?`«${x}»`:'keine Antwort';v.prepend(p);$(`[data-t="${i}"][data-o="${passt(x,a)?0:1}"]`,el)?.click()});add('<p class="fact">Vorschlag der Show. Korrigiert, was nicht stimmt, dann verteilt die Punkte.</p>')}};
 const norm=s=>s.toLowerCase().replace(/ß/g,'ss').replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\b(der|die|das|den|dem|ein|eine|einen|the|a|an|le|la|les|il)\b/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
 function abstand(a,b){let v=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const n=[i];for(let j=1;j<=b.length;j++)n[j]=Math.min(n[j-1]+1,v[j]+1,v[j-1]+(a[i-1]!==b[j-1]));v=n}return v[b.length]}
 function passt(x,a){const n=norm(x);if(!n)return false;const t=[a,a.replace(/\(.*?\)/g,''),...a.split(/\s*(?:\/|,|\boder\b|\(|\))\s*/)].map(norm).filter(Boolean);return t.some(z=>{if(z===n||z.replace(/ /g,'')===n.replace(/ /g,''))return true;if(/^\d+$/.test(z)||/^\d+$/.test(n))return false;if(n.length>=4&&(` ${z} `.includes(` ${n} `)||` ${n} `.includes(` ${z} `)))return true;return z.length>=5&&abstand(z,n)<=(z.length>8?2:1)})}
@@ -68,7 +68,7 @@ const txt=e=>{if(!e)return'';if(!e.firstElementChild)return e.textContent.replac
 const frage=()=>txt($('#stage .q:not([aria-label])')).slice(0,260);
 const kat=c=>{const s=c.querySelector('span').cloneNode(true);s.querySelector('small')?.remove();return txt(s)};
 const EING=/^(Auflösen|Abstimmen|Joker stehen|Wetten schliessen|Schätzungen stehen|Stimmt so|Einsätze stehen|Angriff!|Punkte verteilen)$/,eing=()=>ctlEl().some(b=>EING.test(txt(b)));
-const letztes=s=>$$('#stage '+s).at(-1);
+const letztes=s=>$$('#ein '+s).at(-1);
 // Was sieht Team i gerade auf dem Handy?
 function roh(i,id){const f=G.teams[i].f,on=!!tm(i)?.classList.contains('on'),mehr=th(i).length>1,ich=()=>!mehr||id===undefined||spielt(i)===id,wer=()=>hname(spielt(i));
  if(offen())return{art:'pause'};
@@ -80,7 +80,7 @@ function roh(i,id){const f=G.teams[i].f,on=!!tm(i)?.classList.contains('on'),meh
  if(H.geheim){const g=H.geheim;if(g.t===i&&!ich())return{art:'schau',t:`${wer()} ${g.no?'erklärt':'spielt vor'}`,s:g.raten?'Die anderen Teams raten. Verratet nichts!':'Ihr ratet. Ruft laut, was es sein könnte!'};if(g.t===i)return{art:'geheim',du:mehr,k:'g'+g.k,w:g.w,no:g.no||[],ctl:ctl()};if(g.nb===i)return{art:'schau',t:'Ihr ratet mit!',s:`Pro Begriff bekommt ihr die Hälfte. Ruft laut, was ${G.teams[g.t].n} meint.`};if(g.no)return{art:'waechter',k:'w'+g.k,w:g.w,no:g.no,ctl:ctl().filter(c=>c.c==='no'),wer:G.teams[g.t].n};if(!g.raten)return{art:'schau',t:`${G.teams[g.t].n} ist dran`}}
  if(H.solo===i&&mehr)return ich()?{art:'dran',t:'Du bist dran!',s:'Gleich steht der Begriff nur auf deinem Handy.'}:{art:'schau',t:`${wer()} ist dran`,s:'Ihr dürft gleich raten.'};
  if(H.text)return{art:'text',k:'t'+H.text.k,q:frage(),ab:ab.has(f),wir:geschickt(f,id)};
- if(DR.size){const p=$(`.pad[data-p="${i}"]`);if((p||frageLive&&opt('einb'))&&!ich())return{art:'schau',t:p?`${wer()} spielt für euch`:`${wer()} buzzert für euch`,s:p?'Anfeuern! Nächstes Mal ist jemand anderes dran.':'Helft beim Raten! Nächstes Mal ist jemand anderes dran.'};return{art:'buzz',k:p?'pad':'buzz',spiel:!!p,aus:tm(i)?.classList.contains('off')||!!p?.classList.contains('done'),s:p?txt($('.pv',p))!==G.teams[i].k?txt($('.pv',p)):'':$('#stage .wiese')?'Erst drücken, wenn jemand auftaucht!':$('#stage .bahn')?'Hämmert, was das Zeug hält!':tm(i)?.classList.contains('off')?'Ihr habt schon geraten. Jetzt sind die anderen dran.':'Drückt, sobald ihr es wisst. Dann laut antworten.'}}
+ if(DR.size){const p=$('#stage .pads')&&tm(i);if((p||frageLive&&opt('einb'))&&!ich())return{art:'schau',t:p?`${wer()} spielt für euch`:`${wer()} buzzert für euch`,s:p?'Anfeuern! Nächstes Mal ist jemand anderes dran.':'Helft beim Raten! Nächstes Mal ist jemand anderes dran.'};return{art:'buzz',k:p?'pad':'buzz',spiel:!!p,aus:tm(i)?.classList.contains('off')||!!p?.classList.contains('done'),s:p?txt($('.pv',p)):$('#stage .wiese')?'Erst drücken, wenn jemand auftaucht!':$('#stage .bahn')?'Hämmert, was das Zeug hält!':tm(i)?.classList.contains('off')?'Ihr habt schon geraten. Jetzt sind die anderen dran.':'Drückt, sobald ihr es wisst. Dann laut antworten.'}}
  if(mehr&&$('#stage .pads'))return ich()?{art:'schau',t:'Du spielst für euer Team!',s:'Schau auf den Fernseher, der Daumen bleibt hier.'}:{art:'schau',t:`${wer()} spielt für euch`,s:'Anfeuern! Nächstes Mal ist jemand anderes dran.'};
  const wa=$('.wand');if(wa)return on?{art:'wand',k:'w'+kid(wa),c:$$('.c',wa).map((c,x)=>({n:kat(c),l:$$(`[data-f^="${x}-"]`,wa).map(b=>({f:b.dataset.f,p:txt(b),z:b.disabled}))}))}:{art:'schau',t:'Ein anderes Team wählt',s:'Danach dürfen alle buzzern.'};
  const ki=$('.kisten');if(ki&&(ki.querySelector('button:enabled')))return on?{art:'kisten',k:'k'+kid(ki),l:$$('button',ki).map(b=>b.disabled),s:txt($('#lt')),topf:txt($('#tp')),ctl:ctl()}:{art:'schau',t:'Ein anderes Team öffnet Kisten'};
@@ -105,8 +105,8 @@ function fern(){const l=[],art=b=>/\bok\b/.test(b.className)?'ok':/\bno\b/.test(
  ctlEl().filter(b=>!['zur','wei'].includes(b.id)).forEach(b=>zu(b,'haupt','',art(b)));
  if(G.phase==='start'){const n=$('#neu');if(n)zu(n,'haupt','','p');const f=$('#fort');if(f)zu(f,'haupt');return l}
  const tf=b=>G.teams[b.dataset.t]?.f;
- $$('#stage .vote[data-nurhost] [data-o]').forEach(b=>zu(b,'wert','',an(b),tf(b)));
- $$('#stage .vote button[data-t]:not([data-o]):not([data-n])').forEach(b=>zu(b,'wahl',G.teams[b.dataset.t].n,an(b),tf(b)));
+ $$('#ein .vote[data-nurhost] [data-o]').forEach(b=>zu(b,'wert','',an(b),tf(b)));
+ $$('#ein .vote button[data-t]:not([data-o]):not([data-n])').forEach(b=>zu(b,'wahl',G.teams[b.dataset.t].n,an(b),tf(b)));
  $$('#stage .stufe button').forEach(b=>zu(b,'mehr',txt(b),an(b)));
  $$('#stage .left [data-m]').forEach(b=>zu(b,'spiele'));
  $$('#stage .stat [data-st]').forEach(b=>zu(b,'mehr',txt(b.querySelector('b'))));
@@ -125,8 +125,8 @@ function schub(){timer=0;
  if(HD.size<hdZahl)haltAb=performance.now()+10000;hdZahl=HD.size;if(haltAb&&performance.now()>haltAb){haltAb=0;if(sk&&halt.size&&halt.size>=noetig()){toast('Die Mehrheit will weiter');beenden()}}
  // Neue Eingaberunde: Häkchen löschen
  const e=H.text?'t'+H.text.k:(()=>{const v=letztes('.vote:not([data-nurhost])'),s=letztes('.est'),x=v||s;return x?kid(x):null})();if(e!==abK){abK=e;ab.clear();abVon.clear();entw.clear();if(autoT){autoT();autoT=0}}
- const zeichen=(el,i)=>{const h=ab.has(G.teams[i]?.f);if(el&&el.classList.contains('ab')!==h)el.classList.toggle('ab',h)};
- $$('#stage .te').forEach((el,j)=>{const x=el.querySelector('input,[id^=ev]'),i=el.dataset.i??x?.id.replace(/\D/g,'')??j;zeichen(el,+i)});$$('#stage .vote:not([data-nurhost]) .vt').forEach((el,i)=>zeichen(el,+(el.querySelector('[data-t]')?.dataset.t??i)));
+ const zeichen=(el,i)=>{const h=ab.has(G.teams[i]?.f);if(el&&el.classList.contains('ab')!==h)el.classList.toggle('ab',h);el?.classList.toggle('amhandy',da(i));if(h)tm(i)?.classList.add('ok')};
+ $$('#ein .te,#ein .vote:not([data-nurhost]) .vt').forEach(el=>zeichen(el,+el.dataset.i));$$('#hud .tm').forEach((e,i)=>e.classList.toggle('ph',da(i)));
  const b=$('#bHandy'),n=HD.size;if(b){const s=n?`Handys (${n})`:'Handys';if(b.textContent!==s)b.textContent=s}if(offenQR)liste2();
  fernL=gmId()===null?[]:fern();const fl=fernL.map(({l,c,z,g,t},i)=>({n:i,l,c,z,g,t})),gm=gmId(),gn=gm===null?null:hname(gm),r=G.phase==='start'?[]:rang();
  for(const[id,d]of HD){const i=ziel(d),T=G.teams[i];const m={m:heiss?'heiss':gam?'gaming':'normal',lk:lookJetzt(),gm:gn,teams:G.teams.map((t,j)=>({f:t.f,n:t.n,c:FARBEN[t.f][0],ci:FARBEN[t.f][1],da:[...HD].filter(([x,y])=>x!==id&&y.f===t.f).length})),ich:i<0?null:{f:T.f,p:regel.dunkel?'???':num(T.p||0),fl:T.fx?.fluch||'',pl:r.length&&!regel.dunkel?1+G.teams.filter(t=>t.p>G.teams[i].p).length:0,x2:malX(i)>1?malX(i):0,roh:regel.dunkel?0:T.p||0,n:d.fuer!=null&&T.f===d.fuer?'Ihr spielt für dieses Team':d.name||''},tasche:i>=0&&opt('items')&&G.phase==='show'?(T.it||[]).map(k=>({k,g:itemGrund(i,k),z:ITEMS[k].art==='du'?ziele(i,k).map(j=>G.teams[j].f):null})):null,stop:sk&&i>=0?{n:halt.size,g:noetig(),du:halt.has(id),was:sk}:null,wo:txt($('#where')),knapp:!!(uhrAkt?.laeuft&&uhrAkt.rest<=10&&uhrAkt.rest>0&&!H.spiel?.kurz&&!H.laut),cd:cdAkt?.rest()||0,fluche:i<0?[]:G.teams.filter((t,j)=>j!==i&&t.fx?.fluch).map(t=>({f:t.f,n:t.n,t:t.fx.fluch})),feld:i<0?null:feld(i,id),fern:d.gm?fl:null,regie:d.gm?regie(d):null};
@@ -168,7 +168,7 @@ function nachricht(id,m){const d=HD.get(id);if(!d||!m||typeof m!=='object')retur
  // Zuschauende Teams schicken Emojis auf den Fernseher
  if(m.t==='emo'){const e=EMO[m.v],j=performance.now();if(e&&j-(d.emo||0)>260){d.emo=j;fxEmoji(e,i)}return}
  if(offen())return;
- if(m.t==='b'){if(mehr&&($('#stage .pad')||frageLive&&opt('einb'))&&id!==spielt(i))return;H.letzter=mehr?hname(id):'';H.letzteFig=mehr?d.fig:null;for(const c of[...DR])c(i);H.letzter='';H.letzteFig=null;return}
+ if(m.t==='b'){if(mehr&&($('#stage .pads')||frageLive&&opt('einb'))&&id!==spielt(i))return;H.letzter=mehr?hname(id):'';H.letzteFig=mehr?d.fig:null;for(const c of[...DR])c(i);H.letzter='';H.letzteFig=null;return}
  const f=feld(i,id);
  if(m.k!==undefined&&m.k!==f.k)return;
  if((f.art==='text'||f.art==='zahl')&&m.t===f.art&&!f.einzeln){topf(ideen,F,f.k).m.set(id,String(m.v||'').trim().slice(0,60));neu()}
@@ -179,7 +179,7 @@ function nachricht(id,m){const d=HD.get(id);if(!d||!m||typeof m!=='object')retur
    t.m.set(id,m.v);const v=einig(i,t);if(v!==undefined)festlegen(i,f,v,id);
    // Noch uneinig: Der häufigste Tipp gilt schon als Zwischenstand, falls am Fernseher aufgelöst wird
    else if(f.art==='wahl'&&!ab.has(F)){const b=$$(`[data-t="${i}"][data-o]`,letztes('.vote'))[mehrheit(t.m.values())];b?.closest('.vt').classList.add('verdeckt');b?.click()}
-   const streit=v===undefined&&new Set(t.m.values()).size>1;$$(`#stage [data-b="${i}"]`).forEach(e=>e.classList.toggle('uneinig',streit));return neu()}
+   const streit=v===undefined&&new Set(t.m.values()).size>1;tm(i)?.classList.toggle('uneinig',streit);return neu()}
   if(m.t==='fix'){const v=t.m.get(id);if(v!==undefined)festlegen(i,f,v,id);return neu()}}
  if(m.t==='ctl'&&f.ctl){const c=f.ctl.find(c=>c.n===m.n&&c.l===m.l);if(c)knopf(m.n,m.l);return neu()}
  if(f.sp){if(f.art==='malen'&&m.t==='mal'&&mehr&&!m.fer&&!m.tausch){const s={k:m.k,v:id};if(m.leer)s.leer=1;else if(m.zur)s.zur=1;else s.s=m.s;for(const x of th(i))if(x!==id)sende(x,{st:s})}H.spiel?.an(i,m,id);if(m.t!=='mal'||m.fer||m.tausch)neu();return}

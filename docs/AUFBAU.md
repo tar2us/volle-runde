@@ -238,7 +238,8 @@ Die Skripte liegen in `werkzeuge/zeichnen` und brauchen Node 22 und Chrome. `sho
 
 - **Symbol im Text:** `sy('banane')`. In Texten, die ans Handy gehen oder durch `toast()` laufen, `:banane:` schreiben. Nie ein Emoji.
 - **Symbol als Bild:** `symB('kiste')`, Spielbild: `pic('tempo')`, Maskottchen: `heldBild()` und `held().n`.
-- **Arena:** `arenabild.js` baut Ebenen und Leinwand (`arenaAuf()`), lädt alles vor (`arenaLaden()`) und zeichnet mit `figur()`, `klotz()` und `schrift()`. Gerechnet wird immer auf 480 × 270.
+- **Arena:** `arenabild.js` baut Ebenen und Leinwand (`arenaAuf()`), lädt alles vor (`arenaLaden()`) und zeichnet mit `figur()`, `klotz()` und `schrift()`. Die Höhe ist immer 270, die Breite `AW` richtet sich nach dem Bildschirm (400 bis 780). Waagrechte Tempi und Abstände darum mit `AF` malnehmen, `AF` ist 1 bei 480.
+- **Teamleiste:** `#leiste` liegt unter der Bühne. `hud()` baut die Kacheln in `#hud`, `zellen(art, zelle, html)` legt Eingaben oder Ergebnisse in `#ein` genau darüber, eine Zelle pro Team. Die Klassen `wenig`, `halb` und `viel` (bis 4, 5 und 6, ab 7 Teams) regeln die Grössen in `platz.css`. `buehne()` leert `#ein`. Eine Kachel mit `ok` leuchtet, `ph` heisst: hat ein Handy.
 - **Schriften:** `--f` für Titel und Knöpfe, `--l` für Fragen und Lesetext, beide je Look in `looks.css`. Die Dateien liegen in `show/schriften` und werden erst geladen, wenn ein Look sie braucht. `show/schrift.css` gleicht mit `size-adjust` die Grössen an.
 - **Teamfarben:** `FARBEN` bleibt dieselbe Liste, `farbenUm()` in `show.js` rückt sie in den Ton des Looks (`FARBL`). Die Hühner der Arena haben dieselben Töne in `arenabilder.js`.
 - **Normaler Look (`studio`):** das Fernsehstudio der Siebziger aus Version 1.3: flache Flächen, harte Schattenkanten, Ringe Ton in Ton. Farben und Formen stehen in `show.css`, Ergänzungen in `studio.css`. Er kommt fast ohne fertige Bilder aus, das meiste sind lebendige Zeichnungen:

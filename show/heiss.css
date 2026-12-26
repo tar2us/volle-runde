@@ -5,7 +5,7 @@
 .heiss #rings{background:radial-gradient(ellipse 60% 90% at 50% 0,rgb(255 160 150/.3),transparent 70%),linear-gradient(transparent 55%,rgb(0 0 0/.38)),repeating-linear-gradient(92deg,var(--g) 0,var(--g2) calc(var(--u)*2.2),var(--g) calc(var(--u)*4.6),color-mix(in srgb,var(--g) 72%,#000) calc(var(--u)*6.4),var(--g) calc(var(--u)*7.4))}
 .heiss h1{letter-spacing:-.01em;color:#fff;text-shadow:0 0 .08em #ff6b8a,0 0 .32em #ff1f55,0 0 .7em #ff1f55}.heiss.g-nacht h2,.heiss.g-petrol h2,.heiss.g-beere h2,.heiss.g-orange h2{text-shadow:0 0 .5em rgb(255 60 100/.65)}
 .heiss .card h2{text-shadow:none!important}.heiss .b.p,.heiss.g-beere .b.p{background:linear-gradient(#ff2f62,#b8002a);color:#fff}.heiss .reveal,.heiss.g-gelb .reveal{background:#16020a;color:#ffd9d0;box-shadow:0 0 0 4px #ff2f62,0 0 calc(var(--u)*3) rgb(255 31 85/.55)}
-.heiss .reveal .ans{color:#fff;text-shadow:0 0 .4em #ff1f55}.heiss .te.win{background:#ffb3a7}.heiss .wand .c{background:#16020a;color:#ffc2b3;box-shadow:inset 0 0 0 2px #ff2f62}.heiss #clock{background:conic-gradient(#ff2f62 var(--d,360deg),rgb(0 0 0/.35) 0)}
+.heiss .reveal .ans{color:#fff;text-shadow:0 0 .4em #ff1f55}.heiss .wand .c{background:#16020a;color:#ffc2b3;box-shadow:inset 0 0 0 2px #ff2f62}.heiss #clock{background:conic-gradient(#ff2f62 var(--d,360deg),rgb(0 0 0/.35) 0)}
 .heiss :focus-visible{outline-color:#ffc2b3}.heiss .card :focus-visible,.heiss.g-gelb :focus-visible{outline-color:#8f001f}.heiss .rk .bar b{color:var(--ink)}.heiss .bar{background:rgb(0 0 0/.32)}.heiss .hint.ph{background:rgb(255 194 179/.1)}
 .heiss #hud{background:#0d0106;color:#ffe4dc}.heiss #over{background:rgb(13 1 6/.86)}.heiss .bars i{background:#ff5c80}.heiss .left button:hover{background:#ffe4dc;color:#1c020b}
 /* Vorhang */

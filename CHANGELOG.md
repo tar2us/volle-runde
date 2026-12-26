@@ -2,6 +2,20 @@
 
 Versionen nach dem Muster gross.mittel.klein: gross für Umbauten, mittel für neue Spiele und Funktionen, klein für Korrekturen.
 
+## 1.6.0 (2026-12-26)
+
+Der Bildschirm wird besser genutzt, vor allem mit vielen Teams. Spielregeln und Punkte bleiben gleich.
+
+- Jedes Team steht nur noch einmal da: in der Leiste unten. Seine Kachel zeigt immer das, was gerade zählt: Punkte, Buzzertaste, Antworttasten, Schätzung oder Ergebnis
+- Arena, Turmbau und die anderen Minispiele füllen den ganzen Bildschirm. Die Türme stehen genau über ihrem Team. Die Bahnen sind länger, das Tempo ist darauf abgestimmt
+- Finale: Die Treppe geht über die ganze Breite, Frage und Einsatz stehen im freien Platz oben links
+- Bilderrätsel: Das Bild ist etwa dreimal so gross, die Punkte stehen daneben
+- Fragen und Pferde sind grösser. Bei wenigen Teams auch Figuren und Blöcke
+- Falltür, Reihenfolge, Schätzfragen, Einsätze und Joker werden in der Leiste eingegeben
+- Teams mit Handy haben am Fernseher keine Tasten mehr. Ihre Kachel leuchtet auf, sobald sie geantwortet haben
+- Während eines Spiels stehen oben nur noch der Name, die Runde und «Spiel beenden». Alles andere liegt hinter «Menü»
+- 18+: Im Finale verdeckt nichts mehr den Knopf, und die Schrift ist überall lesbar
+
 ## 1.5.1 (2026-12-26)
 
 Gleicher Inhalt wie 1.5.0, jetzt mit fertigem Programm für Windows und Mac. Bei 1.5.0 suchte die Kontrolle nach dem Bau eine Schrift, die es nicht mehr gibt.

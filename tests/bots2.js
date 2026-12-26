@@ -6,9 +6,9 @@ window.lade=async(n=4,l='kurz',sp=8)=>{Ton.init();speed=sp;teams(n,l);bots(n);aw
 window.warte=async(s,f)=>{for(let i=0;i<s*40&&!f();i++)await new Promise(r=>setTimeout(r,25))};
 // Spielt ohne Handys: klickt Auswahlknöpfe auf der Bühne, füllt Felder, drückt Buzzertasten
 window.ohne=()=>{clearInterval(BOT.reg2);BOT.reg2=setInterval(()=>{if(BOT.halt||mitH())return;const z=l=>l[Math.random()*l.length|0];
- $$('#stage .vt').forEach(v=>{if(!v.querySelector('[aria-pressed=true]')){const b=[...v.querySelectorAll('button')];b.length&&z(b).click()}});
- const plus=[...document.querySelectorAll('#stage [data-d="1"]')];if(plus.length)for(let i=0;i<4;i++)z(plus).click();
- $$('#stage input,#ctl input,#stage textarea').forEach(e=>{if(e.type==='range'||e.type==='number')return;if(!e.value){e.value=z(['Zürich','Hund','Banane','42','Goethe']);e.dispatchEvent(new Event('input',{bubbles:true}));if(e.form)e.form.requestSubmit?.();e.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}))}});
+ $$('#ein .vt').forEach(v=>{if(!v.querySelector('[aria-pressed=true]')){const b=[...v.querySelectorAll('button')];b.length&&z(b).click()}});
+ const plus=[...document.querySelectorAll('#ein [data-d="1"]')];if(plus.length)for(let i=0;i<4;i++)z(plus).click();
+ $$('#stage input,#ein input,#ctl input,#stage textarea').forEach(e=>{if(e.type==='range'||e.type==='number')return;if(!e.value){e.value=z(['Zürich','Hund','Banane','42','Goethe']);e.dispatchEvent(new Event('input',{bubbles:true}));if(e.form)e.form.requestSubmit?.();e.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',bubbles:true}))}});
  if(!$('#ctl button:not([disabled])')){const b=[...document.querySelectorAll('#stage button:not([disabled]):not(.fe):not([data-o]):not([data-d])')].filter(x=>x.offsetParent);if(b.length&&Math.random()<.3)z(b).click()}
  if(Math.random()<.35){const t=z(G.teams);dispatchEvent(new KeyboardEvent('keydown',{key:t.k.toLowerCase(),code:'Key'+t.k,bubbles:true}))}},60)};
 window.dauer=ids=>{window.TEIL={};window.ERG=null;(async()=>{for(const id of ids){Object.assign(TEIL,await test([id],BOT.ms||60000));await new Promise(r=>setTimeout(r,200))}ERG=1})()};

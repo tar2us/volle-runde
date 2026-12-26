@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="held.css">
 <link rel="stylesheet" href="finale.css">
 <link rel="stylesheet" href="arena.css">
+<link rel="stylesheet" href="platz.css">
 </head>
 <body class="g-orange">
 <div id="rings" aria-hidden="true"></div>
@@ -31,16 +32,17 @@
   <span class="sp"></span>
   <span class="wm"><button id="bLook" title="Aussehen der Show wechseln">Look</button><button id="bHot" aria-pressed="false" title="Eigene Fragen und Spiele für Erwachsene">18+</button></span>
   <button id="bRules" class="ic" hidden>Regeln</button>
-  <button id="bSkip" class="ic" title="Auch mit der Esc-Taste" hidden>Spiel beenden</button>
   <button id="bLaut" class="ic" hidden data-sy="stumm">Für Ton hier klicken</button>
   <button id="bStim" class="ic" aria-pressed="false" title="Liest die Fragen vor" hidden>Stimme aus</button>
   <button id="bMus" class="ic" aria-pressed="true">Musik an</button>
   <button id="bSnd" class="ic" aria-pressed="true">Ton an</button>
   <button id="bFull" class="ic">Vollbild</button>
+  <button id="bMehr" class="ic" aria-expanded="false" title="Regeln, Handys, Ton und mehr">Menü</button>
+  <button id="bSkip" class="ic" title="Auch mit der Esc-Taste" hidden>Spiel beenden</button>
 </header>
 <main id="sw"><div id="stage"><p class="load">Das Studio wird eingerichtet …</p></div></main>
 <div id="ctl"></div>
-<footer id="hud" hidden></footer>
+<div id="leiste"><footer id="hud" hidden></footer><div id="ein"></div></div>
 <div id="over" hidden role="dialog" aria-modal="true"></div>
 <canvas id="conf" aria-hidden="true"></canvas>
 <script src="daten.js"></script>

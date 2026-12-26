@@ -152,9 +152,10 @@ const REGELN = {
     await start('echt'); await p[0].art('wahl');
     for (const h of p) { h.s({ t: 'wahl', k: h.z.feld.k, v: 0, ab: 1 }); await ms(80); }
     await ms(300); stimmt('Countdown startet zu früh', !$('#cd'));
+    soll('Felder am PC nur ohne Handy', [0, 1, 2].map(i => getComputedStyle($(`#ein [data-t="${i}"]`)).visibility), ['hidden', 'hidden', 'visible']);
     $('[data-t="2"][data-o="0"]').click();
     stimmt('Countdown fehlt, wenn das letzte Team am PC wählt', !!await bis(() => $('#cd'), 1));
-    const t = performance.now(); await bis(() => !$('.vote.pop'));
+    const t = performance.now(); stimmt('Auswahl fehlt in der Leiste', !!$('#ein .vote')); await bis(() => !$('#ein .vote'));
     const s = (performance.now() - t) / 1000; stimmt(`Countdown dauert ${s.toFixed(1)} statt 3 Sekunden`, s > 2.5 && s < 3.8);
   },
   async finale_einsatz() {
@@ -259,8 +260,9 @@ const REGELN = {
   async bust_zuerst_schaetzen() {
     neueShow(2); const p = [await handy(0), await handy(1)];
     await start('bust'); const g = await p[0].art('zahl'); const f = DATEN.bust.find(x => x.q === $('#stage .q').textContent);
+    soll('Mit Handy kein Schätzfeld am PC', [0, 1].map(i => getComputedStyle($('#e' + i)).visibility), ['hidden', 'hidden']);
     p[0].s({ t: 'zahl', k: g.k, v: String(f.a), ab: 1 }); p[1].s({ t: 'zahl', k: g.k, v: String(f.a * 9), ab: 1 });
-    const e = await p[0].art('wahl', 8); stimmt('Schätzung steht beim Setzen auf dem Handy', /Eure Schätzung/.test(e?.q)); soll('Fernseher verrät keine Schätzung', $$('.te .v').map(x => x.textContent), ['?', '?']);
+    const e = await p[0].art('wahl', 8); stimmt('Schätzung steht beim Setzen auf dem Handy', /Eure Schätzung/.test(e?.q)); soll('Fernseher verrät keine Schätzung', $$('#ein .te').map(x => /Schätzung/.test(x.innerText) || [f.a, f.a * 9].some(z => ![50, 100, 150].includes(z) && x.innerText.split(/\s+/).includes(num(z)))), [false, false]);
     await ms(700); stimmt('Setzen wird übersprungen', p[0].z.feld.art === 'wahl');
     p[0].s({ t: 'wahl', k: e.k, v: 2, ab: 1 }); p[1].s({ t: 'wahl', k: p[1].z.feld.k, v: 0, ab: 1 });
     await schnell(() => knopf('Nächste Frage')); soll('150 gesetzt und gewonnen, 50 verloren', punkteJetzt(), [300, -50]);
@@ -287,8 +289,8 @@ const REGELN = {
     neueShow(2); const p = [await handy(0), await handy(1)], arten = new Set(); buehne(''); let zu = false;
     mini.maulwurf.f().then(() => zu = true, e => e === ABBR || fehler.push(String(e.stack || e))); await drueck('Bereit'); await p[0].art('buzz');
     const iv = setInterval(() => { if (!zu) arten.add(p[0].z.feld.art); p[0].s({ t: 'b' }); }, 60), weiss = setInterval(() => { const o = $('.loch .hoch'); if (o && !o.classList.contains('weg') && o.innerHTML === mw) p[1].s({ t: 'b' }); }, 30), mw = (() => { const t = document.createElement('div'); t.innerHTML = `<span>${pic('mi_maulwurf')}</span>`; return t.firstChild.innerHTML; })();
-    await ms(9000); clearInterval(iv); clearInterval(weiss); soll('Der Knopf ist immer da', [...arten], ['buzz']);
-    const s = [0, 1].map(i => +$('.pv', $(`[data-p="${i}"]`)).textContent.replace('−', '-').split(': ')[1] || 0); stimmt(`Wer hämmert, liegt vorne: ${s}`, s[0] < s[1]);
+    await ms(9000); clearInterval(iv); clearInterval(weiss); await bis(() => [0, 1].every(i => /^[−-]?\d+$/.test($('.pv', tm(i)).textContent))); soll('Der Knopf ist immer da', [...arten], ['buzz']);
+    const s = [0, 1].map(i => +$('.pv', tm(i)).textContent.replace('−', '-')); stimmt(`Wer hämmert, liegt vorne: ${s}`, s[0] < s[1]);
     abbruch(); DR.clear();
   },
   async letztes_spiel_ohne_rad() {
