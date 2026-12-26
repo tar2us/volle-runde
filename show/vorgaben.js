@@ -1,6 +1,6 @@
 // Einstellungen, Spielmischungen, Items und Ereignisse als reine Daten. Diese Datei lesen der Fernseher und das Handy des Game Masters
 // Gleich wie in der Datei VERSION, tests/pruefe.js vergleicht
-const STAND='1.5.1';
+const STAND='1.6.0';
 const OPT0={mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,jd2:800,jd3:1500,jd5:2500,jwann:'spiel',spurt:0,stufe:1,items:1,istart:2,inach:'letzte',einb:0,iaus:[],ev:.45,hilfe:1,evaus:[],fx:'auto',laut:.2};
 // g = Gruppe, k = Schlüssel, v = Auswahl [Wert, Text], h = Hilfe, wenn = nur zeigen, falls die andere Einstellung an ist
 const OPTS=[

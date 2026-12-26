@@ -1,17 +1,18 @@
 // Das Bild der Arena: vier Ebenen, die nur per transform wandern, darüber eine Leinwand mit fertigen Sprites.
-// Gespielt und gerechnet wird immer auf 480 × 270 Punkten, gezeichnet je nach Look feiner. Nichts hier ändert Regeln
-const AW=480,AH=270,arenaK=()=>gam?1:2.5;
+// Gespielt wird auf 270 Punkten Höhe, die Breite AW füllt den Bildschirm: rund 620 auf einem normalen Fernseher. AF ist das Verhältnis zur Breite von 480,
+// auf die alle Spiele abgestimmt sind. Was waagrecht läuft, wird damit malgenommen, dann ist ein breiter Bildschirm weder leichter noch schwerer
+let AW=480,AF=1;const AH=270,arenaK=()=>gam?1:2.5;
 const ARF={// Farben je Look: Schrift, Akzent, Schatten, Hindernis, Hindernis hell, Tisch, Tischrand, Bahn dunkel und hell
  studio:{f:'"Bagel Fat One"',g:.8,akz:'#ffc93c',ink:'#2b0f1e',hin:'#e4264f',hell:'#ff9fb8',tisch:['#0f7079','#0b5c63'],rand:['#fff7ea','#ead3b4'],bahn:['rgb(43 15 30/.5)','rgb(43 15 30/.34)']},
  pixel:{f:'"Jersey 10"',g:1,akz:'#b6ff2e',ink:'#07071a',hin:'#e3125f',hell:'#ff7ab0',tisch:['#e8d9b5','#cbb988'],rand:['#e3125f','#8c0d40'],bahn:['rgb(7 7 26/.72)','rgb(7 7 26/.55)']},
  schnitt:{f:'"Londrina Dick"',g:1,akz:'#fff0cb',ink:'#2b0f2e',hin:'#9c2440',hell:'#e4695b',tisch:['#fff1d6','#ecd2a6'],rand:['#c04663','#5f1d4e'],bahn:['rgb(95 29 78/.55)','rgb(95 29 78/.36)']},
  club:{f:'"Abril Fatface"',g:.86,akz:'#ffc2b3',ink:'#16020a',hin:'#e0113f',hell:'#ff9db0',tisch:['#4d0a22','#1c020b'],rand:['#ffe9b0','#a8691a'],bahn:['rgb(22 2 10/.62)','rgb(22 2 10/.44)']}},arf=()=>ARF[lookJetzt()];
 // Baut das Spielfeld. art: aussen (Landschaft), innen (nur der Himmel, abgedunkelt) oder tisch (Filz)
-function arenaAuf(name,art){tafeln.clear();if(normalLook()){AS.leer();AS.neu()}buehne(`<div class="arena ${art}" role="img" aria-label="Spielfeld ${name}"><i class="himmel"></i>${art==='aussen'?'<i class="fern"></i><i class="mittel"></i><i class="boden"></i>':''}<canvas width="${AW*arenaK()}" height="${AH*arenaK()}"></canvas></div>${pads()}`,'nacht');return feld()}
+function arenaAuf(name,art){tafeln.clear();if(normalLook()){AS.leer();AS.neu()}buehne(`<div class="arena ${art}" role="img" aria-label="Spielfeld ${name}"><i class="himmel"></i>${art==='aussen'?'<i class="fern"></i><i class="mittel"></i><i class="boden"></i>':''}<canvas></canvas></div>${pads()}`,'nacht');const r=$('#sw').getBoundingClientRect(),c=$('.arena canvas');AW=Math.round(Math.max(400,Math.min(780,AH*r.width/Math.max(200,r.height)))/2)*2;AF=AW/480;$('.arena').style.setProperty('--k',480/AW);c.width=AW*arenaK();c.height=AH*arenaK();return feld()}
 const feld=()=>{const x=$('.arena canvas').getContext('2d'),k=arenaK();x.setTransform(k,0,0,k,0,0);x.imageSmoothingEnabled=!gam;x.imageSmoothingQuality=normalLook()?'low':'medium';/* Die Bilder von AS liegen schon in der richtigen Grösse bereit, Zwischenstufen rechnen kostet dort nur Zeit */return x};
 const leeren=x=>x.clearRect(0,0,AW,AH);
 // Landschaft verschieben: hinten langsam, vorne im Tempo des Spiels
-function wandern(weg){const a=$('.arena');if(!a)return;for(const[n,v]of[['.fern',.22],['.mittel',.5],['.boden',1]]){const e=$(n,a);if(e)e.style.transform=`translate3d(${(-((weg*v)%AW)/AW*50).toFixed(3)}%,0,0)`}}
+function wandern(weg){const a=$('.arena');if(!a)return;for(const[n,v]of[['.fern',.22],['.mittel',.5],['.boden',1]]){const e=$(n,a);if(e)e.style.transform=`translate3d(${(-((weg*v)%480)/(AW+480)*100).toFixed(3)}%,0,0)`}}
 const arenaDa=()=>bogenLaden(lookJetzt(),'arena','himmel','fern','mittel','boden'),arenaSp=()=>bogenDa.get(`looks/${lookJetzt()}-arena.webp`);
 // Ein Ausschnitt aus dem Bogen <look>-arena, Masse wie in werkzeuge/zeichnen/arenabilder.js
 function spr(x,sx,sy,sw,sh,X,Y,w,h){const b=arenaSp();if(b?.complete&&b.width)x.drawImage(b,sx,sy,sw,sh,X,Y,w,h)}
@@ -80,7 +81,7 @@ const AS=(()=>{
  const TON=[['#12686f','#0e5b62','#0a4c54','#1b7d81'],['#7f2a4c','#702142','#611a39','#96395a']];
  const BLATT=[[['#238589','#126a6f'],['#b8603f','#8f4630']],[['#a9486a','#822c4d'],['#c98a3a','#9c6525']]];
  const bahn=(h,j0)=>bild(`bahn${h}|${j0}`,640,h,q=>{const c=TON[j0],k=h/67;q.fillStyle=c[0];q.fillRect(0,0,640,h);for(const v of[-640,0,640]){wolke(q,60+v,9*k,.55*k,c[3]);wolke(q,330+v,16*k,.42*k,c[3]);wolke(q,520+v,6*k,.5*k,c[3]);for(const[x,a,b]of[[70,90,30],[250,130,40],[430,80,26],[570,110,36]])huegel(q,x+v,h,a*k*1.2,b*k,[c[1],c[2],c[1]]);for(const[x,b,j]of[[150,30,0],[178,22,1],[352,34,1],[505,26,0]])kugelbaum(q,x+v,h-4*k,b*k,...BLATT[j0][j])}});
- const gleis=f=>bild('gleis'+f,520,8,q=>{q.fillStyle=D;q.fillRect(0,0,520,8);q.fillStyle=f;q.fillRect(0,1.3,520,7);q.fillStyle=dunkel(f);for(let i=0;i<27;i++){q.beginPath();q.moveTo(i*20,8);q.lineTo(i*20+4,3.4);q.lineTo(i*20+13,3.4);q.lineTo(i*20+9,8);q.fill()}});
+ const gleis=f=>bild('gleis'+f,AW+40,8,q=>{q.fillStyle=D;q.fillRect(0,0,AW+40,8);q.fillStyle=f;q.fillRect(0,1.3,AW+40,7);q.fillStyle=dunkel(f);for(let i=0;i<27;i++){q.beginPath();q.moveTo(i*20,8);q.lineTo(i*20+4,3.4);q.lineTo(i*20+13,3.4);q.lineTo(i*20+9,8);q.fill()}});
  // Was im Weg steht: Sofa, Fernseher, Hocker, Kofferstapel. Immer rosa, damit man es sofort als Hindernis liest
  const RO='#ff9fb8',RD='#e96f92';
  const moebel=(art,w,h)=>bild(`${art}|${w}|${h.toFixed(1)}`,w,h,q=>{
@@ -92,19 +93,19 @@ const AS=(()=>{
  // Gezeichnet wird eine Spur grösser als der Block, der zählt. Wer das Möbel nur streift, ist noch nicht hängen geblieben
  const dinghier=(o,gr)=>moebel(wasIst(o,gr),Math.round(o.w+gr*.24),Math.round((o.h+gr*.09)*2)/2);
  function rennen(x,F,hin,t,sp,weg,h,gr,FI){takt(x);const gx=-(weg%20),fx=60+gr/2,r=gr*.62;
-  F.forEach((f,i)=>{const z=Z[i],b=(i+1)*h-5,o=i*h,bb=bahn(h,i%2),lx=-((weg*.25+i*227)%640);lege(x,bb,lx,o);if(lx<-160)lege(x,bb,lx+640,o);
+  F.forEach((f,i)=>{const z=Z[i],b=(i+1)*h-5,o=i*h,bb=bahn(h,i%2),lx=-((weg*.25+i*227)%640);lege(x,bb,lx,o);if(lx+640<AW)lege(x,bb,lx+640,o);
    if(f.tot&&z.aus===undefined){z.aus=0;stoss(5);treffer(fx+gr*.5,b-gr*.6,gr/16);splitter(fx,b-gr*.5,8,[tf(i),W],gr/20)}
    if(z.l!==undefined&&z.l!==f.l&&!f.tot){z.sad=.9;stoss(3);treffer(fx+gr*.5,b-gr*.5-f.y,gr/18);z.sv=-7;/* Das Möbel fliegt weg */const q=hin.find(o=>o.x<fx+gr+4&&o.x+o.w>50);if(q&&!q.u){z.weg=q;ding(dinghier(q,gr),q.x+q.w/2,b-q.h/2,{vx:zf(60,130),vy:-zf(150,220),vr:zf(5,10)})}}z.l=f.l;
    if(z.aus!==undefined)z.aus+=u;const da=z.aus===undefined?1:1-z.aus*3;
    if(da>0){if(da<1)x.globalAlpha=da;for(const o of hin){if(o===z.weg||o.x>AW+4)continue;if(o.u){const w=o.w*1.7,hh=w*6/7,Y=b-o.u-o.h/2+Math.sin(t*.16+i)*1.2;schatten(x,o.x+o.w/2,b,o.w*.5);spr(x,260,264,140,120,o.x+o.w/2-w/2,Y-hh*.55,w,hh)}else{schatten(x,o.x+o.w/2+1,b,o.w*.68,1.6);lege(x,dinghier(o,gr),o.x-gr*.12,b-o.h-gr*.09)}}x.globalAlpha=1}
-   x.drawImage(gleis(tf(i)),gx,b-1.3,520,8);
+   x.drawImage(gleis(tf(i)),gx,b-1.3,AW+40,8);
    // Wer raus ist, purzelt nach hinten und bleibt im Dunkeln liegen
-   if(z.aus!==undefined){x.fillStyle=`rgb(43 15 30/${Math.min(.55,z.aus*.9)})`;x.fillRect(0,o,AW,h);const e=Math.min(1,z.aus/.62),Y=b-r*.86-Math.sin(e*PI)*Math.min(h*.55,30);if(e===1&&!z.lag){z.lag=1;z.sv=-6;staub(fx-gr*1.2,b,5,W,gr/16)}fig(x,FI,i,'sad',fx-e*gr*1.25,Y,r,-e*PI*2.5,0);schrift(x,G.teams[i].k,28,b-6,15,'#9c8b95');return}
+   if(z.aus!==undefined){x.fillStyle=`rgb(43 15 30/${Math.min(.55,z.aus*.9)})`;x.fillRect(0,o,AW,h);const e=Math.min(1,z.aus/.62),Y=b-r*.86-Math.sin(e*PI)*Math.min(h*.55,30);if(e===1&&!z.lag){z.lag=1;z.sv=-6;staub(fx-gr*1.2,b,5,W,gr/16)}fig(x,FI,i,'sad',fx-e*gr*1.25,Y,r,-e*PI*2.5,0);schrift(x,taste(i),28,b-6,15,'#9c8b95');return}
    const luft=f.y>0;if(luft&&!z.luft){z.sv=6;staub(fx-gr*.3,b,3,W,gr/18,-1)}if(!luft&&z.luft){z.sv=-7.5;staub(fx-gr*.5,b,3,W,gr/21,-1);staub(fx+gr*.5,b,3,W,gr/21,1)}z.luft=luft;const s=feder(z),frei=sieg.has(i);
    if(z.sad>0)z.sad-=u;let Y=b-r*1.08-f.y,m=z.sad>0?'sad':'ok',st=s,dr;
    if(frei){const[a,c]=huepfer(z,gr*.9,i);z.ort=[fx,Y];Y-=a;st=c+s;m='yes';dr=Math.sin(z.j*9)*.12}else{const p=t*.29+i,ho=Math.abs(Math.sin(p));if(!luft){Y-=ho*gr*.13;st=s+(ho-.45)*.13;if(ho<.12&&t>1&&t-(z.fuss||0)>9){z.fuss=t;if(!spar())staub(fx-gr*.35,b,1,W,gr/26,-1)}}dr=luft?zu(-.3,.35,-f.v*.045):.09+Math.sin(p)*.05}
    if(sp>6&&!frei&&!spar()){x.fillStyle='rgb(255 247 234/.4)';for(let q=0;q<3;q++){const l=(t*7+q*37+i*11)%46;x.fillRect(48-l,b-gr*(.3+q*.32)-f.y,10+q*4,1)}}
-   schatten(x,fx,b,r*Math.max(.4,1-f.y/90),1.9);if(t<f.un&&t%10<4)x.globalAlpha=.35;fig(x,FI,i,m,fx,Y,r,dr,st);x.globalAlpha=1;schrift(x,G.teams[i].k,28,b-6,15,tf(i))});teileMalen(x);wortMalen(x)}
+   schatten(x,fx,b,r*Math.max(.4,1-f.y/90),1.9);if(t<f.un&&t%10<4)x.globalAlpha=.35;fig(x,FI,i,m,fx,Y,r,dr,st);x.globalAlpha=1;schrift(x,taste(i),28,b-6,15,tf(i))});teileMalen(x);wortMalen(x)}
  /* Turmbau: Türme aus Jetons, der Himmel dahinter reicht bis zu den Sternen */
  const himmelhoch=(cw,j)=>bild(`hoch${cw}|${j}`,cw,900,q=>{const c=['#128089','#0f7079','#0b5c63','#093f47',D];q.fillStyle=c[j];q.fillRect(0,0,cw,900);const band=(y,f)=>{q.fillStyle=f;q.beginPath();q.moveTo(0,0);q.lineTo(0,y);for(let k=0;k<2;k++)q.quadraticCurveTo(cw*(k*.5+.25),y+(k%2?-14:14),cw*(k*.5+.5),y);q.lineTo(cw,0);q.fill()};band(690,j?c[2]:c[1]);band(570,c[2]);band(460,c[3]);band(360,j?'#240c1a':D);
   const w=['#2c9592','#25888a','#1a6c72'],k=cw/120;wolke(q,cw*.1,748,.62*k,w[0]);wolke(q,cw*.42,640,.5*k,w[1]);wolke(q,cw*.04,560,.56*k,w[2]);wolke(q,cw*.5,480,.44*k,'#0f5560');for(let i=0;i<16;i++)fl(q,scheibe((i*47+j*19)%cw,30+(i*83)%330,.7+i%3*.35),['#fff7ea','#ff9fb8','#ffc93c'][i%3]);
@@ -123,10 +124,10 @@ const AS=(()=>{
    const sf=feder(z),druck=z.db?-sf*5:0,o=s.st.length-1,k0=Math.max(0,Math.floor((s.cam-22)/bh)-1),k1=o-1;
    for(let a=k0;a<=k1;){const e=Math.min(k1,a-a%N+N-1),n=e-a+1;x.drawImage(c,0,(N-1-e%N)*bh*K,c.width,n*bh*K,X-2,oben(e),cw+4,n*bh);a=e+1}
    const q=s.st[o],Y=oben(o)-h+(h?0:zu(0,3,druck));x.drawImage(c,0,(N-1-o%N)*bh*K,c.width,bh*K,X-2,Y,cw+4,bh);
-   const r=Math.min(9,cw*.13),fr=sieg.has(i),[a,b]=fr?huepfer(z,20,i):[0,0];z.ort=[X+q.x+q.w/2,Y-r];if(!s.tot||z.aus===undefined||fr)fig(x,FI,i,fr?'yes':'ok',X+q.x+q.w/2,Y-r*1.05-a-(h?4:0),r,fr?Math.sin(z.j*8)*.1:Math.sin(t*.05+i)*.05,fr?b:sf*1.3+(h?.12:Math.sin(t*.12+i)*.03));
+   const r=Math.min(S.length<7?15:10,cw*.15),fr=sieg.has(i),[a,b]=fr?huepfer(z,20,i):[0,0];z.ort=[X+q.x+q.w/2,Y-r];if(!s.tot||z.aus===undefined||fr)fig(x,FI,i,fr?'yes':'ok',X+q.x+q.w/2,Y-r*1.05-a-(h?4:0),r,fr?Math.sin(z.j*8)*.1:Math.sin(t*.05+i)*.05,fr?b:sf*1.3+(h?.12:Math.sin(t*.12+i)*.03));
    if(s.tot){if(z.aus===undefined){z.aus=0;if(!fr){stoss(3.5);const e=bild(`rest${i}`,z.lw+3,bh,v=>{v.translate(1.500,0);lage(v,0,0,z.lw,bh,f,s.st.length%2)});ding(e,X+z.lp+z.lw/2,oben(o+1)-HOCH+bh/2,{vx:z.lp<q.x?-26:26,vy:10,vr:z.lp<q.x?-4:4})}}z.aus+=u;if(!fr){x.fillStyle=`rgb(43 15 30/${Math.min(.5,z.aus)})`;x.fillRect(X,0,cw,AH);fig(x,FI,i,'sad',X+q.x+q.w/2,Y-r*1.02,r,Math.sin(z.aus*7)*.12*Math.max(0,1-z.aus*.7),sf-.08)}}
    else if(!sieg.size){const Y=oben(s.st.length)-HOCH,v=z.lp===undefined?0:zu(-3,3,s.p-z.lp),m=X+s.p+s.w/2;z.nei=(z.nei||0)+(zu(-.07,.07,-v*.03)-(z.nei||0))*.2;x.strokeStyle=D;x.lineWidth=2.600;x.beginPath();x.moveTo(X+cw/2,3);x.lineTo(m,Y-8);x.stroke();x.strokeStyle=W;x.lineWidth=1;x.stroke();if(z.pw!==s.w||z.pk!==s.st.length){z.pw=s.w;z.pk=s.st.length;lager.delete('neu'+i)}const e=bild('neu'+i,s.w+3,bh,v=>{v.translate(1.500,0);lage(v,0,0,s.w,bh,f,s.st.length%2)});x.save();x.translate(m,Y);x.rotate(z.nei);lege(x,haken(),-7,-12);x.drawImage(e,-e.b/2,0,e.b,bh);x.restore();z.lp=s.p;z.lw=s.w}
-   x.fillStyle=D;x.fillRect(X,AH-22,cw,22);if(i)x.fillRect(X-.8,0,1.600,AH);x.fillStyle=f;x.fillRect(X+(i?.8:0),AH-22,cw-.8,2.500);schrift(x,`${G.teams[i].k}: ${s.st.length-1}`,X+cw/2,AH-5,15,f)});
+   /* Der Boden trägt die Teamfarbe und geht in die Kachel darunter über */x.fillStyle=f;x.fillRect(X,AH-22,cw,22);x.fillStyle=D;x.fillRect(X,AH-22,cw,2);if(i)x.fillRect(X-.8,0,1.600,AH)});
   const re=Math.max(0,(max-t)/max);x.fillStyle=D;x.fillRect(0,0,AW,6);x.fillStyle=re<.15&&t%24<12?'#e4264f':GE;x.fillRect(0,0,AW*re,4.500);teileMalen(x);wortMalen(x)}
  /* Flatterhuhn */
  const huhnbild=(x,f,art,s)=>art>1?spr(x,420+f%6*132,264+(f/6|0)*132,132,132,-s*.5,-s*.56,s,s):huhnSpr(x,f,art,0,0,s);
@@ -137,7 +138,7 @@ const AS=(()=>{
   H.forEach((h,i)=>{const z=Z[i],f=G.teams[i].f,c=tf(i),fr=sieg.has(i);if(z.l!==undefined&&z.l!==h.l&&!h.tot){z.sad=1;stoss(3);treffer(z.x??h.x,zu(12,AH-22,z.y??h.y));federn(z.x??h.x,z.y??h.y,9,c)}if(h.tot&&!z.tot){z.tot=1;stoss(5);treffer(h.x+8,zu(12,AH-22,h.y),1.2);federn(h.x,h.y,14,c)}z.l=h.l;z.x=h.x;z.y=h.y;if(h.tot&&h.y>AH+20&&!fr)return;if(z.sad>0)z.sad-=u;
    if(h.f===8){z.sv=5.500;if(Math.random()<.3&&!spar())federn(h.x-6,h.y+4,1,c)}const s=feder(z,340,15),hoch=h.f-->0||!h.an&&t%16<8;let Y=h.y,d=h.tot?(t-h.tot)*.12:zu(-.45,.7,h.v*.07),st=s+(h.tot?0:zu(-.06,.12,Math.abs(h.v)*.018)),art=h.tot||z.sad>0?2:hoch?1:0;
    if(fr){z.j=(z.j||0)+u;Y=(h.tot?AH*.45:h.y)+Math.sin(z.j*5)*9;d=Math.sin(z.j*2.500)*.25;art=z.j*9%1<.5?1:0;st=Math.sin(z.j*18)*.05;z.ort=[h.x,Y]}
-   if(t<h.un&&t%12<5)x.globalAlpha=.35;x.save();x.translate(h.x,Y);x.rotate(d);x.scale(1/(1+st*.8),1+st);huhnbild(x,f,art,34);x.restore();x.globalAlpha=1;if(t<150)schrift(x,G.teams[i].k,h.x,h.y-19,15,c)});
+   if(t<h.un&&t%12<5)x.globalAlpha=.35;x.save();x.translate(h.x,Y);x.rotate(d);x.scale(1/(1+st*.8),1+st);huhnbild(x,f,art,34);x.restore();x.globalAlpha=1;if(t<150)schrift(x,taste(i),h.x,h.y-19,15,c)});
   schrift(x,String(Math.max(0,t/62|0)),AW-24,24,20,GE);teileMalen(x);wortMalen(x)}
  /* Jeton-Sumo: Die Platte ist selbst ein Riesenjeton */
  const platte=()=>bild('platte',260,276,q=>{const c=130;fl(q,scheibe(c+3,c+15,125),'rgb(20 4 14/.35)');fl(q,scheibe(c,c+10,126.500),D);fl(q,scheibe(c,c+8,124),'#8d1b4c');fl(q,scheibe(c,c,126.500),D);const ring=(r0,r1,a,b,f)=>{q.fillStyle=f;q.beginPath();q.arc(c,c,r1,a,b);q.arc(c,c,r0,b,a,true);q.fill()};fl(q,scheibe(c,c,124),'#e4264f');for(let i=0;i<10;i++)ring(105,124,i*PI/5,i*PI/5+PI/10,W);fl(q,scheibe(c,c,107),D);fl(q,scheibe(c,c,105),'#0f7079');fl(q,scheibe(c,c,78),'#15797f');fl(q,scheibe(c,c,52),'#0f7079');fl(q,scheibe(c,c,26),'#15797f')});
@@ -147,17 +148,17 @@ const AS=(()=>{
    const dx=j.vx-(z.vx??j.vx*.962),dy=j.vy-(z.vy??j.vy*.962),st=Math.hypot(dx,dy);z.vx=j.vx*.962;z.vy=j.vy*.962;if(j.c>0&&!(z.c>0)){z.w=j.a;z.sv=5;staub(j.x-Math.cos(j.a)*r0,j.y-Math.sin(j.a)*r0*.8+5,4,W,.8)}else if(st>1.1&&t>1){z.w=Math.atan2(dy,dx);z.sv=-zu(3,8,st*2);if(!z.hit||t-z.hit>6){const q=J.findIndex((b,a)=>a!==i&&!b.tot&&Math.hypot(b.x-j.x,b.y-j.y)<r0*2+4);if(q>=0){Z[q].hit=t;const b=J[q];treffer((j.x+b.x)/2,(j.y+b.y)/2,zu(.5,1.1,st*.22));stoss(zu(1,3.500,st*.7))}}z.hit=t}z.c=j.c;
    const s=feder(z),ab=Math.hypot(j.x-cx,j.y-cy),fr=sieg.has(i),[a,b]=fr?huepfer(z,16,i):[0,0];z.ort=[j.x,j.y];z.ex=(j.x-cx)/(ab||1);z.ey=(j.y-cy)/(ab||1);schatten(x,j.x+1.500,j.y+r0*.86,r0*(1-a/60),r0*.34);
    if(!fr){const bereit=j.c<=0,w=bereit?Math.sin(t*.25)*1.4:0;z.pf=bereit?Math.min(1,(z.pf??1)+u*7):0;x.save();x.translate(j.x,j.y);x.rotate(j.a);x.translate(r0+9+w,0);const q=bereit?1+.35*Math.sin(z.pf*PI):.8;x.scale(q,q);lege(x,pfeil(bereit?1:0),-10,-12);x.restore()}
-   const am=ab>rad-9&&!fr;fig(x,FI,i,fr?'yes':am?'sad':'ok',j.x,j.y-a,r0,am?Math.sin(t*.9)*.14:zu(-.3,.3,j.vx*.05),fr?b:s,fr?undefined:z.w??0);if(t<90)schrift(x,G.teams[i].k,j.x,j.y-r0-8,15,tf(i))};
+   const am=ab>rad-9&&!fr;fig(x,FI,i,fr?'yes':am?'sad':'ok',j.x,j.y-a,r0,am?Math.sin(t*.9)*.14:zu(-.3,.3,j.vx*.05),fr?b:s,fr?undefined:z.w??0);if(t<90)schrift(x,taste(i),j.x,j.y-r0-8,15,tf(i))};
   J.forEach((j,i)=>{if(j.tot&&j.y<cy)einer(j,i)});x.drawImage(platte(),cx-130*k,cy-130*k,260*k,276*k);if(t>420&&!sieg.size&&t%7===0&&rad>10&&!spar()){const w=zf(0,2*PI);splitter(cx+Math.cos(w)*rad,cy+Math.sin(w)*rad,2,['#e4264f',W],.6)}
   J.forEach((j,i)=>{if(!(j.tot&&j.y<cy))einer(j,i)});teileMalen(x);wortMalen(x)}
  /* Schneeballhagel */
- const schnee=()=>bild('schnee',AW,30,q=>{const p=new Path2D();p.moveTo(0,30);p.lineTo(0,5);for(let k=0;k<8;k++)p.quadraticCurveTo(k*60+30,k%2?8:-1,k*60+60,5);p.lineTo(AW,30);p.closePath();q.strokeStyle=D;q.lineWidth=2.600;q.stroke(p);fl(q,p,'#fff');q.save();q.clip(p);q.translate(0,9);fl(q,p,'#dbe9ee');q.translate(0,8);fl(q,p,'#c3dbe3');q.restore()});
+ const schnee=()=>bild('schnee',AW,30,q=>{const p=new Path2D();p.moveTo(0,30);p.lineTo(0,5);for(let k=0;k<AW/60;k++)p.quadraticCurveTo(k*60+30,k%2?8:-1,k*60+60,5);p.lineTo(AW,30);p.closePath();q.strokeStyle=D;q.lineWidth=2.600;q.stroke(p);fl(q,p,'#fff');q.save();q.clip(p);q.translate(0,9);fl(q,p,'#dbe9ee');q.translate(0,8);fl(q,p,'#c3dbe3');q.restore()});
  const haufen=()=>bild('haufen',44,16,q=>{const p=new Path2D('M1 15Q3 6 12 8Q15 0 24 3Q32 0 34 7Q42 6 43 15z');form(q,p,'#ffffff','#c3dbe3',3)},2);
  function hagel(x,F,B,sp,t,b,FI){takt(x);leeren(x);const fl0=punkt('#fff');for(let k=0;k<30;k++){const s=1.6+k%3*.9;x.drawImage(fl0,(k*47+t*(.2+k%3*.15))%AW,(k*31+t*(.4+k%3*.25))%b,s,s)}lege(x,schnee(),0,b-1);
   for(const o of B)schatten(x,o.x,b+6,o.r*zu(0,1,o.y/b)*1.1,2.6);
   F.forEach((f,i)=>{const z=Z[i],fr=sieg.has(i);if(z.l!==undefined&&z.l!==f.l&&!f.tot){z.sad=1.2;z.sv=-8;stoss(3);staub(f.x,b-18,8,'#fff',1.2)}z.l=f.l;if(z.d!==undefined&&z.d!==f.d&&!f.tot){z.sv=-5;staub(f.x+z.d*8,b+2,4,'#fff',.8,z.d)}z.d=f.d;const s=feder(z);
    if(f.tot&&!fr){if(z.aus===undefined){z.aus=0;stoss(5);treffer(f.x,b-14);staub(f.x,b-8,12,'#fff',1.4)}z.aus+=u;/* Zugeschneit: nur noch das Gesicht schaut heraus */const e=Math.min(1,z.aus/.22);fig(x,FI,i,'sad',f.x,b-9+e*4,11.500,Math.sin(z.aus*3)*.05,0);x.drawImage(haufen(),f.x-24*e,b+8-14*e,48*e,20*e);return}
-   if(z.sad>0)z.sad-=u;const p=t*.25+i,h=Math.abs(Math.sin(p));let Y=b-9-h*4,st=s+(h-.45)*.14,m=z.sad>0?'sad':'ok',d=f.d*.14;if(fr){const[a,c]=huepfer(z,20,i);z.ort=[f.x,b-9];Y=b-9-a;st=c;m='yes';d=Math.sin(z.j*9)*.12}schatten(x,f.x,b+3,10,2.400);if(t<f.un&&t%10<4)x.globalAlpha=.35;fig(x,FI,i,m,f.x,Y,11.500,d,st);x.globalAlpha=1;if(!fr)schrift(x,G.teams[i].k,f.x,b-32-h*4,15,tf(i))});
+   if(z.sad>0)z.sad-=u;const p=t*.25+i,h=Math.abs(Math.sin(p));let Y=b-9-h*4,st=s+(h-.45)*.14,m=z.sad>0?'sad':'ok',d=f.d*.14;if(fr){const[a,c]=huepfer(z,20,i);z.ort=[f.x,b-9];Y=b-9-a;st=c;m='yes';d=Math.sin(z.j*9)*.12}schatten(x,f.x,b+3,10,2.400);if(t<f.un&&t%10<4)x.globalAlpha=.35;fig(x,FI,i,m,f.x,Y,11.500,d,st);x.globalAlpha=1;if(!fr)schrift(x,taste(i),f.x,b-32-h*4,15,tf(i))});
   for(const o of B){const s=o.r*2.4,q=1+Math.min(.2,o.v*.035);x.save();x.translate(o.x,o.y);x.scale(1/q,q);spr(x,140,264,100,100,-s/2,-s/2,s,s);x.restore()}
   let nr=0;for(const s of sp){if(!s.n){s.n=1;if(nr++%7===0){staub(s.x,b+3,4,'#fff',1);wirf({x:s.x,y:b+3,s:14,l:.22,sorte:'ring',c:'#fff'})}}const g=1.500+s.z*.24;x.drawImage(fl0,s.x-g/2,s.y-g/2,g,g)}
   schrift(x,String(t/62|0),AW-24,24,20,GE);teileMalen(x);wortMalen(x)}
@@ -170,7 +171,7 @@ const AS=(()=>{
  // l = nur die letzten l Punkte nachziehen, 0 = alles
  function schlange(q,i,w,l,tot){if(w.length<2)return;const zug=(ab,b,f)=>{q.lineWidth=b;q.strokeStyle=f;q.beginPath();for(let k=Math.max(0,ab);k<w.length;k++)q.lineTo(w[k][0]*5+2.500,w[k][1]*5+2.500);q.stroke()},ab=l?Math.max(0,w.length-l):0;q.lineCap=q.lineJoin='round';zug(l?w.length-2:0,7.200,D);zug(ab,4.800,tot?'#6d5a66':tf(i));if(!tot){q.lineCap='butt';q.setLineDash([3,7]);q.lineDashOffset=ab*5%10;zug(ab,4.800,W);q.setLineDash([])}}
  function schlangen(x,sp,bc,st,FI){takt(x);leeren(x);x.drawImage(bc,0,0,AW,AH);sp.forEach((s,i)=>{const z=Z[i],X=s.x*5+2.500,Y=s.y*5+2.500;if(s.tot){if(!z.tot){z.tot=1;stoss(4);treffer(X,Y);s.w.forEach(([a,b],k)=>{if(k%5===0&&k>s.w.length-120)wirf({a:punkt(tf(i)),x:a*5+2.500,y:b*5+2.500,vx:zf(-40,40),vy:zf(-60,10),g:140,s:5,l:zf(.3,.8)})});const b=FI[i]?.sad;if(b){const c=document.createElement('canvas');c.width=b.width;c.height=b.height;c.getContext('2d').drawImage(b,0,0);c.b=24;c.h=24*b.height/b.width;ding(c,X,Y,{vx:VX[s.d]*-50+zf(-20,20),vy:-170,vr:zf(-9,9),l:1.600})}}return}
-   z.x=z.x===undefined?X:z.x+(X-z.x)*.6;z.y=z.y===undefined?Y:z.y+(Y-z.y)*.6;if(z.d!==undefined&&z.d!==s.d){z.sv=6;staub(X,Y,2,tf(i),.6)}z.d=s.d;const f=feder(z),fr=sieg.has(i),[a,b]=fr?huepfer(z,18,i):[0,0];z.ort=[z.x,z.y];fig(x,FI,i,fr?'yes':'ok',z.x,z.y-a,fr?9.500:8,VX[s.d]*.12,fr?b:f+.08,fr?undefined:s.d*PI/2);if(st<2)schrift(x,G.teams[i].k,X,s.y*5-14,20,tf(i))});teileMalen(x);wortMalen(x)}
+   z.x=z.x===undefined?X:z.x+(X-z.x)*.6;z.y=z.y===undefined?Y:z.y+(Y-z.y)*.6;if(z.d!==undefined&&z.d!==s.d){z.sv=6;staub(X,Y,2,tf(i),.6)}z.d=s.d;const f=feder(z),fr=sieg.has(i),[a,b]=fr?huepfer(z,18,i):[0,0];z.ort=[z.x,z.y];fig(x,FI,i,fr?'yes':'ok',z.x,z.y-a,fr?9.500:8,VX[s.d]*.12,fr?b:f+.08,fr?undefined:s.d*PI/2);if(st<2)schrift(x,taste(i),X,s.y*5-14,20,tf(i))});teileMalen(x);wortMalen(x)}
  /* Ablauf rundherum */
  // Läuft neben dem Spiel her, bis die Zeit um ist, etwas Neues beginnt oder die Leinwand verschwindet. Wartet nie und hält nie auf
  function weiterMalen(x,mal,ms){const id=++lauf,bis=performance.now()+ms;lz=performance.now();const f=()=>{if(id!==lauf||!x.canvas.isConnected||!normalLook())return;mal();if(performance.now()<bis)requestAnimationFrame(f)};requestAnimationFrame(f);return()=>{if(id===lauf)lauf++}}

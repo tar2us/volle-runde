@@ -51,9 +51,9 @@ function pcBot(handys) {
   const R = n => Math.random() * n | 0, taste = i => document.dispatchEvent(new KeyboardEvent('keydown', { key: G.teams[i].k, bubbles: true }));
   setInterval(() => {
     for (let i = handys; i < G.teams.length; i++) {
-      const o = [...document.querySelectorAll(`#stage .vote:last-of-type [data-t="${i}"][data-o]`)];
+      const o = [...document.querySelectorAll(`#ein .vote:last-of-type [data-t="${i}"][data-o]`)];
       if (o.length && !o.some(x => x.getAttribute('aria-pressed') === 'true')) o[R(o.length)].click();
-      const e = document.querySelector(['e', 'h', 'w', 's'].map(x => `#stage .est #${x}${i}`).join());
+      const e = document.querySelector(['e', 'h', 'w', 's'].map(x => `#ein .est #${x}${i}`).join());
       if (e && !e.value) { e.focus(); e.value = String(1 + R(9)); e.dispatchEvent(new Event('input', { bubbles: true })); e.blur(); }
       // Reihenfolge: Buchstaben in zufälliger Folge
       const q = document.querySelector('#q' + i);
@@ -143,6 +143,8 @@ async function tempo(oeffne) {
       if('${id}'==='pferde'){[0,1,2,3].forEach(i=>document.querySelector('[data-t="'+i+'"][data-o="0"]')?.click());await wt(300);document.querySelector('#ctl .p')?.click();await wt(4500)}`);
     if (id === 'tempo') await zeile('Auflösung', `[0,1,2,3].forEach(i=>document.querySelector('[data-t="'+i+'"][data-o="'+i+'"]')?.click());await wt(300);document.querySelector('#ctl .p')?.click()`);
   }
+  // Leinwand über den ganzen Bildschirm: Hier zeigt sich zuerst, wenn der PC nicht nachkommt
+  for (const [n, f] of [['Turmbau', 'turm'], ['Hindernisrennen', 'rennen'], ['Finale', 'krone']]) await zeile(n, `abbruch();await wt(700);${f}().catch(()=>{});await wt(5500)`);
   function sp(id) { return { tempo: 'Tempoquiz', flagge: 'Flaggen-Alarm', pferde: 'Pferderennen' }[id]; }
   return 0;
 }

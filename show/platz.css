@@ -1,0 +1,146 @@
+/* Platz: Unten steht jedes Team genau einmal, der ganze Rest vom Bildschirm gehört dem Spiel.
+   #leiste liegt unter der Bühne. #hud sind die Kacheln, #ein liegt genau darüber und trägt die Eingaben, eine Zelle pro Team.
+   wenig = bis 4 Teams, halb = 5 und 6, viel = ab 7. Wird die Eingabe höher, wächst die Leiste mit */
+:root{--lh:max(80px,12vh);--kopf:60px}
+#leiste{--fig:calc(var(--u)*5.4);--nam:calc(var(--u)*1.8);--oben:calc(var(--u)*1.15);--sf:calc(var(--u)*3);position:relative;z-index:6;flex:none;display:grid;background:var(--ink);color:#fff7ea}
+#leiste.halb{--fig:calc(var(--u)*4.1);--nam:calc(var(--u)*1.36);--sf:calc(var(--u)*2.6)}
+#leiste.viel{--fig:calc(var(--u)*3.1);--nam:calc(var(--u)*1.2);--sf:calc(var(--u)*2);--oben:calc(var(--u)*1.05)}
+#hud,#ein{grid-area:1/1;min-width:0}
+#hud{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));min-height:var(--lh)}#hud[hidden]{display:none}
+#ein{display:grid;pointer-events:none;z-index:1}#ein:empty{display:none}#ein :is(button,input){pointer-events:auto}
+#ein>*{grid-area:1/1;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));margin:0;padding:0;min-width:0}
+
+/* Eine Kachel: Figur links, Name und Wert daneben. Bei vielen Teams steht der Name über der ganzen Breite */
+.tm,#ein>*>*{display:grid;justify-content:center;align-content:start;column-gap:calc(var(--u)*1.1);padding:var(--oben) calc(var(--u)*.8) calc(var(--u)*.55);grid-template-columns:var(--fig) minmax(0,calc(var(--u)*17))}
+.halb .tm,.halb #ein>*>*{grid-template-columns:var(--fig) minmax(0,1fr);column-gap:calc(var(--u)*.7);padding-inline:calc(var(--u)*.6)}
+.viel .tm,.viel #ein>*>*{grid-template-columns:var(--fig) minmax(0,1fr);column-gap:calc(var(--u)*.6);padding-inline:calc(var(--u)*.6)}
+.tm{position:relative;grid-template-rows:calc(var(--nam)*1.25) minmax(0,auto);text-align:left;box-shadow:inset 0 calc(var(--u)*.55) 0 var(--c);transition:transform .25s,background-color .15s,color .15s,opacity .2s}
+.tm+.tm{border-left:1.5px solid rgb(255 247 234/.14)}
+.tm .kor{position:absolute;inset:0;padding:0;border:0;background:none}
+.tm>svg{grid-area:1/1/3/2;align-self:center;width:var(--fig);margin-top:calc(var(--u)*.35);overflow:visible;pointer-events:none}
+.tm>b{grid-area:1/2;font-size:var(--nam);line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;pointer-events:none}
+.tm>:is(.wert,.pv,.wer){grid-area:2/2;align-self:start;pointer-events:none}
+.viel .tm>svg{grid-area:2/1}.viel .tm>svg{align-self:start;margin-top:calc(var(--u)*.55)}.viel .tm>b{grid-area:1/1/2/3;letter-spacing:-.01em}.viel .tm>:is(.wert,.pv,.wer){margin-top:calc(var(--u)*.95)}
+.l-club #leiste.viel{--nam:calc(var(--u)*1.08)}
+.tm .sc{font:var(--sf)/1.12 var(--f)}
+.tm .dj{display:inline-block;margin-left:.45em;padding:0 .5em;border-radius:99px;background:var(--gelb);color:var(--ink);font-weight:900;font-size:calc(var(--sf)*.55);vertical-align:.25em}.viel .tm .dj{position:absolute;right:calc(var(--u)*.4);bottom:calc(var(--u)*.35);margin:0;font-size:calc(var(--u)*1.15)}
+.tm>.pv{display:none;font:var(--sf)/1.12 var(--f);white-space:nowrap}.tm>.wer{display:none;font:700 calc(var(--nam)*.85)/1.3 var(--l);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.viel .tm>.pv{font-size:calc(var(--u)*1.75)}
+/* Die Taste: nur solange gedrückt werden darf, und nur für Teams ohne Handy */
+.tm>.key{display:none;position:absolute;right:calc(var(--u)*1.1);top:50%;translate:0 -42%;min-width:calc(var(--u)*3.8);height:calc(var(--u)*3.8);place-items:center;border:0;border-radius:calc(var(--u)*.8);background:#fff7ea;color:#2b0f1e;font:calc(var(--u)*2.5)/1 var(--f);padding:0;margin:0;opacity:1;box-shadow:0 calc(var(--u)*.35) 0 rgb(0 0 0/.45);pointer-events:none}
+.tasten .tm:not(.ph,.done,.off)>.key{display:grid}
+.halb .tm>.key{right:calc(var(--u)*.6);top:auto;bottom:calc(var(--u)*.65);translate:none;min-width:calc(var(--u)*2.9);height:calc(var(--u)*2.9);font-size:calc(var(--u)*1.9)}
+/* Bei vielen Teams nimmt die Taste den Platz der Figur ein, sonst decken sich Taste und Zahl zu */
+.viel .tm>.key{right:auto;left:calc(var(--u)*.6);top:auto;bottom:calc(var(--u)*.6);translate:none;min-width:var(--fig);height:calc(var(--u)*2.7);font-size:calc(var(--u)*1.8);border-radius:calc(var(--u)*.6)}.viel.tasten .tm:not(.ph,.done,.off)>svg{visibility:hidden}
+/* Items, Krone und fliegende Punkte */
+.fxb{position:absolute;right:calc(var(--u)*.7);top:calc(var(--u)*1);display:flex;gap:3px;align-items:center;font-size:calc(var(--u)*1.7);line-height:1;pointer-events:none}.tasten .tm:not(.ph) .fxb{display:none}.fxb i{font-style:normal;font-weight:700;font-size:.85em;opacity:.85}
+.halb .fxb{font-size:calc(var(--u)*1.4);top:auto;bottom:calc(var(--u)*.7)}.viel .fxb{top:auto;bottom:calc(var(--u)*.6);right:calc(var(--u)*.45);font-size:calc(var(--u)*1.1);flex-direction:column;align-items:end;gap:1px}
+.tm .fl{position:absolute;left:34%;top:calc(var(--u)*-1);z-index:4;font:calc(var(--u)*2.8) var(--f);color:var(--gelb);text-shadow:0 2px 0 var(--ink);animation:fl 1.6s forwards;pointer-events:none}.tm .fl.neg{color:#ff8b8b}.viel .tm .fl{left:14%;font-size:calc(var(--u)*2.1)}
+.l-studio .tm .fkr{left:calc(var(--u)*.2);top:calc(var(--u)*-2.1);width:calc(var(--u)*2.7)}
+/* Zustände */
+.tm.on{z-index:3;background:var(--c);color:var(--ci);border-radius:calc(var(--u)*1.1);transform:translateY(calc(var(--u)*-.9)) scale(1.04);box-shadow:0 0 0 calc(var(--u)*.3) #fff7ea}.tm.on>.key{background:#2b0f1e;color:#fff7ea}
+.tm.off{opacity:.32}
+/* Wer geantwortet hat, leuchtet in seiner Farbe */
+:root:has(.bereit) .tm.ok,#leiste:has(.vote:not([data-nurhost]),.fvt,.est:not(.auf)) .tm.ok{background:var(--c);color:var(--ci)}
+:root:has(.bereit) .tm.ok>b::after,#leiste:has(.vote:not([data-nurhost]),.est:not(.auf)) .tm.ok>b::after{content:" ✓"}
+/* Zwei Handys im Team sind noch nicht einig */
+:root:has(.bereit) .tm.uneinig:not(.ok)::after{content:"";position:absolute;right:calc(var(--u)*.8);bottom:calc(var(--u)*.9);width:calc(var(--u)*2.6);height:calc(var(--u)*2.4);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpath d='M60 10c34 0 54 18 54 42S94 94 60 94q-10 0-18-2l-24 20 6-28C12 76 6 66 6 52 6 28 26 10 60 10z' fill='%23fff' stroke='%232b0f1e' stroke-width='8'/%3E%3Cpath d='M36 52h.1M60 52h.1M84 52h.1' stroke='%232b0f1e' stroke-width='14' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat;animation:schaukel .5s ease-in-out infinite alternate}
+:root:has(.bereit.txt) .tm>.wert,:root:has(.pads) .tm>.wert{display:none}:root:has(.bereit.txt) .tm>.pv,:root:has(.pads) .tm>.pv{display:block}
+.tm.weg{opacity:.4;filter:grayscale(1)}
+/* Buzzerspiele: Die ganze Kachel ist der Knopf */
+:root:has(.pads) .tm{background:var(--c);color:var(--ci);box-shadow:none;cursor:pointer;touch-action:manipulation;user-select:none}:root:has(.pads) .tm+.tm{border-left:calc(var(--u)*.25) solid var(--ink)}
+:root:has(.pads) .tm:active{transform:scale(.97)}:root:has(.pads) .tm.done{background:#41182f;color:#cdb6c2;box-shadow:inset 0 calc(var(--u)*.55) 0 var(--c)}:root:has(.pads) .tm.done>svg{opacity:.5}
+:root:has(.pads) .tm>.pv:empty~.wer:not(:empty){display:block}
+
+/* ---------- Eingaben ---------- */
+#ein>*>*{grid-column:calc(var(--i) + 1);padding-top:calc(var(--oben) + var(--nam)*1.25 + var(--u)*.3)}#ein>*>*>*{grid-column:2;min-width:0}
+#leiste:has(#ein>*) .tm>:is(.wert,.pv,.wer,.key,.fxb),#leiste:has(#ein>*) .fkr{display:none}
+.viel:has(#ein>*) .tm>svg{visibility:hidden}.viel #ein>*>*{grid-template-columns:minmax(0,1fr)}.viel #ein>*>*>*{grid-column:1}
+/* Tasten zum Wählen */
+#ein .seg{display:grid;grid-template-columns:repeat(var(--sp,1),minmax(0,calc(var(--u)*4.6)));gap:calc(var(--u)*.4);margin:0;justify-content:start}
+#ein .seg button{min-height:0;min-width:0;height:calc(var(--u)*3.2);padding:0 .3em;border:0;border-radius:calc(var(--u)*.7);background:#fff7ea;color:#2b0f1e;font:calc(var(--u)*2)/1 var(--f);white-space:nowrap}#ein .seg.lang button{overflow:hidden;text-overflow:ellipsis}
+#ein .seg.lang{grid-template-columns:repeat(var(--sp,1),minmax(0,auto))}#ein .seg.lang button{font-size:calc(var(--u)*1.55);height:calc(var(--u)*2.7)}
+.halb #ein .seg{gap:calc(var(--u)*.3)}.halb #ein .seg button{height:calc(var(--u)*2.9);font-size:calc(var(--u)*1.7)}.halb #ein .seg.lang button{font-size:calc(var(--u)*1.25)}
+.viel #ein .seg{gap:calc(var(--u)*.28);justify-content:stretch;grid-template-columns:repeat(var(--sp,1),minmax(0,1fr))}.viel #ein .seg button{height:calc(var(--u)*2.9);font-size:calc(var(--u)*1.7);border-radius:calc(var(--u)*.5)}.viel #ein .seg.lang button{font-size:calc(var(--u)*1.3);height:calc(var(--u)*1.95)}:is(.halb,.viel) #ein .seg:not(.lang):has(:nth-child(5)) button{height:calc(var(--u)*2);font-size:calc(var(--u)*1.4)}
+#ein .seg button:disabled{opacity:.28}#ein .seg [aria-pressed=true]{background:var(--gelb)}
+#ein .seg:not(.lang) button{padding:0}#ein .kbu span{display:none}#ein .kbu kbd{all:unset}
+#ein .vt.verdeckt .seg button{background:#fff7ea;color:#2b0f1e;opacity:.55}#ein .vt.ab .seg button{opacity:.35}
+#ein .getippt{font-weight:800;font-size:calc(var(--nam)*.95);line-height:1.2;margin:0 0 .3em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
+/* Wer ein Handy hat, tippt dort. Fällt es aus, kommen die Felder von selbst zurück */
+#ein :is(.est:not(.auf),.vote:not([data-nurhost]))>.amhandy>*{visibility:hidden}#ein :is(.est:not(.auf),.vote:not([data-nurhost]))>.amhandy::before{content:"am Handy";grid-area:1/2;z-index:1;font:600 calc(var(--nam)*.95)/1.8 var(--l);opacity:.75}.viel #ein .amhandy::before{grid-column:1!important}#ein .amhandy>*{grid-row:1}
+#ein .est:not(.auf)>.amhandy.ab::before{content:"fertig"}
+/* Zahlen und Texte */
+#ein .te{text-align:left}.viel #ein .te{text-align:center}
+#ein input{width:100%;height:calc(var(--u)*3);min-height:0;padding:0 .5em;border:0;border-radius:calc(var(--u)*.7);background:#fff7ea;color:#2b0f1e;font:calc(var(--u)*1.9)/1 var(--f)}.viel #ein input{height:calc(var(--u)*2.6);font-size:calc(var(--u)*1.45);padding:0 .35em;text-align:center;border-radius:calc(var(--u)*.5)}
+#ein input::placeholder{color:rgb(43 15 30/.42);font:600 .72em var(--l)}#ein input[type=range]{padding:0;background:none;accent-color:#e4264f;height:calc(var(--u)*1.8)}
+#ein .v{margin:0;font:calc(var(--sf)*1.05)/1.15 var(--f);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.viel #ein .v{font-size:calc(var(--u)*2)}.viel #ein .v.wort{font-size:calc(var(--u)*1.55);line-height:1.45}#ein .v:empty{display:none}
+#ein .les{display:block;margin:0;min-height:1.35em;font:600 calc(var(--u)*1.35)/1.35 var(--l);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.viel #ein .les{font-size:calc(var(--u)*1.12)}
+#ein .les b{display:inline-block;max-width:100%;padding:.08em .7em .14em;border-radius:99px;background:#fff7ea;color:#2b0f1e;font-weight:800}#ein .te.win .les b{background:var(--gelb)}#ein .te.bust .les b{background:var(--hot);color:#fff}
+#ein .te.win .v{color:var(--gelb)}#ein .te.bust .v{color:#ff9fb8;text-decoration:line-through;text-decoration-thickness:.09em}#ein kbd{margin:0 .2em;padding:.05em .5em;border:0;border-radius:.35em;background:#fff7ea;color:#2b0f1e;font:800 1em var(--l);opacity:1}
+#ein .stk{display:grid;grid-template-columns:repeat(3,minmax(0,calc(var(--u)*4.4)));gap:calc(var(--u)*.4);margin:0}#ein .stk button{height:calc(var(--u)*3);min-width:0;padding:0;border:0;border-radius:calc(var(--u)*.7);background:#fff7ea;color:#2b0f1e;font:calc(var(--u)*1.6)/1 var(--f)}.viel #ein .stk{grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(var(--u)*.28)}.viel #ein .stk button{height:calc(var(--u)*2.7);font-size:calc(var(--u)*1.35);border-radius:calc(var(--u)*.5)}
+#ein .stk [aria-pressed=true]{background:var(--gelb)}
+#ein .rhw{display:flex;gap:.12em;margin:0;justify-content:start}.viel #ein .rhw{justify-content:center}#ein .rhw i{flex:0 1 1.45em;font:400 calc(var(--u)*1.7)/1.5 var(--f);text-align:center;border-radius:.3em;background:rgb(255 247 234/.18)}#ein .rhw i.ok{background:#1c8a4e;color:#fff}.viel #ein .rhw i{font-size:calc(var(--u)*1.35)}
+/* Falltür: pro Tür eine kleine Zeile. Die Nummer schickt alle Jetons dorthin */
+#leiste:has(.breit) .tm{display:block;text-align:center}#leiste:has(.breit) .tm>svg{display:none}#ein .breit>*{display:flex;flex-wrap:wrap;justify-content:center;align-content:start;gap:calc(var(--u)*.45) calc(var(--u)*.7);padding-top:calc(var(--oben) + var(--nam)*1.25 + var(--u)*.4)}
+.ft>span{display:grid;grid-template-columns:calc(var(--u)*2.5) calc(var(--u)*2.1) calc(var(--u)*1.7) calc(var(--u)*2.1);align-items:center;height:calc(var(--u)*2.4);border-radius:calc(var(--u)*.6);background:#fff7ea;color:#2b0f1e;overflow:hidden;font:calc(var(--u)*1.6)/1 var(--f)}.ft>span button{height:100%;min-height:0;padding:0;border:0;border-radius:0;background:none;color:inherit;font:inherit}.ft>span button:first-child{background:var(--hot);color:#fff}.ft>span button:hover{background:var(--gelb);color:#2b0f1e}.ft output{text-align:center}
+#leiste:not(.viel) .ft>span{height:calc(var(--u)*3.1);font-size:calc(var(--u)*2);grid-template-columns:calc(var(--u)*3) calc(var(--u)*2.6) calc(var(--u)*2.1) calc(var(--u)*2.6)}
+.ft>small{flex-basis:100%;text-align:center;font:700 calc(var(--u)*1.3)/1.2 var(--l);color:var(--gelb)}
+/* Im normalen Look springen die Eingaben hinein */
+.l-studio #ein>*>*>*{animation:l-kartchen .32s calc(var(--i)*.03s) backwards}
+
+/* ---------- Kopfzeile ---------- */
+@media(min-width:761px){#top{height:var(--kopf);box-sizing:border-box}#bMehr{display:none}
+ #top:has(#bSkip:not([hidden])) #bMehr{display:block}#top:has(#bSkip:not([hidden])):not(.offen) :is(.wm,#bHome,#bRules,#bHandy,#bStim,#bMus,#bSnd,#bFull),#top.offen:has(#bSkip:not([hidden])) :is(.wm,#bHome){display:none}
+ #top:has(#bSkip:not([hidden])) #where{margin:0;font:calc(var(--u)*1.5) var(--f);font-size:max(19px,calc(var(--u)*1.6))}}
+@media(max-width:760px){#bMehr{display:none}}
+
+/* ---------- Bühnen ohne Rand ---------- */
+@media(min-width:761px){
+#stage:has(.arena,.treppe){position:absolute;inset:0;padding:0;gap:0;display:block}
+.arena,body .arena{position:absolute;inset:0;width:100%;height:100%;max-width:none;aspect-ratio:auto;margin:0;border-radius:0!important;box-shadow:none!important}
+.arena.eng canvas{object-fit:contain}
+#stage:has(.arena)>:is(.pts,.fact){position:absolute;left:50%;top:9%;translate:-50% 0;z-index:3;width:max-content;max-width:90%;margin:0;padding:.18em .9em .24em;border-radius:99px;background:var(--ink);color:var(--gelb);font:calc(var(--u)*3.4) var(--f)}
+/* Die Knöpfe schweben über der Bühne und nehmen ihr keinen Platz weg */
+#sw:has(.arena,#stage>:is(.stb,.map,.flg))+#ctl{position:relative;z-index:5;height:calc(var(--u)*7);min-height:0;margin-top:calc(var(--u)*-7);padding:0 calc(var(--u)*3) calc(var(--u)*1.6);align-items:end;pointer-events:none}#sw:has(.arena,#stage>:is(.stb,.map,.flg))+#ctl>*{pointer-events:auto}#sw:has(.arena)+#ctl .wieb,#sw:has(#stage>:is(.stb,.map,.flg))+#ctl .wieb{display:none}
+/* Bilderrätsel: Bild so hoch wie die Bühne, alles andere daneben */
+#stage:has(>:is(.stb,.map,.flg)){--bh:calc(100vh - var(--kopf) - var(--lh) - var(--u)*5.5);display:grid;grid-template-columns:auto minmax(calc(var(--u)*24),calc(var(--u)*36));grid-auto-rows:auto;gap:calc(var(--u)*1.4) calc(var(--u)*4.5);align-content:center;justify-content:center;justify-items:start;text-align:left;padding:calc(var(--u)*1) calc(var(--u)*3)}
+#stage:has(>:is(.stb,.map,.flg))>*{grid-column:2;max-width:100%;margin-inline:0}
+#stage>:is(.stb,.map,.flg):not(#x){grid-column:1;grid-row:1/span 8;align-self:center;margin:0;width:auto;max-width:none;height:min(var(--bh),calc(56vw/var(--v,1.2)));max-height:none;aspect-ratio:var(--v,1.2)}#stage>.flg:not(#x){--v:1.5}#stage>.map:not(#x){box-sizing:border-box}
+#stage:has(>:is(.stb,.map,.flg))>.pts:has(#up){font-size:calc(var(--u)*3);line-height:1;order:-1}#stage:has(>:is(.stb,.map,.flg))>.pts #up{display:block;font-size:calc(var(--u)*11);line-height:.95}
+#stage:has(>:is(.stb,.map,.flg)) :is(h3){font-size:calc(var(--u)*3.4)}#stage:has(>:is(.stb,.map,.flg))>.fact{font-size:calc(var(--u)*2.3)}#stage:has(>:is(.stb,.map,.flg))>.card{padding:calc(var(--u)*1.8) calc(var(--u)*2.4);width:auto}#stage:has(>:is(.stb,.map,.flg))>.card .ans{font-size:calc(var(--u)*4.4)}#stage:has(>:is(.stb,.map,.flg))>.card .fact{font-size:calc(var(--u)*1.8);margin-inline:0}
+#stage:has(>:is(.stb,.map,.flg))>#clock{position:absolute;right:calc(var(--u)*3);top:calc(var(--u)*1.2)}
+#sw:has(#stage>:is(.stb,.map,.flg))+#ctl{justify-content:end}
+/* Finale: Die Treppe füllt die ganze Breite, Frage und Einsätze stehen im freien Dreieck darüber */
+.krone{position:absolute;inset:0;display:block}
+.krone .treppe{position:absolute;inset:0;height:auto;border-radius:0!important;box-shadow:none!important}.krone .treppe :is(.tbild,i){border-radius:0!important}
+.krone .kf{width:calc(var(--u)*var(--fb));margin-left:calc(var(--u)*var(--fb)/-2)}.krone .kf span{display:none}
+.krone .krn:not(.auf){width:calc(var(--u)*8);margin-left:calc(var(--u)*-4.2);top:calc(var(--u)*2)}
+.krone .treppe>i b{font-size:calc(var(--u)*2.3)!important}.krone .treppe>i:first-of-type b{font-size:calc(var(--u)*1.6)!important}.krone .treppe>i u{font-size:calc(var(--u)*3.8)!important}
+.krone .kp{position:absolute;left:4vw;top:calc(var(--u)*1.4);width:58vw;z-index:20;justify-items:start;text-align:left;gap:calc(var(--u)*.95)}
+.krone .kp>*{max-width:100%}.krone .kp>.cat{margin:0}.krone .kp h2{font-size:calc(var(--u)*4.8)}.krone .kp .fact{margin:0;font-size:calc(var(--u)*2.1);max-width:46vw}.krone .klist{font-size:calc(var(--u)*1.95);line-height:1.36}
+.krone .risk{gap:calc(var(--u)*.9)}.krone .risk div{display:grid;grid-template-columns:auto 1fr;column-gap:.6em;align-items:center;text-align:left;padding:calc(var(--u)*.7) calc(var(--u)*1.3)}.krone .risk b{grid-row:1/3;font-size:calc(var(--u)*4.6)}.krone .risk small{margin:0;font-size:calc(var(--u)*1.4)}
+.krone .kp .card{width:100%;padding:calc(var(--u)*1.8) calc(var(--u)*2.6);text-align:left}.krone .kp .card .q{font-size:calc(var(--u)*3.1)}.krone .kopt{grid-template-columns:1fr 1fr}.krone .kopt>div{font-size:calc(var(--u)*2.2);padding:calc(var(--u)*.9) calc(var(--u)*1.4)}.krone .kopt em svg{width:calc(var(--u)*2.8)}
+#stage:has(.krone)>#clock{left:auto;right:25.5vw;top:calc(var(--u)*1.6);z-index:21;width:calc(var(--u)*8.5)}
+#sw:has(.krone)+#ctl{position:absolute;z-index:8;left:63.5vw;justify-content:start;top:calc(var(--kopf) + 20vh);padding:0;min-height:0}#sw:has(.krone)+#ctl .wieb{display:none}
+:root:has(.krone) .tm .sc{font-size:calc(var(--sf)*.85);color:var(--gelb);white-space:nowrap}:root:has(.krone) .viel .tm .sc{font-size:calc(var(--u)*1.5);line-height:1.6}:root:has(.krone) .viel .fxb{display:none}
+/* Die oberste Stufe ist in jedem Look golden, darauf ist nur dunkle Schrift lesbar */
+.krone .treppe>i.top b{color:#2b0f1e!important;opacity:1!important;text-shadow:none}
+.krone .kp .card{box-sizing:border-box}.l-schnitt .krone .kp{width:56.5vw}.l-club .krone .kp>.cat{color:#ffd9cf}
+/* Ausserhalb vom normalen Look füllen die Figuren ihr Bild ganz aus und wirken sonst zu gross */
+body:not(.l-studio) .krone .kf{width:calc(var(--u)*var(--fb)*.74);margin-left:calc(var(--u)*var(--fb)*-.37)}:root:has(.krone) .fkr{display:none}
+/* Bombe: Sie steht direkt auf der Kachel des Teams, das dran ist */
+#stage:has(.bkreis){padding:calc(var(--u)*1) 0 0;justify-content:start}#stage:has(.bkreis)>.card{max-width:92%}
+.bkreis{order:3;margin-top:auto;position:relative;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));align-items:end;width:100%;height:calc(var(--u)*25);padding:0;gap:0}
+.bt{position:relative;padding:0;border:0;border-radius:0;height:calc(var(--u)*.9);background:var(--c);opacity:.45;transition:height .2s,opacity .2s}.bt.an{height:calc(var(--u)*2);opacity:1;transform:none}
+.bmb{top:calc(100% - var(--u)*1.6);width:calc(var(--u)*17)}#sw:has(.bkreis)+#ctl{position:absolute;z-index:5;left:0;right:0;top:46vh;padding:0;min-height:0}.frage #stage:has(.tueren)>.card:not(.reveal)>.q{font-size:calc(var(--u)*4)!important}
+}
+/* Was breiter ist als 480 Punkte, zeigt mehr Landschaft statt sie zu strecken */
+.arena i{width:calc(100%*(1 + var(--k,1)))}.arena :is(.fern,.mittel,.boden){background-size:calc(100%*var(--k,1)/(1 + var(--k,1))) 100%!important}.arena .himmel{width:100%;background-size:cover}
+
+/* Fragen: Seit die Eingaben unten stehen, ist hier Platz */
+@media(min-width:761px){.frage #stage>.card:not(.klein,.reveal){width:min(100%,calc(var(--u)*86))}.frage #stage>.card:not(.klein,.reveal)>.q{font-size:calc(var(--u)*5.2);line-height:1.16}.frage #stage>.card:not(.klein,.reveal)~.fact{font-size:calc(var(--u)*2.3)}.frage #stage>:is(.ant,.ant.neu,.tueren){width:min(100%,calc(var(--u)*98))}}
+
+@media(min-width:761px){.kuhl .kk{padding:calc(var(--u)*1.3)}.kuhl .kk div b{font-size:calc(var(--u)*2.4)}.kuhl .kk small{font-size:calc(var(--u)*1.6)}.kuhl .kk i{font-size:calc(var(--u)*2.8)}}
+
+/* Schmale Fenster: Die Leiste rollt seitlich, alles andere fliesst */
+@media(max-width:760px){#leiste{position:sticky;bottom:0;overflow-x:auto}#hud,#ein>*{grid-template-columns:repeat(var(--n),minmax(132px,1fr))}
+ #leiste .tm>.key{right:auto;left:calc(var(--u)*.8);top:auto;bottom:calc(var(--u)*.8);translate:none;min-width:var(--fig)}#leiste.tasten .tm:not(.ph,.done,.off)>svg{visibility:hidden}}

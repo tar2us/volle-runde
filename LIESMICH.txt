@@ -49,6 +49,10 @@ VOR DEM START EINSTELLEN
 - Die Einstellungen merkt sich die Show fürs nächste Mal.
 
 SO LÄUFT DER ABEND
+- Unten am Fernseher hat jedes Team eine Kachel mit seinen Punkten. Teams
+  ohne Handy buzzern, antworten und schätzen dort mit Maus und Tastatur.
+  Bei Teams mit Handy leuchtet die Kachel, sobald sie geantwortet haben.
+- Während eines Spiels liegen Ton, Musik und Handys oben hinter «Menü».
 - Figur: Jede Person bastelt sich am Handy eine eigene. Ändern geht
   jederzeit über «Menü».
 - Joker: Sobald feststeht, welches Spiel kommt, setzt ihr heimlich einen.

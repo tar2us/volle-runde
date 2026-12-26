@@ -61,7 +61,7 @@ async function stDa(){
  const hd=G.teams.some((_,i)=>hDa(i));
  await sag(`${held().g} Ich bin <b>${held().n}</b>. Wir probieren jetzt alles einmal aus. Keine Angst, <b>nichts davon zählt</b>.`,held().n+' zeigt euch, wie das Spiel geht. Nichts davon zählt.','','orange','gruss');
  spricht(hd?'Erste Aufgabe: Drückt <b>alle</b> auf euren Knopf, damit ich sehe, wer da ist.':'Erste Aufgabe: Drückt jede Teamtaste einmal. Sie steht unten bei eurem Team im Kreis.',
-  `<div class="est">${G.teams.map((t,i)=>`<div class="te" ${st(i)} data-i="${i}">${av(i)}<b>${esc(t.n)}</b><p class="les" id="ed${i}">${hDa(i)?'Drückt am Handy':`Taste <kbd>${esc(t.k)}</kbd>`}</p></div>`).join('')}</div>`,'orange');
+  '','orange');zellen('est','te',i=>`<p class="les" id="ed${i}">${hDa(i)?'Drückt am Handy':`Taste <kbd>${esc(G.teams[i].k)}</kbd>`}</p>`);
  const da=new Map();
  const dazu=(i,id,name)=>{if(da.has(id))return;da.set(id,i);S.buzz(G.teams[i].f);laune(i,'yes');const e=$('#ed'+i),te=$(`.te[data-i="${i}"]`);if(!te.classList.contains('win')){te.classList.add('win');e.textContent=''}e.append(`${e.textContent?', ':''}${name}`)};
  await P((res,off)=>{
@@ -151,7 +151,7 @@ async function stItems(){
   if(H){H.spiel={feld:i=>!hDa(i)?null:fertig(i)?{art:'schau',sp:1,t:'Geschafft!',s:'Schaut zu, wie die anderen leiden.'}:{art:'text',sp:1,einzeln:1,k:k+text[i],q:text[i]?'Und jetzt angreifen!':'Tippt ab: '+SATZ,hin:weg(i)?'Item eingesetzt! Tippt jetzt den Satz fertig ab.':'Oben auf :sack: tippen und das Item auf ein Team ziehen.'},
    an(i,m){if(m.t!=='text'||!m.ab||text[i])return;if(weit(eng(String(m.v||'').slice(0,60)),eng(SATZ))<5){text[i]=true;S.klick()}else{S.mies();toast(`${G.teams[i].n}: Fast! Vergleicht nochmals.`)}}};H.neu();off(()=>{H.spiel=null;H.neu()})}
   const iv=setInterval(()=>{for(const f in HITZ)delete HITZ[f];/* hier darf jedes Team mehrmals getroffen werden */
-   alle(i=>{const e=$(`[data-b="${i}"]`);if(!e)return;$('i',e).innerHTML=[weg(i)?'':sy('sack'),hDa(i)&&!text[i]?sy('tastatur'):''].join(' ').trim();e.classList.toggle('ok',fertig(i))});
+   alle(i=>{const e=tm(i);if(!e)return;$('.pv',e).innerHTML=[weg(i)?'':sy('sack'),hDa(i)&&!text[i]?sy('tastatur'):''].join(' ').trim();e.classList.toggle('ok',fertig(i))});
    if(G.teams.every((_,i)=>fertig(i)))res()},200);off(()=>clearInterval(iv));
   const c=$('#ctl');c.innerHTML='<button class="b">Genug gelitten</button>';c.firstChild.onclick=()=>res();off(()=>c.innerHTML='')});
  Ton.musik(null);S.lacher();G.teams.forEach(t=>{t.it=[];t.fx={}});for(const f in EISZ)delete EISZ[f];badges();

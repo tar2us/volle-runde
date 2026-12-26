@@ -23,7 +23,7 @@ addEventListener('unhandledrejection', e => {
 });
 
 /* Ist ein anderes Fenster vorne, kommen die Buzzertasten hier nicht an */
-addEventListener('blur', () => { if (buzzLive && tastenText()) toast('Einmal auf die Show klicken, sonst gehen die Buzzertasten nicht.'); });
+addEventListener('blur', () => { if (buzzLive && ohneHandy()) toast('Einmal auf die Show klicken, sonst gehen die Buzzertasten nicht.'); });
 
 /* Neuer Router oder Hotspot: Die Handys suchen unter der alten Adresse weiter */
 let adresse = null, hatteHandys = false, leer = 0;
