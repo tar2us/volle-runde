@@ -10,13 +10,16 @@
 //   --regeln [a,b]       prüft Regeln und Punkte aus tests/regeln.js
 //   --ton                nimmt auf, was der Browser wirklich ausgibt, und klickt dabei wie ein Mensch
 //   --tempo              misst Bilder pro Sekunde, statt zu spielen
+//   --lesbar             ist alles gross genug, und deckt oder kürzt sich nichts? Spielt alles durch und misst Schriften und Lage (tests/lesbar.js).
+//                        Dazu --bild 1366x768 (Vorgabe 1920x1080), --teams 10, --lang für lange Namen, --fotos ORDNER für Bilder jeder Szene, --streng für Code 1 bei Funden.
+//                        Mit --handyseite nur die Handyansichten
 //   --port 8092          Port der Show, der übernächste gehört den Testdateien. So laufen mehrere Tests gleichzeitig
 // Läuft auch bei jedem Pull Request auf GitHub
 const { spawn } = require('child_process'), fs = require('fs'), http = require('http'), os = require('os'), path = require('path');
 const wurzel = path.join(__dirname, '..'), warte = ms => new Promise(r => setTimeout(r, ms));
 const arg = (n, vor) => { const i = process.argv.indexOf('--' + n); return i < 0 ? vor : process.argv[i + 1]; };
 const PORT = +arg('port', 8092), DATEIEN = PORT + 2;
-const nurTempo = process.argv.includes('--tempo'), nurTon = process.argv.includes('--ton'), nurRegeln = process.argv.includes('--regeln');
+const nurTempo = process.argv.includes('--tempo'), nurTon = process.argv.includes('--ton'), nurRegeln = process.argv.includes('--regeln'), nurLesbar = process.argv.includes('--lesbar');
 
 /* Browser suchen: Umgebungsvariable CHROME oder die üblichen Orte */
 function browserPfad() {
@@ -126,6 +129,61 @@ async function regeln(oeffne) {
   return schlecht;
 }
 
+/* Spielt alles einmal durch, tests/lesbar.js schaut dabei zu. Funde sind Hinweise, keine Fehler im Ablauf: Code 1 gibt es nur mit --streng */
+async function lesbar(oeffne) {
+  const [B, H] = arg('bild', '1920x1080').split('x').map(Number), T = +arg('teams', 4), ordner = arg('fotos'), alle = new Map(), look = arg('look', 'studio'), nur = arg('spiele')?.split(',');
+  const nimm = b => { for (const f of b.funde) { const k = f.art + '|' + f.was, a = alle.get(k); if (!a) alle.set(k, { ...f, orte: new Set([f.wo]) }); else { a.orte.add(f.wo); a.n += f.n; if (f.art === 'klein' ? f.wert < a.wert : f.wert > a.wert) { a.wert = f.wert; a.text = f.text; } } } };
+  const laden = "await new Promise(r=>{const s=document.createElement('script');s.src='http://localhost:" + DATEIEN + "/lesbar.js';s.onload=r;document.head.append(s)});";
+  if (process.argv.includes('--handyseite')) {
+    const s = await oeffne();
+    await s.ruf('Emulation.setDeviceMetricsOverride', { width: 1700, height: 1000, deviceScaleFactor: 1, mobile: false });
+    await s.ruf('Page.navigate', { url: `http://localhost:${DATEIEN}/tests/ansichten.html?k=1&look=${look}&b=${arg('breite', 390)}&h=${arg('hoehe', 780)}` });
+    await warte(8000);
+    nimm(JSON.parse(await s.js(`(async()=>{const o={szenen:[],funde:[]};for(const d of document.querySelectorAll('body>div')){const n=d.querySelector('b').textContent,w=d.querySelector('iframe').contentWindow;
+      await new Promise(r=>{const s=w.document.createElement('script');s.src='/tests/lesbar.js';s.onload=r;w.document.head.append(s)});await w.LESBAR.bild(n);o.funde.push(...w.LESBAR.bericht().funde)}return JSON.stringify(o)})()`)));
+    if (ordner) { fs.mkdirSync(ordner, { recursive: true }); const r = await s.ruf('Page.captureScreenshot', { format: 'jpeg', quality: 70, captureBeyondViewport: true, clip: { x: 0, y: 0, width: 1700, height: await s.js('document.documentElement.scrollHeight'), scale: .5 } }); fs.writeFileSync(path.join(ordner, `handy-${look}.jpg`), Buffer.from(r.data, 'base64')); }
+    await s.zu();
+  } else for (const ed of arg('edition', look === 'club' ? 'heiss' : 'normal') === 'alle' ? ['normal', 'games', 'heiss'] : [arg('edition', look === 'club' ? 'heiss' : 'normal')]) {
+    const n = +arg('handys', 0), s = await oeffne();
+    await s.ruf('Emulation.setDeviceMetricsOverride', { width: B, height: H, deviceScaleFactor: 1, mobile: false });
+    const ids = await s.js(`(async()=>{${VORBEREITEN}${laden}store.set('fx','spar');sparen();if('${ed}'==='heiss')setzeModus('heiss');else setzeLook('${ed === 'games' ? 'pixel' : look === 'club' ? 'studio' : look}');await wt(1800);
+      if('${ed}'==='games')BOT.opt={...BOT.opt,mix:'games',themaus:ohneGames()};Ton.init();speed=5;window.FRISCH=()=>{teams(${T},'kurz');G.teams.forEach((t,i)=>{t.p=[1250,980,12400,-150,300,4350,700,0,2600,1900][i];t.jk={2:2,3:1,5:1}});${process.argv.includes('--lang') ? 'LESBAR.lang();' : ''}};
+      return SPIELE.filter(s=>('${ed}'==='normal'?!s.nur:'${ed}'==='games'?s.nur==='games'||['boss','loot'].includes(s.id):s.nur==='${ed}')&&s.id!=='eure'&&!/^ar_/.test(s.id)&&gehtJetzt(s.id)).map(s=>s.id)})()`);
+    let nr = 0; const gesehen = new Set();
+    const foto = async name => { if (!ordner) return; fs.mkdirSync(ordner, { recursive: true }); const r = await s.ruf('Page.captureScreenshot', { format: 'jpeg', quality: 72 }); fs.writeFileSync(path.join(ordner, `${ed}-${name}.jpg`.replace(/[^\w.-]+/g, '_')), Buffer.from(r.data, 'base64')); };
+    // Szenen neben den Spielen, jede für sich gestellt
+    const ST = { start: 'start()', studio: "FRISCH();show().catch(()=>{})", jokerwahl: "FRISCH();speed=1;jokerWahl(sp('tempo'),'tempo').catch(()=>{})", vorspann: "FRISCH();G.teams.forEach(t=>t.jk={});spielen('pferde').catch(()=>{})", einrichtung: 'FRISCH();einrichten()',
+      rangliste: "FRISCH();const v=G.teams.map(t=>t.p);G.teams.forEach((t,i)=>t.p+=i*200);buehne('<h2>So steht es nach «Tempoquiz»</h2><div style=\"width:min(100%,calc(var(--u)*76))\">'+rangliste(0,v)+'</div>','petrol');$('#hud').hidden=true;rangLauf(v).catch(()=>{})",
+      ehrung: "FRISCH();G.teams.forEach((t,i)=>t.s={buzz:i+3,buzzT:9,auge:i,bust:9-i,nein:i%3,arcade:i%4,ok:i*2,luege:i%5});speed=8;ehrung().catch(()=>{})" };
+    for (const [name, js] of Object.entries(ST)) if (!nur || nur.includes(name)) {
+      await s.js(`(async()=>{abbruch();await wt(300);G.phase='show';document.querySelector('#ctl').innerHTML='';${js};await wt(${name === 'ehrung' ? 5000 : 2200});speed=5;await LESBAR.bild('${name}')})()`);
+      await foto('0-' + name);
+    }
+    await s.js(`(async()=>{abbruch();lauf++;await wt(300);G.phase='show';BOT.ohneItems=1;if(${n})bots(${n});await wt(500);(${pcBot})(${n});regie()})()`);
+    for (const id of ids.filter(i => !nur || nur.includes(i)).concat(ed === 'normal' && (!nur || nur.includes('finale')) ? ['finale'] : [])) {
+      let fertig = false;
+      const lauf = s.js(`(async()=>{FRISCH();G.teams.forEach(t=>t.jk={});LESBAR.an('${id}');let r;if('${id}'==='finale'){let f='';finale().catch(e=>f=String(e));const b=Date.now()+150000;while(G.phase!=='ende'&&!f&&Date.now()<b)await wt(300);r=f||(G.phase==='ende'?'ok':'TIMEOUT')}else r=(await test(['${id}'],150000))['${id}'];LESBAR.aus();return r})()`).finally(() => { fertig = true; });
+      nr = 0; gesehen.clear();
+      while (!fertig) {
+        await warte(350);
+        if (!ordner || nr > 11) continue;
+        // Eine Szene sieht neu aus, wenn auf der Bühne etwas anderes steht
+        const z = await s.js("(offen()?'fenster ':'')+[...document.querySelectorAll('#stage>*')].map(e=>e.className||e.id||e.tagName).join(' ').slice(0,120)+' | '+(document.querySelector('#ein>*')?.className||'')").catch(() => '');
+        if (z && !gesehen.has(z)) { gesehen.add(z); await foto(`${id}-${String(nr++).padStart(2, '0')}`).catch(() => {}); }
+      }
+      const r = await lauf; if (!r.startsWith('ok')) console.log(`  ${id}: ${r.slice(0, 200)}`);
+    }
+    nimm(await s.js('LESBAR.bericht()'));
+    if (s.fehler.length) console.log('  Fehler in der Konsole: ' + [...new Set(s.fehler)].slice(0, 5).join('\n    '));
+    await s.zu();
+  }
+  const l = [...alle.values()], zahl = a => l.filter(f => f.art === a).length;
+  for (const art of ['klein', 'gekürzt', 'draussen', 'deckt']) for (const f of l.filter(x => x.art === art).sort((a, b) => art === 'klein' ? a.wert / a.soll - b.wert / b.soll : b.wert - a.wert))
+    console.log(`${art.padEnd(9)}${String(f.wert).padStart(5)}${art === 'klein' ? ' statt ' + f.soll : ' Punkte'}  ${f.was}  «${f.text}»  in ${[...f.orte].slice(0, 6).join(', ')}${f.orte.size > 6 ? ' …' : ''}`);
+  console.log(`${B} × ${H}, ${T} Teams, ${look}: ${zahl('klein')} zu klein, ${zahl('gekürzt')} gekürzt, ${zahl('draussen')} draussen, ${zahl('deckt')} verdeckt.`);
+  return process.argv.includes('--streng') ? l.length : 0;
+}
+
 /* Vor und nach einer Änderung laufen lassen und vergleichen. Ohne Grafikkarte sind die Zahlen tief, es zählt der Unterschied */
 async function tempo(oeffne) {
   const s = await oeffne(), MESS = 'new Promise(r=>{let n=0,m=0,l=performance.now();const t0=l,f=t=>{n++;if(n>3)m=Math.max(m,t-l);l=t;t-t0<4000?requestAnimationFrame(f):r([Math.round(n*1000/(t-t0)),Math.round(m)])};requestAnimationFrame(f)})';
@@ -193,7 +251,7 @@ async function ton(oeffne) {
   if (!pfad) { console.error('Kein Chrome, Edge oder Chromium gefunden. Pfad angeben mit der Umgebungsvariable CHROME.'); process.exit(1); }
   if (typeof WebSocket === 'undefined') { console.error('Dieser Test braucht Node 22 oder neuer.'); process.exit(1); }
   const profil = fs.mkdtempSync(path.join(os.tmpdir(), 'vr-test-')), kinder = [];
-  const dateien = http.createServer((q, a) => { const f = path.join(__dirname, path.basename(q.url.split('?')[0])); fs.readFile(f, (e, d) => { a.writeHead(e ? 404 : 200, { 'Content-Type': 'text/javascript; charset=utf-8' }); a.end(d); }); });
+  const dateien = http.createServer((q, a) => { const u = q.url.split('?')[0], f = /^\/(show|tests)\/[\w./-]+$/.test(u) && !u.includes('..') ? path.join(wurzel, u) : path.join(__dirname, path.basename(u)); fs.readFile(f, (e, d) => { a.writeHead(e ? 404 : 200, { 'Content-Type': { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.webp': 'image/webp', '.woff2': 'font/woff2' }[path.extname(f)] || 'text/javascript; charset=utf-8' }); a.end(d); }); });
   let code = 1;
   try {
     await new Promise((ja, nein) => { dateien.on('error', nein); dateien.listen(DATEIEN, '127.0.0.1', ja); });
@@ -216,8 +274,8 @@ async function ton(oeffne) {
       if (!await s.js('typeof SPIELE!=="undefined"')) throw new Error('Die Show lädt nicht. Fehler: ' + (s.fehler[0] || 'keiner gemeldet'));
       return s;
     };
-    const schlecht = await (nurTempo ? tempo : nurTon ? ton : nurRegeln ? regeln : durchspielen)(oeffne);
-    if (!nurTempo) console.log(schlecht ? `${schlecht} Fehler.` : 'Alles gut.');
+    const schlecht = await (nurLesbar ? lesbar : nurTempo ? tempo : nurTon ? ton : nurRegeln ? regeln : durchspielen)(oeffne);
+    if (!nurTempo && !nurLesbar) console.log(schlecht ? `${schlecht} Fehler.` : 'Alles gut.');
     code = schlecht ? 1 : 0;
   } catch (e) { console.error(e); }
   for (const k of kinder) k.kill();

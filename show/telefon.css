@@ -86,3 +86,11 @@ input:not([type=range]):not([type=checkbox]){font:700 30px var(--l);text-align:c
 #erw{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;background:#3d1c5a;color:#fff;padding:7px 14px;font-size:15px;line-height:1.25}#erw button{min-height:40px;padding:0 14px;border-radius:99px;background:var(--gelb);color:#2b0f1e;font-weight:700}
 /* Einführung */
 .q.lang{font-size:24px;line-height:1.35}.b.fehlt{visibility:hidden}.mitnb #bz{min-height:38dvh}.b.riese{min-height:112px;font-size:28px;border-radius:26px;margin-top:10px}
+/* Schriftgrössen: am Handy nichts unter 16 Punkten. body.fon davor, damit es auch gegen die Regeln der Looks gewinnt */
+body.fon :is(.na span,.na em,.tw small,.o small,.zz small,.fe small,.jkr small,.wz button,.klein,.tps u,#ideen p,#erw,.rkarte small,.pinf small,.rkl p,.sg small){font-size:16px}
+body.fon .itl{font-size:16px;letter-spacing:-.02em;hyphens:auto;overflow-wrap:anywhere}body.fon .zz.eng button{font-size:16px}
+body.fon :is(#pu,#pu em,#pu u){font-size:16px}body.fon.malt .na b{font-size:16px}body.fon.malt:not(.l-studio) :is(#menu,#beutel){font-size:16px}body.fon.malt .na b{flex:0 1 auto}body.fon.malt .na span{flex:none}
+/* Neue Ansicht: Auch in den anderen Looks tritt der Inhalt kurz auf (Klasse frisch, telefon.js). Nach 300 ms steht alles */
+.fon:not(.l-studio) .frisch>*{animation:t-auf .26s backwards cubic-bezier(.2,.9,.3,1)}.fon:not(.l-studio) .frisch>:nth-child(2){animation-delay:.04s}.fon:not(.l-studio) .frisch>:nth-child(n+3){animation-delay:.08s}@keyframes t-auf{from{translate:0 14px;opacity:0}}
+.fon.l-pixel .frisch>*{animation-timing-function:steps(4)!important}
+@media(prefers-reduced-motion:reduce){.fon .frisch>*{animation:none!important}}
