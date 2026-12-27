@@ -26,7 +26,7 @@ function feld(i,id){const g=feld0(i,id);if(!g)return g;const f=G.teams[i].f,s=SP
 /* Spickzettel und Spion */
 const SPK=new Map(),SPI=new Map(),RUND=new Set(['abcd','liste','wette','verteil','wahl','text','zahl']),rd=v=>{const e=10**Math.max(0,Math.floor(Math.log10(Math.abs(v)||1))-1);return num(Math.abs(v)<10?Math.round(v*10)/10:Math.round(v/e)*e)};
 function spick(i){const g=roh(i);if(!g||!RUND.has(g.art)||g.best)return null;const key=G.teams[i].f+'|'+g.k;if(SPK.has(key))return null;const c=H.spiel?H.spiel.richtig:H.richtig;
- if(g.l&&Number.isInteger(c)&&g.l.length>2&&!(g.v>=0&&g.art!=='wahl'))return()=>SPK.set(key,{weg:mix(g.l.map((_,j)=>j).filter(j=>j!==c&&!g.l[j].z)).slice(0,g.l.length>3?2:1)});
+ if(g.l&&Number.isInteger(c)&&g.l.length>2&&!(g.v>=0&&g.art!=='wahl'))return()=>SPK.set(key,{weg:mix(g.l.map((_,j)=>j).filter(j=>j!==c&&!g.l[j].z)).slice(0,g.l.length<4?1:imFinale?ITEMREGEL.finale.spick:2)});
  if(g.art==='zahl'&&H.schaetz?.a>0)return()=>{const{a,u}=H.schaetz,jahr=Number.isInteger(a)&&a>1000&&a<2100&&!u,r=Math.random;SPK.set(key,{t:jahr?`Zwischen ${a-5-Math.round(r()*35)} und ${a+5+Math.round(r()*35)}`:`Zwischen ${rd(a*(.5+r()*.4))} und ${rd(a*(1.1+r()*.8))}`})};return null}
 function antwortVon(j){const q=roh(j);if(!q)return'…';const f=G.teams[j].f,t=tipps.get(f),n=v=>typeof q.l[v]==='string'?q.l[v]:q.l[v]?.t;if(q.art==='verteil')return(q.v||[]).map((x,y)=>x?`${x}× ${n(y)}`:'').filter(Boolean).join(', ')||'noch nichts gesetzt';if(q.l&&q.v>=0)return n(q.v);if(q.l&&t?.k===q.k&&t.m.size)return n(mehrheit(t.m.values()))+', noch nicht eingeloggt';const w=abVon.get(f)?.v||[...(ideen.get(f)?.k===q.k?ideen.get(f).m.values():[])].at(-1);return w?`«${w}»`:'überlegen noch'}
 function feld0(i,id){const g=roh(i,id);if(!g||th(i).length<2)return g;const f=G.teams[i].f;
@@ -130,6 +130,7 @@ function schub(){timer=0;
  const b=$('#bHandy'),n=HD.size;if(b){const s=n?`Handys (${n})`:'Handys';if(b.textContent!==s)b.textContent=s}if(offenQR)liste2();
  fernL=gmId()===null?[]:fern();const fl=fernL.map(({l,c,z,g,t},i)=>({n:i,l,c,z,g,t})),gm=gmId(),gn=gm===null?null:hname(gm),r=G.phase==='start'?[]:rang();
  for(const[id,d]of HD){const i=ziel(d),T=G.teams[i];const m={m:heiss?'heiss':gam?'gaming':'normal',lk:lookJetzt(),gm:gn,teams:G.teams.map((t,j)=>({f:t.f,n:t.n,c:FARBEN[t.f][0],ci:FARBEN[t.f][1],da:[...HD].filter(([x,y])=>x!==id&&y.f===t.f).length})),ich:i<0?null:{f:T.f,p:regel.dunkel?'???':num(T.p||0),fl:T.fx?.fluch||'',pl:r.length&&!regel.dunkel?1+G.teams.filter(t=>t.p>G.teams[i].p).length:0,x2:malX(i)>1?malX(i):0,roh:regel.dunkel?0:T.p||0,n:d.fuer!=null&&T.f===d.fuer?'Ihr spielt für dieses Team':d.name||''},tasche:i>=0&&opt('items')&&G.phase==='show'?(T.it||[]).map(k=>({k,g:itemGrund(i,k),z:ITEMS[k].art==='du'?ziele(i,k).map(j=>G.teams[j].f):null})):null,stop:sk&&i>=0?{n:halt.size,g:noetig(),du:halt.has(id),was:sk}:null,wo:txt($('#where')),knapp:!!(uhrAkt?.laeuft&&uhrAkt.rest<=10&&uhrAkt.rest>0&&!H.spiel?.kurz&&!H.laut),cd:cdAkt?.rest()||0,fluche:i<0?[]:G.teams.filter((t,j)=>j!==i&&t.fx?.fluch).map(t=>({f:t.f,n:t.n,t:t.fx.fluch})),feld:i<0?null:feld(i,id),fern:d.gm?fl:null,regie:d.gm?regie(d):null};
+  itemStand(m,i);
   const s=JSON.stringify(m);if(s!==d.zuletzt){d.zuletzt=s;const k=lookJetzt()+T?.f;if(d.bild!==k&&i>=0){d.bild=k;m.bild=chip(T.f)}sende(id,m)}
   // Kommt ein Handy erst später dazu, bekommt es die angefangene Zeichnung
   if(m.feld?.art==='malen'&&d.mk!==m.feld.k+m.feld.w){d.mk=m.feld.k+m.feld.w;const l=H.spiel?.blatt?.(i);if(l?.length)sende(id,{st:{k:m.feld.k,alles:l}})}}
@@ -159,6 +160,7 @@ function nachricht(id,m){const d=HD.get(id);if(!d||!m||typeof m!=='object')retur
   if(m.t==='ende'&&!$('#bSkip').hidden){if(offen())zu();if(m.v==='nach'){schlussNach=!schlussNach;$('#bSkip').classList.toggle('bald',schlussNach);toast(schlussNach?'Nach dieser Runde ist Schluss':'Es geht doch weiter');return neu()}if(m.v==='show'&&aktuell.n!=='Finale')showEnde=true;toast(`Game Master beendet «${aktuell.n}»`);halt.clear();abbruch();return neu()}}
  if(m.t==='f'&&d.gm){const x=fern()[m.n];if(x&&x.l===m.l&&!x.z){x.b.click();neu()}return}
  const i=ziel(d);if(i<0)return;const F=G.teams[i].f;d.tat=performance.now();d.aus=0;const mehr=th(i).length>1;
+ if(m.t==='fxaus')return angriffAus(i);
  if(m.t==='item'){const j=m.z==null?null:team(m.z);if(typeof m.id==='string'&&ITEMS[m.id])einsetzen(i,m.id,j,d.name);return neu()}
  if(m.t==='erw'){erwischt(i,team(m.f));return neu()}
  if(H.laut&&m.t==='laut'){if(i===H.laut.t)H.laut.an(m.v);return neu()}

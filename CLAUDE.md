@@ -11,6 +11,7 @@ Quizshow für den Spieleabend. Der PC zeigt `show/index.html` am Fernseher, die 
 - Fertiges Programm (PyInstaller): baut `.github/workflows/programm.yml` bei jedem Tag `v*`, geprüft mit `tests/programm.py` (vorher testen: `python tests/programm.py server.py`). Python bleibt für die Entwicklung.
 - Mit virtuellen Handys durchspielen: siehe `tests/README.md`
 - Punkteverteilung nachrechnen: `node tests/balance.js [Teams]`. Wer Punkte im Spiel ändert, ändert sie auch dort. Der Vorsprung des besten Teams soll überall ähnlich gross sein (0.5 bis 1.5)
+- Was ein Item ungefähr wert ist: `node tests/items.js [Teams]`. Ein Item soll um die 100 Punkte bringen
 - Alle Handyansichten auf einen Blick: `tests/ansichten.html`
 
 ## Regeln, die nicht brechen dürfen
@@ -41,6 +42,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | `gaming.js`, `heiss.js`, `modus.js` | Gamingwelt mit Boss und Lootbox, 18+, Umschalten von Look und 18+ |
 | `symbole.js`, `plaetze.js`, `looks.css`, `looks/` | Looks, Symbole (`sy()`), Maskottchen. Gezeichnet in `werkzeuge/zeichnen` |
 | `studio.css`, `leben.*`, `bilder*.*`, `held.*`, `finale.css`, `arena.css`, `handy.css` | der normale Look: lebendige Spielbilder, Baron Jeton, Bewegung |
+| `items.css` | Items am Fernseher und am Handy, in allen Looks |
 | `platz.css` | Platz auf dem Bildschirm in allen Looks: Teamleiste, Eingaben, randlose Bühnen. Wird als Letztes geladen |
 | `schrift.css`, `schriften/` | Schriften, je Look eine für Titel und eine für Lesetext |
 | `arenabild.js` | Ebenen und Sprites der Arena |

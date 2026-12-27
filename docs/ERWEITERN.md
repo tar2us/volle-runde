@@ -154,15 +154,15 @@ Was in `LIEDER` steht, spielt auch der Gaming-Abend. Nur für den Gaming-Abend i
 ## 5. Item
 
 Beispiel «Trostpflaster»: 150 Punkte, aber nur für den letzten Platz.
-1. `vorgaben.js`, in `ITEMS`. `art` ist `ich` (hilft euch) oder `du` (trifft andere), `fin:1` heisst: geht auch im Finale. Der Schalter in den Einstellungen entsteht von allein.
+1. `vorgaben.js`, in `ITEMS`. `art` ist `ich` (hilft euch) oder `du` (trifft andere), `fin:1` heisst: geht auch im Finale. `wann` ist der Tipp am Handy. Angriffe brauchen dazu `o` («friert euch ein!») und `rat` für das getroffene Team. `freund:1` heisst: zielt auf ein anderes Team, ist aber kein Angriff. `sel` unter 1 macht es beim Nachschub seltener. Der Schalter in den Einstellungen entsteht von allein.
 ```js
- trost:{n:'Trostpflaster',i:'🩹',art:'ich',t:'150 Punkte, aber nur für den letzten Platz.'},
+ trost:{n:'Trostpflaster',i:sy('herz'),art:'ich',t:'150 Punkte, aber nur für den letzten Platz.',wann:'Sobald ihr hinten liegt.'},
 ```
 2. `chaos.js`, in `itemGrund()` vor dem letzten `return''`: Wann geht es nicht? Der Text erscheint auf dem Handy.
 ```js
 if(id==='trost'&&G.teams.some(x=>x.p<t.p))return'Nur für den letzten Platz';
 ```
-3. `chaos.js`, in `einsetzen()`: vorne im Objekt `sagt` der Satz für den Fernseher, danach die Wirkung als eigene Zeile vor ` else if(id==='blut')`.
+3. `chaos.js`, in `einsetzen()`: vorne im Objekt `sagt` der Satz für den Fernseher, danach die Wirkung als eigene Zeile vor ` else if(id==='los')`. Wirkt es, bis es gebraucht wird, reicht die Kennung in der Liste davor und in der bei «Ist schon aktiv». Angriffe kommen stattdessen in `trifft()`, damit Schild, Spiegel und Schonzeit gelten.
 ```js
 trost:`${w} klebt sich ein Trostpflaster auf.`,
 ```
@@ -171,7 +171,7 @@ trost:`${w} klebt sich ein Trostpflaster auf.`,
 ```
 4. Weiter unten in `einsetzen()` der Klang, neben `schild:S.ding`: `trost:S.ding`. Ohne Eintrag macht es «plopp».
 
-Wirkt ein Item nur auf Handys, gehört die Kennung in `HANDYI`. Items der Art `du` treffen nur Teams mit Handy, ausser sie stehen in `ziele()` neben `blut`, `fluch` und `eis`. Ein neuer Effekt auf dem Handy kommt in `effekt()` in `telefon.js`. Er muss Buzzern, Auswählen, Tippen und Zeichnen schwerer machen, blosse Optik genügt nicht. Ausprobieren: «Items ansehen» auf der Startseite. Dauerhafte Wirkungen in `fxT(i)` speichern und in `badges()` anzeigen.
+Wirkt ein Item nur auf Handys, gehört die Kennung in `HANDYI`. Items der Art `du` treffen nur Teams mit Handy, ausser sie stehen in `PCITEM`. Warum ein Team gerade nicht geht, sagt `zielGrund()`. Wie lange ein Angriff dauert, steht in `ITEMREGEL` in `vorgaben.js`. Ein neuer Effekt auf dem Handy kommt in `BOESE` und `boesTakt()` in `telefon.js`. Er muss Buzzern, Auswählen, Tippen und Zeichnen schwerer machen, blosse Optik genügt nicht. Ausprobieren: «Items ansehen» auf der Startseite. Dauerhafte Wirkungen in `fxT(i)` speichern, in `badges()` und `itemStand()` anzeigen. Was es ungefähr bringt, rechnet `node tests/items.js` vor: Ein Item soll um die 100 Punkte wert sein. Dazu eine Prüfung in `tests/regeln.js`.
 
 ## 6. Zufallsereignis
 

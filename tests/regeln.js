@@ -139,6 +139,63 @@ const REGELN = {
     await bis(() => p[1].fx.length);
     soll('Eis im Tempoquiz', p[1].fx[0].ms, 2000);
   },
+  async angriff_dauer() {
+    neueShow(3); const p = [await handy(0), await handy(1), await handy(2)], gib = () => { for (const o of [HITZ, SERIE, EISZ]) for (const k in o) delete o[k]; G.teams[0].it = ['eis', 'kopf', 'tinte']; p[1].fx.length = 0; };
+    await start('tempo'); await p[1].art('abcd'); gib(); p[0].s({ t: 'item', id: 'kopf', z: G.teams[1].f }); await bis(() => p[1].fx.length); soll('Kopfstand im Tempoquiz', p[1].fx[0].ms, 5000); abbruch(); await ms(400);
+    await start('echt'); await p[1].art('wahl'); for (const [id, w] of [['eis', 6000], ['kopf', 12000], ['tinte', 14000]]) { gib(); einsetzen(0, id, 1); await bis(() => p[1].fx.length); soll(id + ' sonst', p[1].fx[0].ms, w); } abbruch(); await ms(400);
+    imSpiel = true; aktuell = SPIELE.find(s => s.id === 'arena'); gib(); einsetzen(0, 'eis', 1); await bis(() => p[1].fx.length); soll('Eis bei Geschicklichkeit', p[1].fx[0].ms, 1500); imSpiel = false;
+  },
+  async schonzeit() {
+    neueShow(3); const p = [await handy(0), await handy(1), await handy(2)], f = G.teams[1].f, rest = () => Math.round((HITZ[f] - performance.now()) / 1000);
+    await start('echt'); G.teams[0].it = ['kopf', 'eis', 'fluch', 'blut', 'spion']; H.neu(); await p[1].art('wahl');
+    stimmt('Erster Angriff geht', einsetzen(0, 'kopf', 1)); await ms(200);
+    soll('Danach ist Team 2 geschützt', ziele(0, 'eis'), [2]); soll('Das Handy nennt den Grund', p[0].z.tasche.find(x => x.k === 'eis').n[f], 's'); soll('Team 2 weiss davon', p[1].z.ruhe, 1);
+    stimmt('Schonzeit gilt nicht', !einsetzen(0, 'eis', 1) && G.teams[0].it.includes('eis')); stimmt('Das Zeichen auf der Kachel fehlt', !!$('.treff', tm(1)));
+    p[1].s({ t: 'fxaus' }); await ms(200); soll('Nach dem Angriff 20 Sekunden Ruhe', rest(), 20); stimmt('Zeichen bleibt stehen', !$('.treff', tm(1)));
+    delete HITZ[f]; einsetzen(0, 'eis', 1); soll('Nach dem zweiten Treffer lange Ruhe', rest(), 81);
+    delete HITZ[G.teams[2].f]; einsetzen(0, 'fluch', 2); HITZ[G.teams[2].f] = 0; G.teams[1].it = ['fluch']; H.neu(); await ms(100); soll('Kein zweiter Fluch auf dasselbe Team', zielGrund(1, 2, 'fluch'), 'x');
+  },
+  async spiegel() {
+    neueShow(3); const p = [await handy(0), await handy(1), await handy(2)]; await start('echt'); await p[0].art('wahl');
+    G.teams[1].it = ['spiegel']; stimmt('Spiegel lässt sich aufstellen', einsetzen(1, 'spiegel')); G.teams[0].it = ['eis', 'blut', 'fluch', 'kopf'];
+    einsetzen(0, 'eis', 1); await bis(() => p[0].fx.length); soll('Der Angriff trifft den Absender', [p[0].fx[0]?.k, p[1].fx.length, eisig(0), eisig(1)], ['eis', 0, true, false]); stimmt('Der Spiegel ist verbraucht', !G.teams[1].fx.spiegel);
+    for (const k in HITZ) delete HITZ[k]; G.teams[1].fx = { spiegel: 1 }; einsetzen(0, 'blut', 1); soll('Taschendieb kommt zurück', [G.teams[0].fx.blut, G.teams[1].fx.blut], [G.teams[1].f, undefined]);
+    for (const k in HITZ) delete HITZ[k]; G.teams[1].fx = { spiegel: 1 }; G.teams[0].fx = { spiegel: 1 }; einsetzen(0, 'fluch', 1); soll('Spiegel gegen Spiegel: niemand wird getroffen', [G.teams[0].fx, G.teams[1].fx], [{}, {}]);
+    for (const k in HITZ) delete HITZ[k]; G.teams[1].fx = { schild: 1 }; einsetzen(0, 'kopf', 1); await ms(100); soll('Schild lässt nichts durch', [p[1].fx.length, G.teams[1].fx.schild], [0, undefined]); stimmt('Auch nach dem Schild gibt es Ruhe', zielGrund(0, 1, 'kopf') === 's');
+  },
+  async magnet() {
+    neueShow(3); await start('blitz'); G.teams[0].it = ['magnet', 'magnet']; soll('Leere Taschen', itemGrund(0, 'magnet'), 'Alle Taschen sind leer');
+    G.teams[1].it = ['turbo']; stimmt('Magnet zieht', einsetzen(0, 'magnet', 1)); soll('Das Item wechselt das Team', [G.teams[0].it, G.teams[1].it], [['magnet', 'turbo'], []]);
+    G.teams[2].it = ['zeit']; G.teams[2].fx = { spiegel: 1 }; einsetzen(0, 'magnet', 2); soll('Mit Spiegel verliert der Absender eines', [G.teams[0].it, G.teams[2].it], [[], ['zeit', 'turbo']]);
+  },
+  async wette() {
+    neueShow(4); await start('blitz'); await bis(() => buzzLive); G.teams[0].it = ['wette']; G.teams[3].it = ['wette', 'wette']; const vor = punkteJetzt();
+    stimmt('Wette geht zu Beginn', einsetzen(0, 'wette') && einsetzen(3, 'wette')); punkte(0, 300); punkte(1, 100);
+    soll('Nach den ersten Punkten ist Schluss', itemGrund(3, 'wette') && wetteOffen(), false); G.teams[2].it = ['wette']; soll('auch für die anderen', itemGrund(2, 'wette'), 'Zu spät, das Spiel läuft schon'); punkte(2, 50);
+    abrechnen(vor); soll('gewonnen 200, verloren 50', punkteJetzt(), [500, 100, 50, -50]); stimmt('Wette ist vorbei', !G.teams[0].fx.wette && !G.teams[3].fx.wette);
+    G.teams[1].fx = { wette: 1 }; G.teams[1].it = []; abrechnen(punkteJetzt()); soll('Ohne Punkte im Spiel kommt sie zurück', [G.teams[1].it, G.teams[1].p], [['wette'], 100]);
+  },
+  async handschlag() {
+    neueShow(2); G.teams[0].it = ['handschlag']; await start('blitz'); soll('Zu zweit bringt er nichts', itemGrund(0, 'handschlag'), 'Geht ab drei Teams'); abbruch(); await ms(400);
+    neueShow(3); G.teams[0].it = ['handschlag']; await start('blitz'); const vor = punkteJetzt(); punkte(1, 600); G.teams[1].fx = { schild: 1, spiegel: 1 }; stimmt('Ein Schild hält ihn nicht auf', einsetzen(0, 'handschlag', 1) && G.teams[1].fx.schild === 1);
+    punkte(0, 150); punkte(1, 300); abrechnen(vor); soll('Ein Drittel vom anderen, ab dem Handschlag', punkteJetzt(), [250, 950, 0]);
+    G.teams[0].it = ['handschlag']; const v2 = punkteJetzt(); einsetzen(0, 'handschlag', 1); punkte(1, 1500); abrechnen(v2); soll('höchstens 200', G.teams[0].p, 450);
+  },
+  async items_im_finale() {
+    neueShow(3); const p = [await handy(0), await handy(1), await handy(2)]; imFinale = true; try {
+      G.teams[0].it = ['eis', 'kopf', 'salat', 'turbo', 'wette', 'handschlag', 'magnet']; soll('Gesperrt im Finale', ['turbo', 'wette', 'handschlag', 'magnet'].map(k => itemGrund(0, k)), Array(4).fill('Geht nicht im Finale'));
+      stimmt('Eiswürfel geht im Finale', einsetzen(0, 'eis', 1)); await bis(() => p[1].fx.length); soll('Eis im Finale kürzer', p[1].fx[0].ms, 3000); soll('Lange Schonzeit', Math.round((HITZ[G.teams[1].f] - performance.now()) / 1000), 63);
+      stimmt('Zweiter Angriff auf ein anderes Team', einsetzen(0, 'kopf', 2)); for (const k in HITZ) delete HITZ[k]; soll('Mehr als zwei gibt es nicht', itemGrund(0, 'salat'), 'Im Finale gibt es höchstens 2 Angriffe pro Team');
+      stimmt('Im Finale gibt es nur passende Items', zufallItem(40).every(k => ITEMS[k].fin)); H.spiel = { richtig: 0, feld: () => ({ art: 'abcd', k: 'x', q: 'F', l: ['a', 'b', 'c', 'd'], v: -1 }) }; G.teams[0].it = ['spick']; stimmt('Spickzettel geht', einsetzen(0, 'spick')); await ms(150); soll('Er streicht im Finale nur eine Antwort', p[0].z.feld.weg?.length, 1);
+    } finally { imFinale = false; H.spiel = null; H.richtig = null; badges(); }
+    soll('Danach ist der Zähler leer', ANGR.size, 0);
+  },
+  async nachschub() {
+    neueShow(4); G.teams[0].it = []; for (let q = 0; q < 6; q++) gibItem(0); soll('Nichts doppelt, solange es anderes gibt', new Set(G.teams[0].it).size, 6);
+    gibItem(0, 3); soll('Höchstens sieben', G.teams[0].it.length, 7); soll('Ohne Handys keine Handyitems', zufallItem(200).filter(k => HANDYI.has(k)), []);
+    neueShow(2); stimmt('Kein Handschlag zu zweit', !zufallItem(200).includes('handschlag')); G.opt.iaus = Object.keys(ITEMS).filter(k => k !== 'magnet'); soll('Abgeschaltete fehlen', [...new Set(zufallItem(20))], ['magnet']);
+    neueShow(2); await start('blitz'); const r = Math.random; for (const [x, w] of [[.1, 0], [.5, 100], [.8, 200], [.97, 400]]) { const p0 = G.teams[0].p; G.teams[0].it = ['los']; Math.random = () => x; einsetzen(0, 'los'); Math.random = r; await ms(1700); soll('Glückslos bei ' + x, G.teams[0].p - p0, w); }
+  },
   async erwischt() {
     neueShow(4); const p = [await handy(0), await handy(1), await handy(2), await handy(3)];
     await start('echt'); G.teams[0].fx = { fluch: 'Ihr dürft nur noch flüstern.' }; H.neu(); await ms(200);

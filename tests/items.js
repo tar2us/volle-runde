@@ -18,14 +18,14 @@ for (const [n, f] of Object.entries(SPIELE)) {
     const { log, p } = lauf(f), i = r() * T | 0, j = (i + 1 + (r() * (T - 1) | 0)) % T, ab = r() * log.length * .8 | 0, von = x => log.slice(ab).filter(e => e[0] === x).map(e => e[1]);
     s[0].push(turbo(von(i))); s[1].push(turbo(von(i), 100)); s[2].push(dieb(von(j)));
     s[3].push(p.filter(x => x > p[i]).length < Math.ceil(T / 2) ? 200 : -50);
-    s[4].push(T < 3 ? 0 : Math.min(150, Math.max(0, von(j).reduce((a, b) => a + b, 0) * .25)));
+    s[4].push(T < 3 ? 0 : Math.min(200, Math.max(0, von(j).reduce((a, b) => a + b, 0) / 3)));
     s[5].push(Math.max(0, p[i]) / FRAGEN[n]);
   }
   zeilen.push([n, ...s.map(schnitt)]);
 }
 console.log(`${T} Teams, durchschnittlicher Gewinn in Punkten\n` + 'Spiel'.padEnd(10) + spalten.map(x => x.padStart(14)).join(''));
 for (const z of [...zeilen, ['Schnitt', ...spalten.map((_, i) => schnitt(zeilen.map(z => z[i + 1])))]]) console.log(z[0].padEnd(10) + z.slice(1).map(x => String(Math.round(x)).padStart(14)).join(''));
-console.log(`Glückslos: ${.3 * 0 + .36 * 100 + .24 * 200 + .1 * 400} Punkte im Schnitt, bei jedem Spiel gleich.`);
+console.log(`Glückslos: ${.45 * 100 + .2 * 200 + .05 * 400} Punkte im Schnitt, bei jedem Spiel gleich.`);
 // Wer sich auskennt, wettet besser: Gewinn der Wette für das schwächste, das mittlere und das stärkste Team
 const w = [0, T >> 1, T - 1].map(i => schnitt(Object.values(SPIELE).map(f => schnitt(Array.from({ length: 300 }, () => { const { p } = lauf(f); return p.filter(x => x > p[i]).length < Math.ceil(T / 2) ? 200 : -50; })))));
 console.log(`Wette nach Können: schwächstes Team ${w.map(Math.round).join(', mittleres ').replace(/, mittleres (-?\d+)$/, ', stärkstes $1')}`);
