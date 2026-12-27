@@ -167,3 +167,13 @@ body:not(.l-studio) .krone .kf{width:calc(var(--u)*var(--fb)*.74);margin-left:ca
 .aw:has(>:nth-child(5):last-child),.aw:has(>:nth-child(6)){grid-template-columns:repeat(3,minmax(0,1fr))}
 /* Jokerwahl und andere Reihen mit vier Knöpfen: Bei vielen Teams müssen auch «×2 ×3 ×5» in ihre Knöpfe passen */
 .viel #ein .seg:not(.lang):has(:nth-child(4):last-child) button{font-size:calc(var(--u)*1.45)}
+#ein .seg.lang button{white-space:normal;overflow-wrap:anywhere;hyphens:auto;line-height:1.02;height:auto;min-height:calc(var(--u)*2.7);padding-block:.15em}.viel #ein .seg.lang button{height:auto;min-height:calc(var(--u)*1.95)}
+@media(min-width:761px){.stabs button{font-size:max(19px,calc(var(--u)*1.15))}#stage .fussz,#stage .fussz button{font-size:max(15px,calc(var(--u)*.95))}#stage .card>.src,.boss #hpt{font-size:var(--kle)}.kuhl .kk small{font-size:max(14px,calc(var(--u)*1.6))}
+ /* Siegerehrung ab vier Teams: links das Treppchen, rechts die übrigen Plätze und die Preise */
+ #stage:has(>.pod):has(>.rest):has(>.aw>:nth-child(3)){display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);align-content:center;justify-items:center;gap:calc(var(--u)*1.6) calc(var(--u)*3)}
+ #stage:has(>.rest):has(>.aw>:nth-child(3))>:is(h2,.fact){grid-column:1/-1}#stage:has(>.rest):has(>.aw>:nth-child(3))>.pod{grid-column:1;grid-row:2/4;zoom:.78;align-self:end}#stage:has(>.rest):has(>.aw>:nth-child(3))>.rest{grid-column:2;align-self:end}#stage:has(>.rest) .aw:has(>:nth-child(3)){grid-template-columns:1fr 1fr;grid-column:2;width:100%;align-self:start}}
+.pod p{min-height:max-content}
+/* Lange Wörter statt Punkten («Trocken geblieben»): zwei Zeilen, und ist das Team fertig, macht die Figur Platz */
+.viel .tm>.pv{white-space:normal;line-height:1.02}.viel .tm.pvl>svg{visibility:hidden}.viel .tm.pvl>.pv{grid-column:1/3;text-align:center;font-size:max(14px,min(var(--u)*1.75,(100vw/var(--n) - var(--u)*1.4)/var(--pl,4)*1.7))}
+@media(min-width:761px){#stage .boss #hpt.sm{font-size:max(14px,calc(var(--u)*1.2))}#stage .card>.src{font-size:max(14px,calc(var(--u)*1.25))}.frage #stage:has(.tueren)>.card:not(.reveal)>.cat{font-size:calc(var(--u)*2.1)}#stage .setup .sm{font-size:16px}}
+.frage #stage:has(.tueren)>.card:not(.reveal)>.q{font-size:calc(var(--u)*4.4)!important}

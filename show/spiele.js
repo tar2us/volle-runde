@@ -127,7 +127,7 @@ const padDruck=cb=>druck(cb);
 /* Kommt es Schlag auf Schlag, bleibt der Knopf am Handy die ganze Zeit da, auch wenn gerade nichts zu drücken ist. Sonst verschwindet er vor jedem Durchgang und taucht erst wieder auf, wenn es schon zählt.
    dran(f): Ab jetzt gelten Drücke. leer(i): gedrückt, obwohl nichts da ist. weg(): ganz am Schluss aufrufen */
 function padBleibt(leer){let akt=null;const weg=padDruck(i=>akt?akt(i):leer?.(i));return{dran(f){akt=f;return()=>akt=null},weg}}
-const pv=(i,t,done)=>{const p=tm(i);if(!p)return;const v=$('.pv',p);v.textContent=t;v.style.setProperty('--pl',String(t).length);p.classList.toggle('done',!!done)};
+const pv=(i,t,done)=>{const p=tm(i);if(!p)return;const v=$('.pv',p);v.textContent=t;const w=Math.max(...String(t).split(' ').map(x=>x.length));v.style.setProperty('--pl',w);p.classList.toggle('pvl',!!done&&w>5);p.classList.toggle('done',!!done)};
 let preisF=1;// Zwischenspiele zahlen die Hälfte
 const plaetze=()=>{const T=G.teams.length;return T<3?[300,100]:T<4?[300,200]:T<7?[300,200,100]:[300,250,200,150,100,50]};
 function preise(werte,gut='klein',lab=x=>x){const PL=plaetze();const s=werte.map((v,i)=>({v,i})).filter(x=>x.v!==null&&(gut==='klein'||x.v>0)).sort((a,b)=>gut==='klein'?a.v-b.v:b.v-a.v);let rg=0;s.forEach((x,j)=>{if(j&&x.v!==s[j-1].v)rg=j;const p=Math.round((PL[rg]||0)*preisF/10)*10;if(p)punkte(x.i,p,{still:1});if(rg===0)stat(x.i,'arcade')});if(s.length){S.gut();konfetti(60);add(`<p class="pts pop">Sieg für ${s.filter(x=>x.v===s[0].v).map(x=>esc(G.teams[x.i].n)).join(' und ')}!</p>`)}else add('<p class="pts">Niemand gewinnt</p>')}
