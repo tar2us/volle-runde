@@ -12,6 +12,7 @@ Quizshow für den Spieleabend. Der PC zeigt `show/index.html` am Fernseher, die 
 - Mit virtuellen Handys durchspielen: siehe `tests/README.md`
 - Punkteverteilung nachrechnen: `node tests/balance.js [Teams]`. Wer Punkte im Spiel ändert, ändert sie auch dort. Der Vorsprung des besten Teams soll überall ähnlich gross sein (0.5 bis 1.5)
 - Alle Handyansichten auf einen Blick: `tests/ansichten.html`
+- Vom Sofa aus lesbar, nichts gekürzt oder verdeckt? `node tests/browser.js --lesbar --teams 10 --lang`, auch mit `--bild 1366x768`, `--look pixel` und `--handyseite`. Nach jeder Änderung am Aussehen laufen lassen
 
 ## Regeln, die nicht brechen dürfen
 
@@ -42,6 +43,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | `symbole.js`, `plaetze.js`, `looks.css`, `looks/` | Looks, Symbole (`sy()`), Maskottchen. Gezeichnet in `werkzeuge/zeichnen` |
 | `studio.css`, `leben.*`, `bilder*.*`, `held.*`, `finale.css`, `arena.css`, `handy.css` | der normale Look: lebendige Spielbilder, Baron Jeton, Bewegung |
 | `platz.css` | Platz auf dem Bildschirm in allen Looks: Teamleiste, Eingaben, randlose Bühnen. Wird als Letztes geladen |
+| `fluss.js`, `fluss.css` | Übergänge zwischen Szenen in allen Looks: Das alte Bild geht als Kopie ab, das neue tritt auf |
 | `schrift.css`, `schriften/` | Schriften, je Look eine für Titel und eine für Lesetext |
 | `arenabild.js` | Ebenen und Sprites der Arena |
 | `vorgaben.js` | Einstellungen, Items und Ereignisse als Daten, auch vom Handy gelesen |
@@ -72,6 +74,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 - Angriffe am Handy: `effekt()` in `telefon.js`. Ein neuer muss Buzzern, Auswählen, Tippen und Zeichnen schwerer machen.
 - Zeiten durch `speed` teilen, damit die Tests schnell laufen.
 - Flüssig bleiben: Dauerbewegung nur mit `transform` und `opacity`, nie zusammen mit `clip-path`, `mask` oder `filter` auf grossen Flächen. Was im Sparmodus wegfällt, steht unter `.spar` in `neu.css`. Text, der in der Bühne laufend tickt, gehört in `TICKER` in `show.js`. Steht eine Frage da, hält `.frage` den Hintergrund an (gesetzt in `buehne()`).
+- Schriftgrössen bei 1920 × 1080: Frage 44, Antworten 34, Leiste 24, Kleingedrucktes 20 Punkte (`var(--kle)` in `platz.css`), nie unter 14. Am Handy 16. Teamnamen haben bis 18 Zeichen und dürfen in der Leiste auf zwei Zeilen stehen.
 - Kommt es Schlag auf Schlag (Maulwurf, Farbchaos), `padBleibt()` statt `padDruck()` nehmen. Sonst verschwindet der Knopf am Handy zwischen zwei Durchgängen.
 - Bilderrätsel laufen im gemeinsamen Tempo `BILDZEIT` und `bildWert()` in `stoerung.js`.
 - Text aus Daten oder von Handys immer mit `esc()` ins HTML setzen.

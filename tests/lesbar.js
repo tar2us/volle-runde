@@ -60,7 +60,7 @@
       let x0 = 0, y0 = 0, x1 = W, y1 = H, rollt = false, kurz = false;
       for (let p = e; p && p !== document.body; p = p.parentElement) {
         const t = getComputedStyle(p);
-        if (/auto|scroll/.test(t.overflowX + t.overflowY) && p.id !== 'sw' && p.id !== 'leiste') { rollt = true; break; }
+        if (/auto|scroll/.test(t.overflowX + t.overflowY) && (p.id !== 'sw' || p.querySelector('.setup')) && p.id !== 'leiste') { rollt = true; break; }
         if (/hidden|clip/.test(t.overflowX) && p.scrollWidth > p.clientWidth + 1 && p.clientWidth && (p === e || t.textOverflow === 'ellipsis')) { kurz = true; lage('gekürzt', p, p.scrollWidth - p.clientWidth, p.textContent, jetzt); }
         if (t.overflowX !== 'visible' || t.overflowY !== 'visible') { const q = p.getBoundingClientRect(); x0 = Math.max(x0, q.left); y0 = Math.max(y0, q.top); x1 = Math.min(x1, q.right); y1 = Math.min(y1, q.bottom); }
         if (t.position === 'fixed') break;
