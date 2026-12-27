@@ -6,7 +6,7 @@ const STATIONEN=[
  {id:'da',i:sy('handy'),n:'Dabei sein',f:stDa,m:'Handy verbinden, Team antippen. Ohne Handy gilt die Taste im Kreis.'},
  {id:'antwort',i:sy('haken'),n:'Antworten',f:stAntwort,m:'Antwort antippen. Haben alle geantwortet, läuft 3, 2, 1.'},
  {id:'buzz',i:sy('glocke'),n:'Buzzern',f:stBuzz,m:'Drücken, laut antworten, dann am Handy selbst prüfen. Falsch? Nur ihr seid raus.'},
- {id:'spiele',i:sy('palette'),n:'Spielarten',f:stSpiele,m:'Jedes Spiel erklärt sich vor dem Start selbst. «Spiel beenden» geht immer.'},
+ {id:'spiele',i:sy('palette'),n:'Spielarten',f:stSpiele,get m(){return`Vor jedem Spiel stehen die Regeln${opt('proberunde')==='aus'?'':', und ihr könnt zuerst eine Proberunde spielen'}. «Spiel beenden» geht immer.`}},
  {id:'joker',i:sy('karte'),n:'Joker',f:stJoker,an:()=>MULT.some(m=>opt('j'+m)),get m(){return blind()?'Blind setzen, bevor das Rad dreht.':'Heimlich setzen, sobald feststeht, welches Spiel kommt.'}},
  {id:'items',i:sy('sack'),n:'Items',f:stItems,an:()=>!!opt('items'),m:'Rucksack oben am Handy: Item auf ein Team ziehen, jederzeit während eines Spiels.'},
  {id:'ueber',i:sy('wuerfel'),n:'Überraschungen',f:stUeber,an:()=>opt('ev')>0,m:'Können vor jedem Spiel auftauchen. Lest kurz, was sich ändert.'},
@@ -80,7 +80,7 @@ async function stDa(){
 /* 2 Gemeinsam antworten */
 async function stAntwort(){
  const mehr=G.teams.some((_,i)=>H?.zahl(i)>1);
- await sag(`Bei den meisten Fragen antworten <b>alle gleichzeitig</b>. ${mitH()?'Tippt am Handy, je schneller, desto mehr Punkte.':'Beratet euch leise und wählt am PC. Die Antwort verschwindet sofort wieder.'}${mehr?' Mehrere Handys im Team? Ihr seht die Tipps der anderen. <b>Seid ihr euch einig, wird eingeloggt.</b>':''}`,
+ await sag(`Bei vielen Fragen antworten <b>alle gleichzeitig</b>. ${mitH()?'Tippt am Handy, je schneller, desto mehr Punkte.':'Beratet euch leise und wählt am PC. Die Antwort verschwindet sofort wieder.'}${mehr?' Mehrere Handys im Team? Ihr seht die Tipps der anderen. <b>Seid ihr euch einig, wird eingeloggt.</b>':''}`,
   mehr?'Tippt alle, was ihr denkt. Seid ihr euch einig, wird eingeloggt.':'Alle antworten gleichzeitig. Schnell sein lohnt sich.');
  spricht('Los, eine ganz schwere Frage:');
  const gut=await uebFrage({q:'Was trägt eine Königin auf dem Kopf?',o:['Einen Kochtopf','Eine Krone','Ein Huhn','Kein Kommentar'],c:1},25);
@@ -113,7 +113,7 @@ async function stBuzz(){
 async function stSpiele(){
  const V=['krakel','buehne','verbot','post','karten','spruch','euch','nie'],M=['hoelle','arena','pferde','bombe','loot'],P0=G[mk()]||[],zeig=l=>P0.filter(l).slice(0,3).map(id=>sp(id).k||sp(id).n).join(', ');
  const S4=[[sy('hirn'),'Alle gleichzeitig','Wissen, schätzen, sortieren, lügen',zeig(x=>!V.includes(x)&&!M.includes(x)&&!BUZZG.has(x)&&!/^(mi|ar)_/.test(x))],[sy('glocke'),'Buzzern','Wer es zuerst weiss, drückt',zeig(x=>BUZZG.has(x))],[sy('masken'),'Mitmachen','Zeichnen, vorspielen, erzählen',zeig(x=>V.includes(x))],[sy('joystick'),'Minispiele','Ein Knopf, viel Gefühl',zeig(x=>M.includes(x)||/^(mi|ar)_/.test(x))]];
- await sag('Ein Abend besteht aus vielen kurzen Spielen. Die <b>Regeln</b> stehen jedes Mal kurz davor, am Fernseher und am Handy. Es gibt vier Sorten:','Vor jedem Spiel stehen kurz die Regeln.',
+ await sag(`Ein Abend besteht aus vielen kurzen Spielen. Die <b>Regeln</b> stehen jedes Mal kurz davor, am Fernseher und am Handy.${opt('proberunde')==='aus'?'':' Wollt ihr zuerst üben, tippt auf <b>«Proberunde»</b>, dort zählt nichts.'} Es gibt vier Sorten:`,opt('proberunde')==='aus'?'Vor jedem Spiel stehen kurz die Regeln.':'Vor jedem Spiel stehen kurz die Regeln. Dort könnt ihr euch auch eine Proberunde wünschen.',
   `<div class="sorten">${S4.map(([i,n,t,h],d)=>`<div style="--d:${d}"><i>${i}</i><b>${n}</b><span>${t}</span>${h?`<small>Heute: ${esc(h)}</small>`:''}</div>`).join('')}</div>`,'beere');
  // Zeichnen: Teams mit Handy zuerst, sonst mit der Maus am PC
  const mitHd=G.teams.map((_,i)=>i).filter(i=>hDa(i)),t=mix(mitHd.length?mitHd:G.teams.map((_,i)=>i))[0],wort=mix(['Haus','Sonne','Fisch','Velo','Katze','Baum'])[0];

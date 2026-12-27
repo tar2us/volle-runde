@@ -387,6 +387,76 @@ const REGELN = {
     stimmt('Ohne Antwort geht es nie weiter', !!await schnell(() => $('#stage .reveal')));
   }
 };
+/* Proberunde: Danach ist alles genau wie vorher, und das echte Spiel beginnt mit anderen Fragen */
+// Drückt am PC, was gerade zu drücken ist. Liefert die Funktion zum Aufhören
+const draengler = () => {
+  const iv = setInterval(() => {
+    for (const e of document.querySelectorAll('#ein input:not([type=range])')) if (!e.value) { e.value = '7'; e.dispatchEvent(new Event('input', { bubbles: true })); }
+    document.querySelectorAll('#ein .vt').forEach(v => { if (!v.querySelector('[aria-pressed=true]')) v.querySelector('button:enabled')?.click(); });
+    document.querySelectorAll('#ein .fvt .ft').forEach(v => v.querySelector('[data-d="99"]')?.click());
+    if ($('#stage .pads')) G.teams.forEach((_, i) => Math.random() < .3 && taste(i));
+    document.querySelector('.wand button:enabled,.kisten button:enabled,.wahl18 button')?.click();
+    const te = $('#te'); if (te) { te.value = 'xyz'; te.onkeydown?.(new KeyboardEvent('keydown', { key: 'Enter' })); }
+    if (!knopf('Jetzt gilts')) [...document.querySelectorAll('#ctl button:enabled:not(.pknopf)')].find(b => !/beenden|Anderer Begriff/.test(b.textContent))?.click();
+  }, 90);
+  return () => clearInterval(iv);
+};
+const lage = () => JSON.stringify({ G, used, faktor, jokR, regel, preisF, stand: localStorage.getItem('vr_g'), gespielt: localStorage.getItem('vr_used'), kunst: KUNST.length, topf: miniTopf });
+async function probeSpielen(id, { handys = 0, heiss: h = false } = {}) {
+  if (h) setzeModus('heiss');
+  try {
+    neueShow(3, { ev: 0, istart: 2, malus: 1 }); for (let i = 0; i < handys; i++) await handy(i);
+    G.teams.forEach((t, i) => { t.p = [700, 300, -50][i]; t.s = { ok: i, buzz: 2, buzzT: 3.5 }; t.fx = i ? {} : { schild: 1, turbo: 1 }; });
+    spielen(id).catch(e => { if (e !== ABBR) fehler.push(String(e.stack || e)); });
+    if (!await bis(() => knopf('Los gehts') && knopf('Proberunde'), 8)) { fehler.push('Im Vorspann fehlt «Proberunde»: ' + $('#ctl').textContent); return; }
+    // Der Joker ist hier schon gesetzt und muss die Probe überleben
+    jokR[0] = { m: 1, rest: 800 }; faktor[1] = 1; save(); await ms(80);
+    const vor = lage(), alt = JSON.parse(JSON.stringify(used)); speed = 14; knopf('Proberunde').click();
+    stimmt('Kein Band am Fernseher', !!await bis(() => $('#pband'), 2));
+    const halt = draengler(); let inG = '', gespielt = false;
+    const da = await bis(() => { if ($('#pband')) { inG = localStorage.getItem('vr_g'); if (!$('.ptitel') && !$('.intro')) gespielt = true; } return knopf('Jetzt gilts'); }, 32); halt();
+    if (!da) { fehler.push(`Die Probe endet nicht: ${$('#where').textContent}, Knöpfe ${$('#ctl').textContent}, Bühne ${$('#stage').textContent.slice(0, 80)}`); return; }
+    stimmt('In der Probe wurde nichts gespielt', gespielt); stimmt('Während der Probe wurde gespeichert', JSON.parse(vor).stand === inG);
+    await ms(1200 / speed + 120); const nach = lage();
+    if (nach !== vor) { const a = JSON.parse(vor), b = JSON.parse(nach); for (const k in a) if (JSON.stringify(a[k]) !== JSON.stringify(b[k])) fehler.push(`Nach der Probe anders: ${k}: ${JSON.stringify(b[k])?.slice(0, 300)} statt ${JSON.stringify(a[k])?.slice(0, 300)}`); }
+    stimmt('Das Band bleibt hängen', !$('#pband')); speed = 4; knopf('Jetzt gilts').click();
+    stimmt('Das echte Spiel beginnt nicht', !!await bis(() => !$('#bSkip').hidden && !/Alles klar/.test($('#stage').textContent) && !/Proberunde/.test($('#where').textContent) && $('#stage').children.length, 6)); await ms(500);
+    const wieder = Object.keys(used).flatMap(k => used[k].filter(x => !alt[k]?.includes(x) && PR.gezogen.get(k)?.has(x)).map(x => k + ' ' + x));
+    soll('Probefragen im echten Spiel', wieder, []); if (fehler.length === 0 && window.fehlerSpiel) fehler.push(String(window.fehlerSpiel));
+    abbruch(); await ms(300); abbruch();
+  } finally { speed = 1; if (h) { setzeModus('normal'); } }
+}
+// Verschiedene Spielarten, mit und ohne Handys. Danach alle übrigen Spiele der Reihe nach
+for (const id of ['tempo', 'blitz', 'wand', 'krakel', 'pferde', 'boss', 'loot', 'bombe', 'fall', 'hoelle', 'arena', 'verbot']) REGELN['probe_' + id] = () => probeSpielen(id, { handys: 3 });
+SPIELE.filter(s => s.id !== 'eure').forEach((s, i) => { REGELN['probealle_' + s.id] = () => probeSpielen(s.id, { handys: s.handy ? 3 : i % 3 ? 0 : 2, heiss: s.nur === 'heiss' }); });
+Object.assign(REGELN, {
+  async proberunde_wunsch() {
+    neueShow(3); const p = [await handy(0), await handy(1), await handy(2)]; spielen('blitz').catch(e => { if (e !== ABBR) fehler.push(String(e.stack || e)); });
+    await bis(() => p[0].z.probe?.l); soll('Alle Handys sehen den Knopf', p.map(h => h.z.probe?.l), ['Proberunde', 'Proberunde', 'Proberunde']);
+    p[0].s({ t: 'probe' }); await bis(() => p[1].z.probe.n === 1); soll('Eine von zwei nötigen Stimmen', [p[1].z.probe.n, p[1].z.probe.g, p[0].z.probe.du], [1, 2, true]); stimmt('Eine Stimme reicht schon', !$('#pband'));
+    p[0].s({ t: 'probe' }); await bis(() => p[1].z.probe.n === 0); soll('Der Wunsch lässt sich zurücknehmen', p[1].z.probe.n, 0);
+    p[0].s({ t: 'probe' }); p[1].s({ t: 'probe' }); stimmt('Die Mehrheit startet keine Probe', !!await bis(() => $('#pband'), 3)); await bis(() => p[2].z.probe?.an); soll('Band auf allen Handys', p.map(h => h.z.probe?.an), [1, 1, 1]);
+    await p[2].art('buzz'); G.teams[2].it = ['los']; stimmt('Items gehen in der Probe', !G.teams[0].it.length);
+    p[2].s({ t: 'gm', an: 1, n: 'Regie' }); await ms(200); p[2].s({ t: 'pkt', f: G.teams[0].f, d: 100 }); await ms(200); soll('Der Game Master korrigiert Punkte, die gleich wieder weg sind', G.teams[0].p, 0);
+    $('#bSkip').click(); stimmt('«Probe beenden» führt nicht zur Frage danach', !!await bis(() => knopf('Jetzt gilts'), 3));
+    p[2].s({ t: 'probe' }); stimmt('Der Game Master startet nicht allein', !!await bis(() => $('#pband'), 3)); $('#bSkip').click(); await drueck('Jetzt gilts', 4); await bis(() => buzzLive, 4); stimmt('Danach steht noch «Probe» auf dem Handy', !p[0].z.probe); abbruch(); await ms(200);
+  },
+  async proberunde_minispiel() {
+    neueShow(2); const p = [await handy(0), await handy(1)]; await start('hoelle'); await bis(() => knopf('Kurz proben'));
+    const n = $('#stage .intro h2').textContent; await bis(() => p[0].z.feld.t === n); stimmt('Die Regeln des Minispiels fehlen auf dem Handy: ' + JSON.stringify(p[0].z.feld), p[0].z.feld.l?.length > 1); G.teams[0].p = 40; save(); const wo0 = $('#where').textContent, vor = lage();
+    knopf('Kurz proben').click(); speed = 14; const halt = draengler(), da = await bis(() => knopf('Jetzt gilts'), 30); halt(); speed = 1; stimmt('Die kurze Probe endet nicht', !!da); await ms(200);
+    { const a = JSON.parse(vor), b = JSON.parse(lage()); soll('Alles wie vorher', Object.keys(a).filter(k => JSON.stringify(a[k]) !== JSON.stringify(b[k])), []); } soll('Gleiches Spiel, gleiche Runde', [$('#where').textContent, $('#stage .intro ul').children.length > 1], [wo0, true]);
+    await drueck('Jetzt gilts'); await ms(300); stimmt('Danach kommt nicht dasselbe Minispiel', !$('.intro') && !!await bis(() => $('#stage').children.length)); abbruch(); await ms(200);
+    neueShow(2, { probemini: 0 }); await start('hoelle'); await bis(() => knopf('Los')); stimmt('Abgeschaltet und trotzdem da', !knopf('Kurz proben')); abbruch(); await ms(200);
+  },
+  async proberunde_einstellung() {
+    const los = () => spielen('blitz').catch(e => { if (e !== ABBR) fehler.push(String(e.stack || e)); });
+    neueShow(2, { proberunde: 'aus' }); los(); await bis(() => knopf('Los gehts')); stimmt('Aus heisst aus', !knopf('Proberunde')); abbruch(); await ms(300);
+    PR.kennt.clear(); neueShow(2, { proberunde: 'auto' }); los(); stimmt('Automatisch: Die Probe ist nicht der Hauptknopf', !!await bis(() => /Proberunde starten/.test($('#ctl .p')?.textContent)));
+    knopf('Ohne Probe').click(); stimmt('Ohne Probe geht es nicht los', !!await bis(() => buzzLive, 4) && !$('#pband')); abbruch(); await ms(300);
+    neueShow(2, { proberunde: 'auto' }); los(); stimmt('Ein bekanntes Spiel will wieder geprobt werden', !!await bis(() => knopf('Los gehts'), 4)); abbruch(); await ms(300);
+  }
+});
 // Niemand tut etwas: Läuft jede Eingabe von allein ab?
 for (const id of ['euch', 'flunker', 'fall', 'bust', 'tempo', 'pferde', 'wand']) REGELN['uhr_' + id] = async () => {
   neueShow(3); let fertig = false; spielen(id).then(() => fertig = true, e => fehler.push(String(e.stack || e))); speed = id === 'wand' ? 24 : 14;

@@ -128,7 +128,13 @@ function plusStudio(d){vib(d>0?[30,40,30,40,90]:[180]);const kl=TUN.has(f()?.art
 // Füllstand des Reglers
 const regP=()=>{const r=$('#r');r?.style.setProperty('--p',r.max>0?r.value/r.max:0)};
 const EINGABE=['wahl','zahl','text','leute','regler','sort','wand','kisten','karten','abcd','liste','verteil','wette','simon','malen'];
+// Proberunde: vor dem Spiel ein Knopf zum Wünschen, währenddessen das Band «Probe». p = {an} oder {l, n, g, du}
+function malProbe(p,gm,team){let e=$('#pbd');if(!e){e=document.createElement('div');e.id='pbd';e.setAttribute('role','status');$('#m').before(e)}
+ e.hidden=!p||!p.an&&!gm&&!team;e.classList.toggle('an',!!p?.an);const wer=p&&!gm&&p.g>1?` ${p.n} von ${p.g}`:'';
+ const h=!p?'':p.an?'<b>Probe</b><span>Nichts zählt, einfach ausprobieren</span>':`<span>${p.du?'Dein Wunsch ist da.':'Zuerst üben? Dabei zählt nichts.'}${wer?`<small>Stimmen:${wer}</small>`:''}</span><button data-probe aria-pressed="${!!p.du}">${p.du?'Doch nicht':esc(p.l)}</button>`;
+ if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}}
 let bildT='';function mal(n){const vor=Z;Z=n;for(const x of['normal','gaming','heiss'])document.body.classList.toggle('mo-'+x,x===n.m);for(const x of['studio','pixel','schnitt','club'])document.body.classList.toggle('l-'+x,x===n.lk);if(vor?.lk!==n.lk)merk.set('lk',n.lk);const st0=stu();const t=n.ich&&n.teams.find(t=>t.f===n.ich.f);if(gmW&&n.gm&&!n.fern&&vor?.fern){gmW=false;merk.set('gm',false);if(tab==='regie')tab='spiel'}$('#kopf').hidden=!t&&!n.fern;malRegie(n);malBeutel(n);
+ malProbe(n.probe,!!n.fern,!!n.ich);
  { const b=$('#fluchb'),x=n.ich?.fl||'';b.hidden=!x;if(b.dataset.h!==x){b.dataset.h=x;b.innerHTML=sy('fluch')+' '+esc(x)}}
  {const e=$('meta[name=theme-color]'),c=st0&&t?t.c:'#2b0f1e';if(e&&e.content!==c)e.content=c}if(!t){document.body.dataset.a='';$('#knapp').hidden=true;document.body.style.cssText='';key='';document.body.classList.remove('malt');$('#stopp').hidden=true;if(n.fern){$('#bild').innerHTML=sy('regler');$('#na').textContent=name||'Game Master';$('#pu').textContent='Game Master'}if(!n.teams.length){m.innerHTML=(stu()?`<div class="bld btv">${TVB}</div>`:'')+'<p class="gross">Verbunden!</p><p>Startet am PC eine neue Show, dann erscheinen hier die Teams.</p>';return}
   const h=`<p class="gross">In welchem Team bist du?</p><label class="nn">Dein Name, damit dich die anderen erkennen<input id="nn" maxlength="14" autocomplete="off" enterkeyhint="done"></label><div class="twl ${n.teams.length>4?'paar':''}">${n.teams.map(t=>`<button class="b tw" data-team="${t.f}" style="--c:${t.c};--ci:${t.ci}">${stu()?`<i class="jt" aria-hidden="true">${figSvg([0,0,0,0,0],t.c)}</i>`:''}${esc(t.n)}${t.da?`<small>${t.da===1?'1 Handy ist':t.da+' Handys sind'} schon dabei</small>`:''}</button>`).join('')}</div>${n.fern?'<p>Du bist Game Master. Such dir ein Team aus, wenn du mitspielen willst.</p>':`<label class="hk gmk"><input type="checkbox" id="fk" ${gmW?'checked':''}><span><b>${sy('regler')} Ich bin Game Master</b><br>${n.gm?`Gerade ist das ${esc(n.gm)}. Mit dem Haken übernimmst du.`:'Du steuerst Spiele, Regeln und Punkte vom Handy aus. Mitspielen kannst du trotzdem.'}</span></label><button class="b kl" data-nurgm>Nur Game Master sein, ohne Team</button>`}`;if(m.dataset.h!==h||!$('#nn')){const tippt=document.activeElement?.id==='nn';m.className='a-team';m.dataset.h=h;m.innerHTML=h;$('#nn').value=name;if(tippt)$('#nn').focus()}return}
@@ -181,6 +187,7 @@ addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;con
  if(d.nurgm!==undefined){name=($('#nn')?.value||'').trim();merk.set('name',name);gmW=true;merk.set('gm',true);send({t:'gm',an:1,n:name||'Game Master'});tab='regie';return}
  if(regieKlick(b,d))return;
  if(b.id==='beutel')return tascheAuf();if(d.it!==undefined||d.zz!==undefined||d.tzu!==undefined)return tascheKlick(d);if(d.fg!==undefined)return figKlick(d);
+ if(d.probe!==undefined){send({t:'probe'});vib(20);return}
  if(d.stopp!==undefined){send({t:'stopp'});vib(20);return}
  if(d.erw!==undefined){send({t:'erw',f:+d.erw});vib(20);return}
  if(d.nein!==undefined){send({t:'nein'});vib(40);return}

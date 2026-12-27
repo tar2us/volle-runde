@@ -86,3 +86,8 @@ input:not([type=range]):not([type=checkbox]){font:700 30px var(--l);text-align:c
 #erw{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;background:#3d1c5a;color:#fff;padding:7px 14px;font-size:15px;line-height:1.25}#erw button{min-height:40px;padding:0 14px;border-radius:99px;background:var(--gelb);color:#2b0f1e;font-weight:700}
 /* Einführung */
 .q.lang{font-size:24px;line-height:1.35}.b.fehlt{visibility:hidden}.mitnb #bz{min-height:38dvh}.b.riese{min-height:112px;font-size:28px;border-radius:26px;margin-top:10px}
+
+/* Proberunde: Wunsch vor dem Spiel und Band während der Probe */
+#pbd{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#ffc93c;color:#2b0f1e;padding:8px 14px;line-height:1.25;font-weight:700}#pbd[hidden]{display:none}#pbd small{display:block;font-weight:600}
+#pbd button{flex:none;min-height:44px;padding:0 16px;border-radius:99px;background:#2b0f1e;color:#fff;font-weight:700}
+#pbd.an{justify-content:center;gap:.7em;background:repeating-linear-gradient(-45deg,#ffc93c 0 12px,#ffdd7d 12px 24px)}#pbd.an b{font:22px/1 var(--f);text-transform:uppercase;letter-spacing:.06em}.l-pixel #pbd button{border-radius:0}

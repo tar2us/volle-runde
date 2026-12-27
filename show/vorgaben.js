@@ -1,18 +1,20 @@
 // Einstellungen, Spielmischungen, Items und Ereignisse als reine Daten. Diese Datei lesen der Fernseher und das Handy des Game Masters
 // Gleich wie in der Datei VERSION, tests/pruefe.js vergleicht
 const STAND='1.6.0';
-const OPT0={mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,jd2:800,jd3:1500,jd5:2500,jwann:'spiel',spurt:0,stufe:1,items:1,istart:2,inach:'letzte',einb:0,iaus:[],ev:.45,hilfe:1,evaus:[],fx:'auto',laut:.2};
+const OPT0={proberunde:'knopf',probemini:1,mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,jd2:800,jd3:1500,jd5:2500,jwann:'spiel',spurt:0,stufe:1,items:1,istart:2,inach:'letzte',einb:0,iaus:[],ev:.45,hilfe:1,evaus:[],fx:'auto',laut:.2};
 // g = Gruppe, k = Schlüssel, v = Auswahl [Wert, Text], h = Hilfe, wenn = nur zeigen, falls die andere Einstellung an ist
 const OPTS=[
  {g:'Ablauf',i:sy('klappe'),l:[
   {k:'folge',n:'Wie kommt das nächste Spiel?',v:[['rad','Glücksrad'],['reihe','Direkt hintereinander']]},
-  {k:'auto',n:'Weiterschalten',v:[[0,'Von Hand'],[14,'Von allein, gemütlich'],[7,'Von allein, flott']],h:'Von allein gilt nur für «Weiter» und Ähnliches. Bewertet wird immer von Hand.'},
+  {k:'auto',n:'Weiterschalten',v:[[0,'Von Hand'],[14,'Von allein, gemütlich'],[7,'Von allein, flott']],h:'Von allein drücken sich nur «Weiter», «Los gehts» und Ähnliches. Ob eine Antwort stimmt, entscheidet immer ihr.'},
+  {k:'proberunde',n:'Proberunde vor einem Spiel',v:[['knopf','Auf Knopfdruck'],['auto','Vor jedem neuen Spiel'],['aus','Aus']],h:'Eine Runde des echten Spiels zum Üben. Nichts davon zählt. Auf Knopfdruck startet sie am PC, der Game Master oder die Mehrheit der Handys.'},
+  {k:'probemini',n:'Auch einzelne Minispiele proben',v:[[1,'Ja'],[0,'Nein']],wenn:'proberunde',h:'In der Spielhölle, der Arena und im Zwischenspiel steht dann vor jedem Minispiel «Kurz proben».'},
   {k:'malus',n:'Falsch gebuzzert',v:[[1,'Kostet Punkte'],[0,'Kostet nichts']]},
-  {k:'einb',n:'Mehrere Handys im Team',v:[[0,'Alle dürfen buzzern'],[1,'Reihum eines pro Team']],h:'Reihum ist fairer, wenn eure Teams verschieden gross sind. Gilt für alle Fragen mit Buzzer.'},
-  {k:'stufe',n:'Schwierigkeit der Arena',v:[[0,'Locker'],[1,'Schwer'],[2,'Albtraum']],h:'Die Arena sind Arcade-Spiele mit einer einzigen Taste.'},
+  {k:'einb',n:'Mehrere Handys im Team',v:[[0,'Alle dürfen buzzern'],[1,'Reihum eines pro Team']],h:'Reihum ist fairer, wenn eure Teams verschieden gross sind: Pro Frage hat dann nur ein Handy im Team den Buzzer.'},
+  {k:'stufe',n:'Schwierigkeit der Arena',v:[[0,'Locker'],[1,'Schwer'],[2,'Albtraum']],h:'Die Arena besteht aus Arcade-Spielen mit einem einzigen Knopf. Schwerer heisst schneller und mit mehr Hindernissen.'},
   {k:'finale',n:'Finale',v:[['krone','Kampf um die Krone'],['alt','Einsätze setzen'],['aus','Kein Finale']]}]},
  {g:'Joker',i:sy('karte'),l:[
-  {k:'j2',n:'Joker ×2 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']],h:'Alle setzen heimlich. Im gewählten Spiel zählen die Pluspunkte dann mehrfach.'},
+  {k:'j2',n:'Joker ×2 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']],h:'Ein Joker gilt für ein ganzes Spiel: Mit ×2 zählen eure Pluspunkte doppelt. Alle setzen ihn heimlich.'},
   {k:'j3',n:'Joker ×3 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']]},
   {k:'j5',n:'Joker ×5 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']]},
   {k:'jwann',n:'Wann setzt ihr den Joker?',v:[['spiel','Sobald das Spiel feststeht'],['rad','Blind, bevor das Rad dreht']],h:'Blind gilt nur fürs Glücksrad. Tippt ihr ein Spiel direkt an oder spielt ihr der Reihe nach, kennt ihr es beim Setzen schon.'},

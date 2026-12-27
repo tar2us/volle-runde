@@ -23,7 +23,7 @@ const seite = html => {
   welt.innerWidth = 1280; welt.innerHeight = 720; welt.devicePixelRatio = 1;
   const skripte = [...lies(html).matchAll(/<script src="([^"]+)"/g)].map(m => m[1]).filter(f => !/qrcode|nosleep/.test(f));
   const holen = html === 'index.html'
-    ? '({SPIELE,SPB,SYM,PICS,WAHL,WAHL18,MIXL,MIXE,HG,H18,mini,miniG,mini18,ITEMS,EREIG,EVW,HANDYI,OPTS,OPT0,STILE,AMGERAET,ARENA,DAUER,PREISG,PREIS18,DATEN,DATENG,DATEN18,N,NAMEN,FARBEN,quellen:{zufall:String(zufall),einsetzen:String(einsetzen),preise:String(preisListe)}})'
+    ? '({SPIELE,SPB,SYM,PICS,WAHL,WAHL18,MIXL,MIXE,HG,H18,mini,miniG,mini18,ITEMS,EREIG,EVW,HANDYI,BEDIEN,BEDART,BEDWER,PROBEN,MINIR,ARENAR,OPTS,OPT0,STILE,AMGERAET,ARENA,DAUER,PREISG,PREIS18,DATEN,DATENG,DATEN18,N,NAMEN,FARBEN,quellen:{zufall:String(zufall),einsetzen:String(einsetzen),preise:String(preisListe)}})'
     : '({ART,EINGABE,MF,MD,EMO})';
   return vm.runInNewContext(skripte.map(lies).join('\n;\n') + '\n;' + holen, welt, { filename: html });
 };
@@ -41,6 +41,7 @@ for (const s of S.SPIELE) {
   muss(S.SPB[s.id] !== undefined || S.SYM[S.PICS[s.id]] !== undefined, `${w}: Bild fehlt, in werkzeuge/zeichnen/spielbilder.js zeichnen und bogen.js laufen lassen`);
   muss(s.g, `${w}: Hintergrundfarbe g fehlt`);
   if (!s.mini && s.id !== 'eure') muss(S.DAUER[s.id]?.length >= 4, `${w}: geschätzte Dauer fehlt in DAUER (optionen.js)`);
+  if (!s.mini) muss(s.bed || S.BEDIEN[s.id], `${w}: Bildhilfe für den Vorspann fehlt in BEDIEN (regeltexte.js)`);
   if (!s.mini && s.id !== 'eure') muss(vorkommen.has(s.id), `${w}: steht in keiner Auswahl (WAHL, WAHLG, WAHL18 oder MIXL) und käme nie dran`);
 }
 for (const [name, l] of Object.entries(listen)) for (const [k, v] of Object.entries(l)) for (const id of v) muss(ids.has(id), `${name}.${k}: Spiel «${id}» gibt es nicht`);
@@ -55,6 +56,12 @@ const rg = lies('handy.js').match(/const RG=\{[\s\S]*?\n\};|const RG=\{[\s\S]*?\
 const rgIds = [...rg.matchAll(/(?:^|[{,]\s*)([a-z]\w*):\[/gm)].map(m => m[1]);
 muss(rgIds.length > 5, 'Handyregeln RG in handy.js nicht gefunden, bitte diese Prüfung anpassen');
 for (const id of rgIds) muss(ids.has(id), `RG in handy.js: Spiel «${id}» gibt es nicht`);
+
+for (const [k, l] of Object.entries(S.BEDIEN)) { muss(ids.has(k), `BEDIEN: Spiel «${k}» gibt es nicht`); for (const x of l) muss(S.BEDART[x] || S.BEDWER[x], `BEDIEN «${k}»: «${x}» steht weder in BEDART noch in BEDWER`); }
+for (const [y] of [...Object.values(S.BEDART), ...Object.values(S.BEDWER)]) muss(S.SYM[y] !== undefined, `Bildhilfe: Symbol «${y}» gibt es nicht`);
+for (const k of Object.keys(S.PROBEN)) muss(ids.has(k), `PROBEN: Spiel «${k}» gibt es nicht`);
+for (const k of Object.keys(S.MINIR)) muss(S.mini[k], `MINIR: Minispiel «${k}» gibt es nicht`);
+for (const k of Object.keys(S.ARENAR)) muss(S.ARENA.some(a => a.n === k), `ARENAR: Arena-Spiel «${k}» gibt es nicht`);
 
 /* Items und Ereignisse */
 for (const [k, d] of Object.entries(S.ITEMS)) {
