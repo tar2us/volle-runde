@@ -7,6 +7,7 @@ Alles braucht nur [Node.js](https://nodejs.org) 22 oder neuer, keine Zusatzpaket
 | `node tests/pruefe.js` | Schreibfehler, doppelte Namen, fehlende Dateien, Version | 1 Sekunde |
 | `node tests/fragen.js` | alle Fragen: Felder, Antworten, Dubletten. Mit `--hinweise` auch Kleinigkeiten | 10 Sekunden |
 | `node tests/pakete.js` | Fragen in `show/fragen/`: Anzahl pro Thema, ähnliche Fragen | 5 Sekunden |
+| `node tests/aehnlich.js` | ob die Flunkerrunde ähnliche Antworten erkennt und keine Lüge der Show als Wahrheit gilt | 1 Sekunde |
 | `node tests/spiele.js` | ob Spiele, Items, Ereignisse und Einstellungen überall eingetragen sind | 1 Sekunde |
 | `node tests/browser.js` | spielt alle Spiele und das Finale in Chrome oder Edge durch | rund 10 Minuten |
 | `node tests/browser.js --spiele tempo,pferde --handys 0,4` | nur diese Spiele | 1 Minute |

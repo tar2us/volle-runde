@@ -120,7 +120,7 @@ async function stSpiele(){
  await sag(`Zwei davon testen wir. Zuerst wird <b>gezeichnet</b>, und zwar von ${tn(t)}${hDa(t)?' am Handy':' hier am PC'}. Alle anderen buzzern, sobald sie es erkennen.`,'Ein Team zeichnet, alle anderen buzzern.','','pink');
  dran(t);if(!hDa(t))await wortZeigen(wort);
  const r=await malRunde(t,{w:wort,sek:45,tausch:0});
- if(r.sieg!==undefined)punkte(t,150,{still:1});await sleep(900);dran(-1);
+ if(r.sieg!==undefined)punkte(t,r.lohn,{still:1});await sleep(900);dran(-1);
  await sag(r.sieg!==undefined?`«${esc(r.w)}», erkannt von ${tn(r.sieg)}! Dafür gibt es Punkte, <b>auch für die Kunst</b>. Schön zeichnen lohnt sich also.`:`Gesucht war «${esc(r.w)}». Moderne Kunst, sage ich immer.`,'Erkennt jemand das Bild, bekommen beide Teams Punkte.','','pink',r.sieg!==undefined?'froh':'zwinkern');
  await sag('Jetzt ein <b>Minispiel</b>. Pro Team spielt eine Person mit einem einzigen Knopf. Der Ballon wächst: <b>Drückt, bevor er platzt.</b> Wer zuletzt aussteigt, gewinnt.','Drückt, bevor der Ballon platzt. Wer zuletzt aussteigt, gewinnt.','','pink');
  await mini.ballon.f();await sleep(2400);

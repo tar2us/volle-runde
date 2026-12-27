@@ -98,6 +98,60 @@ const REGELN = {
     stimmt('Nach dem Fehler geht das Zeichnen nicht weiter', tinte() > vor);
     soll('Falsch kostet nichts', punkteJetzt(), [0, 0, 0]);
   },
+  async krakel_lohn() {
+    neueShow(3);
+    const p = [await handy(0), await handy(1), await handy(2)];
+    await start('krakel'); await drueck('Los gehts');
+    const m = await bis(() => p.find(x => x.z.feld.art === 'malen')), z = p.indexOf(m), q = (z + 1) % 3, r = p[q];
+    stimmt('Mehr als ein Wort zum Zeichnen: ' + m.z.feld.w, !/\s/.test(m.z.feld.w));
+    soll('Wert am Anfang', [$('#up').textContent, $('#lo').textContent], ['300', '180']);
+    await bis(() => m.z.feld.lohn === 180); soll('Lohn auf dem Handy, das zeichnet', m.z.feld.lohn, 180);
+    stimmt('Wert fehlt auf dem Buzzer', !!await bis(() => /300 Punkte/.test(r.z.feld.s)));
+    speed = 8; await bis(() => +$('#up').textContent <= 240, 20); r.s({ t: 'b' }); await r.art('laut'); speed = 1;
+    const w = +$('#up').textContent, lohn = Math.round(w * .06) * 10;
+    stimmt('Wert liegt ausserhalb: ' + w, w >= 150 && w <= 240); soll('Lohn fällt mit', +$('#lo').textContent, lohn);
+    r.s({ t: 'laut', v: 'gesagt' }); await bis(() => r.z.feld.s === 2); r.s({ t: 'laut', v: 'ja' }); await bis(() => G.teams[z].p > 0);
+    const e = [0, 0, 0]; e[q] = w; e[z] = lohn; soll('Punkte für beide Seiten', punkteJetzt(), e); soll('H.lohn aufgeräumt', H.lohn, null);
+  },
+  async flunker_ablehnen() {
+    const alt = zieh; zieh = (k, n, f) => k === 'bluff' ? alt('bluff', n).map(() => ({ q: 'Welches Tier trug die Krone?', a: 'Eine Katze', l: ['Ein Hund', 'Ein Pferd', 'Ein Esel', 'Ein Huhn'], fact: 'x' })) : alt(k, n, f);
+    try {
+      neueShow(3);
+      const p = [await handy(0), await handy(1), await handy(2)], ab = async (i, v) => { const n = p[i].z.feld.lu?.n || 0; p[i].s({ t: 'text', k: p[i].z.feld.k, v, ab: 1 }); return bis(() => p[i].z.feld.lu?.n > n && p[i].z.feld.lu); };
+      await start('flunker'); for (const x of p) await x.art('text');
+      let u = await ab(0, 'Katzen'); soll('Katzen abgelehnt', u.ok, 0);
+      stimmt('Fernseher verrät die Ablehnung', !tm(0).classList.contains('ok') && !/Katze|Ablehn|Abgelehnt/i.test($('#stage').textContent + tm(0).textContent));
+      u = await ab(0, 'Ein Löwe'); soll('Löwe angenommen', [u.ok, u.t], [1, 'Ein Löwe']); stimmt('Leiste zeigt fertig', tm(0).classList.contains('ok'));
+      u = await ab(0, 'die Katze'); soll('Zweite Ablehnung lässt die Lüge stehen', [u.ok, u.alt], [0, 'Ein Löwe']);
+      await ab(1, 'Wal'); await ab(2, 'Wale');
+      for (const x of p) await x.art('liste', 15);
+      const l = p[0].z.feld.l.map(x => x.t), k = p[0].z.feld.k;
+      soll('Wal und Wale sind eine Lüge', l.filter(x => /^Wale?$/.test(x)).length, 1); stimmt('Löwe fehlt', l.includes('Ein Löwe'));
+      const wal = l.findIndex(x => /^Wale?$/.test(x)); soll('Beide sind Urheber', [p[0], p[1], p[2]].map(x => !!x.z.feld.l[wal].z), [false, true, true]);
+      p[0].s({ t: 'liste', k, v: l.indexOf('Eine Katze') }); p[1].s({ t: 'liste', k, v: l.indexOf('Eine Katze') }); p[2].s({ t: 'liste', k, v: l.indexOf('Ein Löwe') });
+      await schnell(() => $('#stage .reveal'));
+      soll('Zweimal abgelehnt gibt 50 statt 200, plus 100 fürs Reinlegen', punkteJetzt(), [150, 200, 0]);
+    } finally { zieh = alt; }
+  },
+  async flunker_alle_antworten() {
+    neueShow(10); const p = []; for (let i = 0; i < 10; i++) p.push(await handy(i));
+    const W = ['Xylophon', 'Bratwurst', 'Teleskop', 'Gummistiefel', 'Marmelade', 'Dudelsack', 'Vorhang', 'Zirkuszelt', 'Lawine', 'Kompost'];
+    await start('flunker'); for (const [i, x] of p.entries()) { const f = await x.art('text', 20); x.s({ t: 'text', k: f.k, v: W[i], ab: 1 }); }
+    for (const x of p) await x.art('liste', 20);
+    soll('Elf Antworten am Fernseher', $$('.lueg .lg').length, 11); soll('Alle Lügen auf dem Handy', W.filter(w => !p[0].z.feld.l.some(x => x.t === w)), []);
+    stimmt('Uhr zu kurz', +$('#clock').textContent > 45);
+    p.forEach((x, i) => x.s({ t: 'liste', k: x.z.feld.k, v: p[0].z.feld.l.findIndex(y => y.t === W[(i + 1) % 10]) }));
+    const t0 = performance.now(); await bis(() => $('#stage .reveal'), 25); const s = (performance.now() - t0) / 1000;
+    stimmt(`Auflösung dauert ${s.toFixed(1)} s`, s < 20); soll('Jede Lüge hat ein Opfer', punkteJetzt(), W.map(() => 50));
+  },
+  async waehlen_am_pc_elf() {
+    neueShow(10); buehne('<h2>Test</h2>'); let w; alleWaehlen([...Array(11)].map((_, j) => String(j + 1)), 'Auflösen', { sek: 40 }).then(x => w = x, () => {});
+    await ms(200); soll('Knöpfe je Team', $$('#ein [data-t="9"][data-o]').length, 11);
+    const breit = $$('#ein [data-o]').some(b => { const r = b.getBoundingClientRect(); return r.width < 20 || r.height < 18 || r.right > innerWidth || r.bottom > innerHeight; });
+    stimmt('Knöpfe zu klein oder ausserhalb', !breit);
+    for (let i = 0; i < 10; i++) $(`#ein [data-t="${i}"][data-o="${i + 1}"]`).click();
+    await drueck('Auflösen'); await bis(() => w); soll('Wahl bis elf', w, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
+  },
   async wortverbot_abbruch() {
     neueShow(2); await start('verbot'); await drueck('starten');
     for (let q = 0; q < 3; q++) { await drueck('Richtig'); await ms(150); }

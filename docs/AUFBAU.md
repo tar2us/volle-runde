@@ -73,6 +73,7 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 | Feld | Wofür |
 | --- | --- |
 | `H.spiel` | eigene Bildschirme: `feld(i,id)` und `an(i,m,id)`, freiwillig `solo`, `blatt`, `richtig`, `pruef`. `handyRunde()` erledigt das |
+| `H.lohn` | was das Erkennen gerade wert ist: `p` fürs Raten, `z` fürs Zeichnen oder Vorspielen. Setzt `fallend()` in `neu.js` |
 | `H.text` | `{k, w}`: alle tippen einen Text, `w` sammelt pro Farbe |
 | `H.geheim`, `H.solo` | Begriff nur für das Handy von Team i. `raten:1`: Die anderen buzzern derweil, `nb`: dieses Team rät mit |
 | `H.laut` | Ein Team antwortet laut und prüft sich danach selbst, setzt `lautAntwort()` |

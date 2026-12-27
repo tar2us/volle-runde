@@ -35,7 +35,7 @@ In `DATEI` steht zuerst eine Überschrift wie `@quiz schweiz`, darunter eine Fra
 | **bluff**: Flunkerrunde | `daten4.js` | `Frage\|Wahrheit\|Lüge;Lüge;Lüge;Lüge\|Zusatz` |
 | **top**: Topliste | `daten4.js` | siehe [Abschnitt 2](#2-neue-topliste) |
 | **bombe**: Tickende Bombe | `daten4.js` | `Kategorie` |
-| **mal**: Krakelmeister | `daten4.js` | alles in einer Zeile, getrennt mit `;` |
+| **mal**: Krakelmeister | `daten4.js` | alles in einer Zeile, getrennt mit `;`. Nur Begriffe aus einem einzigen Wort, auch bei **aktion** mit `Zeichnen` |
 | **post**: Stille Post | `daten4.js` | `Satz` |
 | **pixel**: Emojis im Bildersalat | `daten4.js` | `Emoji\|Lösung\|Tipp` |
 | **blitz**: Blitzduell, Jackpot | `daten2.js` | `Kategorie\|Frage\|Antwort` |
@@ -116,6 +116,7 @@ Die 5 Weltmeere nach Fläche|r|Pazifik/Pazifischer Ozean/Stiller Ozean;Atlantik/
 - `r` ist eine Rangliste: Platz 1 bringt 60 Punkte, jeder weitere 10 mehr. `s` ist eine Sammlung: überall 70.
 - `;` trennt die Antworten, `/` gültige Varianten. Angezeigt wird die erste.
 - Gross und klein, Umlaute, Artikel und kleine Tippfehler erkennt `guete()` von allein. Abkürzungen brauchen eine eigene Variante.
+- Die Flunkerrunde vergleicht strenger, mit `aehnlich()` aus `aehnlich.js`: auch Mehrzahl, Zahlwörter, Einheiten und Schweizer Wörter. Erkennt sie etwas falsch, das Paar in `tests/aehnlich.js` eintragen und dann dort Listen wie `GLEICH`, `PAARE` oder `GEGEN` ergänzen.
 
 ## 3. Foto, Logo, Flagge
 

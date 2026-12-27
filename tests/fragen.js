@@ -164,6 +164,9 @@ const EXTRA = {
     for (const l of f.l) if (!gut.some(o => guete(l, [o]))) gut.push(l);
     if (gut.length < 4) m('Es bleiben weniger als drei brauchbare falsche Antworten.', 'Mehr falsche Antworten eintragen, die sich klar unterscheiden.');
   },
+  // Gezeichnet wird immer nur ein einziges Wort. «U-Boot» und «T-Shirt» gelten als eines
+  mal(f, m) { if (!/^(\p{Lu}-)?[\p{L}]+$/u.test(f.w)) m('Zum Zeichnen gibt es nur Begriffe aus einem einzigen Wort.', 'Kürzen oder ersetzen, zum Beispiel «Regenschirm» statt «Schirm im Regen».'); },
+  aktion(f, m) { if (f.art === 'Zeichnen') EXTRA.mal(f, m); },
   reihe(f, m) {
     if (f.items.length !== 5) m(`Es sind ${f.items.length} Karten statt 5.`, 'Genau fünf Karten in der richtigen Reihenfolge eintragen.');
     if (!f.items.every(x => text(x?.t) && text(x?.v) && x.t !== x.v.slice(0, -1))) {

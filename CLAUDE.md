@@ -5,7 +5,7 @@ Quizshow für den Spieleabend. Der PC zeigt `show/index.html` am Fernseher, die 
 ## Befehle
 
 - Starten: `python server.py` (öffnet den Browser, Port ab 8080; mit `--still` ohne Browser, `PORT=8093` wählt den Port)
-- Prüfen, nach jeder Änderung: `node tests/pruefe.js`, `node tests/fragen.js` (alle Fragen), `node tests/pakete.js` (Fragenpakete) und `node tests/spiele.js` (ist alles überall eingetragen?)
+- Prüfen, nach jeder Änderung: `node tests/pruefe.js`, `node tests/fragen.js` (alle Fragen), `node tests/pakete.js` (Fragenpakete), `node tests/aehnlich.js` (ähnliche Antworten in der Flunkerrunde) und `node tests/spiele.js` (ist alles überall eingetragen?)
 - Durchspielen im echten Browser: `node tests/browser.js`, gezielt mit `--spiele tempo,pferde --handys 0,4 --look schnitt`. Tempo messen, vorher und nachher: `node tests/browser.js --tempo`. Kommt wirklich Ton heraus: `node tests/browser.js --ton`. Stimmen Regeln und Punkte: `node tests/browser.js --regeln`, einzelne mit `--regeln turbo,topliste`. Wer eine Regel ändert, ändert auch ihre Prüfung in `tests/regeln.js`
 - Rezepte zum Erweitern: `docs/ERWEITERN.md`. Innenleben: `docs/AUFBAU.md`. Vor neuen Spielen, Fragen, Items oder Ereignissen lesen
 - Fertiges Programm (PyInstaller): baut `.github/workflows/programm.yml` bei jedem Tag `v*`, geprüft mit `tests/programm.py` (vorher testen: `python tests/programm.py server.py`). Python bleibt für die Entwicklung.
@@ -38,6 +38,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | `runde.js` | Buzzern mit einer Chance für die anderen, 3-2-1 vor der Auflösung, Extrazeit |
 | `start.js` | Liste `SPIELE`, Startseite, Studio mit Rad, Ablauf eines Spiels, Siegerehrung |
 | `spiele.js`, `neu.js`, `gleichzeitig.js`, `neu2.js`, `arena.js`, `stoerung.js` | die Spiele |
+| `aehnlich.js` | `aehnlich(a, b)`: Meinen zwei Antworten dasselbe? Für die Flunkerrunde |
 | `gaming.js`, `heiss.js`, `modus.js` | Gamingwelt mit Boss und Lootbox, 18+, Umschalten von Look und 18+ |
 | `symbole.js`, `plaetze.js`, `looks.css`, `looks/` | Looks, Symbole (`sy()`), Maskottchen. Gezeichnet in `werkzeuge/zeichnen` |
 | `studio.css`, `leben.*`, `bilder*.*`, `held.*`, `finale.css`, `arena.css`, `handy.css` | der normale Look: lebendige Spielbilder, Baron Jeton, Bewegung |

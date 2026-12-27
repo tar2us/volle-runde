@@ -33,7 +33,7 @@ umriss:{n:'Kurvendiskussion',r:['Langsam fallen die Hüllen, und ein Land zeigt 
 ohr:{n:'Sexofon',r:['Berühmte Melodien, verführerisch gespielt.','300 Punkte nach wenigen Tönen, 100 nach der ganzen Melodie.',FL]},
 hoelle:{n:'Spielwiese',r:['Schnelle Minispiele, alle gleichzeitig.','Pro Team spielt eine Person mit der Team-Taste.','Platz eins bringt 200 Punkte, dahinter gibt es weniger.']},
 verbot:{n:'Dirty Talk',r:['Erklärt in 60 Sekunden so viele pikante Begriffe wie möglich.','Die fünf verbotenen Wörter dürfen nicht vorkommen.','80 Punkte pro Begriff, ein verbotenes Wort kostet einen.','Nur eine Person im Team? Dann rät das Nachbarteam mit und bekommt die Hälfte.']},
-buehne:{n:'Rollenspiel',r:['Pantomime, Zeichnen oder Geräusche. Die Kleider bleiben an.','Eine Person spielt vor, alle anderen Teams buzzern: 300 bis 150 Punkte, je früher, desto mehr. Falsch? Dann seid ihr für diesen Begriff raus.','Erkennt es jemand, bekommt auch das vorspielende Team 150.']},
+buehne:{n:'Rollenspiel',r:['Pantomime, Zeichnen oder Geräusche. Die Kleider bleiben an.','Eine Person spielt vor, alle anderen Teams buzzern: 300 bis 150 Punkte, je früher, desto mehr. Falsch? Dann seid ihr für diesen Begriff raus.','Auch das vorspielende Team verdient mit: 180 bis 90 Punkte, je schneller es jemand erkennt.']},
 euch:{n:'Heisse Finger',r:['Zu wem passt es am besten? Jedes Team wählt das Team, in dem diese Person sitzt.','Ab drei Teams könnt ihr nicht euch selbst wählen. Wer mit der Mehrheit stimmt, holt 100 Punkte. Eine passende Geschichte dazu bringt 100 extra.','Alles mit einem Augenzwinkern. Wer nicht mag, sagt «weiter».']},
 eure:{n:'Eure Geheimnisse'}};
 const NUR18=[
