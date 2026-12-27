@@ -121,6 +121,17 @@ Alles geht durch `punkte(i, p, {still, ohneJ, schild})`. Zurück kommt, was wirk
 - Geübt wird mit den Bausteinen der Show: `uebFrage()` (Eingaberunde), `rateSchritt()`, `malRunde()`, `jokerWahl()`, `muhAlarm()`, `treppe()`.
 - Überspringen ist ein normaler Abbruch mit `ABBR`, danach räumt `uebRaeumen()` auf.
 
+## Finale: Kampf um die Krone
+
+Alles in `krone.js`, das Aussehen in `finale.css`. Eine Runde: Einsatz (1 bis 3 Stufen), Frage, Einsätze ziehen, dann `tempoRunde()`.
+
+- `frage()` liefert `{ok, zeit}`. `zeit` läuft in `stoppuhr()` ab dem Moment, in dem die Antworten dastehen, `null` heisst keine Antwort. Am Handy zählt das Einloggen des Teams, abzüglich der gemessenen Netzverzögerung (`laufzeit()`). Teams ohne Handy stoppen mit ihrer Taste (`zeitTasten()`), danach gilt sie `KNACH` Sekunden lang.
+- `tempoLohn(ok, zeit)` entscheidet, wer Rakete und Banane bekommt. Reine Rechnung, alle Sonderfälle stehen dort und in `finale_tempo_regel` in `tests/regeln.js`.
+- Jede Bewegung läuft durch `zug(i, f)`. Danach löst `kette()` aus, was auf der Stufe liegt, und wieder, was dort liegt, wo man dann landet. Ein Feld verschwindet beim Auslösen, darum endet jede Kette. Ab zwei Wirkungen gibt es `kombo()`.
+- Wer für das Tempo ausrutscht, lässt die Schale liegen (`legeFeld()`), neue Raketen bringt `nachschub()`. Sind die Überraschungen aus (`ev` 0), gibt es weder Felder noch Rakete und Banane.
+- Kronenfrage: `katWahl()` zeigt drei Kategorien aus `schwereKats()`, `schwereFrage()` zieht daraus immer Stufe 3, auch wenn sonst «leicht» eingestellt ist.
+- `kpPasst()` macht die Schrift der Tafel (`#kp2`) mit `--z` nur so klein, dass sie nicht auf Treppe und Figuren steht. Nach jedem Einfügen in die Tafel aufrufen.
+
 ## Buzzern
 
 Steht in `runde.js`. Falsch heisst: Nur dieses Team ist raus, die anderen raten mit der Restzeit weiter. Darum darf die Lösung nicht auf den Fernseher.

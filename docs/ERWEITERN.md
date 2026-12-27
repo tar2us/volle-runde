@@ -79,7 +79,7 @@ Welche Farbe hat das Leadertrikot der Tour de France?|Gelb
 Wie heisst die Rundfahrt durch Italien?|Giro d’Italia
 ```
 **Schwierigkeit**
-- `quiz`: 1 leicht, 2 mittel, 3 schwer. Ein Spiel zieht aus jeder Stufe etwa gleich viele und beginnt leicht. Im Finale steigt die Stufe mit den Runden.
+- `quiz`: 1 leicht, 2 mittel, 3 schwer. Ein Spiel zieht aus jeder Stufe etwa gleich viele und beginnt leicht. Im Finale steigt die Stufe mit den Runden. Die Kronenfrage ist immer Stufe 3, ihre drei Kategorien kommen aus den schweren Fragen.
 - `d` bei Umrissen, Flaggen, Logos und Fotos: 1 bis 3. Umrisse, Flaggen und Logos kommen nach `d` sortiert, Stufe 3 fehlt im Bildersalat. Fotos der Stufe 3 kommen nur in der zweiten Hälfte der Bildstörung.
 - Die Wand und «Wer bin ich?» leben von der Reihenfolge: Die Wand geht von leicht nach schwer, die Hinweise gehen von schwer nach leicht.
 - Bust: Der Faktor sagt, wie weit man daneben liegen darf. 1.5 bei Bekanntem, 3 oder 4 bei wilden Zahlen.
