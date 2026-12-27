@@ -60,7 +60,7 @@ const pegel = async t => { let m = 0; const e = performance.now() + t; while (pe
 const REGELN = {
   async eigene_musik() {
     const an = Ton.s; Ton.init(); Ton.setS(true); await ms(300);
-    await mitSongs({ '01 - Testband - Erster Ton.wav': wav(30, 4, .05), 'Testband - Zweiter Ton.wav': wav(9, 0, .9, 330), 'Testband_-_Dritter.wav': wav(3, .5) }, async () => {
+    await mitSongs({ '01 - Testband - Erster Ton.wav': wav(30, 4, .05), 'Testband - Zweiter Ton.wav': wav(25, 0, .9, 330), 'Testband_-_Dritter.wav': wav(25, .5) }, async () => {
       // Stille weg, gleiche Lautstärke
       await eigenListe();
       const l = await Promise.all(EIGEN.songs.map(eigenLade)), a = l.find(x => x.ti === 'Erster Ton'), b = l.find(x => x.ti === 'Zweiter Ton');
@@ -74,22 +74,25 @@ const REGELN = {
       await p[0].art('buzz');
       const titel = EIGEN.songs.map(s => s.ti), verraten = () => titel.some(t => $('#stage').textContent.includes(t) || JSON.stringify(p.map(h => h.z)).includes(t));
       stimmt('Der Titel steht schon da', !verraten());
+      // Erst wenn die Fanfare vom Anfang verklungen ist, gehört alles Hörbare dem Song
+      await ms(3500); await drueck('Mehr hören'); await ms(200);
       stimmt('Es ist nichts zu hören', await pegel(500) > .03);
       // Offenes Fenster: still, danach wieder von vorne
       ueber('<p>Pause</p><button data-a="zu">x</button>'); await ms(500);
       stimmt('Bei offenem Fenster läuft die Musik weiter', await pegel(400) < .02);
       zu(); await ms(150); stimmt('Nach der Pause kommt die Musik nicht zurück', await pegel(500) > .03);
-      p[0].s({ t: 'b' }); await p[0].art('laut'); await ms(400);
+      p[0].s({ t: 'b' }); await p[0].art('laut'); await ms(1500);
       stimmt('Beim Antworten läuft die Musik weiter', await pegel(300) < .05);
       p[0].s({ t: 'laut', v: 'gesagt' });
       const f = await bis(() => p[0].z.feld.s === 2 && p[0].z.feld);
       stimmt(`Die Lösung auf dem Handy ist «${f?.a}»`, titel.includes(f?.a));
       stimmt('Die Lösung ist auf einem anderen Handy', !titel.some(t => JSON.stringify(p[1].z).includes(t)));
       p[0].s({ t: 'laut', v: 'ja' }); await bis(() => $('#stage .reveal'));
-      soll('Punkte nach der ersten Stufe', punkteJetzt(), [300, 0, 0]);
-      await ms(1200); stimmt('Bei der Auflösung ist nichts zu hören', await pegel(500) > .03);
-      abbruch(); await ms(600);
-      stimmt('Nach dem Abbruch läuft der Song weiter', (Ton.musik(null), await ms(500), await pegel(300)) < .02);
+      soll('Punkte nach der zweiten Stufe', punkteJetzt(), [200, 0, 0]);
+      await ms(3500); stimmt('Bei der Auflösung ist nichts zu hören', await pegel(500) > .03);
+      // Der Jubel im Zwischenstand dauert rund zwei Sekunden, der Song liefe noch über zehn
+      abbruch(); await ms(3500);
+      stimmt('Nach dem Abbruch läuft der Song weiter', await pegel(300) < .02);
     });
     Ton.setS(an);
   },

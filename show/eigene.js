@@ -94,7 +94,7 @@ async function ohrWahl(n){
 const eigenZahl=n=>n===1?'1 eigener Song':`${n} eigene Songs`;
 const eigenStand=()=>EIGEN.da?EIGEN.songs.length?eigenZahl(eigenGute().length)+' gefunden':'noch keine Songs':'mp3, m4a, ogg oder wav';
 function eigenKarte(){
- const kaputt=EIGEN.songs.filter(s=>EIGEN.kaputt[s.d]),ohne=eigenGute().filter(s=>!s.ko),zeig=(l,f)=>`<ul class="sm eigl">${l.slice(0,6).map(x=>`<li>${f(x)}</li>`).join('')}${l.length>6?`<li>und ${l.length-6} weitere</li>`:''}</ul>`;
+ const kaputt=EIGEN.songs.filter(s=>EIGEN.kaputt[s.d]),ohne=eigenGute().filter(s=>!s.ko),zeig=(l,f)=>`<ul class="sm eigl">${l.slice(0,6).map(x=>`<li>${f(x)}</li>`).join('')}${l.length>6?`<li>und noch ${l.length-6} mehr</li>`:''}</ul>`;
  if(!EIGEN.da)return'<p class="sm">Der Ordner «Musik» liess sich neben dem Programm nicht anlegen. Legt das Programm an einen Ort, an dem ihr speichern dürft, zum Beispiel auf den Schreibtisch, und startet es neu.</p>';
  return`<ol class="sm eigl"><li>Öffnet den Ordner «Musik»: <button class="b kl" type="button" onclick="eigenOeffnen()">${sy('sack')} Ordner öffnen</button></li><li>Kopiert eure Songs hinein, als mp3, m4a, ogg oder wav. Am besten heissen sie «Interpret - Titel.mp3».</li><li>Kommt hierher zurück. Der Ohrwurm spielt daraus die ersten Sekunden.</li></ol>
  <p class="sm">Der Ordner liegt hier: <b class="eigp">${esc(EIGEN.pfad)}</b></p>
