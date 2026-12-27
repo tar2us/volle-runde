@@ -14,7 +14,7 @@
 .fon #kopf{position:relative}
 #akt{position:absolute;right:142px;bottom:-19px;z-index:4;display:flex;gap:4px;pointer-events:none}
 #akt i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--paper);box-shadow:0 0 0 3px #1c8a4e;font-style:normal;font-size:19px;animation:aktda .4s cubic-bezier(.3,1.7,.5,1)}
-#akt .boes{box-shadow:0 0 0 3px var(--hot)}#akt vr-s{vertical-align:0}.malt #akt i{width:24px;height:24px;font-size:14px}.l-pixel #akt i{border-radius:0}
+#akt .boes{box-shadow:0 0 0 3px var(--hot)}#akt vr-s{vertical-align:0}/* Beim Zeichnen lägen sie auf dem Begriff, dort steht es nur in der Tasche */.malt #akt{display:none}.l-pixel #akt i{border-radius:0}
 @keyframes aktda{from{transform:scale(0)}}
 .akl{display:grid;gap:4px;font-size:15px;font-weight:700;text-align:left;background:rgb(255 247 234/.12);border-radius:14px;padding:8px 12px}
 .iti small{display:block;margin-top:5px;font-size:.92em;opacity:.9}.fon .iti small b{font:inherit;font-weight:800;color:var(--gelb)}
