@@ -177,3 +177,6 @@ body:not(.l-studio) .krone .kf{width:calc(var(--u)*var(--fb)*.74);margin-left:ca
 .viel .tm>.pv{white-space:normal;line-height:1.02}.viel .tm.pvl>svg{visibility:hidden}.viel .tm.pvl>.pv{grid-column:1/3;text-align:center;font-size:max(14px,min(var(--u)*1.75,(100vw/var(--n) - var(--u)*1.4)/var(--pl,4)*1.7))}
 @media(min-width:761px){#stage .boss #hpt.sm{font-size:max(14px,calc(var(--u)*1.2))}#stage .card>.src{font-size:max(14px,calc(var(--u)*1.25))}.frage #stage:has(.tueren)>.card:not(.reveal)>.cat{font-size:calc(var(--u)*2.1)}#stage .setup .sm{font-size:16px}}
 .frage #stage:has(.tueren)>.card:not(.reveal)>.q{font-size:calc(var(--u)*4.4)!important}
+#stage:has(>.rest) :is(.rest,.aw){position:relative;z-index:1}#stage:has(>.rest):has(>.aw>:nth-child(3))>.pod{zoom:.71}
+/* Rote Kategorie direkt auf dunklem Grund ist nicht lesbar */
+:is(.g-beere,.g-petrol,.g-nacht) #stage>.cat{color:var(--gelb)}

@@ -94,3 +94,5 @@ body.fon :is(#pu,#pu em,#pu u){font-size:16px}body.fon.malt .na b{font-size:16px
 .fon:not(.l-studio) .frisch>*{animation:t-auf .26s backwards cubic-bezier(.2,.9,.3,1)}.fon:not(.l-studio) .frisch>:nth-child(2){animation-delay:.04s}.fon:not(.l-studio) .frisch>:nth-child(n+3){animation-delay:.08s}@keyframes t-auf{from{translate:0 14px;opacity:0}}
 .fon.l-pixel .frisch>*{animation-timing-function:steps(4)!important}
 @media(prefers-reduced-motion:reduce){.fon .frisch>*{animation:none!important}}
+/* Beim Zeichnen zählt der Platz fürs Blatt: Der Name bleibt ganz, Rang und Spielername fallen weg */
+body.fon.malt #kopf #pu em{display:none}
