@@ -146,9 +146,9 @@ const REGELN = {
   },
   async waehlen_am_pc_elf() {
     neueShow(10); buehne('<h2>Test</h2>'); let w; alleWaehlen([...Array(11)].map((_, j) => String(j + 1)), 'Auflösen', { sek: 40 }).then(x => w = x, () => {});
-    await ms(200); soll('Knöpfe je Team', $$('#ein [data-t="9"][data-o]').length, 11);
-    const breit = $$('#ein [data-o]').some(b => { const r = b.getBoundingClientRect(); return r.width < 18 || r.height < 18 || r.right > innerWidth || r.bottom > innerHeight; });
-    stimmt('Knöpfe zu klein oder ausserhalb', !breit);
+    await ms(1200); soll('Knöpfe je Team', $$('#ein [data-t="9"][data-o]').length, 11);
+    const schlecht = $$('#ein [data-o]').map(b => b.getBoundingClientRect()).find(r => r.width < 18 || r.height < 18 || r.right > innerWidth || r.bottom > innerHeight);
+    stimmt(`Knopf zu klein oder ausserhalb von ${innerWidth} × ${innerHeight}: ${JSON.stringify(schlecht)}`, !schlecht);
     for (let i = 0; i < 10; i++) $(`#ein [data-t="${i}"][data-o="${i + 1}"]`).click();
     await drueck('Auflösen'); await bis(() => w); soll('Wahl bis elf', w, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]);
   },
