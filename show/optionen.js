@@ -1,7 +1,7 @@
 // Einrichtung: Teams, Spielmischung und Regeln. Jede Änderung läuft durch setze(), egal ob sie vom PC oder vom Game Master kommt
 const opt=k=>{if(k==='laut'&&!Ton.m)return 0;if(AMGERAET.includes(k))return store.get(k,OPT0[k]);const v=G.opt?.[k];return v===undefined?OPT0[k]:v};
 /* Jedes Minispiel und jedes Arena-Spiel gibt es auch einzeln */
-const MINIS=[...Object.keys(mini).map(k=>({id:'mi_'+k,mini:1,n:mini[k].n,g:'petrol',f:async()=>{await mini[k].f();await weiter()},r:[mini[k].r,'Platz eins bringt 300 Punkte.'],...(mini[k].h?{handy:2}:{})})),
+const MINIS=[...Object.keys(mini).map(k=>({id:'mi_'+k,mini:1,n:mini[k].n,g:'petrol',f:async()=>{await mini[k].f();await weiter()},get r(){return[mini[k].r,mini[k].g?gegPreise():'Platz eins bringt 300 Punkte.']},...(mini[k].h?{handy:2}:{}),...(mini[k].g?{gegen:1}:{})})),
  ...ARENA.map((a,i)=>({id:'ar_'+i,mini:1,n:a.n,g:'nacht',f:async()=>{await a.f();await weiter()},get r(){return[stufe?a.r+' '+a.h:a.r,'Platz eins bringt 300 Punkte.']}}))];
 for(const m of MINIS){const h=m.id.startsWith('mi_')&&mini18[m.id.slice(3)];if(h)H18[m.id]={...(h.n?{n:h.n}:{}),...(h.r?{r:[h.r,'Platz eins bringt 300 Punkte.']}:{})};HG[m.id]={n:miniG[m.id.slice(3)]?.n||m.n,...(miniG[m.id.slice(3)]?.r?{r:[miniG[m.id.slice(3)].r,'Platz eins bringt 300 Punkte.']}:{})}}
 // Gaming-Abend: alle Themen aus ausser Games
@@ -13,7 +13,7 @@ const spielMin=(id,l)=>{const d=DAUER[id];if(!d)return 2.2;const T=G.teams.lengt
 // Bei Buzzerfragen kommt pro Frage nur ein Team zum Zug. Ab sechs Teams bleibt davon höchstens ein Spiel im bunten Programm, der Rest rückt nach hinten
 const BUZZG=new Set(['wand','blitz','wer','emoji','raus','umriss','ohr','flagge','logo','pixel','misch']),wenigBuzz=l=>{let n=0;const vorn=l.filter(x=>!BUZZG.has(x)||!n++);return[...vorn,...l.filter(x=>!vorn.includes(x))]};
 // Welche Spiele gehören zu einer Mischung? Sie werden der Reihe nach genommen, bis der Abend voll ist
-function mixListe(m,l=G.laenge,mo=modus){const da=new Set(SPIELE.filter(s=>s.id!=='eure'&&(!s.nur||s.nur===mo)&&(!s.handy||H&&G.teams.length>=s.handy)).map(s=>s.id)),W=mo==='heiss'?WAHL18:WAHL;
+function mixListe(m,l=G.laenge,mo=modus){const da=new Set(SPIELE.filter(s=>s.id!=='eure'&&(!s.gegen||opt('gegen'))&&(!s.nur||s.nur===mo)&&(!s.handy||H&&G.teams.length>=s.handy)).map(s=>s.id)),W=mo==='heiss'?WAHL18:WAHL;
  const a0=[...new Set(m==='mini'?miniFolge:MIXL[m]||[...W.kurz,...W.normal,...W.omega])].filter(x=>da.has(x)),a=m!=='mini'&&!MIXL[m]&&G.teams.length>5?wenigBuzz(a0):a0,
   // Kleine Mischungen füllen keinen ganzen Abend. Dann teilen sich die drei Längen auf, was da ist
   ziel=Math.min(LAENGEN.find(x=>x[0]===l)[2],abendMin(a,'omega')*[.45,.72,1][LX[l]]),L=[];for(const id of a){if(L.length>2&&abendMin([...L,id],l)>ziel+4)continue;L.push(id)}return L}
@@ -36,7 +36,7 @@ function setze(k,v){const o=G.opt=G.opt||{};
  else if(k==='weg'){const i=G.teams.findIndex(t=>t.f===v);if(i>=0&&G.teams.length>2){G.teams.splice(i,1);tasten();neuMischen()}}
  else if(k==='name'){const t=G.teams.find(t=>t.f===v?.f);if(t){t.n=String(v.n||'').replace(/\s+/g,' ').slice(0,18);tasten()}}
  else if(k==='tab'){setupTab=Math.max(0,Math.min(3,v|0));$('#sw').scrollTop=0}
- else{const d=OPTS.flatMap(g=>g.l).find(x=>x.k===k);if(!d)return;if(d.liste){const l=opt(k);if(k==='themaus'&&!l.includes(v)&&l.length>=Object.keys(THEMEN).length-1)return;o[k]=l.includes(v)?l.filter(x=>x!==v):[...l,v]}else if(k==='laut'){if(d.v.some(x=>x[0]===v)){if(v){store.set(k,v);Ton.setLaut(v)}Ton.setM(!!v);tonUI()}}else if(AMGERAET.includes(k)){if(d.v.some(x=>x[0]===v)){store.set(k,v);if(k==='fx'){lahm=false;sparen()}}}else if(d.v.some(x=>x[0]===v)){o[k]=v;if(k==='stufe'){stufe=v;try{localStorage.setItem('vr_arena',v)}catch{}}}}
+ else{const d=OPTS.flatMap(g=>g.l).find(x=>x.k===k);if(!d)return;if(d.liste){const l=opt(k);if(k==='themaus'&&!l.includes(v)&&l.length>=Object.keys(THEMEN).length-1)return;o[k]=l.includes(v)?l.filter(x=>x!==v):[...l,v]}else if(k==='laut'){if(d.v.some(x=>x[0]===v)){if(v){store.set(k,v);Ton.setLaut(v)}Ton.setM(!!v);tonUI()}}else if(AMGERAET.includes(k)){if(d.v.some(x=>x[0]===v)){store.set(k,v);if(k==='fx'){lahm=false;sparen()}}}else if(d.v.some(x=>x[0]===v)){o[k]=v;if(k==='gegen'&&G.phase==='start')neuMischen();if(k==='stufe'){stufe=v;try{localStorage.setItem('vr_arena',v)}catch{}}}}
  if(G.phase==='start'){setupMerk();setupMal?.()}else save();H?.neu()}
 /* Darstellung am Fernseher */
 const optZeile=d=>{const w=opt(d.k);if(d.wenn&&!opt(d.wenn))return'';if(d.liste){const L={ITEMS,EREIG,THEMEN}[d.liste];return`<div class="oz"><b>${d.n}</b><div class="chips">${Object.entries(L).map(([id,x])=>`<button data-ok="${d.k}" data-ov='"${id}"' aria-pressed="${!w.includes(id)}" title="${esc(x.t)}">${x.i} ${x.n}</button>`).join('')}</div></div>`}
