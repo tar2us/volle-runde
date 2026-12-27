@@ -1,8 +1,8 @@
 /* Übergänge in allen Looks: das alte Bild geht (fluss.js), das neue tritt auf. Nur transform, scale und opacity, alles unter 700 ms.
    Eigene Auftritte einzelner Szenen gehen vor, denn die allgemeine Regel steht in :where() und zählt nichts */
 #abgang{position:fixed;inset:0;z-index:6;width:100%;height:100%;border:0;background:none;color-scheme:light;pointer-events:none;visibility:hidden}#abgang.da{visibility:visible}
-/* Im Rahmen selbst: Kopie ohne Hintergrund, alles im Endzustand */
-:root:not(:has(#top)) body:has(>#sw:only-child){background:none!important;color-scheme:light}:root:not(:has(#top)) #sw{position:absolute;overflow:hidden}:root:not(:has(#top)) :is(#sw *,#sw *::before,#sw *::after,body::before){animation:none!important;transition:none!important}:root:not(:has(#top)) #stage{will-change:transform}
+/* Im Rahmen selbst: Kopie ohne Hintergrund. Dauer 0 statt none, damit auch aufgeklappte Tafeln offen bleiben */
+:root:not(:has(#top)) body:has(>#sw:only-child){background:none!important;color-scheme:light}:root:not(:has(#top)) #sw{position:absolute;overflow:hidden}:root:not(:has(#top)) :is(#sw *,#sw *::before,#sw *::after,body::before){animation-duration:0s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}:root:not(:has(#top)) #stage{will-change:transform}
 /* ---------- Auftritt ---------- */
 :where(#stage.frisch>:not(.arena,.krone,.treppe,#clock,.hub,.home,.setup,.intro,.jokw,.stb,.flg,.map)){animation:u-auf .3s backwards}
 :where(#stage.frisch>:nth-child(2)){animation-delay:.05s}:where(#stage.frisch>:nth-child(n+3)){animation-delay:.1s}
