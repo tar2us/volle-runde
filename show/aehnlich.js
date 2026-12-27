@@ -231,10 +231,12 @@ klopapier toilettenpapier`.split('\n')) { const w = z.split(' ').map(falt); for 
     if (!A.worte.length || !B.worte.length) return false;
     // Zusammen oder getrennt geschrieben: «Kaffee-Maschine», «Fuss ball»
     if (A.worte.length !== B.worte.length) { if (A.eng === B.eng) return true; const x = { w: A.worte.map(q => q.w).join('') }, y = { w: B.worte.map(q => q.w).join('') }; x.st = staemme(x.w); y.st = staemme(y.w); if (x.w.length > 6 && y.w.length > 6 && (schnitt(x.st, y.st) || tippfehler(x.w, y.w, x.st, y.st))) return true; }
-    const rest = [...B.worte]; let gem = 0; const summe = l => l.reduce((s, x) => s + x.g, 0);
-    for (const x of A.worte) { const i = rest.findIndex(y => wortgleich(x, y)); if (i >= 0) { gem += Math.min(x.g, rest[i].g); rest.splice(i, 1); } }
+    const rest = [...B.worte], allein = []; let gem = 0; const summe = l => l.reduce((s, x) => s + x.g, 0);
+    for (const x of A.worte) { const i = rest.findIndex(y => wortgleich(x, y)); if (i >= 0) { gem += Math.min(x.g, rest[i].g); rest.splice(i, 1); } else allein.push(x); }
     const sa = summe(A.worte), sb = summe(B.worte), kl = Math.min(sa, sb), gr = Math.max(sa, sb);
-    // Das Kürzere steckt ganz im Längeren und macht einen guten Teil davon aus. Sonst müssen sich die Texte fast decken
-    return gem >= kl - 1e-9 ? gem / gr >= .4 : gem / kl >= .75 && gem / gr >= .75;
+    // Das Kürzere steckt ganz im Längeren und macht einen guten Teil davon aus. Hat jede Seite ein eigenes Hauptwort,
+    // sind es zwei Antworten, auch wenn der Rest gleich lautet: «Ente im Pyjama auf dem Dach» und «Kuh im Pyjama auf dem Dach»
+    if (gem >= kl - 1e-9) return gem / gr >= .4;
+    return [...allein, ...rest].every(x => x.g < 1) && gem / gr >= .75;
   };
 })();

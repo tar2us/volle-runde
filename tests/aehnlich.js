@@ -224,6 +224,8 @@ Tiger|Tier
 2 Stunden|2 Minuten
 halb zwölf|zwölf
 Käse|Kasse
+Eine Ente im Pyjama auf dem Dach|Eine Kuh im Pyjama auf dem Dach
+Ein Dromedar mit langweiligen Zutaten aus dem Keller|Eine Klarinette mit langweiligen Zutaten aus dem Keller
 Sekt|Insekt
 100 Franken|1000 Franken
 Wurst|Durst
