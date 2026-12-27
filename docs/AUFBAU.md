@@ -33,6 +33,7 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 | --- | --- |
 | `wer`, `stand` | Wer bist du? Das Handy meldet Team, Name und Figur. Passt `stand` nicht zu seiner Version, lädt es sich neu |
 | `m`, `gm`, `teams`, `ich`, `feld`, `tasche`, `stop`, `wo`, `knapp`, `cd`, `fluche`, `fern`, `regie`, manchmal `bild` | Der ganze Zustand für dieses Handy. `feld` ist der Bildschirm, `tasche` sind die Items, `cd` ist das 3-2-1 vor der Auflösung, `fluche` sind die verfluchten Teams, `fern` und `regie` hat nur der Game Master |
+| `pi` | Zeitmessung, das Handy antwortet sofort mit `po` |
 | `st` | Striche vom Mitmalen: `{k, s}` mit `v`, oder `leer`, `zur`, `alles` |
 | `fx` | Angriff eines anderen Teams: `{k, ms, von}`. `effekt()` in `telefon.js` macht daraus Störungen, die Buzzern, Wählen, Tippen und Zeichnen erschweren |
 
@@ -41,7 +42,8 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 | `t` | Felder | Bedeutung |
 | --- | --- | --- |
 | `team`, `fig`, `name` | `f, n, z` / `z` / `n` | Team mit Name und Figur, neue Figur, Teamname in der Einrichtung |
-| `b` | | Buzzer |
+| `b` | `z, v` | Buzzer. `z`: Uhr des Handys beim Drücken, `v`: -1 links, 1 rechts, nur bei zwei Knöpfen |
+| `po` | `n, h` | Zeitmessung: ohne `n` die Anmeldung, sonst die Antwort auf `pi` mit der Uhr `h` |
 | `abcd`, `liste`, `wahl`, `leute`, `simon` | `k, v` | Nummer der Auswahl |
 | `wette` | `k, v, e` | Auswahl mit Einsatz |
 | `tipp`, `fix` | `k, v` (oder `e`) / `k` | Tipp im Team, für das Team einloggen |
@@ -150,7 +152,7 @@ Die meisten Spiele wissen nichts von Handys. `roh(i,id)` in `handy.js` schaut au
 
 | Auf der Bühne | Handy |
 | --- | --- |
-| `.pads`, `.pad[data-p]` | Minispiel: ein Handy pro Team spielt |
+| `.pads`, `.pad[data-p]` | Minispiel: ein Handy pro Team spielt, mit `{zwei:1}` zwei Knöpfe (`lenk`) |
 | `.wand`, `.kisten`, `.wahl18` | Felder, Kisten, Karten, nur für das Team an der Reihe |
 | `.est` mit `input` (Kennung ein Buchstabe und die Teamnummer, `e0`) | Zahl eintippen, Einheit aus dem ersten `.fact b` |
 | `.est` mit `input type=range` (`er0`) oder `.te[data-i] .stk` | Einsatz wählen |
@@ -194,6 +196,26 @@ Ist ein Fenster offen (`offen()`), steht die Show still. Das klappt nur mit den 
 - `mitPC(sek)` gibt 15 Sekunden mehr pro Team ohne Handy, weil diese nacheinander tippen.
 - Eigene Zeiten durch `speed` teilen, sonst dauern die Tests ewig. `uhr`, `sleep`, `bilder` und `schleife` machen das selbst, `nach` nicht.
 
+## Verzögerung ausgleichen
+
+Ein Druck zählt für den Moment, den die Person **gesehen** hat, nicht für den, in dem er beim PC ankommt. Alles dazu steht in `verzug.js`.
+
+- **Netz:** misst jedes Handy von allein. Der PC schickt `{pi}`, das Handy antwortet mit seiner Uhr. Aus den schnellsten der letzten 16 Reisen entsteht der Uhrenversatz. Jeder Druck trägt danach die Uhrzeit des Handys mit (`z`), `Verzug.netz(id, z)` macht daraus sein Alter. Es ist höchstens so gross, wie es zu den gemessenen Reisen passt, nie über 400 ms. Alte Handyseiten und die Probebühne messen nichts und haben Alter 0.
+- **Bild:** Einstellung `verzug`, 0 bis 800 ms, `-1` heisst «Aus» und schaltet auch das Netz ab. Gehört zum PC (`vr_verzug`). `verzugMessen()` lässt einen Ball springen, alle tippen mit, der Median ist die Verzögerung. Ohne Ton, denn der kann anders verspätet sein. Zu finden in der Einrichtung, im Menü und unter F8. Startet nie von allein.
+- **Ergebnis:** `druck(cb)` und `padDruck(cb)` rufen `cb(i, alt, d)`. `alt` ist das Alter in Sekunden Spielzeit (schon mal `speed`), `d.wann` derselbe Moment als `performance.now()`, `d.netz` nur der Teil vom Handy, `d.seite` links oder rechts.
+
+| Baustein | Wofür |
+| --- | --- |
+| `bilder(schritt, taste)` | `taste(i, t, d)` bekommt als `t` schon den gesehenen Moment, `d.jetzt` ist die Zeit des Spiels |
+| `spulen(16, {…})` | Arena: hält die letzten Zustände, setzt einen späten Druck an der richtigen Stelle ein und rechnet neu. Raus ist jemand erst, wenn kein Druck es mehr ändern kann |
+| `schnellster(off, fertig)` | wer zuerst drückt: nimmt den frühesten Druck statt den ersten, der ankommt. Wartet höchstens 80 ms, ohne messende Handys gar nicht |
+| `frist(off, ms, ende, zu)` | Ablauf einer Frist: `zu()` räumt den Bildschirm, `ende()` kommt, wenn kein gültiger Druck mehr unterwegs sein kann |
+| `Verzug.sek()`, `Verzug.ms()` | so lange kann nach dem Ende noch ein gültiger Druck kommen, Spielzeit und echte Zeit |
+
+Ohne Verzögerung (Einstellung 0, nur Tastatur) ist überall `alt` 0, nichts wartet, und `spulen()` ist genau `schleife()`. Nach Gehör gespielt wird nur Taktgefühl: Dort zählen `d.netz` und `Ton.verzug`, nicht das Bild. Nicht ausgeglichen sind Tastensturm, Pferderennen und Tickende Bombe.
+
+**Zwei Knöpfe:** `padDruck(cb, {zwei:1})` und `padBleibt(leer, {zwei:1})` zeigen am Handy `lenk` mit links und rechts. Teams ohne Handy bekommen zu ihrem Buchstaben die nächste freie Taste (`lenkTasten()`), die Kachel zeigt beide. Es reicht für zehn Teams. Hat nur ein Team kein Handy, gehen auch die Pfeiltasten.
+
 ## Gespeichertes
 
 Alles liegt im `localStorage` des Browsers. Es hängt an Adresse und Port: Unter `localhost:8081` ist nichts da, was unter `localhost:8080` gespeichert wurde.
@@ -204,7 +226,7 @@ Alles liegt im `localStorage` des Browsers. Es hängt an Adresse und Port: Unter
 | `vr_used` | schon gespielte Fragen, als Platznummern pro Topf |
 | `vr_setup` | Teams, Programm und Einstellungen fürs nächste Mal |
 | `vr_sieger` | Titelverteidiger |
-| `vr_ton`, `vr_stimme`, `vr_laut`, `vr_fx`, `vr_puffer`, `vr_arena`, `vr_netz` | Ton, Stimme, Lautstärke der Musik, Effekte, Tonpuffer, Arena-Stufe, gewählte Adresse |
+| `vr_ton`, `vr_stimme`, `vr_laut`, `vr_fx`, `vr_puffer`, `vr_arena`, `vr_netz`, `vr_verzug`, `vr_verzugMess` | Ton, Stimme, Lautstärke der Musik, Effekte, Tonpuffer, Arena-Stufe, gewählte Adresse, Verzögerung des Bildes und letzte Messung |
 
 Am Handy: `vrh_team`, `vrh_name`, `vrh_figur`, `vrh_gm`, `vrh_tab`, `vrh_rauf`.
 

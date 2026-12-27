@@ -86,3 +86,11 @@ input:not([type=range]):not([type=checkbox]){font:700 30px var(--l);text-align:c
 #erw{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;background:#3d1c5a;color:#fff;padding:7px 14px;font-size:15px;line-height:1.25}#erw button{min-height:40px;padding:0 14px;border-radius:99px;background:var(--gelb);color:#2b0f1e;font-weight:700}
 /* Einführung */
 .q.lang{font-size:24px;line-height:1.35}.b.fehlt{visibility:hidden}.mitnb #bz{min-height:38dvh}.b.riese{min-height:112px;font-size:28px;border-radius:26px;margin-top:10px}
+
+/* Lenken mit zwei Daumen: zwei Flächen über den ganzen Platz, die Mitte bleibt frei. Kopfstand dreht beide um, damit sind die Seiten vertauscht. Salat tauscht sie ab und zu, Schrumpf macht sie klein und lässt sie huschen */
+.lkr{flex:1;min-height:56dvh;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:22px;touch-action:none;user-select:none;-webkit-user-select:none}
+.lk{display:grid;place-content:center;justify-items:center;gap:8px;min-width:0;border:0;border-radius:calc(var(--r)*2);background:var(--c);color:var(--ci);font:400 min(34px,8.5vw)/1 var(--f);box-shadow:inset 0 -14px 0 rgb(0 0 0/.25);touch-action:none}
+.lk svg{width:min(26vw,24dvh);pointer-events:none}.lk path{fill:none;stroke:currentColor;stroke-width:13;stroke-linecap:round;stroke-linejoin:round}.lk span{pointer-events:none}
+.lk.an{box-shadow:inset 0 10px 0 rgb(0 0 0/.3);filter:brightness(1.2)}.lkr.aus{opacity:.25}.l-pixel .lk{border-radius:0}.l-pixel .lk path{stroke-linecap:square;stroke-linejoin:miter}.l-schnitt .lk{border-radius:16px}
+.mitfern .lkr,.gm .lkr{min-height:38dvh}.fx-schrumpf .lk{place-self:center;width:30vw;height:30vw;max-width:150px;max-height:150px;font-size:16px}.fx-schrumpf .lk svg{width:52px}.fx-schrumpf #m .lk{transition:transform .7s ease-in-out}
+@media(orientation:landscape) and (max-height:480px){.lkr{min-height:50dvh}.lk svg{width:18dvh}}

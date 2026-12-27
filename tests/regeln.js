@@ -9,12 +9,17 @@ const stimmt = (was, ok) => { if (!ok) fehler.push(was); };
 
 /* Ein Handy im Team i. s() schickt, z.feld ist der aktuelle Bildschirm */
 const offeneHandys = [];
-async function handy(i, n = 'P' + i) {
+// netz: So viele Millisekunden braucht jede Nachricht dieses Handys pro Weg, uhr: So weit geht seine Uhr vor
+async function handy(i, n = 'P' + i, { netz = 0, uhr = 5000 } = {}) {
   const h = { z: null, fx: [], ws: new WebSocket(`ws://${location.host}/ws/handy`) };
-  h.s = o => h.ws.send(JSON.stringify(o));
+  h.jetzt = () => performance.now() + uhr;
+  h.s = o => { const t = JSON.stringify(o); netz ? setTimeout(() => h.ws.readyState === 1 && h.ws.send(t), netz) : h.ws.send(t); };
+  h.druck = v => h.s({ t: 'b', v, z: h.jetzt() });
   h.ws.onmessage = e => {
     if (e.data === 'p' || e.data === 'x') return;
     const m = JSON.parse(e.data);
+    if (m.pi !== undefined) return setTimeout(() => h.s({ t: 'po', n: m.pi, h: h.jetzt() }), netz);
+    if (m.wer) h.s({ t: 'po' }); // wie das echte Handy: bereit für die Zeitmessung
     if (m.wer) h.s({ t: 'team', f: G.teams[i].f, n, z: figZufall() });
     else if (m.fx) h.fx.push(m.fx);
     else if (!m.st) h.z = m;
@@ -387,6 +392,92 @@ const REGELN = {
     stimmt('Ohne Antwort geht es nie weiter', !!await schnell(() => $('#stage .reveal')));
   }
 };
+/* Verzögerung: Das Bild kommt 300 ms später am Fernseher an, gespielt wird nach dem, was man sieht */
+const SPAET = 300, mitVerzug = async (ms, f) => { const alt = store.get('verzug', 0); Verzug.setz(ms); try { return await f(); } finally { store.set('verzug', alt); } };
+// Schaut einem Arenaspiel zu: ruft bei jedem gezeichneten Bild f(Argumente der Zeichnung) auf
+const zuschauen = (name, f) => { const alt = AS[name]; AS[name] = (...a) => { f(...a); return alt(...a); }; return () => AS[name] = alt; };
+const laeuft = f => { f.catch(e => { if (e !== ABBR) fehler.push(String(e.stack || e)); }); };
+async function turmProbe(verzug) {
+  setzeLook('studio'); neueShow(2); stufe = 0; let S = null; const film = [], n = 6; let gedrueckt = 0;
+  const weg = zuschauen('turm', (x, s, t) => { S = s; const j = performance.now(), q = s[0]; film.push({ j, p: q.p, u: q.st.at(-1).x, n: q.st.length });
+    // Was die Person jetzt sieht, ist SPAET alt. Sie drückt, sobald der Block darin genau über dem Turm steht
+    const k = film.findLastIndex(b => b.j <= j - SPAET), b = film[k], v = film[k - 1];
+    if (t && v && b.n === q.st.length && v.n === b.n && gedrueckt < b.n && b.n <= n && (v.p - b.u) * (b.p - b.u) <= 0) { gedrueckt = b.n; setTimeout(() => taste(0)); } });
+  try { await mitVerzug(verzug, async () => { laeuft(turm()); await bis(() => S && (S[0].tot || S[0].st.length > n), 30); await ms(50); }); } finally { weg(); }
+  const r = { hoch: S[0].st.length - 1, breit: S[0].w / S[0].st[0].w }; abbruch(); DR.clear(); await ms(200); return r;
+}
+async function reflexProbe(verzug, warteMs) {
+  neueShow(2); buehne(''); let r = null;
+  await mitVerzug(verzug, async () => { laeuft(mini.reflex.f()); await bis(() => $('#rx')?.textContent === 'Jetzt!'); const t = performance.now(); while (performance.now() - t < warteMs) await ms(4); taste(0); await ms(60);
+    r = { text: $('#rx').textContent, kachel: $('.pv', tm(0)).textContent }; });
+  abbruch(); DR.clear(); await ms(200); return r;
+}
+Object.assign(REGELN, {
+  async verzug_turm() {
+    const mit = await turmProbe(SPAET), ohne = await turmProbe(0);
+    stimmt(`Mit Ausgleich fällt der Block nicht dort, wo man ihn sah: ${JSON.stringify(mit)}`, mit.hoch === 6 && mit.breit > .85);
+    stimmt(`Ohne Ausgleich müsste der Turm schmal sein oder fallen: ${JSON.stringify(ohne)}`, ohne.hoch < 6 || ohne.breit < .6);
+  },
+  async verzug_reflex() {
+    // Gelb sieht man nach 300 ms, gedrückt wird 240 ms danach
+    const mit = await reflexProbe(SPAET, SPAET + 240), z = parseFloat(mit.text); stimmt(`Mit Ausgleich zählt die Zeit ab dem gesehenen Gelb: ${mit.text}`, z > .22 && z < .33);
+    const ohne = await reflexProbe(0, SPAET + 240); stimmt(`Ohne Ausgleich fehlen 300 ms: ${ohne.text}`, parseFloat(ohne.text) > .52);
+    const frueh = await reflexProbe(SPAET, 120); soll('Vor dem gesehenen Gelb ist zu früh', frueh.kachel, 'Zu früh'); const f0 = await reflexProbe(0, 120); stimmt(`Ohne Verzögerung gilt derselbe Druck: ${f0.text}`, parseFloat(f0.text) < .2);
+  },
+  // Ein Druck, der 300 ms zu spät kommt, muss dasselbe ergeben wie einer ohne Verspätung. Ereignisse kommen genau einmal
+  async verzug_zurueckspulen() {
+    neueShow(2); buehne('<i class="pads" hidden></i>'); await mitVerzug(SPAET, async () => {
+      const F = [{ x: 0, y: 0, d: 1, tot: 0 }, { x: 0, y: 0, d: 1, tot: 0 }], bilder = []; let t = 0, gedreht = null, gezeichnet = 0, unecht = 0; const ev = [];
+      await spulen(16, { F, merke: () => ({ t, F: merkL(F) }), stelle: s => { ({ t } = s); stellL(F, s.F); }, mal() { gezeichnet++; if (sicht(F)[0].tot && !F[0].tot) unecht++; bilder.push({ j: performance.now(), t });
+        const b = bilder.findLast(b => b.j <= performance.now() - SPAET); if (gedreht === null && b?.t >= 40) { gedreht = b.t; setTimeout(() => taste(0)); } },
+        schritt() { t++; F.forEach((f, i) => { if (f.tot) return; f.x += f.d; if (f.x > 50) { f.tot = t; ereignis(() => ev.push(i)); } }); return t >= 90; }, taste: (i) => { F[i].d = -1; } });
+      stimmt(`Umgedreht bei Schritt ${gedreht}, danach bei ${F[0].x}, erwartet ${2 * gedreht - 90}`, Math.abs(F[0].x - (2 * gedreht - 90)) <= 5);
+      soll('Nur Team 2 stösst an, und das genau einmal', ev, [1]); soll('Niemand ist am Bildschirm zu früh raus', unecht, 0); });
+    stimmt('Zufall ist nach dem Spulen nicht wieder frei', saat === null && spul === null);
+  },
+  // Team 1 drückt zuerst, aber sein Handy braucht länger
+  async buzzer_nach_gedrueckter_zeit() {
+    neueShow(2); const p = [await handy(0, 'A', { netz: 45, uhr: -3000 }), await handy(1, 'B', { uhr: 90000 })]; await ms(1800);
+    await start('blitz'); await bis(() => p.every(h => h.z.feld.art === 'buzz')); p[0].druck(); await ms(15); p[1].druck(); await bis(() => $('.buzzed'));
+    stimmt('Es zählt die Ankunft und nicht der Druck: ' + $('.buzzed').textContent, $('.buzzed').textContent.includes(G.teams[0].n)); abbruch(); await ms(300);
+    await mitVerzug(-1, async () => { spielen('blitz').catch(() => {}); await drueck('Los gehts'); await bis(() => p.every(h => h.z.feld.art === 'buzz')); p[0].druck(); await ms(15); p[1].druck(); await bis(() => $('.buzzed')); stimmt('Ausgeschaltet zählt die Ankunft', $('.buzzed').textContent.includes(G.teams[1].n)); });
+    abbruch(); await ms(200);
+    // Eine erfundene Zeit bringt höchstens so viel, wie zu den Messungen passt
+    const id = H.leute().find(x => x.name === 'B').id; stimmt('Schummeln lohnt sich: ' + Verzug.netz(id, p[1].jetzt() - 5000), Verzug.netz(id, p[1].jetzt() - 5000) <= 400);
+  },
+  async verzug_messen() {
+    neueShow(2); const alt = store.get('verzug', 0), am = store.get('verzugMess', null), p = [await handy(0), await handy(1)]; await ms(900);
+    try { verzugMessen(8); const t0 = performance.now() + SCHLAG; await p[0].art('buzz'); for (let n = 0; n < 8; n++) for (const h of p) { const w = t0 + n * SCHLAG + SPAET + (h === p[0] ? -20 : 20) - performance.now(); setTimeout(() => h.druck(), w); }
+      await bis(() => store.get('verzugMess', null)?.zeit > Date.now() - 3000 && store.get('verzugMess', null).zeit !== am?.zeit, 14); stimmt(`Gemessen ${opt('verzug')} statt 300 ms`, Math.abs(opt('verzug') - SPAET) <= 30); stimmt('Das Fenster zeigt das Ergebnis nicht', /Millisekunden zu spät/.test($('#over').textContent)); soll('Die Handys sind wieder frei', Verzug.misst, null);
+    } finally { zu(); store.set('verzug', alt); store.set('verzugMess', am); }
+  },
+  async schlangen_zwei_knoepfe() {
+    setzeLook('studio'); neueShow(3); stufe = 0; const p = [await handy(0)]; let S = null; const weg = zuschauen('schlangen', (x, s) => S = s);
+    try { laeuft(schlangen()); const f = await p[0].art('lenk'); stimmt('Die zwei Knöpfe fehlen am Handy', !!f);
+      const L = lenkAn; soll('Jede Taste gibt es nur einmal', new Set(L.flat()).size, 6); soll('Die Kachel zeigt beide Tasten', [1, 2].map(i => $$('.key i', tm(i)).map(e => e.textContent)), [L[1], L[2]]);
+      await bis(() => S && S[0].w.length > 2, 8);
+      const d = S.map(s => s.d); p[0].druck(-1); const k = q => document.dispatchEvent(new KeyboardEvent('keydown', { key: q, bubbles: true })); k(L[1][1]); k(L[2][0]); await ms(350);
+      soll('links, rechts, links', S.map((s, i) => (s.d - d[i] + 4) % 4), [3, 1, 3]);
+      const e = S[0].d; p[0].druck(1); p[0].druck(-1); await ms(450); soll('Zwei schnelle Drücke gelten beide', S[0].d, e);
+    } finally { weg(); abbruch(); await ms(100); }
+    stimmt('Die zweite Taste bleibt stehen', !lenkAn && $('.key', tm(1)).textContent === G.teams[1].k);
+    neueShow(10); const alle = lenkTasten(); soll('Zehn Teams, zwanzig Tasten', new Set(alle.flat()).size, 20); stimmt('Die eigene Taste ist dabei', alle.every((q, i) => q.includes(G.teams[i].k)));
+  }
+});
+// Alle schnellen Spiele laufen mit 300 ms bis zum Schluss durch, in Gruppen, damit jede in die Zeit passt
+const SCHNELL = { arena_a: () => ARENA.slice(0, 3), arena_b: () => ARENA.slice(3, 6), mini_a: () => ['stopp', 'reflex', 'farbe', 'ballon', 'takt'], mini_b: () => ['tresor', 'maulwurf', 'einundzwanzig', 'ampel', 'zapf'] };
+for (const [name, l] of Object.entries(SCHNELL)) REGELN['verzug_' + name] = () => mitVerzug(SPAET, async () => {
+  neueShow(4); const p = [await handy(0), await handy(1)], iv = setInterval(() => {
+    p.forEach(h => /buzz|lenk/.test(h.z?.feld?.art) && !h.z.feld.aus && Math.random() < .3 && h.druck(Math.random() < .5 ? -1 : 1)); if (Math.random() < .3) taste(2 + (Math.random() * 2 | 0)); $('#ctl button')?.click();
+  }, 60);
+  try {
+    for (const x of l()) {
+      const f = x.f || mini[x].f, n = x.n || x; let zu = false; speed = 10;
+      f().then(() => zu = true, e => { zu = true; if (e !== ABBR) fehler.push(n + ': ' + (e.stack || e)); });
+      if (!await bis(() => zu, 18)) { fehler.push(n + ' kommt nicht zum Schluss: ' + $('#where').textContent); abbruch(); DR.clear(); await ms(200); }
+    }
+  } finally { clearInterval(iv); speed = 1; }
+});
 // Niemand tut etwas: Läuft jede Eingabe von allein ab?
 for (const id of ['euch', 'flunker', 'fall', 'bust', 'tempo', 'pferde', 'wand']) REGELN['uhr_' + id] = async () => {
   neueShow(3); let fertig = false; spielen(id).then(() => fertig = true, e => fehler.push(String(e.stack || e))); speed = id === 'wand' ? 24 : 14;

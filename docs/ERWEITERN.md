@@ -211,11 +211,11 @@ In `neu2.js`, in `Object.assign(mini,{…})` nach `merk` (dort ein Komma ergänz
 ```js
  haelfte:{n:'Halbe Sache',r:'Ein Balken füllt sich, immer schneller. Drückt genau bei der Hälfte. Die kleinste Abweichung gewinnt.',async f(){const w=G.teams.map(()=>null),v=4+Math.random()*4;let x=0;
   buehne(`<h2>Stoppt bei der Hälfte!</h2><div class="box"><div id="hb" style="width:100%;height:100%;background:var(--gelb);transform:scaleX(0);transform-origin:left"></div></div>${pads()}`,'petrol');await weiter('Start');S.start();
-  await bilder(t=>{x=Math.min(100,v*t*t);$('#hb').style.transform=`scaleX(${x/100})`;return x>=100||!w.includes(null)},i=>{if(w[i]!==null)return;w[i]=x;S.klick();pv(i,'Gestoppt',1)});
+  await bilder(t=>{x=Math.min(100,v*t*t);$('#hb').style.transform=`scaleX(${x/100})`;return x>=100&&t>10/Math.sqrt(v)+Verzug.sek()||!w.includes(null)},(i,t)=>{const y=v*t*t;if(w[i]!==null||t<0||y>=100)return;w[i]=y;S.klick();pv(i,'Gestoppt',1)});
   S.wirbel(1);await sleep(1100);w.forEach((y,i)=>pv(i,y===null?'zu spät':Math.round(y)+' %'));preise(w.map(y=>y===null?null:Math.abs(y-50)))}}
 ```
 - `pads()` zeigt die Tasten der Teams, `pv(i,text,1)` beschriftet eine und legt sie still.
-- `bilder(schritt,taste)`: `schritt(sekunden)` liefert `true` am Ende, `taste(i,sekunden)` kommt bei jedem Druck, am Handy oder an der Tastatur.
+- `bilder(schritt,taste)`: `schritt(sekunden)` liefert `true` am Ende, `taste(i,t,d)` kommt bei jedem Druck, am Handy oder an der Tastatur. `t` ist der Moment, den die Person **gesehen** hat, er kann vor der Zeit in `schritt` liegen. Darum mit `t` werten und nicht mit einer Variablen von jetzt. Verschwindet etwas oder ist die Zeit um, noch `Verzug.sek()` auf späte Drücke warten. «Wer drückt zuerst» immer mit `schnellster()`. Mehr unter «Verzögerung ausgleichen» in `AUFBAU.md`.
 - `preise(werte)` verteilt je nach Teamzahl 300, 200 und 100 Punkte. Der kleinste Wert gewinnt, mit `preise(werte,'gross')` der grösste. `null` heisst: nicht gewertet.
 - Vorspann und das letzte `weiter()` macht die Spielhölle. Braucht es zwingend Handys, `h:1` ergänzen.
 - Eigene Namen: `miniG` in `gaming.js` und `mini18` in `heiss.js`, beides freiwillig.
@@ -235,6 +235,7 @@ Danach ans **Ende** der Liste, hinter das bestehende `ARENA.push(…)`. Die Kenn
 ```js
 ARENA.push({n:'Schwebebahn',f:schwebebahn,r:'Eure Gondel sinkt. Jeder Druck hebt sie an. Wer oben oder unten anstösst, ist raus. Wer am längsten schwebt, gewinnt.',h:'Achtung: Die Gondeln sind schwerer.'});
 ```
+- Kommt es auf den Augenblick an, `spulen(16,{F,merke,stelle,schritt,mal,taste})` statt `schleife()` nehmen: Es gleicht ein verspätetes Bild aus. Vorbild ist `hagel()`. `merke()` kopiert den ganzen Zustand (`merkL(liste)`), `stelle(s)` stellt ihn zurück (`stellL`). In `schritt()` Zufall nur mit `wurf()`, Klänge und `pv()` nur in `ereignis(()=>…)`, gezeichnet wird `sicht(F)`.
 - `schleife(16,schritt,mal,taste)`: `schritt()` rechnet 16 Millisekunden weiter und liefert `true` am Ende, `mal()` zeichnet.
 - `L3(a,b,c)` wählt je nach Schwierigkeit. `h` ist die Zusatzregel für «Schwer» und «Albtraum».
 

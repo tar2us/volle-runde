@@ -1,7 +1,7 @@
 // Einstellungen, Spielmischungen, Items und Ereignisse als reine Daten. Diese Datei lesen der Fernseher und das Handy des Game Masters
 // Gleich wie in der Datei VERSION, tests/pruefe.js vergleicht
 const STAND='1.6.0';
-const OPT0={mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,jd2:800,jd3:1500,jd5:2500,jwann:'spiel',spurt:0,stufe:1,items:1,istart:2,inach:'letzte',einb:0,iaus:[],ev:.45,hilfe:1,evaus:[],fx:'auto',laut:.2};
+const OPT0={mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,jd2:800,jd3:1500,jd5:2500,jwann:'spiel',spurt:0,stufe:1,items:1,istart:2,inach:'letzte',einb:0,iaus:[],ev:.45,hilfe:1,evaus:[],fx:'auto',laut:.2,verzug:0};
 // g = Gruppe, k = Schlüssel, v = Auswahl [Wert, Text], h = Hilfe, wenn = nur zeigen, falls die andere Einstellung an ist
 const OPTS=[
  {g:'Ablauf',i:sy('klappe'),l:[
@@ -9,7 +9,7 @@ const OPTS=[
   {k:'auto',n:'Weiterschalten',v:[[0,'Von Hand'],[14,'Von allein, gemütlich'],[7,'Von allein, flott']],h:'Von allein gilt nur für «Weiter» und Ähnliches. Bewertet wird immer von Hand.'},
   {k:'malus',n:'Falsch gebuzzert',v:[[1,'Kostet Punkte'],[0,'Kostet nichts']]},
   {k:'einb',n:'Mehrere Handys im Team',v:[[0,'Alle dürfen buzzern'],[1,'Reihum eines pro Team']],h:'Reihum ist fairer, wenn eure Teams verschieden gross sind. Gilt für alle Fragen mit Buzzer.'},
-  {k:'stufe',n:'Schwierigkeit der Arena',v:[[0,'Locker'],[1,'Schwer'],[2,'Albtraum']],h:'Die Arena sind Arcade-Spiele mit einer einzigen Taste.'},
+  {k:'stufe',n:'Schwierigkeit der Arena',v:[[0,'Locker'],[1,'Schwer'],[2,'Albtraum']],h:'Die Arena sind Arcade-Spiele mit einer Taste, bei den Leuchtschlangen mit zwei.'},
   {k:'finale',n:'Finale',v:[['krone','Kampf um die Krone'],['alt','Einsätze setzen'],['aus','Kein Finale']]}]},
  {g:'Joker',i:sy('karte'),l:[
   {k:'j2',n:'Joker ×2 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']],h:'Alle setzen heimlich. Im gewählten Spiel zählen die Pluspunkte dann mehrfach.'},
@@ -31,9 +31,11 @@ const OPTS=[
   {k:'evaus',n:'Diese Ereignisse sind dabei',liste:'EREIG',wenn:'ev'}]},
  {g:'Bild und Ton',i:sy('glanz'),l:[
   {k:'fx',n:'Effekte am Fernseher',v:[['auto','Automatisch'],['voll','Volle Pracht'],['spar','Sparsam']],h:'«Sparsam» hält Hintergrund und Schnee still, falls es ruckelt.'},
-  {k:'laut',n:'Musik',v:[[0,'Aus'],[.1,'Leise'],[.2,'Normal'],[.32,'Laut']]}]}];
+  {k:'laut',n:'Musik',v:[[0,'Aus'],[.1,'Leise'],[.2,'Normal'],[.32,'Laut']]},
+  // Am PC ist das ein Regler, siehe verzugZeile(). Der Game Master wählt am Handy aus diesen Stufen
+  {k:'verzug',n:'Verspätetes Bild ausgleichen (ms)',v:[[-1,'Aus'],...[0,50,100,150,200,250,300,400,500,600,800].map(x=>[x,String(x)])],h:'Für schnelle Spiele, wenn das Bild kabellos auf den Fernseher kommt.'}]}];
 // Diese Einstellungen gehören zum PC und nicht zur Show
-const AMGERAET=['fx','laut'];
+const AMGERAET=['fx','laut','verzug'];
 const STILE={
  klassisch:{n:'Klassisch',i:sy('zylinder'),t:'Nur ihr und euer Können.',o:{j2:1,j3:0,j5:0,spurt:0,items:0,ev:0,hilfe:0,finale:'alt',iaus:[],evaus:[]}},
  party:{n:'Party',i:sy('knaller'),t:'Von allem etwas. Für die meisten Abende richtig.',o:{j2:2,j3:1,j5:0,spurt:0,items:1,istart:2,inach:'letzte',ev:.45,hilfe:1,finale:'krone',iaus:[],evaus:[]}},

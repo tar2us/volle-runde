@@ -41,6 +41,7 @@ function selbsttest() {
       ['Ton', ({ running: 'läuft', suspended: 'blockiert, einmal klicken', interrupted: 'vom System unterbrochen' }[t.zustand] || t.zustand) + (t.fehler ? ` (${t.fehler})` : '')],
       ['Lautester Ton', `${Math.round(mess.spitze * 100)} %`],
       ['Prüfton', mess.datei],
+      ['Verzögerung', Verzug.bericht()],
       ['Tonpuffer', `${t.puffer} ms, Verzögerung ${t.verzug} ms, Aussetzer ${t.aussetzer}, Neustarts ${t.neustarts}, ${t.rate} Hz`],
       ['Musik', t.stueck],
       ['Browser', (navigator.userAgent.match(/(Edg|Firefox|Chrome|Version)\/[\d.]+/g) || ['unbekannt']).at(-1)]
@@ -77,11 +78,12 @@ function selbsttest() {
 
   ueber(`<h2>Bild und Ton prüfen</h2><div id="pegel" aria-hidden="true"><i></i></div>
     <div id="urteil">Auf «Ton testen» klicken. Bewegt sich der Balken, schickt das Spiel Ton an den Browser.</div>
-    <div class="row"><button class="b p" data-a="ton">Ton testen</button><button class="b" data-a="kopie">Bericht kopieren</button><button class="b" data-a="zu">Schliessen</button></div>
+    <div class="row"><button class="b p" data-a="ton">Ton testen</button><button class="b" data-a="takt">Bild verspätet?</button><button class="b" data-a="kopie">Bericht kopieren</button><button class="b" data-a="zu">Schliessen</button></div>
     <details><summary>Alle Messwerte</summary><dl id="stest"></dl><p class="sm">Unter 40 Bildern pro Sekunde hilft bei den Effekten «Sparsam». Knackt der Ton, wächst der Puffer von allein.</p></details>`,
   a => {
     if (a === 'zu') zu();
     else if (a === 'ton') tontest();
+    else if (a === 'takt') { testAus?.(); verzugAuf(); }
     else if (a === 'kopie') navigator.clipboard?.writeText(daten().map(z => z.join(': ')).join('\n')).then(() => toast('Kopiert. Einfach in die Nachricht einfügen.'), () => toast('Kopieren ging nicht. Macht ein Foto.'));
   });
   mal();
