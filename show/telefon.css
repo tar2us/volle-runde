@@ -23,6 +23,8 @@ input:not([type=range]):not([type=checkbox]){font:700 30px var(--l);text-align:c
 @media(orientation:landscape) and (max-height:480px){#m{padding-block:10px;gap:10px}.gross{font-size:30px}#bz{min-height:44dvh}}
 /* Neue Spiele */
 .wert,#lohn{font-weight:700;color:var(--gelb)}.a-malen #lohn{font-size:15px;line-height:1.2}
+/* Mehr als sieben Antworten: enger, damit möglichst alle auf einen Blick Platz haben */
+.a-liste .opt.viel{gap:7px}.a-liste .opt.viel .o{min-height:48px;padding:.3em .6em;font-size:18px;line-height:1.15}.a-liste:has(.viel){gap:8px;padding-block:10px}
 /* Flunkerrunde: angenommen oder abgelehnt */
 #lu{display:grid;gap:8px;justify-items:center;padding:18px 16px;border-radius:var(--r);color:#fff;line-height:1.25}#lu>vr-s{font-size:58px}#lu b{font:400 38px/1 var(--f)}#lu q{quotes:"«" "»";font:400 26px/1.15 var(--f);overflow-wrap:anywhere}#lu span{font-weight:700;font-size:19px}#lu small{font-size:16px}#lu .b{margin-top:8px}
 #lu.gut{background:#14703d;padding-block:28px}#lu.schlecht{background:#b3182f}#lu.gilt{padding:4px;gap:2px}#lu.gilt q{font-size:20px}.luweg #z{box-shadow:0 0 0 5px #ff7b7b}
