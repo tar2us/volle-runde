@@ -38,6 +38,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | `runde.js` | Buzzern mit einer Chance für die anderen, 3-2-1 vor der Auflösung, Extrazeit |
 | `start.js` | Liste `SPIELE`, Startseite, Studio mit Rad, Ablauf eines Spiels, Siegerehrung |
 | `spiele.js`, `neu.js`, `gleichzeitig.js`, `neu2.js`, `arena.js`, `stoerung.js` | die Spiele |
+| `quizneu.js`, `quizneu.css` | Zahlenstrahl von Bust!, Auswahl der Wand |
 | `gaming.js`, `heiss.js`, `modus.js` | Gamingwelt mit Boss und Lootbox, 18+, Umschalten von Look und 18+ |
 | `symbole.js`, `plaetze.js`, `looks.css`, `looks/` | Looks, Symbole (`sy()`), Maskottchen. Gezeichnet in `werkzeuge/zeichnen` |
 | `studio.css`, `leben.*`, `bilder*.*`, `held.*`, `finale.css`, `arena.css`, `handy.css` | der normale Look: lebendige Spielbilder, Baron Jeton, Bewegung |
@@ -63,6 +64,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 - Läuft eine Uhr ab, muss etwas passieren: meistens `uhr(sek, zeitUm)`. Zeiten in Spielen mit `nach()` oder `bilder()` statt `setTimeout`, dann stehen sie bei offenem Fenster still.
 - Neulinge mitdenken: Auf jedem Bild muss klar sein, wer jetzt was womit tut. Kurze Hinweise unter den Knöpfen mit `hinweis()`, Die Tasten der Teams ohne Handy zeigt die Leiste von selbst.
 - Jedes Team steht nur einmal auf dem Bildschirm: in der Leiste unten (`#leiste`). Eingaben und Ergebnisse pro Team kommen mit `zellen()` genau über die Kachel, kurze Werte mit `pv(i, text)`. Nie eine zweite Teamliste auf die Bühne legen.
+  Einzige Ausnahme ist der Zahlenstrahl in Bust!, dafür steht dort in der Leiste nur der Punktestand.
 - Ändert sich ein Grundablauf (Buzzern, Joker, Items, Finale), auch die Einführung in `einfuehrung.js` anpassen. `node tests/browser.js --spiele einfuehrung` spielt sie durch.
 - Regeltexte zeigt `regelText()`, im Vorspann erscheinen sie auch auf dem Handy. Ändert sich ein Spiel, auch `SPIELE`, `HG`, `H18` und `RG` prüfen.
 - Ton: Musik rechnet `ton.js` voraus und spielt sie als Ganzes ab. Neue Klänge kurz halten, denn sie entstehen live. Spiele nach Gehör ziehen `Ton.verzug` ab.

@@ -302,8 +302,7 @@ const REGELN = {
       if (i === 0) { const w = await p.art('wand'); soll('Felder am Handy', [w.c.length, w.c[0].l.length], [5, 5]); p.s({ t: 'feld', k: w.k, f: w.c[0].l.find(x => !x.z).f }); } else $('.wand [data-f^="0-"]:enabled, .wand button:enabled').click();
       const t = await bis(() => $('.wzeig')); stimmt('Kategorie und Punkte fehlen', !!t && !!$('h2', t).textContent && /\d+ Punkte/.test($('.wz-p', t).textContent) && $('.wz-t', t).textContent.includes(G.teams[i].n));
       if (erst) { erst = false; const t0 = performance.now(); stimmt('Die Frage steht sofort da', !$('#stage .q')); await bis(() => $('#stage .q')); const d = performance.now() - t0; stimmt(`Tafel stand ${d | 0} ms`, d > 1500 && d < 2600); }
-speed = 12; await bis(() => $('#stage .q')); await drueck('Niemand weiss es'); if (z < 9) await drueck('Weiter'); }
-      await schnell(() => knopf('Weiter')); if (z < 9) { await drueck('Weiter'); } }
+      speed = 12; await bis(() => $('#stage .q')); await drueck('Niemand weiss es'); if (z < 9) await drueck('Weiter'); }
     speed = 1; soll('Jedes Team hat einmal gewählt', dran.size, 10);
     abbruch(); await ms(200); stimmt('Unberührte Kategorien gelten als verbraucht', used.wand.length - vor.length <= 5 && used.wand.length - vor.length >= 1);
   },

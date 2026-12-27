@@ -152,6 +152,7 @@ Die meisten Spiele wissen nichts von Handys. `roh(i,id)` in `handy.js` schaut au
 | --- | --- |
 | `.pads`, `.pad[data-p]` | Minispiel: ein Handy pro Team spielt |
 | `.wand`, `.kisten`, `.wahl18` | Felder, Kisten, Karten, nur für das Team an der Reihe |
+| `.wzeig` | Das gewählte Feld der Wand, gross: Kategorie und Punkte für alle Handys |
 | `.est` mit `input` (Kennung ein Buchstabe und die Teamnummer, `e0`) | Zahl eintippen, Einheit aus dem ersten `.fact b` |
 | `.est` mit `input type=range` (`er0`) oder `.te[data-i] .stk` | Einsatz wählen |
 | `.vote` mit `[data-t][data-o]` | Auswahl, Texte aus den Knöpfen oder aus `.ant div` |
@@ -270,6 +271,8 @@ Die Show läuft oft auf einem Laptop mit hoch auflösendem Bildschirm. Was schon
 - **Ein Namensraum für alles.** Zwei `const` mit gleichem Namen in zwei Dateien, und nichts läuft mehr. `tests/pruefe.js` findet das. Kurze Namen wie `an`, `st`, `tm`, `num`, `mix`, `alle`, `feld`, `tf`, `zahl` und `nr` sind schon vergeben.
 - **Reihenfolge in `index.html`.** Was beim Laden ausgeführt wird, braucht seine Vorgänger. Funktionen, die erst später laufen, dürfen auf spätere Dateien zugreifen.
 - **`vorgaben.js` und `figuren.js` laufen auch auf dem Handy.** Dort gibt es kein `G`, `H` oder `DATEN`.
+- **Bust!, Wand und Falltür:** `quizneu.js` und `quizneu.css`. `strahl()` baut den Zahlenstrahl, `strahlOrt()` rechnet den Platz (im sicheren Bereich gleichmässig, damit sichtbar am nächsten steht, wer gewinnt, ausserhalb gestaucht), `bustAufloesen()` deckt auf. Der Strahl ist die eine Ausnahme zur Regel «jedes Team nur einmal»: Dafür bleibt `#ein` leer. `H.ideen(i)` liefert, welches Handy welche Schätzung hatte, solange die Eingabefelder dastehen.
+- **Die Wand** zeigt mehr Felder, als gespielt werden. `wandZuege()` ist die Zahl der Fragen, immer mindestens eine pro Team. `wandZurueck()` gibt Kategorien frei, aus denen keine Frage kam.
 - **Klassen sind Verträge.** Wer `.est`, `.vote`, `.q`, `.fact b`, `.buzzed` oder `.reveal` umbenennt, macht Handys blind. Ein `<b>` in einem frühen `.fact` erscheint bei Schätzfragen als Einheit.
 - **Knopftexte sind Verträge.** `EING` siehe oben. `AUTOL` in `show.js` entscheidet, welche Knöpfe sich von allein drücken dürfen. Nie einen, der etwas bewertet.
 - **Datenattribute auf dem Handy** teilen sich einen einzigen `click`-Empfänger. Vor einem neuen `data-…` in `telefon.js` prüfen, ob es das schon gibt.
