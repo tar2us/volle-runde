@@ -76,7 +76,7 @@ async function probeEinmal(o){
 // Proben, bis alle bereit sind
 async function probeLauf(o){for(;;){
  const gab=await probeEinmal(o),da=gab.some(Boolean)&&!regel.dunkel;S.auf();
- buehne(`<div class="intro"><div class="pic">${o.bild}</div><div><h2>Alles klar?</h2><ul>${o.r.map(x=>`<li>${x}</li>`).join('')}</ul>${o.danach?`<p class="antw">${o.danach}</p>`:''}${da?`<p class="antw">In der Probe wären das gewesen: ${gab.map((p,i)=>p?`${esc(G.teams[i].n)} ${p>0?'+':''}${num(p)}`:'').filter(Boolean).join(', ')}</p>`:''}</div></div>`,o.g||'petrol');
+ buehne(`<div class="intro"><div class="pic">${o.bild}</div><div><h2>Alles klar?</h2><ul>${o.r.map(x=>`<li>${x}</li>`).join('')}</ul>${o.danach?`<p class="antw">${o.danach}</p>`:''}${da?`<p class="antw">Das hätte es gegeben: ${gab.map((p,i)=>p?`${esc(G.teams[i].n)} ${p>0?'+':''}${num(p)}`:'').filter(Boolean).join(', ')}</p>`:''}</div></div>`,o.g||'petrol');
  let nochmals=false;const w=weiter('Jetzt gilts',opt('auto'));probeKnopf('Nochmals proben',()=>nochmals=true);await w;
  if(!nochmals)return}}
 
@@ -95,7 +95,7 @@ function bildhilfe(s){const l=s.bed||BEDIEN[s.id]||(s.mini?['knopf','einer']:[])
  return l.length?`<p class="bedh">${l.map(x=>BEDART[x]||BEDWER[x]).filter(Boolean).map(([y,t])=>`<span>${sy(y)} ${t}</span>`).join('')}<span>${sy('wecker')} Etwa ${min} ${min===1?'Minute':'Minuten'}</span></p>`:''}
 async function vorspann(s,id,joker=[]){
  const wie=opt('proberunde'),auto=wie==='auto'&&!PR.kennt.has(id),r=regelText(s);
- buehne(`<div class="intro"><div class="pic">${pic(id)}</div><div><h2>${normalLook()?lettern(s.n,190,170):s.n}</h2><ul>${r.map(x=>`<li>${x}</li>`).join('')}</ul>${bildhilfe(s)}<p class="antw">${mitH()?sy('handy')+' Ihr spielt am Handy.':`${sy('tastatur')} ${H?.leute().length?'Ohne Handy':'Eure Taste'}: Sie steht unten bei eurem Team. Auswählen und tippen geht dort am PC.`}</p>${joker.length?`<p style="margin-top:1em"><b>Joker: ${joker.join(', ')}</b></p>`:''}${Object.keys(faktor).length>=G.teams.length?`<p class="goldb">Alle Pluspunkte zählen mehrfach</p>`:''}</div></div>`,s.g);
+ buehne(`<div class="intro"><div class="pic">${pic(id)}</div><div><h2>${normalLook()?lettern(s.n,190,170):s.n}</h2><ul>${r.map(x=>`<li>${x}</li>`).join('')}</ul>${bildhilfe(s)}<p class="antw">${mitH()?sy('handy')+' Ihr spielt am Handy.':`${sy('tastatur')} ${H?.leute().length?'Kein Handy im Team? ':''}Der Buchstabe unten bei eurem Team ist euer Buzzer. Auswählen und tippen könnt ihr dort am PC.`}</p>${joker.length?`<p style="margin-top:1em"><b>Joker: ${joker.join(', ')}</b></p>`:''}${Object.keys(faktor).length>=G.teams.length?`<p class="goldb">Alle Pluspunkte zählen mehrfach</p>`:''}</div></div>`,s.g);
  S.fanfare();$('#leiste').classList.toggle('tasten',ohneHandy());
  let probe=auto;const w=weiter(auto?'Proberunde starten':'Los gehts',opt('auto'));if(wie!=='aus')probeKnopf(auto?'Ohne Probe starten':'Proberunde',()=>probe=!auto,!auto);await w;tastenAn();
  if(probe)await probeLauf({n:s.n,f:s.f,r,g:s.g,bild:pic(id),...PROBEN[id],...s.probe});

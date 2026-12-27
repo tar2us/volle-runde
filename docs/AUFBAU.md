@@ -33,6 +33,7 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 | --- | --- |
 | `wer`, `stand` | Wer bist du? Das Handy meldet Team, Name und Figur. Passt `stand` nicht zu seiner Version, lädt es sich neu |
 | `m`, `gm`, `teams`, `ich`, `feld`, `tasche`, `stop`, `wo`, `knapp`, `cd`, `fluche`, `fern`, `regie`, manchmal `bild` | Der ganze Zustand für dieses Handy. `feld` ist der Bildschirm, `tasche` sind die Items, `cd` ist das 3-2-1 vor der Auflösung, `fluche` sind die verfluchten Teams, `fern` und `regie` hat nur der Game Master |
+| `probe` | Proberunde: Knopf zum Wünschen oder das Band, siehe [Proberunde](#proberunde) |
 | `st` | Striche vom Mitmalen: `{k, s}` mit `v`, oder `leer`, `zur`, `alles` |
 | `fx` | Angriff eines anderen Teams: `{k, ms, von}`. `effekt()` in `telefon.js` macht daraus Störungen, die Buzzern, Wählen, Tippen und Zeichnen erschweren |
 
@@ -52,6 +53,7 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 | `laut` | `v` | Nach dem Buzzern: `gesagt`, dann `ja` oder `nein` |
 | `knopf` | `k` | Einführung: «Ich bin da!», «Verstanden» |
 | `nein`, `erw` | / `f` | Wort der Tickenden Bombe ablehnen, ein verfluchtes Team erwischt |
+| `probe` | | Proberunde wünschen, nochmals schicken nimmt den Wunsch zurück |
 | `item`, `emo`, `stopp` | `id, z` / `v` / | Item, Emoji, Stimme fürs Beenden |
 | `gm` | `an, auto, n` | Game Master werden oder abgeben |
 | `set`, `pkt`, `ton`, `ed`, `look`, `regeln`, `fuer`, `ev`, `geb`, `ende`, `f` | `k, v` / `f, d` / `k` / `v` / / `f` / `k` / `f` / `v` / `n, l` | nur Game Master: Einstellung, Punkte, Ton, Edition, Regeln zeigen, für ein Team tippen, Ereignis bestellen, Item schenken, beenden, Knopf drücken |
@@ -87,7 +89,7 @@ Nach einer Änderung an `H`, die man nicht auf der Bühne sieht: `H.neu()`.
 1. `sichern()` merkt sich Punkte, Joker und Items in `G.sicher`. `spielM` friert den Inhalt ein (`normal`, `gaming` oder `heiss`).
 2. `jokerWahl()`: Das Spiel steht fest, alle setzen gleichzeitig und verdeckt. Mit `jwann: 'rad'` fragt `studio()` schon vor dem Drehen und legt das Ergebnis in `blindJ`.
 3. `zufall()` spielt vielleicht ein Ereignis. Danach wird nochmals gesichert, und erst dann ist der Joker weg.
-4. Vorspann mit `regelText()` und «Los gehts». Dann läuft `s.f()`, das eigentliche Spiel.
+4. `vorspann()` in `proberunde.js`: Regeln aus `regelText()`, Bildhilfe aus `BEDIEN`, «Los gehts» und «Proberunde». Dann läuft `s.f()`, das eigentliche Spiel.
 5. Aufräumen: Musik, Uhr, Tasten, `H`, `faktor`, `jokR`, `regel`. Das Spiel kommt in die Liste `fertig`.
 6. `abrechnen()` (Kopfgeld, Bündnis, Nachschub), dann der Zwischenstand.
 
@@ -98,6 +100,19 @@ Nach einer Änderung an `H`, die man nicht auf der Bühne sieht: `H.neu()`.
 - Abbruch vor «Los gehts»: `zurueck()` stellt den alten Stand her, das Spiel bleibt offen. Danach gelten die Punkte bis dahin.
 - «Nach dieser Runde» setzt `schlussNach`. Geprüft wird es in `zaehl(runde, von)`, darum ruft jedes Spiel das zu Beginn jeder Runde auf. Den Text «Runde 2 von 5» lesen auch «Spiel beenden» und die Regie.
 - Lädt jemand mitten im Spiel neu, bietet die Startseite «Weiterspielen» an: gleicher Stand, das Spiel beginnt von vorne.
+
+## Proberunde
+
+`proberunde.js` spielt eine Runde des echten Spiels, ohne dass etwas zählt. Die Spiele wissen nichts davon.
+
+1. `probeSichern()` merkt sich Teams, `used`, Joker, Sonderregeln und alles aus `PROBMERK`. Solange `PR.an` gesetzt ist, schreibt `store.set()` weder Spielstand noch gespielte Fragen. Wer mitten in der Probe neu lädt, hat also den Stand von vorher.
+2. `s.f()` läuft mit Laufzeit «kurz», ohne Items, Joker und Sonderregeln. `wo()` hört mit: Meldet das Spiel über `zaehl()` die zweite Runde, wirft es `ABBR`. Zur Sicherheit endet jede Probe nach vier Minuten, Minispiele nach 30 Sekunden Drücken.
+3. `probeRaeumen()` hält alles an, danach stellt die Funktion aus `probeSichern()` den alten Stand her. Dann kommt «Alles klar?».
+
+- `zieh()` merkt sich Probefragen in `PR.gezogen`. Sie sind nicht verbraucht, kommen an diesem Abend aber erst wieder, wenn der Topf leer ist.
+- Minispiele und Arena: Eine Hülle um `mini[k].f` und `ARENA[i].f` spielt die Probe, sobald im Vorspann neben «Los» «Kurz proben» gedrückt wurde. Darum geht es auch in Spielhölle, Arena und Zwischenspiel.
+- Handys bekommen `probe`: `{l, n, g, du}` vor dem Spiel (Knopf, Stimmen, nötige Stimmen, eigener Wunsch), `{an:1}` währenddessen. Zurück kommt `{t:'probe'}`. Der Game Master startet allein, sonst zählt die Mehrheit wie beim Beenden.
+- Einstellungen: `proberunde` (`knopf`, `auto`, `aus`) und `probemini`.
 
 ## Punkte
 

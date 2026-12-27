@@ -131,7 +131,7 @@ const EINGABE=['wahl','zahl','text','leute','regler','sort','wand','kisten','kar
 // Proberunde: vor dem Spiel ein Knopf zum Wünschen, währenddessen das Band «Probe». p = {an} oder {l, n, g, du}
 function malProbe(p,gm,team){let e=$('#pbd');if(!e){e=document.createElement('div');e.id='pbd';e.setAttribute('role','status');$('#m').before(e)}
  e.hidden=!p||!p.an&&!gm&&!team;e.classList.toggle('an',!!p?.an);const wer=p&&!gm&&p.g>1?` ${p.n} von ${p.g}`:'';
- const h=!p?'':p.an?'<b>Probe</b><span>Nichts zählt, einfach ausprobieren</span>':`<span>${p.du?'Dein Wunsch ist da.':'Zuerst üben? Dabei zählt nichts.'}${wer?`<small>Stimmen:${wer}</small>`:''}</span><button data-probe aria-pressed="${!!p.du}">${p.du?'Doch nicht':esc(p.l)}</button>`;
+ const h=!p?'':p.an?'<b>Probe</b><span>Nichts zählt, einfach ausprobieren</span>':`<span>${p.du?'Dein Wunsch ist da.':/^Noch/.test(p.l)?'Noch nicht ganz klar?':'Zuerst üben? Dabei zählt nichts.'}${wer?`<small>Stimmen:${wer}</small>`:''}</span><button data-probe aria-pressed="${!!p.du}">${p.du?'Doch nicht':esc(p.l)}</button>`;
  if(e.dataset.h!==h){e.dataset.h=h;e.innerHTML=h}}
 let bildT='';function mal(n){const vor=Z;Z=n;for(const x of['normal','gaming','heiss'])document.body.classList.toggle('mo-'+x,x===n.m);for(const x of['studio','pixel','schnitt','club'])document.body.classList.toggle('l-'+x,x===n.lk);if(vor?.lk!==n.lk)merk.set('lk',n.lk);const st0=stu();const t=n.ich&&n.teams.find(t=>t.f===n.ich.f);if(gmW&&n.gm&&!n.fern&&vor?.fern){gmW=false;merk.set('gm',false);if(tab==='regie')tab='spiel'}$('#kopf').hidden=!t&&!n.fern;malRegie(n);malBeutel(n);
  malProbe(n.probe,!!n.fern,!!n.ich);
