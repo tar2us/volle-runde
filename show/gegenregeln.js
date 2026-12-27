@@ -54,11 +54,12 @@ function ochsWelt(T,e){const DREHT=20,SCHAUT=52,WEG=12,RUHE=42,GNADE=7,max=Math.
 /* Penalty: Der Erste ist Torwart. Jeder Schuss in seine Ecke ist gehalten, in der letzten Runde zählt jeder Schuss doppelt */
 const torRunden=T=>gegT(GEGM.torwart.runden,T),torZiel=T=>gegT(GEGM.torwart.ziel,T);
 
-/* Hütchenspiel: Der Erste mischt, die anderen suchen die Münze. Er gewinnt, wenn mehr als die Hälfte aller Tipps daneben ist, bei Gleichstand entscheidet die letzte Runde. War es zu leicht, wird die nächste Runde schneller.
+/* Hütchenspiel: Der Erste mischt, die anderen suchen die Münze. Er gewinnt, wenn mehr als die Hälfte aller Tipps daneben ist, bei Gleichstand entscheidet die letzte Runde, die nicht unentschieden war. War es zu leicht, wird die nächste Runde schneller.
    Liefert die Züge einer Runde: Paare von Plätzen, die gleichzeitig tauschen */
 const huetTempo=(r,quote)=>Math.max(.55,(1-.13*r)*(quote===null?1:quote>.5?.84:quote<.3?1.14:1));
 function huetZug(n,alt){let a,b;do{a=Math.random()*n|0;b=Math.random()*n|0}while(a===b||alt&&Math.min(a,b)===Math.min(...alt)&&Math.max(a,b)===Math.max(...alt));return[a,b]}
-const huetSieg=(daneben,tipps,letzteD,letzteT)=>daneben*2===tipps?letzteD*2>letzteT:daneben*2>tipps;
+// runden: pro Runde [daneben, Tipps]
+const huetSieg=runden=>{const s=runden.reduce((a,[d,t])=>a+d*2-t,0);if(s)return s>0;const l=[...runden].reverse().find(([d,t])=>d*2!==t);return!!l&&l[0]*2>l[1]};
 
 /* Bosskampf: Der Erste ist der Boss. Liegt er richtig, prallt alles ab. Liegt er falsch, macht jeder Treffer Schaden. stufen = Schwierigkeit jeder Runde, 1 bis 3 */
 const bossLeben=(T,stufen)=>Math.max(100,Math.round(stufen.reduce((a,b)=>a+b,0)*100*gegT(GEGM.boss.leben,T)/10)*10);

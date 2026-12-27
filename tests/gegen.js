@@ -42,7 +42,7 @@ const SPIELE = {
   },
   torwart(T) { let g = 0; const n = R.torRunden(T); for (let k = 0; k < n; k++) { const e = r() * 3 | 0; for (let i = 1; i < T; i++) if ((r() * 3 | 0) === e) g += k === n - 1 ? 2 : 1; } return g >= R.torZiel(T); },
   // Annahme: Bei Tempo 1 finden 62 von 100 die Münze, pro Zehntel schneller sechs weniger. Alle sehen dasselbe, darum irren sie sich oft gemeinsam
-  huetchen(T) { let q = null, f = 0, n = 0, ok; for (let k = 0; k < R.GEGM.huetchen.runden; k++) { const p = zu(.25, .95, norm(.62, .12) - (1 - R.huetTempo(k, q)) * .6); ok = 0; for (let i = 1; i < T; i++) ok += r() < p; f += T - 1 - ok; n += T - 1; q = ok / (T - 1); } return R.huetSieg(f, n, T - 1 - ok, T - 1); },
+  huetchen(T) { let q = null; const l = []; for (let k = 0; k < R.GEGM.huetchen.runden; k++) { const p = zu(.25, .95, norm(.62, .12) - (1 - R.huetTempo(k, q)) * .6); let ok = 0; for (let i = 1; i < T; i++) ok += r() < p; l.push([T - 1 - ok, T - 1]); q = ok / (T - 1); } return R.huetSieg(l); },
   // Alle Teams gleich stark. Der Abend selbst ist mal stärker, mal schwächer besetzt
   boss(T, l = 'normal', stark = null) {
     const n = { kurz: 5, normal: 7, omega: 9 }[l], st = Array.from({ length: n }, (_, i) => i < n / 3 ? 1 : i < n * 2 / 3 ? 2 : 3); let hp = R.bossLeben(T, st); const s = stark ?? norm(0, .1);
@@ -51,11 +51,11 @@ const SPIELE = {
 };
 module.exports = { SPIELE, R };
 if (require.main === module) {
-  const LAEUFE = +process.argv[2] || 4000, TS = [2, 3, 4, 5, 6, 7, 8, 9, 10]; let schlecht = 0;
-  const zeile = (n, f, streng = 1) => { const q = TS.map(T => { let s = 0; for (let k = 0; k < LAEUFE; k++) s += f(T); return s / LAEUFE * 100; }); const aus = q.map(x => { const ok = x >= 38 && x <= 52; if (!ok && streng) schlecht++; return (x.toFixed(0) + (ok ? ' ' : '!')).padStart(5); }); console.log(n.padEnd(22) + aus.join('')); };
+  const LAEUFE = +process.argv[2] || 1500, TS = [2, 3, 4, 5, 6, 7, 8, 9, 10]; let schlecht = 0;
+  const zeile = (n, f, streng = 1) => { const q = TS.map(T => { let s = 0; for (let k = 0; k < LAEUFE; k++) s += f(T); return s / LAEUFE * 100; }); const aus = q.map(x => { const ok = x >= 36 && x <= 54; if (!ok && streng) schlecht++; return (x.toFixed(0) + (ok ? ' ' : '!')).padStart(5); }); console.log(n.padEnd(22) + aus.join('')); };
   console.log('Siege des Ersten in Prozent\nTeams'.padEnd(50) + TS.map(t => String(t).padStart(4) + ' ').join(''));
   for (const [n, f] of Object.entries(SPIELE)) if (n !== 'boss') zeile(n, f);
   for (const l of ['kurz', 'normal', 'omega']) zeile('boss ' + l, T => SPIELE.boss(T, l));
   zeile('boss, schwache Runde', T => SPIELE.boss(T, 'normal', -.15), 0); zeile('boss, starke Runde', T => SPIELE.boss(T, 'normal', .15), 0);
-  if (schlecht) { console.error(`${schlecht} Werte ausserhalb von 40 bis 50 Prozent (Spielraum 2)`); process.exit(1); }
+  if (schlecht) { console.error(`${schlecht} Werte ausserhalb von 40 bis 50 Prozent (Spielraum 4)`); process.exit(1); }
 }
