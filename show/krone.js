@@ -20,14 +20,15 @@ function tempoLohn(ok,zeit){
 function stoppuhr(){let t0=performance.now(),l=t0;const iv=setInterval(()=>{const j=performance.now();if(offen())t0+=j-l;l=j},50);
  return{get s(){return(performance.now()-t0)*speed/1000},weg(){clearInterval(iv)}}}
 const sekT=z=>z===null?'keine Antwort':z.toFixed(1)+' s';
-// Wie lange eine Nachricht vom Handy hierher braucht, in Sekunden. Wird abgezogen, damit langsames WLAN keine Rakete kostet
-const laufzeit=i=>Math.min(.4,Math.max(0,(H?.verzug?.(i)||0)/1000));
+// Wie lange die Antwort vom Handy hierher unterwegs war, in Sekunden Spielzeit. Wird abgezogen, damit langsames WLAN keine Rakete kostet.
+// Gemessen in verzug.js: m.z ist die Uhr des Handys beim Antippen. Ohne Messung und bei mehreren Handys im Team gilt die Ankunft
+const laufzeit=(id,m)=>typeof Verzug==='undefined'||!m?0:Verzug.netz(id,m.z)*speed/1000;
 // Teams ohne Handy teilen sich eine Maus. Damit nicht zählt, wer sie zuerst erwischt, stoppt ihre Taste die Zeit. Danach müssen sie innert
 // fünf Sekunden antippen, sonst gilt der Klick. Wer hinter anderen ansteht, dessen fünf Sekunden beginnen erst, wenn die dran waren
 function zeitTasten(zeit,u){
  const el=$$('#ein .vote').at(-1),leiste=$('#leiste'),taste=[],klick=[],wahl=[];if(!el)return()=>{};
  el.addEventListener('click',e=>{const b=e.target.closest('[data-o]');if(!b)return;const i=+b.dataset.t,o=+b.dataset.o,j=u.s;
-  if(hDa(i)){if(wahl[i]!==o||H.zahl(i)>1)zeit[i]=Math.max(0,j-laufzeit(i));wahl[i]=o;return}
+  if(hDa(i)){if(wahl[i]!==o||H.zahl(i)>1)zeit[i]=j;wahl[i]=o;return}
   if(wahl[i]===o)return;
   const vor=taste.map((t,k)=>t<taste[i]?klick[k]??0:0),frei=Math.max(taste[i]??0,...vor.filter(Boolean));
   zeit[i]=wahl[i]===undefined&&taste[i]!==undefined&&j-frei<=KNACH?taste[i]:j;klick[i]??=j;wahl[i]=o});
@@ -137,11 +138,11 @@ async function krone(){sichern();schlussNach=false;const T=G.teams.length,ST=N(1
   if(art==='echt'){const e=zieh('echt',1)[0];f={cat:sp('echt').n,q:e.s,o:['Echt','Erfunden'],c:e.t?0:1,fact:e.fact}}
   else if(art==='bild'){const b=await bildFrage();if(b){f=b;bild=b.bild}else art='quiz'}
   if(!f){f=vier(vorab||ziehH(h))}
-  if(H)H.richtig=f.c;Ton.musik(kopf?'spannung':'tempo');tafelR(`${kopf||''}<div class="card klein"><p class="cat">${esc(f.cat)}</p><p class="q ${f.q.length>105?'lang':f.q.length>60?'mittel':''}">${esc(f.q)}</p>${bild?'<canvas class="kbild" width="480" height="480"></canvas>':''}</div>`);await sleep(bild?500:900+f.q.length*26);if(bild)stop=stoerLauf($('.kbild'),bild,[mix(['pixel','kacheln','ringe','streifen'])[0]],s*1000*.8);
-  $('#kp2').insertAdjacentHTML('beforeend',`<div class="kopt ${(m=>m>34?'lang':m>17?'mittel':'')(Math.max(...f.o.map(o=>o.length)))}">${f.o.map((o,j)=>`<div data-j="${j}"><b>${j+1}</b><span>${esc(o)}</span><em></em></div>`).join('')}</div>${mitH()?bereit():''}`);
+  if(H)H.richtig=f.c;Ton.musik(kopf?'spannung':'tempo');tafelR(`${kopf||''}<div class="card klein"><p class="cat">${esc(f.cat)}</p><p class="q ${f.q.length>105?'gr3':f.q.length>60?'gr2':''}">${esc(f.q)}</p>${bild?'<canvas class="kbild" width="480" height="480"></canvas>':''}</div>`);await sleep(bild?500:900+f.q.length*26);if(bild)stop=stoerLauf($('.kbild'),bild,[mix(['pixel','kacheln','ringe','streifen'])[0]],s*1000*.8);
+  $('#kp2').insertAdjacentHTML('beforeend',`<div class="kopt ${(m=>m>34?'gr3':m>17?'gr2':'')(Math.max(...f.o.map(o=>o.length)))}">${f.o.map((o,j)=>`<div data-j="${j}"><b>${j+1}</b><span>${esc(o)}</span><em></em></div>`).join('')}</div>${mitH()?bereit():''}`);
   kpPasst();S.auf();const w=G.teams.map(()=>null),zeit=G.teams.map(()=>null),su=stoppuhr();let los=null;
   // Es zählt der Moment, in dem das Team einloggt. Mit mehreren Handys also, wenn es sich geeinigt hat
-  try{if(mitH()){const k='kr'+nr();await handyRunde({sek:s,richtig:f.c,feld:i=>({art:'abcd',k,q:f.q,l:f.o,v:w[i]??-1}),an(i,m,fertig){if(fertig||m.t!=='abcd'||!f.o[m.v])return false;w[i]=m.v;zeit[i]=Math.max(0,su.s-laufzeit(i));return true}})}
+  try{if(mitH()){const k='kr'+nr();await handyRunde({sek:s,richtig:f.c,feld:i=>({art:'abcd',k,q:f.q,l:f.o,v:w[i]??-1}),an(i,m,fertig,_,id){if(fertig||m.t!=='abcd'||!f.o[m.v])return false;w[i]=m.v;zeit[i]=Math.max(0,su.s-laufzeit(id,m));return true}})}
   else{const lauf=alleWaehlen(f.o.map((_,j)=>String(j+1)),undefined,{sek:s});if(felder&&!kopf)los=zeitTasten(zeit,su);(await lauf).forEach((j,i)=>w[i]=j)}}
   finally{los?.();su.weg()}w.forEach((j,i)=>{if(j===null)zeit[i]=null});
   stop?.(true);Ton.musik(null);$('.bereit')?.remove();const O=$$('.kopt>div');w.forEach((j,i)=>j!==null&&$('em',O[j]).insertAdjacentHTML('beforeend',`<span class="pop" ${st(i)}>${av(i)}</span>`));S.jetons();await sleep(700);S.wirbel(kopf?2.7:1.4);await sleep(kopf?3000:1650);
@@ -202,7 +203,7 @@ async function krone(){sichern();schlussNach=false;const T=G.teams.length,ST=N(1
  try{spielM=modus==='heiss'?'normal':inhalt();imFinale=true;
   szene(`<h2>${tx('Kampf um die Krone','Kampf um die Krone','Der letzte Boss: die Treppe')}</h2><ul class="klist"><li>Eure Punkte geben euch <b>Vorsprung</b>.</li><li>Ihr seht zuerst nur das Thema und wählt <b>eine, zwei oder drei Stufen</b>. Falsch kostet null, eine oder drei.</li>${felder?`<li>${sy('rakete')} <b>Am schnellsten richtig:</b> zwei extra hoch. ${sy('banane')} <b>${T>2?'Zuletzt':'Zuletzt und falsch'} oder keine Antwort:</b> zwei runter.</li><li>Beides liegt auch auf der Treppe. Eins löst das nächste aus: <b>Kombo!</b></li>`:''}<li>Oben wählt ihr eine Kategorie für die schwere <b>Kronenfrage</b>. Richtig gewinnt den Abend.</li>${hl>1?'<li>Und hinten gibt es <b>Rückenwind</b>.</li>':''}</ul>`);
   // Alle starten unten und steigen ihren Vorsprung hoch
-  const ziel=[...pos];pos.fill(KTIEF);wo2();S.fanfare();await sleep(1500);for(const i of ziel.map((_,i)=>i).sort((a,b)=>ziel[a]-ziel[b]))if(ziel[i]>KTIEF){await gehe(i,ziel[i]-KTIEF);await sleep(150)}ziel.forEach((k,i)=>netz[i]=Math.max(0,k-KNETZ));await weiter('Los gehts',opt('auto')?opt('auto')+4:0);gestartet=true;
+  const ziel=[...pos];pos.fill(KTIEF);wo2();S.fanfare();await sleep(1500);for(const i of ziel.map((_,i)=>i).sort((a,b)=>ziel[a]-ziel[b]))if(ziel[i]>KTIEF){await gehe(i,ziel[i]-KTIEF);await sleep(150)}kpPasst();ziel.forEach((k,i)=>netz[i]=Math.max(0,k-KNETZ));await weiter('Los gehts',opt('auto')?opt('auto')+4:0);gestartet=true;
   for(r=1;sieger===null;r++){const letzte=r>=MAX,mu=letzte?2:1,hinten=Math.max(...pos)-Math.min(...pos)>=3&&hl>1?pos.map((k,i)=>k===Math.min(...pos)?i:-1).filter(i=>i>=0):[],art=letzte?'quiz':r%3===0?'bild':r%4===2?'echt':'quiz',h=r<3?2:3,vorab=art==='quiz'?ziehH(h):null,thema=vorab&&`Thema ${vorab.cat}, ${['','leicht','mittel','schwer'][vorab.h]||'mittel'}`,e=G.teams.map(()=>1);wo(`Finale, Runde ${r} von höchstens ${MAX}`);if(r>1)nachschub();
    if(art==='bild'){szene('','nacht');if(await duell(mu)){if(await rundeAus(letzte))continue;break}}
    szene(`<p class="cat">${letzte?'Letzte Runde, alles zählt doppelt!':'Runde '+r}</p><h2>Wie viel riskiert ihr?</h2><div class="risk"><div><b>${mu}</b>${mu>1?'Stufen':'Stufe'}<small>falsch: stehen bleiben</small></div><div><b>${2*mu}</b>Stufen<small>falsch: ${mu} zurück</small></div><div><b>${3*mu}</b>Stufen<small>falsch: ${3*mu} zurück</small></div></div><p class="fact">${{bild:'Gleich kommt ein gestörtes Bild.',echt:'Gleich heisst es: echt oder erfunden?',quiz:`<b>${esc(thema)}.</b> Wie gut kennt ihr euch da aus?`}[art]}${hinten.length?` <b>Rückenwind für ${namen(hinten)}:</b> eine Stufe extra.`:''}</p>${mitH()?bereit():''}`,['nacht','beere','petrol'][r%3]);Ton.musik('denk');

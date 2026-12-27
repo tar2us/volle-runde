@@ -193,7 +193,7 @@ addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;con
  if(d.idee!==undefined){const z=$('#z');z.value=d.idee;z.dispatchEvent(new Event('input',{bubbles:true}));vib(15);return}
  const tip=d.tipp??(g.viele&&!g.best?d.abcd??d.li??d.ku??d.o:undefined);if(tip!==undefined){if(d.tipp===undefined)gleich(b,'mein');send({t:'tipp',k,v:+tip});vib(20);return}
  if(d.ei!==undefined&&g.viele){send({t:'tipp',k,e:+d.ei});vib(12);return}
- if(d.abcd!==undefined){if(g.v<0){send({t:'abcd',k,v:+d.abcd});m.querySelectorAll('[data-abcd]').forEach(x=>{x.disabled=true;x.classList.toggle('ge',x===b)});if(stu())$('i',b).innerHTML=$('#bild').innerHTML;vib(30)}return}
+ if(d.abcd!==undefined){if(g.v<0){send({t:'abcd',k,v:+d.abcd,z:performance.now()});m.querySelectorAll('[data-abcd]').forEach(x=>{x.disabled=true;x.classList.toggle('ge',x===b)});if(stu())$('i',b).innerHTML=$('#bild').innerHTML;vib(30)}return}
  if(d.li!==undefined){gleich(b);send({t:'liste',k,v:+d.li});vib(30);return}
  if(d.ei!==undefined){lok.e=+d.ei;if(g.v>=0)send({t:'wette',k,v:g.v,e:lok.e});FRISCH.wette(g);return}
  if(d.ku!==undefined){gleich(b);send({t:'wette',k,v:+d.ku,e:lok.e??g.e});vib(30);return}
