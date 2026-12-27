@@ -57,3 +57,6 @@
 .bsk-f.sieg s{z-index:3}.bsk-f.sieg svg{animation:bl-sieg .6s .5s 3 both}@keyframes bl-sieg{45%{transform:translateY(-26%) rotate(8deg) scale(.95,1.08)}85%{transform:scale(1.1,.88)}}.bsk-f.sieg small{background:var(--gelb);color:var(--ink)}
 .bsk-f.bumm s{animation:bl-bumm .8s both}.bsk-f.bumm s{opacity:.85}@keyframes bl-bumm{0%{transform:translateY(40%) scale(.3)}40%{transform:translateY(-90%) rotate(220deg)}100%{transform:rotate(360deg)}}
 @media(max-width:760px){.gg{grid-template-columns:1fr}.gg-s{grid-template-rows:auto auto auto}.gg-s p{min-height:0}.boss.duell{grid-template-columns:auto auto}.bo-info{grid-column:1/-1}}
+/* Steht eine Frage da, macht der Kopf Platz: So muss die Szene kaum verkleinert werden */
+.frage #stage:has(>.boss.duell){gap:calc(var(--u)*1.1)}.frage .boss.duell .bofig{width:calc(var(--u)*15)}.frage .boss.duell>svg{width:calc(var(--u)*10)!important}.frage .boss.duell .bo-schild{width:calc(var(--u)*14)}.frage .boss.duell .bo-wurf{left:calc(var(--u)*5.5);top:calc(var(--u)*5)}.frage .boss.duell .bo-zahl{left:calc(var(--u)*7.5);top:calc(var(--u)*10)}.frage .bo-info .hp{margin-block:.35em}
+.frage #stage>.boss.duell~.card:not(.klein,.reveal){padding-block:calc(var(--u)*1.6)}.frage #stage>.boss.duell~.card:not(.klein,.reveal)>.q{font-size:calc(var(--u)*3.9)}.frage #stage>.boss.duell~.pts{font-size:calc(var(--u)*2.8);margin:0}
