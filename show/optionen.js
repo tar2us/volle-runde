@@ -49,6 +49,7 @@ const setupSpiele=()=>{const L=G[mk()],Z=zeiten(),ei=opt('mix')==='eigen';return
  <p class="prog"><b>${L.length} ${L.length===1?'Spiel':'Spiele'}:</b> ${L.map(id=>sp(id).k||sp(id).n).join(', ')||'Noch keines ausgewählt'}</p>
  ${klappT('prog',ei?'Tippt an, was ihr spielen wollt':'Einzelne Spiele ändern',spielChips(false)+'<p class="sm"><b>Einzelne Minispiele</b></p>'+spielChips(true),ei)}
  ${modus==='normal'?klappT('fragen','Fragen: '+fragenStand(opt),OPTS.find(g=>g.g==='Fragen').l.map(optZeile).join('')):''}
+ ${klappT('musik','Eigene Musik für den Ohrwurm: '+eigenStand(),eigenKarte())}
  ${klappT('eigen','Eigene Fragen über euch dazunehmen',`<textarea id="ins" rows="3" placeholder="Wer hat in Lissabon den Zug verpasst? = Mia">${esc(G.insider)}</textarea><p class="sm">Eine pro Zeile, Antwort nach dem Gleichheitszeichen.</p>`)}</section>`};
 // Schwierigkeit und Themen der Fragen stehen bei den Spielen, alles andere hier
 const setupRegeln=()=>`<section class="card breit"><h2>Wie wild soll es werden?</h2><div class="mixe drei">${Object.entries(STILE).map(([k,m])=>`<button data-ok="stil" data-ov='"${k}"' aria-pressed="${stilJetzt()===k}"><i>${m.i}</i><b>${m.n}</b><small>${m.t}</small></button>`).join('')}</div>
@@ -73,4 +74,6 @@ let tasteOff=null;function einrichten(){const v=store.get('setup',null),l=v?.lae
   $('#los').onclick=()=>{if(store.get('einf',0)){fertigE();return neueShow()}ueber('<h2>Spielt jemand zum ersten Mal?</h2><p style="margin-top:.6em">'+held().n+' zeigt euch in ein paar Minuten alles Wichtige. Ihr probiert es gleich selbst aus, und nichts davon zählt.</p><div class="row"><button class="b p" data-a="einf">'+sy('doktorhut')+' Ja, zeig es uns</button><button class="b" data-a="los">Nein, direkt loslegen</button></div>',a=>{zu();store.set('einf',1);fertigE();a==='einf'?einfuehrung():neueShow()})};
   $('#stage').onclick=e=>{const b=e.target.closest('button');if(!b||G.phase!=='start'||!$('.setup'))return;const d=b.dataset;if(d.probe!==undefined){S.klick();aus();probeAuf();return}if(d.look){Ton.init();S.klick();lookUm(d.look);return}if(d.ok){S.klick();setze(d.ok,JSON.parse(d.ov));return}
    if(d.k!==undefined){b.classList.add('wait');b.textContent='?';aus();const o=tasteOff=onKey((e,inp)=>{if(inp)return;const k=e.key.toUpperCase();if(k.length===1&&k!==' '&&!G.teams.some((t,i)=>t.k===k&&t.kf&&i!=d.k)){Object.assign(G.teams[d.k],{k,kf:1});tasten();S.buzz(G.teams[d.k].f)}else S.mies();e.preventDefault();o();tasteOff=null;setupMerk();mal()})}}};
- const aus=()=>{tasteOff?.();tasteOff=null};setupMal=mal;neuMalen=mal;mal()}
+ const aus=()=>{tasteOff?.();tasteOff=null};setupMal=mal;neuMalen=mal;mal();
+ // Die Liste der eigenen Songs kommt etwas später nach
+ eigenNeu()}

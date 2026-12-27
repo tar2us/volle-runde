@@ -37,7 +37,92 @@ const punkteJetzt = () => G.teams.map(t => t.p);
 // Schneller Vorlauf, bis f() stimmt
 const schnell = async (f, s = 20) => { speed = 12; const v = await bis(f, s); speed = 1; return v; };
 
+// Stellt dem Ohrwurm eigene Songs hin, ohne dass Dateien nötig sind: ein Ton nach einer Pause, als WAV gerechnet
+function wav(sek, still = 0, laut = .5, hz = 440) {
+  const r = 22050, n = sek * r | 0, d = new DataView(new ArrayBuffer(44 + n * 2)), t = (o, x) => [...x].forEach((c, i) => d.setUint8(o + i, c.charCodeAt()));
+  t(0, 'RIFF'); d.setUint32(4, 36 + n * 2, true); t(8, 'WAVEfmt '); d.setUint32(16, 16, true); d.setUint16(20, 1, true); d.setUint16(22, 1, true); d.setUint32(24, r, true); d.setUint32(28, r * 2, true); d.setUint16(32, 2, true); d.setUint16(34, 16, true); t(36, 'data'); d.setUint32(40, n * 2, true);
+  for (let i = still * r | 0; i < n; i++) d.setInt16(44 + i * 2, Math.sin(i * 2 * Math.PI * hz / r) * laut * 32767, true);
+  return d.buffer;
+}
+async function mitSongs(dateien, f) {
+  const alt = window.fetch;
+  window.fetch = async (u, o) => {
+    if (u === '/musik') return new Response(JSON.stringify({ pfad: '/x/Musik', da: true, anders: [], ordner: 0, songs: Object.entries(dateien).map(([d, b]) => ({ d, g: b.byteLength })) }));
+    if (!String(u).startsWith('/musik/')) return alt(u, o);
+    const b = dateien[decodeURIComponent(u.slice(7))]; return b ? new Response(b.slice(0)) : new Response('', { status: 404 });
+  };
+  store.set('musikwar', []); store.set('musikkaputt', {}); EIGEN.kaputt = {};
+  try { await f(); } finally { window.fetch = alt; abbruch(); await eigenListe(); }
+}
+// Lautester Pegel am Ausgang des Spiels in den nächsten Millisekunden
+const pegel = async t => { let m = 0; const e = performance.now() + t; while (performance.now() < e) { m = Math.max(m, Ton.pegel); await ms(20); } return m; };
+
 const REGELN = {
+  async eigene_musik() {
+    const an = Ton.s; Ton.init(); Ton.setS(true); await ms(300);
+    await mitSongs({ '01 - Testband - Erster Ton.wav': wav(30, 4, .05), 'Testband - Zweiter Ton.wav': wav(9, 0, .9, 330), 'Testband_-_Dritter.wav': wav(3, .5) }, async () => {
+      // Stille weg, gleiche Lautstärke
+      await eigenListe();
+      const l = await Promise.all(EIGEN.songs.map(eigenLade)), a = l.find(x => x.ti === 'Erster Ton'), b = l.find(x => x.ti === 'Zweiter Ton');
+      soll('gelesen', l.map(x => x?.ti).sort(), ['Dritter', 'Erster Ton', 'Zweiter Ton']);
+      stimmt(`Stille am Anfang ist noch da: ${a.stueck.getChannelData(0).findIndex(x => Math.abs(x) > .02) / a.stueck.sampleRate} s`, a.stueck.getChannelData(0).findIndex(x => Math.abs(x) > .02) < a.stueck.sampleRate * .1);
+      soll('Ausschnitt in Sekunden', Math.round(a.stueck.duration), 20);
+      stimmt('Leiser und lauter Song klingen verschieden laut', Math.abs(a.laut * .05 / (b.laut * .9) - 1) < .1);
+      neueShow(3, { lied: 'eigen' });
+      const p = [await handy(0), await handy(1)];
+      await start('ohr');
+      await p[0].art('buzz');
+      const titel = EIGEN.songs.map(s => s.ti), verraten = () => titel.some(t => $('#stage').textContent.includes(t) || JSON.stringify(p.map(h => h.z)).includes(t));
+      stimmt('Der Titel steht schon da', !verraten());
+      stimmt('Es ist nichts zu hören', await pegel(500) > .03);
+      // Offenes Fenster: still, danach wieder von vorne
+      ueber('<p>Pause</p><button data-a="zu">x</button>'); await ms(500);
+      stimmt('Bei offenem Fenster läuft die Musik weiter', await pegel(400) < .02);
+      zu(); await ms(150); stimmt('Nach der Pause kommt die Musik nicht zurück', await pegel(500) > .03);
+      p[0].s({ t: 'b' }); await p[0].art('laut'); await ms(400);
+      stimmt('Beim Antworten läuft die Musik weiter', await pegel(300) < .05);
+      p[0].s({ t: 'laut', v: 'gesagt' });
+      const f = await bis(() => p[0].z.feld.s === 2 && p[0].z.feld);
+      stimmt(`Die Lösung auf dem Handy ist «${f?.a}»`, titel.includes(f?.a));
+      stimmt('Die Lösung ist auf einem anderen Handy', !titel.some(t => JSON.stringify(p[1].z).includes(t)));
+      p[0].s({ t: 'laut', v: 'ja' }); await bis(() => $('#stage .reveal'));
+      soll('Punkte nach der ersten Stufe', punkteJetzt(), [300, 0, 0]);
+      await ms(1200); stimmt('Bei der Auflösung ist nichts zu hören', await pegel(500) > .03);
+      abbruch(); await ms(600);
+      stimmt('Nach dem Abbruch läuft der Song weiter', (Ton.musik(null), await ms(500), await pegel(300)) < .02);
+    });
+    Ton.setS(an);
+  },
+  async eigene_musik_kaputt() {
+    Ton.init();
+    await mitSongs({ 'A - Kaputt.mp3': new Uint8Array(5000).fill(7).buffer, 'B - Still.wav': wav(5, 5), 'C - Gut.wav': wav(6) }, async () => {
+      neueShow(2, { lied: 'eigen' });
+      const da = await ohrWahl(3);
+      soll('eigene Songs in der Auswahl', da.filter(x => !Array.isArray(x)).length, 3);
+      const l = []; for (const s of da) l.push(await eigenLade(s));
+      soll('spielbar', l.filter(Boolean).map(x => x.ti), ['Gut']);
+      soll('als unlesbar gemerkt', Object.keys(EIGEN.kaputt).sort(), ['A - Kaputt.mp3', 'B - Still.wav']);
+      soll('nächstes Mal nur noch der gute, Rest nachgespielt', (await ohrWahl(5)).map(x => Array.isArray(x) ? 'nach' : x.ti).sort(), ['Gut', 'nach', 'nach']);
+      // Eine Datei verschwindet mitten im Spiel: Es kommt ein anderes Lied
+      const e = await ohrLied({ d: 'weg.mp3', g: 5, ti: 'Weg', ko: '' }, eigenLade, []);
+      stimmt('Kein Ersatz für eine verschwundene Datei', e.ti && e.ti !== 'Weg');
+    });
+  },
+  async ohrwurm_auswahl() {
+    for (const [mo, n] of [['normal', LIEDER.length], ['heiss', DATEN18.lieder.length]]) {
+      neueShow(3, { lied: 'nach' }, 'omega'); spielM = mo; used = {};
+      // Fünf lange Abende hintereinander: kein Lied doppelt, höchstens ein Weihnachtslied pro Spiel
+      const alle = [];
+      for (let i = 0; i < 5; i++) { const l = await ohrWahl(7); soll(`${mo}: Runden`, l.length, 7); stimmt(`${mo}: mehr als ein Weihnachtslied`, l.filter(x => WEIHLIED.test(x[0])).length < 2); alle.push(...l.map(x => x[0])); }
+      soll(`${mo}: verschiedene Lieder in fünf Abenden (von ${n})`, new Set(alle).size, 35);
+    }
+    spielM = null;
+    await mitSongs(Object.fromEntries([...Array(9)].map((_, i) => [`X - Lied ${i}.wav`, wav(1)])), async () => {
+      neueShow(3, { lied: 'mix' }); const l = await ohrWahl(7); soll('gemischt: eigene', l.filter(x => !Array.isArray(x)).length, 4);
+      const l2 = await ohrWahl(7), d = l => l.filter(x => !Array.isArray(x)).map(x => x.d); soll('im zweiten Spiel neue', d(l2).filter(x => !d(l).includes(x)).length, 4);
+      G.opt.lied = 'nach'; soll('nur nachgespielt', (await ohrWahl(5)).every(Array.isArray), true);
+    });
+  },
   async buzzer_falsch() {
     neueShow(3);
     const p = [await handy(0), await handy(1), await handy(2)];

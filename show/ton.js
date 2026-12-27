@@ -3,6 +3,7 @@ const Ton=(()=>{
  let ac,master,mus,sfx,hall,duckG,musOn=true,sndOn=true,loop=null,style='lounge',step=0,next=0,rate=1,MV=.2;const hooks=[];
  // bus: Ausgang der laufenden Musik. wunsch: was gerade laufen soll, auch wenn der Ton noch blockiert oder aus ist
  let bus=null,wunsch=null,bauAlt=null;
+ let platteG=null;// Ausgang für eigene Songs, ohne Hall
  // mess: hört am Ausgang mit. versuche: wie oft der Ton neu gestartet wurde, ohne dass er lief
  let mess=null,versuche=0,tonFehler='',vorbei=false;const messB=new Float32Array(2048);
  const pegel=()=>{if(!mess||ac.state!=='running')return 0;mess.getFloatTimeDomainData(messB);let m=0;for(const x of messB){if(x!==x)return NaN;const a=Math.abs(x);if(a>m)m=a}return m};
@@ -21,6 +22,7 @@ const Ton=(()=>{
   master=ac.createDynamicsCompressor();master.threshold.value=-14;master.ratio.value=5;master.attack.value=.004;master.release.value=.18;mess=ac.createAnalyser();mess.fftSize=2048;master.connect(mess);mess.connect(ac.destination);
   // Hall: ein kurzer, künstlicher Studioraum
   const len=ac.sampleRate*1.5|0,b=ac.createBuffer(2,len,ac.sampleRate);for(let c=0;c<2;c++){const x=b.getChannelData(c);for(let i=0;i<len;i++)x[i]=(Math.random()*2-1)*(1-i/len)**3.2}const cv=ac.createConvolver();cv.buffer=b;hall=ac.createGain();hall.gain.value=.2;hall.connect(cv);cv.connect(master);
+  platteG=ac.createGain();platteG.gain.value=sndOn?1:0;platteG.connect(master);
   sfxNeu();duckG=ac.createGain();duckG.connect(master);const mh=ac.createGain();mh.gain.value=.45;duckG.connect(mh);mh.connect(hall);mus=ac.createGain();mus.gain.value=musOn?MV:0;mus.connect(duckG);
   // Unhörbar leiser, tiefer Ton: Fernseher und Bluetooth-Boxen schlafen sonst in Pausen ein und verschlucken den nächsten Anfang
   const wach=ac.createOscillator(),wg=ac.createGain();wach.frequency.value=25;wg.gain.value=.0004;wach.connect(wg);wg.connect(ac.destination);wach.start();
@@ -185,12 +187,28 @@ const Ton=(()=>{
  // Melodie: "E5:1 D5:.5 -:1", gibt Dauer zurück
  // Sexofon: Sägezahn durch Filter, von unten angeschliffen, mit Vibrato
  function sax(f,t,l){f/=2;const d=l*.98+.14,o=tone(f,t,d,{type:'sawtooth',v:.3,cut:1500,a:.05}),p=tone(f*1.003,t,d,{type:'square',v:.1,cut:1100,a:.06});if(!o)return[];const s=ac.currentTime+t;for(const x of[o,p]){x.o.frequency.setValueAtTime(f*.94,s);x.o.frequency.linearRampToValueAtTime(f,s+Math.min(.09,d/3));if(l>.4){const w=ac.createOscillator(),g=ac.createGain();w.frequency.value=5.4;g.gain.setValueAtTime(0,s);g.gain.linearRampToValueAtTime(f*.013,s+l*.7);w.connect(g);g.connect(x.o.frequency);w.start(s);w.stop(s+d)}}noise(t,Math.min(.1,d),{f:2400,v:.03});return[o,p]}
- let lead=[];function melodie(str,bpm=120,n=1e9,onNote){stopp();/* Unter einer Melodie zum Erraten läuft nie Hintergrundmusik */if(wunsch)musik(null);if(!ac)return 0;let t=.08,b=60/bpm*(hot?1.2:1);str.trim().split(/\s+/).slice(0,n).forEach((x,i)=>{const[a,d]=x.split(':'),l=(+d||1)*b;if(a!=='-'){const f=F(a);for(const o of hot?sax(f,t,l):chipM?[tone(f,t,Math.max(.06,l*.86),{type:'square',v:.2,cut:6000}),tone(f/2,t,Math.max(.06,l*.6),{type:'square',v:.08,cut:2500})]:[tone(f,t,l*.98+.16,{type:'triangle',v:.4}),tone(f*2,t,l*.5+.08,{type:'sine',v:.1}),tone(f*1.003,t,l*.7+.1,{type:'sawtooth',v:.07,cut:2600,cut2:600}),tone(f/2,t,l*.9,{type:'square',v:.05,cut:900})])o&&lead.push(o)}if(onNote)lead.push({t:setTimeout(()=>onNote(i),t*1000)});t+=l});return t}
+ // Klangfarben für nachgespielte Melodien im normalen Modus, je Stück gewählt in KLANG (lieder2.js). Höchstens vier Stimmen pro Note, denn sie entstehen live
+ const FARBE={
+  klavier:(f,t,l)=>[tone(f,t,l*.98+.16,{type:'triangle',v:.4}),tone(f*2,t,l*.5+.08,{type:'sine',v:.1}),tone(f*1.003,t,l*.7+.1,{type:'sawtooth',v:.07,cut:2600,cut2:600}),tone(f/2,t,l*.9,{type:'square',v:.05,cut:900})],
+  gitarre:(f,t,l)=>[tone(f,t,l*.95+.12,{type:'sawtooth',v:.2,cut:2600,cut2:1100,q:1.2}),tone(f*1.004,t,l*.95+.12,{type:'square',v:.12,cut:1900,cut2:800}),tone(f/2,t,l*.9+.1,{type:'sawtooth',v:.16,cut:1200})],
+  bass:(f,t,l)=>[tone(f/2,t,l*.8+.14,{type:'sawtooth',v:.34,cut:1300,cut2:420,q:3}),tone(f/2,t,l*.8+.1,{type:'triangle',v:.3}),tone(f,t,l*.5+.08,{type:'triangle',v:.2})],
+  synth:(f,t,l)=>[tone(f,t,l*.9+.1,{type:'sawtooth',v:.17,cut:4200,cut2:1500,pan:-.2}),tone(f*1.006,t,l*.9+.1,{type:'sawtooth',v:.17,cut:4200,cut2:1500,pan:.2}),tone(f/2,t,l*.8,{type:'square',v:.08,cut:1200})],
+  blech:(f,t,l)=>[tone(f,t,l*.95+.14,{type:'sawtooth',v:.2,a:.03,cut:1500,cut2:2600,vib:l>.6?.004:0}),tone(f*1.004,t,l*.95+.14,{type:'sawtooth',v:.14,a:.035,cut:1300,cut2:2300}),tone(f/2,t,l*.95+.1,{type:'sawtooth',v:.16,a:.03,cut:1100})],
+  glocke:(f,t,l)=>[tone(f,t,l+.7,{type:'sine',v:.38,a:.004}),tone(f*2,t,l*.6+.4,{type:'sine',v:.14,a:.004}),tone(f*4.02,t,.22,{type:'sine',v:.07,a:.002})],
+  floete:(f,t,l)=>[tone(f,t,l*.98+.12,{type:'triangle',v:.42,a:.04,vib:l>.6?.005:0}),tone(f*2,t,l*.9+.08,{type:'sine',v:.08,a:.05})]};
+ let lead=[];function melodie(str,bpm=120,n=1e9,onNote,klang){stopp();/* Unter einer Melodie zum Erraten läuft nie Hintergrundmusik */if(wunsch)musik(null);if(!ac)return 0;let t=.08,b=60/bpm*(hot?1.2:1);str.trim().split(/\s+/).slice(0,n).forEach((x,i)=>{const[a,d]=x.split(':'),l=(+d||1)*b;if(a!=='-'){const f=F(a);for(const o of hot?sax(f,t,l):chipM?[tone(f,t,Math.max(.06,l*.86),{type:'square',v:.2,cut:6000}),tone(f/2,t,Math.max(.06,l*.6),{type:'square',v:.08,cut:2500})]:(FARBE[klang]||FARBE.klavier)(f,t,l))o&&lead.push(o)}if(onNote)lead.push({t:setTimeout(()=>onNote(i),t*1000)});t+=l});return t}
+ // Eigene Songs: spielt den Ausschnitt ab dem Anfang, dauer in Sekunden. wellen: Lautstärke pro Messfenster von takt Sekunden, damit die Balken mittanzen
+ function platte(buf,dauer,laut=1,wellen=[],takt=.05,onTakt){stopp();if(wunsch)musik(null);if(!ac)return 0;
+  const s=ac.currentTime+.08,o=ac.createBufferSource(),g=ac.createGain(),aus=Math.min(dauer>=5?.6:.08,dauer/3);o.buffer=buf;
+  g.gain.setValueAtTime(.0001,s);g.gain.linearRampToValueAtTime(laut,s+.02);g.gain.setValueAtTime(laut,s+dauer-aus);g.gain.linearRampToValueAtTime(.0001,s+dauer);
+  o.connect(g);g.connect(platteG);o.onended=()=>g.disconnect();o.start(s,0,dauer);lead.push({o,g});
+  if(onTakt)for(let t=0;t<dauer;t+=.12)lead.push({t:setTimeout(()=>onTakt(wellen[t/takt|0]??.5),(t+.08)*1000)});
+  return dauer+.08}
  function stopp(){for(const x of lead){if(x.t)clearTimeout(x.t);else try{const t=ac.currentTime,g=x.g.gain,v=g.value;g.cancelScheduledValues(0);g.setValueAtTime(v,t);g.setTargetAtTime(0,t,.012);x.o.stop(t+.09)}catch(e){}}lead=[]}
  // Für immer still: Die Show ist in einem anderen Fenster offen. Sonst spielt dieses hier seine Musik weiter, und drüben lässt sie sich nicht ausschalten
  function schluss(){vorbei=true;musik(null);stopp();if(loop){clearInterval(loop.iv);loop=null}const alt=ac;ac=sfx=mus=null;try{alt?.close().catch(()=>{})}catch(e){}}
- return{init,schluss,S:new Proxy(S,{get:(o,k)=>(...a)=>{for(const h of hooks)h(k,a);if(ac&&sndOn&&o[k]&&(ac.state==='running'||durfte()))o[k](...a)}}),hook:f=>hooks.push(f),musik,melodie,stopp,ruhe,leise,F,
-  setM(v){musOn=v;if(!ac)return;mus.gain.setTargetAtTime(v?MV:0,ac.currentTime,.03);if(v){if(wunsch&&!loop)spiel()}else aus();melde()},setS(v){sndOn=v;if(sfx)sfx.gain.setTargetAtTime(v?.8:0,ac.currentTime,.02);melde()},
+ return{init,schluss,S:new Proxy(S,{get:(o,k)=>(...a)=>{for(const h of hooks)h(k,a);if(ac&&sndOn&&o[k]&&(ac.state==='running'||durfte()))o[k](...a)}}),hook:f=>hooks.push(f),musik,melodie,platte,stopp,ruhe,leise,F,
+  setM(v){musOn=v;if(!ac)return;mus.gain.setTargetAtTime(v?MV:0,ac.currentTime,.03);if(v){if(wunsch&&!loop)spiel()}else aus();melde()},setS(v){sndOn=v;if(platteG)platteG.gain.setTargetAtTime(v?1:0,ac.currentTime,.02);if(sfx)sfx.gain.setTargetAtTime(v?.8:0,ac.currentTime,.02);melde()},
   // Lautstärke der Musik im Vergleich zu den Klängen
   setLaut(v){MV=v;if(mus&&musOn)mus.gain.setTargetAtTime(v,ac.currentTime,.05)},
   setModus(v){hot=v==='heiss';chipM=v==='gaming';if(loop&&wunsch&&style!==name(wunsch[0]))spiel()},
