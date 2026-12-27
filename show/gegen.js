@@ -36,6 +36,7 @@ const gegBoden=(x,b)=>{const A=arf();x.fillStyle=A.ink;x.fillRect(0,b,AW,AH-b);x
 // Nach dem Schluss malt die Szene kurz weiter, damit nichts einfriert
 const gegAus=(s,ms)=>{let n=0;return P((res,off)=>{let raf,l=performance.now(),a=0;const f=t=>{a+=Math.min(100,t-l)*speed;l=t;while(a>=16){a-=16;n+=16;s(n)}if(n>=ms)return res();raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f);off(()=>cancelAnimationFrame(raf))})};
 
+// alt bei den Tasten: So viele Sekunden Spielzeit ist der Druck schon alt, wenn er hier ankommt (Bildschirm und WLAN sind langsam)
 /* Riesenjeton */
 async function gegRiese(){const e=await gegenAuf('Ihr schwebt über dem Feld. Ein Druck, und ihr kracht herunter. Holt euch alle Herzen!','Ihr lauft von allein, ein Druck kehrt um. Fangt der Riese an zu zittern: weg da! Eure Herzen gehören euch gemeinsam.');
  const x=arenaAuf('Riesenjeton','aussen'),FI=await arenaLaden(34),T=G.teams.length,w=rieseWelt(T,e,AW),b=AH-24,gr=T>6?9.5:12,Q=gegTeile(),Z=G.teams.map(()=>({s:0})),voll=w.leben;let ruck=0;
@@ -46,7 +47,7 @@ async function gegRiese(){const e=await gegenAuf('Ihr schwebt über dem Feld. Ei
   const zi=r.ph==='zielt'?Math.sin(w.t*1.9)*2.4:0,q=r.ph==='liegt'?Math.max(0,1-r.n/9)*.3:r.ph==='faellt'?-.14:0;gegFig(x,FI,e,r.ph==='liegt'?'yes':'ok',r.x+zi,y,r.r,r.ph==='schwebt'?r.d*.1:0,1+q,1-q);schrift(x,taste(e),r.x,y-r.r-12,18,tf(e));Q.mal(x);x.restore();
   gegUhr(x,1-w.t/w.max,`Noch ${w.leben} von ${voll} Herzen`,w.leben<voll*.3?arf().hell:'#fff')};
  alle(i=>pv(i,i===e?'Riese':''));wo('Riesenjeton');await los321(x,mal);Ton.musik('tempo');
- await schleife(16,()=>{const f=w.schritt();Q.rechne();ruck*=.86;for(const n of w.neu){if(n==='rums'){ruck=5;S.treffer();S.falle();Q.wirf(16,w.r.x-w.r.r,b,['#fff',arf().tisch[1]],2.6);Q.wirf(16,w.r.x+w.r.r,b,['#fff',arf().tisch[1]],2.6)}else{S.aus(n);Q.wirf(12,w.L[n].x,b-10,[tf(n),'#fff'],3);pv(n,`${w.L[n].hit}× platt`);laune(n,'sad')}}return f},mal,(i,alt=0)=>{if(w.druck(i,alt*speed)){if(i===e)S.rakete();else S.huepf(i)}});
+ await schleife(16,()=>{const f=w.schritt();Q.rechne();ruck*=.86;for(const n of w.neu){if(n==='rums'){ruck=5;S.treffer();S.falle();Q.wirf(16,w.r.x-w.r.r,b,['#fff',arf().tisch[1]],2.6);Q.wirf(16,w.r.x+w.r.r,b,['#fff',arf().tisch[1]],2.6)}else{S.aus(n);Q.wirf(12,w.L[n].x,b-10,[tf(n),'#fff'],3);pv(n,`${w.L[n].hit}× platt`);laune(n,'sad')}}return f},mal,(i,alt=0)=>{if(w.druck(i,alt*1000)){if(i===e)S.rakete();else S.huepf(i)}});
  Ton.musik(null);const sieg=w.sieg;await gegAus(()=>{w.t++;Q.rechne();mal()},700);await gegenEnde(e,sieg,w.L.map(l=>l&&-l.hit),T>2&&'am seltensten platt')}
 
 /* Hauruck: Tauziehen im Takt */
@@ -67,7 +68,7 @@ async function gegSeil(){const T=G.teams.length,e=await gegenAuf('Ihr zieht ganz
   gegUhr(x,1-w.k/w.S.length,`Zug ${Math.min(w.S.length,w.k+1)} von ${w.S.length}`)};
  wo('Hauruck');await los321(x,mal);let hau=-1,ruck=-1;
  await schleife(16,()=>{t+=.016;Q.rechne();puls-=.016;for(let i=0;i<T;i++)zug[i]*=.9;ort+=(w.ort-ort)*.13;const s=w.S[w.k];if(s&&t>s-.3&&hau<w.k){hau=w.k;S.tock()}if(s&&t>=s&&ruck<w.k){ruck=w.k;puls=.2;S.pump(w.k)}
-  const k=w.k,aus=w.bis(t);if(w.k>k){G.teams.forEach((_,i)=>{const q=w.G[i].letzt;pv(i,q===null?'Nichts':q>.85?'Perfekt!':q>.55?'Gut':q>.15?'Na ja':'Daneben')});if(Math.abs(w.neu)>.25)Q.wirf(8,mitte-ort*70+(w.neu>0?1:-1)*schl,b,['#8a5230','#a96a40'],2)}return aus},mal,(i,alt=0)=>{const q=w.druck(i,t-alt*speed/1000);if(q!==null)zug[i]=Math.max(.15,q)});
+  const k=w.k,aus=w.bis(t);if(w.k>k){G.teams.forEach((_,i)=>{const q=w.G[i].letzt;pv(i,q===null?'Nichts':q>.85?'Perfekt!':q>.55?'Gut':q>.15?'Na ja':'Daneben')});if(Math.abs(w.neu)>.25)Q.wirf(8,mitte-ort*70+(w.neu>0?1:-1)*schl,b,['#8a5230','#a96a40'],2)}return aus},mal,(i,alt=0)=>{const q=w.druck(i,t-alt);if(q!==null)zug[i]=Math.max(.15,q)});
  // Endstand ziehen, dann platscht es
  w.ort=w.sieg?1:-1;await gegAus(()=>{t+=.016;ort+=(w.ort-ort)*.1;mal()},450);S.falle();let pl=0;await gegAus(n=>{t+=.016;fall=n/1000;Q.rechne();if(!pl&&fall>.62){pl=1;S.treffer();Q.wirf(46,mitte,b+10,['#8a5230','#a96a40','#6b3c22'],4.4,.16);wackeln(.8)}mal()},1700);
  await gegenEnde(e,w.sieg,w.G.map(g=>g.sum>0?Math.round(g.sum*100):null),T>2&&'zog am genausten')}
@@ -86,7 +87,7 @@ async function gegOchs(){const T=G.teams.length,halb=Math.ceil((T-1)/2),e=await 
   const jub=fertig&&w.sieg,dr=jub?1:o.ph==='dreht'?o.n/w.dreht:schaut?1:o.ph==='zurueck'?1-o.n/12:0,br=Math.max(.06,Math.abs(1-2*dr)),R=34;gegSch(x,gx,gy+R+2,R*.9,5);x.save();x.translate(gx+(o.ph==='dreht'?Math.sin(t*60)*1.6:0),gy);x.scale(br,1);if(dr<.5)ruecken(0,0,R);else gegFig(x,FI,e,jub?'yes':'ok',0,0,R);x.restore();if(o.ph==='dreht'||schaut)schrift(x,o.ph==='dreht'?'!':'Halt!',gx-6,gy-R-13,o.ph==='dreht'?34:20,A.akz);else if(!jub&&o.ph==='weg'&&o.n<w.ruhe)schrift(x,'pfeift …',gx,gy-R-12,13,'#fff');schrift(x,taste(e),gx,gy+R+17,16,tf(e));Q.mal(x);
   gegUhr(x,1-w.t/w.max,`${w.da} von ${w.soll} am Ziel`)};
  alle(i=>pv(i,i===e?'Wache':''));wo('Ochs am Berg');await los321(x,mal);Ton.musik('lounge');
- await schleife(16,()=>{t+=.016;const f=w.schritt();Q.rechne();if(w.neu.includes('schaut'))S.dong();if(o.ph==='weg'&&o.n===w.ruhe)pv(e,'Bereit');return f},mal,(i,alt=0)=>{const r=w.druck(i,alt*speed),l=w.L[i];if(r==='dreht'){S.sirene();pv(e,'Schaut')}else if(r==='schritt'){Z[i].h=5;if(w.t%2)S.tick()}else if(r==='erwischt'){S.mies();laune(i,'sad');pv(i,'Zurück!');Q.wirf(10,X0+(X1-X0)*Z[i].p,y(a.indexOf(i)),[tf(i),'#fff'],2.6);nach(900/speed,()=>!l.da&&pv(i,''))}else if(r==='da'){S.ding();gl=1.4;pv(i,'Am Ziel!',1);laune(i,'yes');Q.wirf(16,X1+20,y(a.indexOf(i)),[tf(i),'#ffc93c','#fff'],3)}});
+ await schleife(16,()=>{t+=.016;const f=w.schritt();Q.rechne();if(w.neu.includes('schaut'))S.dong();if(o.ph==='weg'&&o.n===w.ruhe)pv(e,'Bereit');return f},mal,(i,alt=0)=>{const r=w.druck(i,alt*1000),l=w.L[i];if(r==='dreht'){S.sirene();pv(e,'Schaut')}else if(r==='schritt'){Z[i].h=5;if(w.t%2)S.tick()}else if(r==='erwischt'){S.mies();laune(i,'sad');pv(i,'Zurück!');Q.wirf(10,X0+(X1-X0)*Z[i].p,y(a.indexOf(i)),[tf(i),'#fff'],2.6);nach(900/speed,()=>!l.da&&pv(i,''))}else if(r==='da'){S.ding();gl=1.4;pv(i,'Am Ziel!',1);laune(i,'yes');Q.wirf(16,X1+20,y(a.indexOf(i)),[tf(i),'#ffc93c','#fff'],3)}});
  Ton.musik(null);fertig=1;const sieg=w.sieg;if(!sieg){gl=2.4;S.glocken()}else S.zeit();await gegAus(()=>{t+=.016;Q.rechne();mal()},900);await gegenEnde(e,sieg,w.L.map(l=>l&&(l.da?200-l.da:Math.round(l.p*100)||null)),T>2&&(w.da?'zuerst an der Glocke':'am nächsten an der Glocke'))}
 
 /* ---------- Penalty und Hütchenspiel: Bühne aus Elementen statt Leinwand ---------- */

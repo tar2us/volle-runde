@@ -142,11 +142,11 @@ const mini={
   const kn=(5000+Math.random()*13000)/1000,w=G.teams.map(()=>null);buehne(`<div class="ball">${ballonBild()}</div><p class="fact bl-tx">Drückt, um auszusteigen. <b>Niemand sieht, wer schon draussen ist.</b></p>${pads()}<i class="still" hidden></i>`,'pink');const bl=$('#bl'),B=$('.ball'),kolben=$('.bl-kol'),rot=$('.bl-rot'),risse=$('.bl-riss');
   bl.style.transform='scale(.3)';await weiter('Aufblasen');let np=0,hub=9,bumm=false;
   if(H){H.spiel={solo:1,feld:i=>w[i]!==null?{art:'buzz',k:'draussen',spiel:1,aus:true,l:'Draussen',s:'Ihr seid ausgestiegen. Pokerface! Niemand sonst weiss es.'}:{art:'buzz',k:'drin',spiel:1,aus:bumm,l:'Aussteigen',s:'Drückt, bevor er platzt. Nur ihr seht, dass ihr draussen seid.'},an(){}};H.neu()}
-  try{await bilder((s,d)=>{const k=Math.min(1,s/18);if(s>=kn&&!bumm){bumm=true;ballonKnall(B)}if(bumm)return s>kn+.3;
+  try{await bilder((s,d)=>{const k=Math.min(1,s/18);if(s>=kn&&!bumm){bumm=true;ballonKnall(B)}if(bumm)return s>kn+.5;
     if(s>np){np=s+.62-.24*k;hub=0;S.pump(s*1.1);S.dehn(k)}hub+=d;const h=Math.min(1,hub/.34),st=Math.sin(h*Math.PI)*.035*(1+k),z=k*k*4+k*.8;
     bl.style.transform=`translate(${(Math.sin(s*47)*z*.35).toFixed(2)}px,${(Math.cos(s*39)*z*.2).toFixed(2)}px) rotate(${(Math.sin(s*11)*(1+k*3)).toFixed(2)}deg) scale(${(.3+.7*Math.min(1,s/18)**.8+st).toFixed(4)},${(.3+.7*Math.min(1,s/18)**.8-st*.6).toFixed(4)})`;kolben.style.transform=`translateY(${(h<.45?h/.45:1-(h-.45)/.55)*30}px)`;rot.style.opacity=(k*.9).toFixed(3);risse.style.opacity=Math.max(0,k*1.5-.35).toFixed(3);return false},
-   // Ein Druck, der vor dem Knall kam, zählt auch, wenn das WLAN ihn erst danach bringt
-   (i,s,alt=0)=>{const t=Math.max(0,s-alt*speed/1000);if(w[i]===null&&t<kn){w[i]=t;H?.neu()}})}finally{if(H){H.spiel=null;H.neu()}}
+   // Ein Druck, der vor dem Knall kam, zählt auch, wenn das WLAN ihn erst danach bringt. bilder() liefert die Zeit, zu der gedrückt wurde
+   (i,s)=>{if(w[i]===null&&s<kn){w[i]=Math.max(0,s);H?.neu()}})}finally{if(H){H.spiel=null;H.neu()}}
   await sleep(1100);await ballonSkala(kn,w);preise(w,'gross')}}};
 // Zeichnung: links die Pumpe, daneben der Ballon. Die Teile bewegen sich nur mit transform und opacity
 function ballonBild(){const D='#2b0f1e',F='M300 296C262 262 214 210 214 138C214 76 252 32 300 32S386 76 386 138C386 210 338 262 300 296z';return`<svg viewBox="0 0 600 372" role="img" aria-label="Ein Ballon wird aufgepumpt"><path d="M112 318C160 366 244 366 292 322" fill="none" stroke="${D}" stroke-width="20" stroke-linecap="round"/><path d="M112 318C160 366 244 366 292 322" fill="none" stroke="#ffc93c" stroke-width="9" stroke-linecap="round"/>
