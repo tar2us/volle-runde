@@ -252,10 +252,14 @@ const REGELN = {
   async falltuer() {
     neueShow(2); const p = [await handy(0), await handy(1)];
     await start('fall'); const g = await p[0].art('verteil');
-    soll('Zuerst zwei Türen', g.l.length, 2);
-    p[0].s({ t: 'vert', k: g.k, v: [11, 0], ab: 1 }); await ms(200); soll('Mehr Jetons als man hat', p[0].z.feld.v, [0, 0]);
-    const c = H.spiel.richtig, v = c ? [0, 10] : [10, 0]; p[0].s({ t: 'vert', k: g.k, v, ab: 1 }); p[1].s({ t: 'vert', k: g.k, v: [...v].reverse(), ab: 1 });
+    soll('Von Anfang an vier Türen', [g.l.length, $$('.tuer').length], [4, 4]);
+    const stufe = () => DATEN.quiz.find(x => x.q === $('#stage .q').textContent)?.h; soll('Beginnt mittelschwer', stufe(), 2);
+    p[0].s({ t: 'vert', k: g.k, v: [11, 0, 0, 0], ab: 1 }); await ms(200); soll('Mehr Jetons als man hat', p[0].z.feld.v, [0, 0, 0, 0]);
+    const auf = c => [0, 1, 2, 3].map(j => j === c ? 10 : 0), c = H.spiel.richtig; p[0].s({ t: 'vert', k: g.k, v: auf(c), ab: 1 }); p[1].s({ t: 'vert', k: g.k, v: auf((c + 1) % 4), ab: 1 });
     await schnell(() => knopf('Weiter')); soll('20 Punkte pro Jeton, alle auf einer Tür', punkteJetzt(), [200, 0]);
+    await drueck('Weiter'); const g2 = await bis(() => p[1].z.feld.art === 'verteil' && p[1].z.feld.k !== g.k && p[1].z.feld); soll('Gnadenjetons', g2?.n, 2);
+    for (let r = 2; r < 4; r++) { await schnell(() => knopf('Weiter')); await drueck('Weiter'); }
+    soll('Hört schwer auf', stufe(), 3);
   },
   async bust_zuerst_schaetzen() {
     neueShow(2); const p = [await handy(0), await handy(1)];
@@ -266,6 +270,45 @@ const REGELN = {
     await ms(700); stimmt('Setzen wird übersprungen', p[0].z.feld.art === 'wahl');
     p[0].s({ t: 'wahl', k: e.k, v: 2, ab: 1 }); p[1].s({ t: 'wahl', k: p[1].z.feld.k, v: 0, ab: 1 });
     await schnell(() => knopf('Nächste Frage')); soll('150 gesetzt und gewonnen, 50 verloren', punkteJetzt(), [300, -50]);
+    soll('Alle stehen auf dem Strahl', $$('.zk.da').map(x => +x.dataset.i).sort(), [0, 1]); stimmt('Lösung fehlt', $('.zst-l.reveal .ans').textContent === num(f.a));
+    stimmt('Sieger ist nicht markiert', $('.zk[data-i="0"]').classList.contains('win') && $('.zk[data-i="1"]').classList.contains('bust')); stimmt('Abstand fehlt', /zu viel, \+800/.test($('.zk[data-i="1"] .zk-d').textContent));
+    soll('Auf der Leiste steht nichts doppelt', $('#ein').childElementCount, 0);
+  },
+  // Wer näher dran ist, steht auf dem Strahl auch näher, und kein Ausreisser fällt vom Bildschirm
+  async bust_strahl() {
+    for (const b of [1.003, 1.5, 2, 5]) for (const a of [1, 36, 6469952]) {
+      const l = [0, a / b / 1000, a / b * .9, a / b, a * .999, a, a * b, a * b * 1.1, a * 50, a * 1e15].map(v => strahlOrt(v, a, b));
+      stimmt(`Reihenfolge bei ${a} und Faktor ${b}: ${l}`, l.every((x, i) => !i || x >= l[i - 1] - 1e-9) && l[0] >= 2 && l.at(-1) <= 98); stimmt('Lösung nicht in der Mitte', Math.abs(l[5] - 50) < 1e-9);
+      const nah = v => Math.abs(strahlOrt(v, a, b) - 50), u = a * (1 - (1 - 1 / b) * .9), o = a + (a - u) * 1.05; stimmt('Im sicheren Bereich täuscht der Massstab', nah(u) < nah(o)); }
+    for (const xs of [[50, 50, 50, 50, 50], [3, 3, 3, 97, 97], [1, 2, 3, 4], [97]]) { const w = 100 / Math.max(4, xs.length), p = legeAus(xs, w); stimmt(`Schilder decken sich: ${p}`, p.every((x, i) => x >= w / 2 - .01 && x <= 100 - w / 2 + .01 && (!i || x - p[i - 1] >= w - .02))); }
+    soll('Abstand in Worten', [daneben(75, 100), daneben(100, 100), daneben(0, 5)], ['25 zu wenig, −25\u00a0%', 'Genau richtig!', '5 zu wenig, −100\u00a0%']);
+  },
+  async bust_ideen_im_team() {
+    neueShow(2); const p = [await handy(0, 'Mia'), await handy(0, 'Beat'), await handy(1, 'Lea')];
+    await start('bust'); const g = await p[0].art('zahl'), f = DATEN.bust.find(x => x.q === $('#stage .q').textContent);
+    p[1].s({ t: 'zahl', k: g.k, v: String(f.a * 3) }); await ms(100); p[0].s({ t: 'zahl', k: g.k, v: String(f.a), ab: 1 }); p[2].s({ t: 'zahl', k: g.k, v: String(f.a), ab: 1 });
+    await schnell(() => knopf('Einsätze stehen')); await drueck('Einsätze stehen'); await schnell(() => knopf('Nächste Frage'));
+    const t = $('.zk[data-i="0"]').textContent; stimmt('Wer hatte welche Idee? ' + t, t.includes('Mia ' + kurzZahl(f.a)) && t.includes('Beat ' + kurzZahl(f.a * 3)));
+    stimmt('Ein einzelnes Handy hat keine Ideenliste', !$('.zk[data-i="1"] .zk-i'));
+  },
+  async wand_auswahl_und_faire_wahl() {
+    neueShow(10); const p = await handy(0), dran = new Set(), vor = [...(used.wand || [])];
+    await start('wand'); let erst = true;
+    for (let z = 0; z < 10; z++) {
+      await bis(() => $('.wand') && $('.tm.on') && !$('.wzeig'));
+      if (!z) soll('Brett', [$$('.wand .c').length, $$('.wand button').length], [5, 25]);
+      soll('Noch so viele Fragen', +$('.wkopf p b')?.textContent || 1, 10 - z);
+      const i = +$('.tm.on').dataset.t; dran.add(i);
+      if (i === 0) { const w = await p.art('wand'); soll('Felder am Handy', [w.c.length, w.c[0].l.length], [5, 5]); p.s({ t: 'feld', k: w.k, f: w.c[0].l.find(x => !x.z).f }); } else $('.wand [data-f^="0-"]:enabled, .wand button:enabled').click();
+      const t = await bis(() => $('.wzeig')); stimmt('Kategorie und Punkte fehlen', !!t && !!$('h2', t).textContent && /\d+ Punkte/.test($('.wz-p', t).textContent) && $('.wz-t', t).textContent.includes(G.teams[i].n));
+      if (erst) { erst = false; const t0 = performance.now(); stimmt('Die Frage steht sofort da', !$('#stage .q')); await bis(() => $('#stage .q')); const d = performance.now() - t0; stimmt(`Tafel stand ${d | 0} ms`, d > 1500 && d < 2600); }
+      speed = 12; await bis(() => $('#stage .q')); await drueck('Niemand weiss es'); if (z < 9) await drueck('Weiter'); }
+    speed = 1; soll('Jedes Team hat einmal gewählt', dran.size, 10);
+    abbruch(); await ms(200); stimmt('Unberührte Kategorien gelten als verbraucht', used.wand.length - vor.length <= 5 && used.wand.length - vor.length >= 1);
+  },
+  async wand_ungespielt_zurueck() {
+    neueShow(2); used.wand = []; await start('wand'); await bis(() => $('.wand')); soll('Beim Ziehen reserviert', used.wand.length, 5); abbruch(); await ms(200); soll('Nichts gespielt, nichts verbraucht', used.wand.length, 0);
+    await start('wand'); await bis(() => $('.wand')); $('.wand button:enabled').click(); await bis(() => $('#stage .q')); abbruch(); await ms(200); soll('Nur die gespielte Kategorie ist weg', used.wand.length, 1);
   },
   async bombe_ablehnen() {
     neueShow(4); const p = [await handy(0), await handy(1), await handy(2), await handy(3)];

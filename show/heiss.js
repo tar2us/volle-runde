@@ -22,7 +22,7 @@ const PREIS18={'Schnellster Finger':'Kommt zu schnell','Goldenes Augenmass':'Ken
 const FL='Falsch kostet die halben Punkte, und ihr setzt bei dieser Frage aus. Die anderen raten weiter.';
 const H18={
 bust:{n:'Grösse zählt',r:['Eine pikante Schätzfrage für alle. Jedes Team tippt verdeckt eine Zahl.','Danach setzt ihr Jetons, je nachdem, wie sicher ihr seid. Am nächsten dran: doppelter Einsatz. Ab vier Teams gewinnt auch Platz zwei seinen Einsatz.','Zu dick aufgetragen oder nichts geschrieben: Bust, der Einsatz ist weg.']},
-wand:{n:'Samtwand',r:['Ein Team wählt ein Feld, dann dürfen alle buzzern.','Wer richtig antwortet, wählt als Nächstes. Irgendwo steckt ein Doppel-Jeton.',FL]},
+wand:{n:'Samtwand',r:['Ein Team wählt ein Feld, dann dürfen alle buzzern. Gespielt wird nur ein Teil der Felder, wählt also gut.','Wer richtig antwortet, wählt als Nächstes, aber jedes Team kommt mindestens einmal dran. Einmal taucht der Doppel-Jeton auf.',FL]},
 blitz:{n:'Quickie',f:()=>blitz(zieh('blitz',N(6,10,15))),r:['Kurz, schnell und ohne langes Vorspiel: Die Frage erscheint Buchstabe für Buchstabe.','Drückt den Buzzer: Der Text stoppt, und ihr habt fünf Sekunden, um laut zu antworten.','Richtig gibt 150 Punkte.',FL]},
 echt:{n:'Echt oder vorgetäuscht?',k:'Vorgetäuscht?',r:['Ist diese Behauptung echt oder nur vorgetäuscht?','Beratet euch leise und wählt verdeckt. Ihr habt 15 Sekunden.','Richtig gibt 100 Punkte, ab drei richtigen in Folge 150.']},
 reihe:{n:'Stellungsspiel',r:['Bringt fünf Karten in die richtige Stellung. Alle Teams haben dieselben.','Schiebt sie auf dem Handy an ihren Platz. Ohne Handy tippt ihr am PC die Buchstaben ein. Ihr habt 40 Sekunden, am PC etwas mehr.','Alles richtig gibt 300 Punkte. Jedes vertauschte Paar kostet 50 davon.']},
