@@ -18,7 +18,8 @@ const bild = n => mal(n, p => buzz(p, stufen(250, 50, 50), 1.5));
 const SPIELE = {
   // Zuerst schätzen, dann setzen: Wer sich auskennt, setzt mehr
   bust: mal(4, p => { const z = alle.map(i => { const nah = r() - k[i] * .4; return { i, nah, e: [50, 100, 150][Math.max(0, Math.min(2, Math.round(2 - nah * 2 + (r() - .5) * 2)))] }; }).sort((a, b) => a.nah - b.nah); let j = 0; z.forEach(x => { if (r() < .55 * Math.max(0, x.nah + .1)) p[x.i] -= x.e; else { p[x.i] += j === 0 ? 2 * x.e : j === 1 && T > 3 ? x.e : 0; j++; } }); }),
-  wand: mal(16, (p, i) => buzz(p, () => 50 * (1 + i % 4), 1.3 - .15 * (i % 4))),
+  // 12 Züge auf einem Brett mit sechs mal fünf Feldern, ein Zug zählt doppelt. Jedes zweite Mal greift jemand nach dem teuersten Feld, sonst irgendeins
+  wand: p => { const frei = [1, 2, 3, 4, 5].map(() => 6), dj = 1 + (r() * 11 | 0); for (let z = 0; z < 12; z++) { let h = 4; while (!frei[h]) h--; if (r() < .5) { let x = r() * frei.reduce((a, b) => a + b, 0); h = 0; while ((x -= frei[h]) >= 0) h++; } frei[h]--; buzz(p, () => 40 * (h + 1) * (z === dj ? 2 : 1), 1.3 - .15 * h); } },
   blitz: mal(10, p => buzz(p, () => 150, 1.2)),
   echt: p => alle.forEach(i => { let s = 0; for (let q = 0; q < 7; q++) if (r() < .4 + k[i] * .5) p[i] += 100 + (++s > 2 ? 50 : 0); else s = 0; }),
   // Je Paar einmal würfeln, 50 weniger pro vertauschtes Paar
@@ -34,7 +35,7 @@ const SPIELE = {
   euch: p => { for (let q = 0; q < 5; q++) { alle.forEach(i => p[i] += (r() < .5 ? 75 : 0) + (r() < .5 ? 75 : 0)); if (r() < .6) p[r() * T | 0] += 100; } },
   tempo: p => alle.forEach(i => { let s = 0; for (let q = 0; q < 9; q++) if (r() < .2 + k[i] * .9) p[i] += (50 + (r() * 6 | 0) * 10 + (++s > 2 ? 50 : 0)) * (q > 7 ? 2 : 1); else s = 0; }),
   // 20 Punkte pro Jeton und Runde. Wer sich sicher ist, setzt alles auf eine Tür und liegt damit öfter richtig, sonst liegen sechs von zehn auf der besten
-  fall: jeder(x => { let j = 10, s = 0; [2, 3, 3, 4, 4].forEach(t => { const sicher = r() < x, v = sicher ? j : Math.ceil(j * .6), g = r() < (sicher ? .75 + x * .3 : (t < 3 ? .4 : t < 4 ? .25 : .15) + x * .5) ? v : r() < .5 ? j - v : 0; s += g * 20; j = g || 2; }); return s; }),
+  fall: jeder(x => { let j = 10, s = 0; [2, 2, 2, 3, 3].forEach(t => { const sicher = r() < x, v = sicher ? j : Math.ceil(j * .6), g = r() < (sicher ? (t < 3 ? .7 : .62) + x * .3 : (t < 3 ? .2 : .12) + x * .5) ? v : r() < .5 ? j - v : 0; s += g * 20; j = g || 2; }); return s; }),
   flunker: mal(4, p => { const n = Math.max(4, Math.min(T + 1, 6)); alle.forEach(i => { if (r() < .15 + k[i] * .5) p[i] += 200; else { const z = r() * (n - 1) | 0; if (z < T && z !== i) p[z] += T > 6 ? 50 : 100; } }); }),
   krakel: p => alle.forEach(t => { if (r() < .85) { const z = mix(alle.filter(i => i !== t)).sort((a, b) => k[b] + r() - k[a] - r())[0]; p[z] += [300, 200, 150][r() * 3 | 0]; p[t] += 150; } }),
   post: p => alle.forEach(i => { let z; do z = r() * T | 0; while (z === i); p[z] += 150; }),

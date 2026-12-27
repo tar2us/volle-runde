@@ -5,7 +5,7 @@ const PREISG={'Schnellster Finger':'Ping 0 ms','Goldenes Augenmass':'Aimbot-Verd
 DATENG.lieder=[...LIEDER,['Korobeiniki, die Tetris-Melodie','Russisches Volkslied aus dem 19. Jahrhundert',150,'E5 B4:.5 C5:.5 D5 C5:.5 B4:.5 A4 A4:.5 C5:.5 E5 D5:.5 C5:.5 B4:1.5 C5:.5 D5 E5 C5 A4 A4:2']];
 const HG={
 bust:{n:'Highscore',r:['Eine Schätzfrage aus der Gamingwelt für alle. Jedes Team tippt verdeckt eine Zahl.','Danach setzt ihr Jetons, je nachdem, wie sicher ihr seid. Am nächsten dran: doppelter Einsatz. Ab vier Teams gewinnt auch Platz zwei seinen Einsatz.','Zu weit daneben oder nichts geschrieben: Bust, der Einsatz ist weg.']},
-wand:{n:'Questlog',r:['Ein Team wählt eine Quest, dann dürfen alle buzzern.','Wer richtig antwortet, wählt als Nächstes. Irgendwo steckt ein Doppel-Jeton.',FL]},
+wand:{n:'Questlog',r:['Ein Team wählt eine Quest, dann dürfen alle buzzern. Gespielt wird nur ein Teil der Quests, wählt also gut.','Wer richtig antwortet, wählt als Nächstes, aber jedes Team kommt mindestens einmal dran. Einmal taucht der Doppel-Jeton auf.',FL]},
 blitz:{n:'Speedrun',f:()=>blitz(zieh('blitz',N(6,10,15))),r:['Any %: Die Frage erscheint Buchstabe für Buchstabe.','Der Buzzer stoppt den Text sofort. Richtig gibt 150 Punkte.',FL]},
 echt:{n:'Patchnotes',r:['Stimmt die Meldung, oder ist sie ein Fake?','Jedes Team wählt verdeckt: echt oder Fake.','Pro Treffer 100 Punkte, ab drei in Folge gibt es Extrapunkte.']},
 reihe:{n:'Inventar',r:['Alle Teams sortieren gleichzeitig dieselben fünf Gegenstände.','40 Sekunden Zeit. Alles richtig gibt 300 Punkte.','Für jedes vertauschte Paar gibt es 50 weniger.']},
