@@ -16,6 +16,8 @@ Kochrezepte zum Abschreiben. Jedes Beispiel passt zum echten Code. Wie die Show 
 | ein ganz neues Spiel | [10](#10-ganz-neues-spiel) |
 | einen Klang oder Musik | [11](#11-klang-und-musik) |
 | eine neue Bedienung auf dem Handy | [12](#12-neue-handy-bedienung) |
+| Regeltexte ändern | [13](#13-regeltexte) |
+| die Proberunde für mein Spiel anpassen | [14](#14-proberunde) |
 | fertig werden | [Checkliste](#checkliste-vor-dem-pull-request) |
 
 ## 1. Neue Fragen
@@ -284,6 +286,7 @@ async function mehrOderWeniger(){const fr=zieh('mehr',N(5,8,10)),n=fr.length;
 | Bild, Feld 120 × 120 | `BILD` in `show/bilder.js` für den normalen Look, `ico` in `werkzeuge/zeichnen/spielbilder.js` für die anderen, dann `node werkzeuge/zeichnen/bogen.js --nur spiele` | ja |
 | Standardprogramm | `WAHL` in `start.js`, für 18+ `WAHL18` (`heiss.js`), für den Gaming-Abend `MIXL.games` (`optionen.js`) | ja, hier oder in `MIXL` |
 | Spielmischung «Mitmachen», «Nur Quiz», «Bild und Ton» | `MIXL` in `optionen.js` | ja, hier oder in `WAHL` |
+| Bildhilfe im Vorspann | `BEDIEN` in `regeltexte.js`: was man tut, dann wer spielt. Die Wörter stehen in `BEDART` und `BEDWER` | ja |
 | Geschätzte Dauer | `DAUER` in `optionen.js`: Runden bei kurz, normal und Omega, Sekunden pro Runde, `1` wenn jedes Team einzeln dran ist | ja |
 | Regeln, wenn alle Handys haben | `RG` in `handy.js`, Text wie `r` | nur wenn sie anders lauten |
 | Name und Regeln der Editionen | `HG` in `gaming.js`, `H18` in `heiss.js` | freiwillig |
@@ -351,6 +354,33 @@ await handyRunde({sek:20,feld:i=>({art:'daumen',k,q:f.q,v:w[i]}),an(i,m){if(m.t!
 6. In `tests/bots.js` im `switch` einen Fall ergänzen, damit die virtuellen Handys sie bedienen.
 
 Bei mehreren Handys gilt so der letzte Tipp. Soll das Team gemeinsam einloggen, braucht es `TIPP` und `tippen` in `handy.js` und den Tipp-Zweig im `click`-Empfänger. Soll die Bedienung aus der Bühne entstehen statt aus `handyRunde()`, kommt ein Zweig in `roh()` dazu, und `nachricht()` muss die Antwort annehmen.
+
+## 13. Regeltexte
+
+Massstab: Wer die Show zum ersten Mal sieht, weiss nach acht Sekunden, was er womit tun muss und wofür es Punkte gibt. Aufbau: ein Satz Ziel, dann was man tut, dann die Punkte. Kurze Sätze, und jede Zahl stimmt mit dem Code überein.
+
+| Text | Wo |
+| --- | --- |
+| Spiel, allgemein und ohne Handys | `r` in `SPIELE`, `start.js` |
+| Spiel, wenn alle Teams ein Handy haben | `RG` in `handy.js`, geht vor |
+| Gaming-Abend, 18+ | `HG` in `gaming.js`, `H18` und `NUR18` in `heiss.js` |
+| Minispiel, Arena-Spiel | `MINIR` und `ARENAR` in `regeltexte.js`. Sie überschreiben `r` in `mini` und `ARENA` |
+| Bildhilfe im Vorspann | `BEDIEN` in `regeltexte.js` |
+
+- Den Satz über falsches Buzzern nie neu schreiben, sondern `FL` nehmen. Er muss mit «Falsch kostet» beginnen: Ohne Strafpunkte ersetzt ihn `regelText()`.
+- Regeln einer Zeile werden am Handy zu nummerierten Punkten. Texte von Minispielen zerlegt das Handy in Sätze.
+
+## 14. Proberunde
+
+Neue Spiele haben sie von allein. Ein Spiel muss dafür nur drei Dinge einhalten:
+
+1. **Zu Beginn jeder Runde `zaehl(runde, von)` rufen**, oder `wo()` mit «2 von 5» oder «noch 11 …». Daran erkennt die Probe, dass die erste Runde vorbei ist. Es muss im Ablauf des Spiels stehen und nicht in einem Zeitgeber.
+2. **`ABBR` durchlassen** und in `off()` oder `finally` aufräumen, wie für «Spiel beenden».
+3. **Nichts ausserhalb von `G` verändern.** Wer sich doch etwas merkt, zum Beispiel einen eigenen Stapel, trägt es in `proberunde.js` ein: `PROBMERK.push([()=>[...meinTopf],v=>meinTopf=v])`. Punkte nie mit `setTimeout` verbuchen, sie kämen sonst nach der Probe an.
+
+Abweichungen stehen in `PROBEN` oder als `probe:{…}` am Spiel in `SPIELE`: `bis` (letzter Schritt, der noch dazugehört), `sek` (keine Uhr läuft länger), `max` (Sekunden im Ganzen), `danach` (Satz für die Seite nach der Probe), `f` (ein anderes Spiel statt des echten).
+
+Prüfen: `node tests/browser.js --regeln probealle_KENNUNG`. Neue Spiele sind automatisch dabei.
 
 ## Checkliste vor dem Pull Request
 

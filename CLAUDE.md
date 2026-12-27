@@ -46,6 +46,8 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | `arenabild.js` | Ebenen und Sprites der Arena |
 | `vorgaben.js` | Einstellungen, Items und Ereignisse als Daten, auch vom Handy gelesen |
 | `optionen.js`, `chaos.js`, `krone.js` | Einrichtung, Items und Ereignisse, Finale |
+| `proberunde.js`, `proberunde.css` | Vorspann und Proberunde: eine Runde zum Üben, danach ist alles wie vorher |
+| `regeltexte.js` | Regeltexte der Minispiele und Arena-Spiele, Bildhilfe im Vorspann |
 | `einfuehrung.js` | Einführung für neue Gruppen: das Maskottchen und acht Stationen (`STATIONEN`), nutzt die echten Abläufe. `uebung` heisst: nichts speichern |
 | `probe.js` | Probebühne: Items und Ereignisse ansehen, mit einem virtuellen Handy im iframe (`handy.html?probe`) |
 | `handy.js` | PC-Seite der Handys: bestimmt mit `roh()`, was ein Team sieht, nimmt Eingaben an, Game Master |
@@ -64,6 +66,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 - Neulinge mitdenken: Auf jedem Bild muss klar sein, wer jetzt was womit tut. Kurze Hinweise unter den Knöpfen mit `hinweis()`, Die Tasten der Teams ohne Handy zeigt die Leiste von selbst.
 - Jedes Team steht nur einmal auf dem Bildschirm: in der Leiste unten (`#leiste`). Eingaben und Ergebnisse pro Team kommen mit `zellen()` genau über die Kachel, kurze Werte mit `pv(i, text)`. Nie eine zweite Teamliste auf die Bühne legen.
 - Ändert sich ein Grundablauf (Buzzern, Joker, Items, Finale), auch die Einführung in `einfuehrung.js` anpassen. `node tests/browser.js --spiele einfuehrung` spielt sie durch.
+- Jedes Spiel hat eine Proberunde, solange es `zaehl()` zu Beginn jeder Runde ruft und nichts ausserhalb von `G` verändert (`docs/ERWEITERN.md`, Abschnitt 14).
 - Regeltexte zeigt `regelText()`, im Vorspann erscheinen sie auch auf dem Handy. Ändert sich ein Spiel, auch `SPIELE`, `HG`, `H18` und `RG` prüfen.
 - Ton: Musik rechnet `ton.js` voraus und spielt sie als Ganzes ab. Neue Klänge kurz halten, denn sie entstehen live. Spiele nach Gehör ziehen `Ton.verzug` ab.
 - Buzzer: `raten()` oder `rateSchritt()` in `runde.js`. Wer falsch liegt, ist raus, die anderen raten weiter. Darum darf die Lösung bis dahin nur auf dem Handy des Teams stehen, das gebuzzert hat. Eingaben am Handy: `handyRunde()` in `neu.js`, mit `pc` auch für Teams ohne Handy.
@@ -77,7 +80,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 - Text aus Daten oder von Handys immer mit `esc()` ins HTML setzen.
 - Fragen mit `zieh(topf, anzahl)` holen, das vermeidet Wiederholungen.
 
-**Neues Spiel:** Funktion schreiben, in `SPIELE` in `start.js` mit Regeln eintragen, Bild in `show/bilder.js` und für die anderen Looks in `werkzeuge/zeichnen/spielbilder.js` zeichnen, dann `bogen.js` laufen lassen, in `WAHL` (18+ `WAHL18`) aufnehmen, bei Bedarf Handyregeln in `RG` in `handy.js`, Spielmischung in `MIXL` in `optionen.js`, Name für den Gaming-Abend in `HG`.
+**Neues Spiel:** Funktion schreiben, in `SPIELE` in `start.js` mit Regeln eintragen, Bild in `show/bilder.js` und für die anderen Looks in `werkzeuge/zeichnen/spielbilder.js` zeichnen, dann `bogen.js` laufen lassen, in `WAHL` (18+ `WAHL18`) aufnehmen, Bildhilfe in `BEDIEN` in `regeltexte.js`, bei Bedarf Handyregeln in `RG` in `handy.js`, Spielmischung in `MIXL` in `optionen.js`, Name für den Gaming-Abend in `HG`.
 
 **Neue Fragen (den Katalog nie in den Kontext laden!):**
 

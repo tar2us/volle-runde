@@ -1,0 +1,13 @@
+/* Proberunde: das Band oben am Fernseher, die Titelkarte und die Bildhilfe im Vorspann */
+#pband{position:fixed;top:0;left:50%;translate:-50% 0;z-index:9;pointer-events:none;display:flex;align-items:center;gap:.7em;padding:.35em 2.2em .45em;color:var(--ink);white-space:nowrap;
+ font:700 max(16px,calc(var(--u)*1.7))/1.2 var(--l);background:repeating-linear-gradient(-45deg,#ffc93c 0 14px,#ffdd7d 14px 28px);border-radius:0 0 14px 14px;box-shadow:0 4px 0 rgb(0 0 0/.3);animation:pband .4s cubic-bezier(.2,1.4,.5,1) both}
+#pband b{font:max(20px,calc(var(--u)*2.3))/1 var(--f);text-transform:uppercase;letter-spacing:.06em}
+@keyframes pband{from{transform:translateY(-110%)}}
+body:has(#pband) #leiste .sc{opacity:.45}
+.l-pixel #pband{border-radius:0}
+.ptitel{margin:auto;text-align:center}
+.bedh{display:flex;flex-wrap:wrap;gap:.5em .7em;margin:1em 0 0;font-weight:700;font-size:max(15px,calc(var(--u)*1.75))}
+.bedh span{display:inline-flex;align-items:center;gap:.4em;padding:.3em .85em;border-radius:99px;background:var(--paper);color:var(--ink)}
+.bedh vr-s{width:1.35em;height:1.35em}
+.l-pixel .bedh span{border-radius:0}
+@media(max-width:760px){#pband{font-size:13px;padding-inline:1em}#pband b{font-size:15px}}
