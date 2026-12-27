@@ -180,3 +180,6 @@ body:not(.l-studio) .krone .kf{width:calc(var(--u)*var(--fb)*.74);margin-left:ca
 #stage:has(>.rest) :is(.rest,.aw){position:relative;z-index:1}#stage:has(>.rest):has(>.aw>:nth-child(3))>.pod{zoom:.71}
 /* Rote Kategorie direkt auf dunklem Grund ist nicht lesbar */
 :is(.g-beere,.g-petrol,.g-nacht) #stage>.cat{color:var(--gelb)}
+/* Falltür bei fünf und sechs Teams: Die Zeilen pro Tür dürfen die Bühne nicht zusammendrücken */
+#leiste.halb .ft>span{height:calc(var(--u)*2.6);font-size:calc(var(--u)*1.7);grid-template-columns:calc(var(--u)*2.6) calc(var(--u)*2.2) calc(var(--u)*1.9) calc(var(--u)*2.2)}
+@media(min-width:761px){#stage .card.klein .q{font-size:calc(var(--u)*3.1)}}
