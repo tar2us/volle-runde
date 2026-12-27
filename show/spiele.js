@@ -80,7 +80,6 @@ const LIEDER=[
 ['Sandstorm','Darude',136,'B4:.25 B4:.25 B4:.25 B4:.25 B4:.5 B4:.25 B4:.25 B4:.25 B4:.25 B4:.25 B4:.25 B4:.5 E5:.25 E5:.25 E5:.25 E5:.25 E5:.25 E5:.25 E5:.5 D5:.25 D5:.25 D5:.25 D5:.25 D5:.25 D5:.25 D5:.5 A4:.5 B4'],
 ['Shape of You','Ed Sheeran',96,'C#5:.75 E5:.75 C#5:.5 C#5:.75 E5:.75 C#5:.5 C#5:.75 E5:.75 C#5:.5 D#5:.75 C#5:.75 B4:.5 C#5:.75 E5:.75 C#5:.5 C#5:.75 E5:.75 C#5:.5'],
 ['Last Christmas','Wham!',108,'E5:1.5 E5 D5 A4:.5 E5:.5 E5:.5 F#5:.5 D5:1.5 B4:.5 B4:.5 E5:.5 E5:.5 F#5 D5:.5 C#5:.5 D5:.5 C#5:.5 B4:1.5'],
-['We Will Rock You','Queen',81,'G4 F#4 E4:.5 D4:.5 E4:.5 E4:.5 -:4 G4 F#4 E4:.5 D4:.5 E4:.5 E4:.5'],
 ['Clocks','Coldplay',131,'Eb5:.5 Bb4:.5 G4:.5 Eb5:.5 Bb4:.5 G4:.5 Eb5:.5 Bb4:.5 Db5:.5 Bb4:.5 F4:.5 Db5:.5 Bb4:.5 F4:.5 Db5:.5 Bb4:.5 Db5:.5 Bb4:.5 F4:.5 Db5:.5 Bb4:.5 F4:.5 Db5:.5 Bb4:.5 C5:.5 Ab4:.5 F4:.5 C5:.5 Ab4:.5 F4:.5 C5:.5 Ab4:.5'],
 ['(I Can’t Get No) Satisfaction','The Rolling Stones',136,'B3 B3:1.5 B3:.5 C#4:.5 D4:1.5 D4:.5 C#4 C#4:.5 B3 B3 B3:1.5 B3:.5 C#4:.5 D4:1.5'],
 ['Hey Jude','The Beatles',74,'C5 A4:1.5 A4:.5 C5:.5 D5:.5 G4:2 G4:.5 A4:.5 Bb4 F5:1.5 F5:.5 E5:.5 C5:.5 D5:.5 C5:.25 Bb4:.25 A4:2'],
@@ -92,38 +91,43 @@ const LIEDER=[
 ['Every Breath You Take','The Police',117,'A3:.5 E4:.5 B4:.5 E4:.5 C#5:.5 E4:.5 B4:.5 E4:.5 A3:.5 E4:.5 B4:.5 E4:.5 C#5:.5 E4:.5 B4:.5 E4:.5 F#3:.5 C#4:.5 G#4:.5 C#4:.5 A4:.5 C#4:.5 G#4:.5 C#4:.5'],
 ['We Are the Champions','Queen',100,'F5:2 E5:.5 F5:.5 E5:1.5 C5 A4:.5 D5 A4:2 -:2 C5 F5:2 E5:.5 F5:.5 E5:1.5 C5 Bb4:.5 D5:.5 Bb4:2'],
 ];
-/* Frühere klassische Melodien, nicht mehr im Spiel:
-['Für Elise','Ludwig van Beethoven',140,'E5:.5 D#5:.5 E5:.5 D#5:.5 E5:.5 B4:.5 D5:.5 C5:.5 A4:1 -:.5 C4:.5 E4:.5 A4:.5 B4:1 -:.5 E4:.5 G#4:.5 B4:.5 C5:1.5'],
-['Ode an die Freude','Ludwig van Beethoven, 9. Sinfonie',132,'E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:.5 D4:2 E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 D4:1.5 C4:.5 C4:2'],
-['5. Sinfonie («Schicksalssinfonie»)','Ludwig van Beethoven',200,'G4:.5 G4:.5 G4:.5 Eb4:4 -:.5 F4:.5 F4:.5 F4:.5 D4:6 -:.5 G4:.5 G4:.5 G4:.5 Eb4:.5 Ab4:.5 Ab4:.5 Ab4:.5 G4:.5 Eb5:.5 Eb5:.5 Eb5:.5 C5:2.5 G4:.5 G4:.5 G4:.5 D4:.5 Ab4:.5 Ab4:.5 Ab4:.5 G4:.5 F5:.5 F5:.5 F5:.5 D5:3'],
-['Eine kleine Nachtmusik','Wolfgang Amadeus Mozart',132,'G4:1 -:.5 D4:.5 G4:1 -:.5 D4:.5 G4:.5 D4:.5 G4:.5 B4:.5 D5:1.5 -:.5 C5:1 -:.5 A4:.5 C5:1 -:.5 A4:.5 C5:.5 A4:.5 F#4:.5 A4:.5 D4:1.5'],
-['Türkischer Marsch','Wolfgang Amadeus Mozart',132,'B4:.25 A4:.25 G#4:.25 A4:.25 C5:1 D5:.25 C5:.25 B4:.25 C5:.25 E5:1 F5:.25 E5:.25 D#5:.25 E5:.25 B5:.25 A5:.25 G#5:.25 A5:.25 B5:.25 A5:.25 G#5:.25 A5:.25 C6:1.5'],
-['Schwanensee','Pjotr Tschaikowski',88,'F#5:2 B4:.5 C#5:.5 D5:.5 E5:.5 F#5:1.5 D5:.5 F#5:1.5 D5:.5 F#5:1.5 B4:.5 D5:.5 B4:.5 G4:.5 D5:.5 B4:2.5'],
-['In der Halle des Bergkönigs','Edvard Grieg, Peer Gynt',138,'E4:.5 F#4:.5 G4:.5 A4:.5 B4:.5 G4:.5 B4:1 A#4:.5 F#4:.5 A#4:1 A4:.5 F4:.5 A4:1 E4:.5 F#4:.5 G4:.5 A4:.5 B4:.5 G4:.5 B4:.5 E5:.5 D5:.5 B4:.5 G4:.5 B4:.5 D5:2'],
-['Morgenstimmung','Edvard Grieg, Peer Gynt',165,'B4 G#4 F#4 E4 F#4 G#4 B4 G#4 F#4 E4 F#4:.5 G#4:.5 F#4:.5 G#4:.5 B4 G#4 B4 C#5 G#4 C#5 B4 G#4 F#4 E4:2'],
-['Der Frühling','Antonio Vivaldi, Die vier Jahreszeiten',108,'E5:.5 G#5:.5 G#5:.5 G#5:.5 F#5:.25 E5:.25 B5:1.5 B5:.25 A5:.25 G#5:.5 G#5:.5 G#5:.5 F#5:.25 E5:.25 B5:1.5 B5:.25 A5:.25 G#5:.5 A5:.25 B5:.25 A5:.5 G#5:.5 F#5:1.5'],
-['Brautchor («Treulich geführt»)','Richard Wagner, Lohengrin',84,'G4:1 C5:.75 C5:.25 C5:2 G4:1 D5:.75 B4:.25 C5:2 G4:1 C5:.75 F5:.25 F5:1 E5:.75 D5:.25 C5:1 B4:.75 C5:.25 D5:2'],
-['Jingle Bells','James Lord Pierpont',190,'E4 E4 E4:2 E4 E4 E4:2 E4 G4 C4:1.5 D4:.5 E4:4 F4 F4 F4:1.5 F4:.5 F4 E4 E4 E4:.5 E4:.5 E4 D4 D4 E4 D4:2 G4:2'],
-['Stille Nacht','Franz Xaver Gruber',96,'G4:1.5 A4:.5 G4 E4:3 G4:1.5 A4:.5 G4 E4:3 D5:2 D5 B4:3 C5:2 C5 G4:3'],
-['Happy Birthday','Patty und Mildred Hill',116,'G4:.75 G4:.25 A4 G4 C5 B4:2 G4:.75 G4:.25 A4 G4 D5 C5:2 G4:.75 G4:.25 G5 E5 C5 B4 A4 F5:.75 F5:.25 E5 C5 D5 C5:2'],
-['Alle meine Entchen','Kinderlied',150,'C4 D4 E4 F4 G4:2 G4:2 A4 A4 A4 A4 G4:4 A4 A4 A4 A4 G4:4 F4 F4 F4 F4 E4:2 E4:2 D4 D4 D4 D4 C4:4'],
-['Bruder Jakob','Kanon aus Frankreich',150,'F4 G4 A4 F4 F4 G4 A4 F4 A4 Bb4 C5:2 A4 Bb4 C5:2 C5:.5 D5:.5 C5:.5 Bb4:.5 A4 F4 C5:.5 D5:.5 C5:.5 Bb4:.5 A4 F4 F4 C4 F4:2 F4 C4 F4:2'],
-['Cancan','Jacques Offenbach, Orpheus in der Unterwelt',150,'C5:2 D5:.5 F5:.5 E5:.5 D5:.5 G5 G5 G5:.5 A5:.5 E5:.5 F5:.5 D5 D5 D5:.5 F5:.5 E5:.5 D5:.5 C5:.5 C6:.5 B5:.5 A5:.5 G5:.5 F5:.5 E5:.5 D5:.5 C5'],
-['Torerolied («Auf in den Kampf»)','Georges Bizet, Carmen',108,'C5 D5:.75 C5:.25 A4 A4 A4:.75 G4:.25 A4:.75 Bb4:.25 A4:2 Bb4 G4:.75 C5:.25 A4:2 F4 D4:.75 G4:.25 C4:2'],
-['Wiegenlied («Guten Abend, gut Nacht»)','Johannes Brahms',84,'E4:.5 E4:.5 G4:1.5 E4:.5 E4 G4:2 E4:.5 G4:.5 C5 B4:1.5 A4:.5 A4 G4 D4:.5 E4:.5 F4 D4 D4:.5 E4:.5 F4:2 D4:.5 F4:.5 B4:.5 A4:.5 G4 B4 C5:2'],
-['Toccata und Fuge in d-Moll','Johann Sebastian Bach zugeschrieben',76,'A5:.25 G5:.25 A5:2 -:.5 G5:.25 F5:.25 E5:.25 D5:.25 C#5:.75 D5:2'],
-['An der schönen blauen Donau','Johann Strauss (Sohn)',165,'D4 D4 F#4 A4 A4 -:1 A5 A5 -:1 F#5 F#5 -:1 D4 D4 F#4 A4 A4 -:1 A5 A5 -:1 G5 G5'],
-['O Tannenbaum','Volksweise',104,'C4:.5 F4:.75 F4:.25 F4:1.5 G4:.5 A4:.75 A4:.25 A4:1.5 A4:.5 G4:.5 A4:.5 Bb4 E4 G4 F4:2'],
-['La Cucaracha','Volkslied aus Spanien und Mexiko',138,'C4:.5 C4:.5 C4:.5 F4:1.5 A4 C4:.5 C4:.5 C4:.5 F4:1.5 A4:2 -:.5 F4:1.5 F4:.5 E4:.5 E4:.5 D4:.5 D4:.5 C4:2'],
-['Greensleeves','Volkslied aus England',150,'A4 C5:2 D5 E5:1.5 F5:.5 E5 D5:2 B4 G4:1.5 A4:.5 B4 C5:2 A4 A4:1.5 G#4:.5 A4 B4:2 G#4 E4:2'],
-['Amazing Grace','Volksweise',92,'G4 C5:2 E5:.5 C5:.5 E5:2 D5 C5:2 A4 G4:2 G4 C5:2 E5:.5 C5:.5 E5:2 D5 G5:4'],
-['Auld Lang Syne','Volkslied aus Schottland',100,'C4 F4:1.5 F4:.5 F4 A4 G4:1.5 F4:.5 G4 A4 F4:1.5 F4:.5 A4 C5 D5:3'],
-['Kanon in D','Johann Pachelbel',92,'F#5:2 E5:2 D5:2 C#5:2 B4:2 A4:2 B4:2 C#5:2 D5 F#5 A5 G5 F#5 D5 F#5 E5 D5 B4 D5 A5 G5 B5 A5 G5'],
-['The Entertainer','Scott Joplin',84,'D4:.25 D#4:.25 E4:.25 C5:.5 E4:.25 C5:.5 E4:.25 C5:1.5 C5:.25 D5:.25 D#5:.25 E5:.25 C5:.25 D5:.25 E5:.5 B4:.25 D5:.5 C5:1.5'],
-*/
-async function ohr(){const n=N(3,5,7),fr=zieh('lieder',n);for(let r=0;r<n;r++){const[ti,ko,bpm,m]=fr[r],len=m.split(/\s+/).length;zaehl(r+1,n);Ton.musik(null);buehne(`<h3>Wie heisst dieses Stück?</h3><p class="pts"><span id="up">300</span> Punkte</p><div class="bars">${'<i></i>'.repeat(18)}</div><p class="fact" id="ot"></p>`,'beere');const bars=$$('.bars i');let s=null,p=0,da=false;const raus=new Set(),st3=[Math.max(4,Math.round(len*.25)),Math.round(len*.55),len],auf=()=>{if(da)return;da=true;Ton.stopp();$('#clock')?.remove();S.auf();$('.bars').remove();$('#ot').remove();add(`<div class="card reveal"><p class="ans">${esc(ti)}</p><p class="fact" style="margin-top:.6em">${esc(ko)}</p></div>`);Ton.melodie(m,bpm)};
- for(let q=0;q<3&&!s&&raus.size<G.teams.length;q++){p=300-q*100;$('#up').textContent=p;$('#ot').textContent=['Nur der Anfang','Ein bisschen mehr','Die ganze Melodie'][q];if(!Ton.s)$('#ot').textContent+=' (Ton ist ausgeschaltet)';const spiel=()=>Ton.melodie(m,bpm,st3[q],()=>bars.forEach(x=>x.style.height=12+Math.random()*88+'%')),d=spiel();s=await rateSchritt({sek:Math.ceil(d+9),aufl:q<2?'Mehr hören':'Niemand weiss es',wert:()=>p,ans:ti,raus,auf,fort:spiel,still:()=>Ton.stopp()})}
- Ton.stopp();bars.forEach(x=>x.style.height='12%');auf();if(s?.t!==undefined)add(`<p class="pts pop">${esc(G.teams[s.t].n)} hat es gewusst!</p>`);await weiter();Ton.stopp()}}
+async function ohr(){
+ const fr=await ohrWahl(N(3,5,7)),n=fr.length,schon=[...fr];
+ // Eigene Songs brauchen einen Moment zum Laden. Der nächste wird schon geholt, während der jetzige läuft
+ const vor=new Map(),hol=l=>{if(l&&!Array.isArray(l)&&!vor.has(l.d))vor.set(l.d,eigenLade(l));return l&&vor.get(l.d)};
+ let nochmal=null,bis=0,unterbrochen=false,zu=false;
+ const los=f=>{nochmal=f;const d=f();bis=performance.now()+d*1000;return d},still=()=>{bis=0;Ton.stopp()};
+ // Ist ein Fenster offen, steht die Uhr. Dann schweigt auch die Musik und beginnt danach von vorne
+ const wacht=setInterval(()=>{const o=offen();if(o&&!zu&&performance.now()<bis){unterbrochen=true;still()}else if(!o&&zu&&unterbrochen){unterbrochen=false;if(nochmal)los(nochmal)}zu=o},60);
+ try{for(let r=0;r<n;r++){
+  zaehl(r+1,n);Ton.musik(null);
+  const lied=await ohrLied(fr[r],hol,schon),{ti,ko}=lied;hol(fr[r+1]);
+  buehne(`<h3>Wie heisst dieses Stück?</h3><p class="pts"><span id="up">300</span> Punkte</p><div class="bars">${'<i></i>'.repeat(18)}</div><p class="fact" id="ot"></p>`,'beere');
+  const bars=$$('.bars i'),tanz=v=>bars.forEach(x=>x.style.height=12+Math.random()*88*(v??1)+'%'),raus=new Set();let s=null,p=0,da=false;
+  const auf=()=>{if(da)return;da=true;still();nochmal=null;$('#clock')?.remove();S.auf();$('.bars').remove();$('#ot').remove();
+   add(`<div class="card reveal"><p class="ans">${esc(ti)}</p>${ko?`<p class="fact" style="margin-top:.6em">${esc(ko)}</p>`:''}</div>`);los(()=>lied.spiel(2))};
+  for(let q=0;q<3&&!s&&raus.size<G.teams.length;q++){
+   p=300-q*100;$('#up').textContent=p;$('#ot').textContent=['Nur der Anfang','Ein bisschen mehr',lied.eigen?'Noch länger':'Die ganze Melodie'][q]+(Ton.s?'':' (Ton ist ausgeschaltet)');
+   const spiel=()=>los(()=>lied.spiel(q,tanz)),d=spiel();
+   s=await rateSchritt({sek:Math.ceil(d+9),aufl:q<2?'Mehr hören':'Niemand weiss es',wert:()=>p,ans:ti,raus,auf,fort:spiel,still})}
+  still();bars.forEach(x=>x.style.height='12%');auf();
+  if(s?.t!==undefined)add(`<p class="pts pop">${esc(G.teams[s.t].n)} hat es gewusst!</p>`);
+  await weiter();still();nochmal=null}}
+ finally{clearInterval(wacht);still()}}
+// Macht aus einem Eintrag etwas Spielbares: spiel(Stufe, bei jedem Takt) liefert die Dauer. Lässt sich ein eigener Song nicht lesen, kommt ein anderer
+async function ohrLied(l,hol,schon){
+ while(!Array.isArray(l)){
+  buehne('<h3>Die nächste Platte wird aufgelegt …</h3>','beere');
+  const e=await P(res=>hol(l).then(res,()=>res(null)));
+  if(e){const L=e.stueck.duration,st=[Math.min(EIGENSTUFEN[0],L*.3),Math.min(EIGENSTUFEN[1],L*.6),L];
+   return{ti:e.ti,ko:e.ko,eigen:true,spiel:(q,f)=>Ton.platte(e.stueck,st[q],e.laut,e.wellen,EIGENTAKT,f)}}
+  // Den Namen nicht verraten: Vielleicht klappt es später doch noch
+  toast('Ein eigener Song liess sich nicht abspielen, es kommt ein anderer. Mehr dazu in der Einrichtung.');
+  const neu=opt('lied')==='eigen'&&eigenZieh(1,schon.filter(x=>!Array.isArray(x)))[0];
+  if(neu)schon.push(l=neu);
+  else{const war=schon.filter(Array.isArray).map(x=>({ti:x[0]}));schon.push(l=nachgespielte(1,war)[0])}}
+ const[ti,ko,bpm,m]=l,len=m.split(/\s+/).length,st=[Math.max(4,Math.round(len*.25)),Math.round(len*.55),len];
+ return{ti,ko,spiel:(q,f)=>Ton.melodie(m,bpm,st[q],f&&(()=>f()),KLANG[ti])}}
 
 /* 11 Spielhölle */
 // Die Kacheln der Teamleiste werden zu Buzzern, pv() schreibt hinein. Auf der Bühne steht dafür nur ein Merkzeichen

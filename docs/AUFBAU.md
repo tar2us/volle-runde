@@ -16,6 +16,8 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 - `/` liefert am PC selbst (`localhost`) `index.html`, allen anderen `handy.html`. Auch `/ws/show` geht nur von dort.
 - Ausgeliefert werden nur `.html`, `.js`, `.css` direkt aus `show/`, `.webp` aus `show/bilder/` und `.js` aus `show/fragen/`. Unterordner gehen sonst nicht.
 - Höchstens 60 Handys, 200 000 Bytes pro Nachricht. `/info` nennt die Adressen im WLAN für den QR-Code.
+- **Eigene Musik:** Beim Start legt der Server den Ordner `Musik` an, neben `server.py` oder neben dem fertigen Programm. `/musik` nennt, was darin liegt, `/musik/<Dateiname>` liefert einen Song, auch in Bereichen (`Range`). `POST /musik/oeffnen` öffnet den Ordner auf dem PC. Alles nur für den PC selbst und nur für die eigene Seite, nie für Handys. Geliefert wird nur, was in der Liste steht: `.mp3`, `.m4a`, `.ogg`, `.wav`, ohne Unterordner und Verknüpfungen. Der Ordner steht in `.gitignore`.
+- `eigene.js` liest daraus: `eigenListe()` holt die Liste, `eigenName()` macht aus dem Dateinamen Titel und Interpret, `eigenLade()` entschlüsselt den Anfang, überspringt Stille, misst die Lautstärke und behält 20 Sekunden. `Ton.platte()` spielt sie ab. Unlesbare Dateien merkt sich `EIGEN.kaputt` mit Grund. Welche Lieder ein Spiel bekommt, entscheidet `ohrWahl()` nach der Einstellung `lied`.
 - Beide Seiten schicken alle paar Sekunden `p`. Als Antwort kommt `p`, oder `x`, wenn die Show fehlt.
 
 **Server und PC** (Hülle um jede Nachricht):
@@ -221,6 +223,7 @@ Alles liegt im `localStorage` des Browsers. Es hängt an Adresse und Port: Unter
 | `vr_setup` | Teams, Programm und Einstellungen fürs nächste Mal |
 | `vr_sieger` | Titelverteidiger |
 | `vr_ton`, `vr_stimme`, `vr_laut`, `vr_fx`, `vr_puffer`, `vr_arena`, `vr_netz` | Ton, Stimme, Lautstärke der Musik, Effekte, Tonpuffer, Arena-Stufe, gewählte Adresse |
+| `vr_musikwar`, `vr_musikkaputt` | eigene Songs, die schon dran waren, und solche, die sich nicht abspielen lassen |
 
 Am Handy: `vrh_team`, `vrh_name`, `vrh_figur`, `vrh_gm`, `vrh_tab`, `vrh_rauf`.
 

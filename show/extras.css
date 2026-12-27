@@ -72,3 +72,5 @@
 .uebt .hei{grid-template-columns:calc(var(--u)*9) minmax(0,1fr);gap:calc(var(--u)*2)}.uebt .blase p{font-size:max(17px,calc(var(--u)*2.2))}.uebt .treppe{height:calc(var(--u)*32)}.hei:has(~.ant),.hei:has(~.card){grid-template-columns:calc(var(--u)*13) minmax(0,1fr)}.hei:has(~.ant) .blase p,.hei:has(~.card) .blase p{font-size:max(18px,calc(var(--u)*2.5))}.hei:has(~.ant) .blase,.hei:has(~.card) .blase{padding-block:calc(var(--u)*1.1);margin-bottom:calc(var(--u)*1.2)}.uebt .hei:has(~.kopt){grid-template-columns:calc(var(--u)*7) minmax(0,1fr)}.uebt .hei:has(~.kopt) .blase p{font-size:max(16px,calc(var(--u)*1.9))}
 @media(max-width:760px){.stat,.sorten,.merk{grid-template-columns:minmax(0,1fr)}.hei,.hei.gross{grid-template-columns:84px minmax(0,1fr)}.eiw span{display:none}.eiw .jetzt span{display:inline}}
 #stage:has(#clock) .uebt .hei{padding-right:calc(var(--u)*8)}
+/* Eigene Musik in der Einrichtung */
+.setup .eigl{margin:8px 0 12px;padding-left:1.4em}.setup .eigl li{margin:4px 0}.setup .eigl span{opacity:.75}.setup .eigp{word-break:break-all;user-select:text}

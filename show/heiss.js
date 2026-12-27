@@ -1,21 +1,8 @@
 // 18+-Modus: Schalter, Look, Namen und drei eigene Spiele. Fragen stehen in daten18.js
 const RF18=['#d1002f','#16020a','#ff7a93','#5c0030','#ffc2b3','#8f001f'],RT18=['#fff','#ffc2b3','#2b0410','#ffe4dc','#2b0410','#fff'];
-// Gemeinfreie Melodien fürs Sexofon
-DATEN18.lieder=[
-['Für Elise','Ludwig van Beethoven',140,'E5:.5 D#5:.5 E5:.5 D#5:.5 E5:.5 B4:.5 D5:.5 C5:.5 A4:1 -:.5 C4:.5 E4:.5 A4:.5 B4:1 -:.5 E4:.5 G#4:.5 B4:.5 C5:1.5'],
-['Eine kleine Nachtmusik','Wolfgang Amadeus Mozart',132,'G4:1 -:.5 D4:.5 G4:1 -:.5 D4:.5 G4:.5 D4:.5 G4:.5 B4:.5 D5:1.5 -:.5 C5:1 -:.5 A4:.5 C5:1 -:.5 A4:.5 C5:.5 A4:.5 F#4:.5 A4:.5 D4:1.5'],
-['Schwanensee','Pjotr Tschaikowski',88,'F#5:2 B4:.5 C#5:.5 D5:.5 E5:.5 F#5:1.5 D5:.5 F#5:1.5 D5:.5 F#5:1.5 B4:.5 D5:.5 B4:.5 G4:.5 D5:.5 B4:2.5'],
-['Morgenstimmung','Edvard Grieg, Peer Gynt',165,'B4 G#4 F#4 E4 F#4 G#4 B4 G#4 F#4 E4 F#4:.5 G#4:.5 F#4:.5 G#4:.5 B4 G#4 B4 C#5 G#4 C#5 B4 G#4 F#4 E4:2'],
-['Der Frühling','Antonio Vivaldi, Die vier Jahreszeiten',108,'E5:.5 G#5:.5 G#5:.5 G#5:.5 F#5:.25 E5:.25 B5:1.5 B5:.25 A5:.25 G#5:.5 G#5:.5 G#5:.5 F#5:.25 E5:.25 B5:1.5 B5:.25 A5:.25 G#5:.5 A5:.25 B5:.25 A5:.5 G#5:.5 F#5:1.5'],
-['Brautchor («Treulich geführt»)','Richard Wagner, Lohengrin',84,'G4:1 C5:.75 C5:.25 C5:2 G4:1 D5:.75 B4:.25 C5:2 G4:1 C5:.75 F5:.25 F5:1 E5:.75 D5:.25 C5:1 B4:.75 C5:.25 D5:2'],
-['Happy Birthday','Patty und Mildred Hill',116,'G4:.75 G4:.25 A4 G4 C5 B4:2 G4:.75 G4:.25 A4 G4 D5 C5:2 G4:.75 G4:.25 G5 E5 C5 B4 A4 F5:.75 F5:.25 E5 C5 D5 C5:2'],
-['Cancan','Jacques Offenbach, Orpheus in der Unterwelt',150,'C5:2 D5:.5 F5:.5 E5:.5 D5:.5 G5 G5 G5:.5 A5:.5 E5:.5 F5:.5 D5 D5 D5:.5 F5:.5 E5:.5 D5:.5 C5:.5 C6:.5 B5:.5 A5:.5 G5:.5 F5:.5 E5:.5 D5:.5 C5'],
-['Torerolied («Auf in den Kampf»)','Georges Bizet, Carmen',108,'C5 D5:.75 C5:.25 A4 A4 A4:.75 G4:.25 A4:.75 Bb4:.25 A4:2 Bb4 G4:.75 C5:.25 A4:2 F4 D4:.75 G4:.25 C4:2'],
-['Toccata und Fuge in d-Moll','Johann Sebastian Bach zugeschrieben',76,'A5:.25 G5:.25 A5:2 -:.5 G5:.25 F5:.25 E5:.25 D5:.25 C#5:.75 D5:2'],
-['An der schönen blauen Donau','Johann Strauss (Sohn)',165,'D4 D4 F#4 A4 A4 -:1 A5 A5 -:1 F#5 F#5 -:1 D4 D4 F#4 A4 A4 -:1 A5 A5 -:1 G5 G5'],
-['La Cucaracha','Volkslied aus Spanien und Mexiko',138,'C4:.5 C4:.5 C4:.5 F4:1.5 A4 C4:.5 C4:.5 C4:.5 F4:1.5 A4:2 -:.5 F4:1.5 F4:.5 E4:.5 E4:.5 D4:.5 D4:.5 C4:2'],
+// Das Sexofon spielt dieselben Hits wie der normale Modus, dazu zwei alte Bekannte
+DATEN18.lieder=[...LIEDER,
 ['Greensleeves','Volkslied aus England',150,'A4 C5:2 D5 E5:1.5 F5:.5 E5 D5:2 B4 G4:1.5 A4:.5 B4 C5:2 A4 A4:1.5 G#4:.5 A4 B4:2 G#4 E4:2'],
-['Kanon in D','Johann Pachelbel',92,'F#5:2 E5:2 D5:2 C#5:2 B4:2 A4:2 B4:2 C#5:2 D5 F#5 A5 G5 F#5 D5 F#5 E5 D5 B4 D5 A5 G5 B5 A5 G5'],
 ['The Entertainer','Scott Joplin',84,'D4:.25 D#4:.25 E4:.25 C5:.5 E4:.25 C5:.5 E4:.25 C5:1.5 C5:.25 D5:.25 D#5:.25 E5:.25 C5:.25 D5:.25 E5:.5 B4:.25 D5:.5 C5:1.5'],
 ];
 const PREIS18={'Schnellster Finger':'Kommt zu schnell','Goldenes Augenmass':'Kennt jede Grösse','Königliches Bust':'Grosse Klappe','Mut zur Lücke':'Ohne Vorspiel','Arcade-Legende':'Beste Ausdauer','Wandelndes Lexikon':'Kopfkino-Preis'};

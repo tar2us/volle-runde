@@ -3,11 +3,23 @@
 Braucht nur Python 3.8 oder neuer, keine Zusatzpakete, kein Internet.
 Der PC zeigt die Show, die Handys verbinden sich mit derselben Adresse.
 Alles bleibt im WLAN. Beenden: dieses Fenster schliessen oder Ctrl+C."""
-import base64, hashlib, json, os, queue, socket, struct, sys, threading, urllib.request, webbrowser
+import base64, hashlib, json, os, queue, re, socket, struct, subprocess, sys, threading, urllib.parse, urllib.request, webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 ORDNER = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'show')
 TYP = {'.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.webp': 'image/webp', '.woff2': 'font/woff2'}
+# Eigene Musik für den Ohrwurm: liegt neben dem Programm, damit man den Ordner auch findet
+MUSIK = os.path.join(os.path.dirname(os.path.abspath(sys.executable if getattr(sys, 'frozen', False) else __file__)), 'Musik')
+MTYP = {'.mp3': 'audio/mpeg', '.m4a': 'audio/mp4', '.ogg': 'audio/ogg', '.wav': 'audio/wav'}
+MHILFE = '''Hier kommen eure eigenen Songs hinein.
+
+1. Musikdateien (mp3, m4a, ogg oder wav) in diesen Ordner kopieren, direkt und ohne Unterordner.
+2. Am besten so benennen: Interpret - Titel.mp3
+3. Fertig. Der Ohrwurm spielt ab jetzt auch eure Songs.
+
+Songs aus Spotify, Apple Music und Co. gehen nicht, die sind geschützt.
+Eure Musik bleibt auf diesem PC. Diese Datei könnt ihr löschen.
+'''
 MAXI = 200_000          # grösste erlaubte Nachricht in Bytes
 STILLE = 14             # Sekunden ohne Lebenszeichen, dann gilt ein Gerät als weg
 sperre = threading.RLock()
@@ -34,6 +46,40 @@ def adressen():
         pass
     ein = [a for a in dict.fromkeys(gef) if not a.startswith(('127.', '169.254.', '0.'))]
     return sorted(ein, key=lambda a: 0 if a.startswith('192.168.') else 1 if a.startswith('10.') else 2)
+
+
+def musikordner():
+    """Legt den Ordner an, falls er fehlt. Geht das nicht, läuft die Show einfach ohne eigene Musik"""
+    try:
+        os.mkdir(MUSIK)
+        with open(os.path.join(MUSIK, 'So gehts.txt'), 'w', encoding='utf-8-sig', newline='\r\n') as f:
+            f.write(MHILFE)
+    except OSError:
+        pass
+    return os.path.isdir(MUSIK)
+
+
+def musikliste():
+    """Was im Ordner liegt: spielbare Songs, andere Dateien und wie viele Unterordner"""
+    songs, anders, ordner = [], [], 0
+    try:
+        with os.scandir(MUSIK) as alle:
+            for e in alle:
+                # Verknüpfungen könnten aus dem Ordner hinausführen
+                if e.name.startswith('.') or e.is_symlink():
+                    continue
+                if e.is_dir():
+                    ordner += 1
+                    continue
+                endung = os.path.splitext(e.name)[1].lower()
+                if endung in MTYP and e.is_file():
+                    songs.append({'d': e.name, 'g': e.stat().st_size})
+                elif endung not in ('.txt', '.jpg', '.jpeg', '.png', '.ini', '.db', '.m3u', '.m3u8', '.nfo'):
+                    anders.append(e.name)
+    except OSError:
+        pass
+    songs.sort(key=lambda x: x['d'].lower())
+    return {'pfad': MUSIK, 'da': os.path.isdir(MUSIK), 'songs': songs, 'anders': sorted(anders)[:50], 'ordner': ordner}
 
 
 class Leitung:
@@ -127,6 +173,77 @@ class Anfrage(BaseHTTPRequestHandler):
         name = (self.headers.get('Host') or '').rsplit(':', 1)[0]
         return self.client_address[0] == '127.0.0.1' and name in ('localhost', '127.0.0.1')
 
+    def eigene(self):
+        """Musik gibt es nur für die Show auf diesem PC, nicht für Handys und nicht für fremde Webseiten im selben Browser"""
+        her = self.headers.get('Origin')
+        return self.lokal() and self.headers.get('Sec-Fetch-Site', 'none') in ('none', 'same-origin') and (not her or her.split('//')[-1] == self.headers.get('Host'))
+
+    def musik(self, pfad):
+        if not self.eigene():
+            return self.antwort(403, 'text/plain; charset=utf-8', b'Nicht erlaubt')
+        if pfad == '/musik':
+            musikordner()
+            return self.antwort(200, 'application/json', json.dumps(musikliste()).encode())
+        name = urllib.parse.unquote(pfad[len('/musik/'):], errors='replace')
+        # Nur was wirklich in der Liste steht. So führt kein Name aus dem Ordner hinaus
+        if not any(x['d'] == name for x in musikliste()['songs']):
+            return self.antwort(404, 'text/plain; charset=utf-8', b'Nicht gefunden')
+        try:
+            f = open(os.path.join(MUSIK, name), 'rb')
+        except OSError:
+            return self.antwort(404, 'text/plain; charset=utf-8', b'Nicht lesbar')
+        with f:
+            gross = os.fstat(f.fileno()).st_size
+            von, bis, status = 0, gross - 1, 200
+            m = re.fullmatch(r'bytes=(\d{0,18})-(\d{0,18})', (self.headers.get('Range') or '').strip())
+            if m and (m[1] or m[2]):
+                status = 206
+                if m[1]:
+                    von, bis = int(m[1]), min(int(m[2]) if m[2] else bis, bis)
+                else:               # die letzten n Bytes
+                    von = max(0, gross - int(m[2]))
+                if von > bis:
+                    self.send_response(416)
+                    self.send_header('Content-Range', f'bytes */{gross}')
+                    self.send_header('Content-Length', '0')
+                    self.end_headers()
+                    return
+            self.send_response(status)
+            self.send_header('Content-Type', MTYP[os.path.splitext(name)[1].lower()])
+            self.send_header('Content-Length', str(bis - von + 1))
+            self.send_header('Accept-Ranges', 'bytes')
+            self.send_header('Cache-Control', 'no-store')
+            if status == 206:
+                self.send_header('Content-Range', f'bytes {von}-{bis}/{gross}')
+            self.end_headers()
+            if self.command == 'HEAD':
+                return
+            f.seek(von)
+            rest = bis - von + 1
+            while rest > 0:
+                d = f.read(min(65536, rest))
+                if not d:           # Datei wurde inzwischen kürzer
+                    self.close_connection = True
+                    return
+                self.wfile.write(d)
+                rest -= len(d)
+
+    def do_POST(self):
+        self.close_connection = True    # Ein mitgeschickter Text wird nicht gelesen
+        # Öffnet den Musikordner auf diesem PC. Der Pfad steht fest, von aussen kommt nichts dazu
+        if self.path != '/musik/oeffnen' or not self.eigene() or not self.headers.get('Origin'):
+            return self.antwort(403, 'text/plain; charset=utf-8', b'Nicht erlaubt')
+        ok = musikordner()
+        if ok:
+            try:
+                if os.name == 'nt':
+                    os.startfile(MUSIK)
+                else:
+                    subprocess.Popen(['open' if sys.platform == 'darwin' else 'xdg-open', MUSIK], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            except OSError:
+                ok = False
+        self.antwort(200, 'application/json', json.dumps({'ok': ok}).encode())
+
     def antwort(self, status, typ, d):
         marke = None
         if typ in ('image/webp', 'font/woff2') and status == 200:   # Bilder darf der Browser behalten, er fragt nur nach, ob sie noch stimmen
@@ -147,6 +264,8 @@ class Anfrage(BaseHTTPRequestHandler):
         pfad = self.path.split('?')[0]
         if pfad in ('/ws/show', '/ws/handy'):
             return self.leitung(pfad == '/ws/show')
+        if pfad == '/musik' or pfad.startswith('/musik/'):
+            return self.musik(pfad)
         if pfad == '/info':
             return self.antwort(200, 'application/json', json.dumps({'adressen': adressen(), 'port': self.server.server_port, 'stand': STAND}).encode())
         name = {'/': 'index.html' if self.lokal() else 'handy.html', '/handy': 'handy.html'}.get(pfad, pfad.lstrip('/'))
@@ -263,6 +382,7 @@ def main():
         if getattr(sys, 'frozen', False):       # als fertiges Programm ginge das Fenster sonst sofort zu
             input('Kein freier Port gefunden. Bitte den PC neu starten. Enter schliesst das Fenster.')
         sys.exit('Kein freier Port gefunden. Bitte den PC neu starten.')
+    musikordner()
     print('\n  VOLLE RUNDE laeuft.\n')
     print(f'  Auf diesem PC:   http://localhost:{port}')
     for a in adressen()[:3]:

@@ -2,6 +2,7 @@
 // Gleich wie in der Datei VERSION, tests/pruefe.js vergleicht
 const STAND='1.6.0';
 const OPT0={proberunde:'knopf',probemini:1,mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,jd2:800,jd3:1500,jd5:2500,jwann:'spiel',spurt:0,stufe:1,items:1,istart:2,inach:'letzte',einb:0,iaus:[],ev:.45,hilfe:1,evaus:[],fx:'auto',laut:.2};
+OPT0.lied='mix';// Ohrwurm: eigene Songs, nachgespielte oder gemischt
 // g = Gruppe, k = Schlüssel, v = Auswahl [Wert, Text], h = Hilfe, wenn = nur zeigen, falls die andere Einstellung an ist
 const OPTS=[
  {g:'Ablauf',i:sy('klappe'),l:[
@@ -32,6 +33,7 @@ const OPTS=[
   {k:'hilfe',n:'Aufholhilfe',v:[[0,'Aus'],[1,'Sanft'],[2,'Stark']],h:'Wer hinten liegt, hat öfter Glück und legt im Finale die Bananen. Bei «Stark» gibt es dort auch Rückenwind.'},
   {k:'evaus',n:'Diese Ereignisse sind dabei',liste:'EREIG',wenn:'ev'}]},
  {g:'Bild und Ton',i:sy('glanz'),l:[
+  {k:'lied',n:'Der Ohrwurm spielt',v:[['mix','Gemischt'],['eigen','Nur eigene Songs'],['nach','Nur nachgespielte']],h:'Eigene Songs kommen aus dem Ordner «Musik» neben dem Programm. Wie das geht, steht am PC in der Einrichtung unter «Spiele».'},
   {k:'fx',n:'Effekte am Fernseher',v:[['auto','Automatisch'],['voll','Volle Pracht'],['spar','Sparsam']],h:'«Sparsam» hält Hintergrund und Schnee still, falls es ruckelt.'},
   {k:'laut',n:'Musik',v:[[0,'Aus'],[.1,'Leise'],[.2,'Normal'],[.32,'Laut']]}]}];
 // Diese Einstellungen gehören zum PC und nicht zur Show

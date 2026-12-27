@@ -16,12 +16,6 @@ LIEDER.push(
 ['Jingle Bells','James Lord Pierpont',190,'E4 E4 E4:2 E4 E4 E4:2 E4 G4 C4:1.5 D4:.5 E4:4'],
 ['Stille Nacht','Franz Xaver Gruber',96,'G4:1.5 A4:.5 G4 E4:3 G4:1.5 A4:.5 G4 E4:3 D5:2 D5 B4:3 C5:2 C5 G4:3'],
 ['Happy Birthday','Patty und Mildred Hill',116,'G4:.75 G4:.25 A4 G4 C5 B4:2 G4:.75 G4:.25 A4 G4 D5 C5:2'],
-['Hochzeitsmarsch','Felix Mendelssohn Bartholdy',120,'C5:.33 C5:.33 C5:.33 C5:.75 C5:.25 C5:.33 C5:.33 C5:.33 C5:.75 C5:.25 C5:.33 C5:.33 C5:.33 E5:2 B4 F4 A4 G4:.5 F4:.5 C4:.5 F4:.5 D4:2'],
-['Für Elise','Ludwig van Beethoven',140,'E5:.5 D#5:.5 E5:.5 D#5:.5 E5:.5 B4:.5 D5:.5 C5:.5 A4:1 -:.5 C4:.5 E4:.5 A4:.5 B4:1'],
-['5. Sinfonie («Ta-ta-ta-taa»)','Ludwig van Beethoven',200,'G4:.5 G4:.5 G4:.5 Eb4:4 -:.5 F4:.5 F4:.5 F4:.5 D4:6'],
-['Halle des Bergkönigs','Edvard Grieg',138,'E4:.5 F#4:.5 G4:.5 A4:.5 B4:.5 G4:.5 B4:1 A#4:.5 F#4:.5 A#4:1 A4:.5 F4:.5 A4:1 E4:.5 F#4:.5 G4:.5 A4:.5 B4:.5 G4:.5 B4:.5 E5:.5 D5:.5 B4:.5 G4:.5 B4:.5 D5:2'],
-['Wilhelm Tell (Galopp)','Gioachino Rossini',150,'G4:.25 G4:.25 G4:.5 G4:.25 G4:.25 G4:.5 G4:.25 G4:.25 C5:.5 D5:.5 E5:.5 G4:.25 G4:.25 G4:.5 G4:.25 G4:.25 C5:.5 E5:.25 E5:.25 D5:.5 B4:.5 G4:.5'],
-['Can-Can','Jacques Offenbach',150,'C5:2 D5:.5 F5:.5 E5:.5 D5:.5 G5 G5 G5:.5 A5:.5 E5:.5 F5:.5 D5 D5 D5:.5 F5:.5 E5:.5 D5:.5 C5:.5 C6:.5 B5:.5 A5:.5 G5:.5 F5:.5 E5:.5 D5:.5 C5'],
 ['La Cucaracha','Volkslied aus Spanien und Mexiko',138,'C4:.5 C4:.5 C4:.5 F4:1.5 A4 C4:.5 C4:.5 C4:.5 F4:1.5 A4:2 -:.5 F4:1.5 F4:.5 E4:.5 E4:.5 D4:.5 D4:.5 C4:2']
 );
 // Für den Gaming-Abend, neu.js hängt sie an die Liste
@@ -32,3 +26,11 @@ const LIEDERG=[
 ['Pac-Man, Startmelodie','Toshio Kai',126,'B4:.25 B5:.25 F#5:.25 D#5:.25 B5:.13 F#5:.37 D#5:.5 C5:.25 C6:.25 G5:.25 E5:.25 C6:.13 G5:.37 E5:.5 B4:.25 B5:.25 F#5:.25 D#5:.25 B5:.13 F#5:.37 D#5:.5 D#5:.13 E5:.13 F5:.25 F5:.13 F#5:.13 G5:.25 G5:.13 G#5:.13 A5:.25 B5:.5'],
 ['Siegesfanfare aus Final Fantasy','Nobuo Uematsu',150,'C5:.33 C5:.33 C5:.33 C5 Ab4 Bb4 C5:.67 Bb4:.33 C5:3'],
 ];
+// Klangfarbe im normalen Modus, siehe FARBE in ton.js. Was hier fehlt, spielt das Klavier. Beim Gaming-Abend klingt alles nach 8 Bit, bei 18+ nach Sexofon
+const KLANG={};for(const[k,l]of Object.entries({
+ gitarre:['Seven Nation Army','Smoke on the Water','Eye of the Tiger','(I Can’t Get No) Satisfaction','Sweet Child O’ Mine','Every Breath You Take','Despacito','James Bond','La Cucaracha'],
+ bass:['Billie Jean','Another One Bites the Dust','Under Pressure','Mission: Impossible'],
+ synth:['The Final Countdown','Axel F','Take On Me','Blue (Da Ba Dee)','Sandstorm','Barbie Girl','Last Christmas','Super Mario Bros.','Nokia-Klingelton'],
+ blech:['We Are the Champions','Imperial March (Darth Vader)','Star Wars (Hauptthema)','Indiana Jones','Fluch der Karibik','Game of Thrones'],
+ glocke:['Shape of You','Hedwigs Thema (Harry Potter)','Jingle Bells'],
+ floete:['My Heart Will Go On','Stille Nacht']}))for(const n of l)KLANG[n]=k;

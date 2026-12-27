@@ -144,14 +144,20 @@ F('Sierra Leone',3,h('#1eb53a',W,'#0072c6')),
 
 In `lieder2.js` ans Ende von `LIEDER.push(…)`: Titel, Urheber, Tempo in Schlägen pro Minute, Noten. Jede Zeile endet mit einem Komma.
 ```js
-['Ode an die Freude','Ludwig van Beethoven, 9. Sinfonie',132,'E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:.5 D4:2'],
+['Jingle Bells','James Lord Pierpont',190,'E4 E4 E4:2 E4 E4 E4:2 E4 G4 C4:1.5 D4:.5 E4:4'],
 ```
 - Note: `C` bis `B` gross, dann `#` oder `b`, dann die Oktave. `B` ist das deutsche H, `Bb` das deutsche B.
 - `:` und die Länge in Schlägen: `:.5` ist ein halber, ohne Angabe ein ganzer. `-:1` ist eine Pause.
 - Zuerst erklingt ein Viertel der Noten (mindestens vier), dann gut die Hälfte, dann alles. Das Erkennbare gehört also an den Anfang. Nur ein kurzes Motiv nehmen, 10 bis 30 Noten.
 - Eine falsch geschriebene Note bricht das Spiel ab. Probehören in der Konsole: `Ton.init();Ton.melodie('E4 E4 F4 G4',132)`
 
-Was in `LIEDER` steht, spielt auch der Gaming-Abend. Nur für den Gaming-Abend ist `LIEDERG`, für 18+ `DATEN18.lieder` in `heiss.js`.
+- Nur Stücke aufschreiben, die gemeinfrei sind. Noten geschützter Lieder gehören nicht ins Projekt, auch keine Ausschnitte. Klassik ist bewusst nicht mehr dabei.
+- Die Klangfarbe steht in `KLANG` am Ende von `lieder2.js`, die Farben selbst in `FARBE` in `ton.js`. Ohne Eintrag spielt das Klavier.
+- Prüfen: `node tests/lieder.js`, mit `--liste` samt Dauer und Tonumfang.
+
+Was in `LIEDER` steht, spielen auch der Gaming-Abend und 18+. Nur für den Gaming-Abend ist `LIEDERG`, nur für 18+ stehen zwei in `DATEN18.lieder` in `heiss.js`.
+
+**Aktuelle Hits:** nicht nachspielen, sondern als Datei in den Ordner «Musik» neben dem Programm legen, siehe «Eigene Musik» in `AUFBAU.md`.
 
 ## 5. Item
 
@@ -387,6 +393,7 @@ Prüfen: `node tests/browser.js --regeln probealle_KENNUNG`. Neue Spiele sind au
 - [ ] Fakten geprüft, Deutsch mit ss und «Guillemets»
 - [ ] `node tests/pruefe.js`: Schreibfehler, doppelte Namen, Fotos
 - [ ] `node tests/fragen.js` und `node tests/pakete.js`: alle Fragen, Listen und Melodien
+- [ ] `node tests/lieder.js`: Melodien und Dateinamen eigener Songs
 - [ ] `node tests/spiele.js`: Spiele, Items, Ereignisse und Einstellungen vollständig angemeldet
 - [ ] `node tests/browser.js --spiele mehr`: spielt es im echten Browser durch
 - [ ] Einmal **mit** Handys gespielt, am besten mit zwei in einem Team
