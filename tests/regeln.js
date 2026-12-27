@@ -384,7 +384,7 @@ const REGELN = {
   async bosskampf_gegen_den_ersten() {
     neueShow(3, { items: 0 }); G.teams.forEach((t, i) => t.p = [100, 900, 300][i]); hud();
     const p = [await handy(0), await handy(1), await handy(2)]; await start('boss');
-    stimmt('Kampf beginnt nicht', !!await bis(() => knopf('Kampf beginnen'))); soll('Handy des Ersten', p[1].z.feld.t, 'Ihr seid der Boss!'); stimmt('Die anderen sehen den Namen des Bosses', p[0].z.feld.t.includes(G.teams[1].n));
+    stimmt('Kampf beginnt nicht', !!await bis(() => knopf('Kampf beginnen'))); await ms(300); soll('Handy des Ersten', p[1].z.feld.t, 'Ihr seid der Boss!'); stimmt('Die anderen sehen den Namen des Bosses', p[0].z.feld.t.includes(G.teams[1].n));
     await drueck('Kampf beginnen'); const leben = () => +$('#hpt').textContent.replace(/[^\d ]/g, '').split(' ')[0], voll = leben(); soll('Lebenspunkte', voll, bossLeben(3, [1, 1, 2, 2, 3]));
     const runde = async w => { await bis(() => p.every(h => h.z.feld.art === 'wahl')); const r = H.richtig; w.forEach((ok, i) => p[i].s({ t: 'wahl', k: p[i].z.feld.k, v: ok ? r : (r + 1) % 4, ab: 1 })); await schnell(() => knopf('Nächster Angriff') || knopf('Weiter')); };
     await runde([1, 1, 1]); soll('Boss richtig: kein Schaden', leben(), voll); soll('Alle Richtigen bekommen 50', punkteJetzt(), [150, 950, 350]);
@@ -404,7 +404,7 @@ const REGELN = {
   // Penalty: gleiche Ecke wie der Torwart heisst gehalten, wer nicht schiesst, trifft nicht
   async penalty() {
     neueShow(3); G.teams[0].p = 500; hud(); const p = [await handy(0), await handy(1), await handy(2)], vor = punkteJetzt(); mini.torwart.f().catch(e => { if (e !== ABBR) fehler.push(String(e.stack || e)); });
-    await bis(() => knopf('Bereit')); soll('Handy des Torwarts', p[0].z.feld.t, 'Ihr gegen alle!'); await drueck('Bereit'); const n = torRunden(3);
+    await bis(() => knopf('Bereit')); await ms(300); soll('Handy des Torwarts', p[0].z.feld.t, 'Ihr gegen alle!'); await drueck('Bereit'); const n = torRunden(3);
     for (let r = 0; r < n; r++) { await bis(() => p.every(h => h.z.feld.art === 'wahl')); const stand = +$('.gg-st b').textContent; if (r < 2) soll('Auf dem Handy steht die Ecke', p[1].z.feld.l, ['Links', 'Mitte', 'Rechts']); [0, 0, 1].forEach((v, i) => p[i].s({ t: 'wahl', k: p[i].z.feld.k, v, ab: 1 })); await schnell(() => +$('.gg-st b')?.textContent > stand); soll(`Runde ${r + 1}: eine Parade`, +$('.gg-st b').textContent - stand, r === n - 1 ? 2 : 1); await schnell(() => $('.gg-ende') || p[0].z.feld.art !== 'wahl'); }
     stimmt('Ende fehlt', !!await schnell(() => $('.gg-ende'))); await ms(300); soll('5 Paraden bei 4 nötigen: Der Erste gewinnt, der beste Schütze bekommt den Trostpreis', punkteJetzt().map((x, i) => x - vor[i]), [250, 0, 100]);
   },
