@@ -8,3 +8,4 @@
 .tm>.key.zwei{display:none;gap:3px;background:none;box-shadow:none;grid-auto-flow:column;min-width:0;height:auto}.tasten .tm:not(.ph,.done,.off)>.key.zwei{display:grid}
 .key.zwei i{display:grid;place-items:center;min-width:1.35em;height:1.35em;padding:0 .1em;border-radius:.3em;background:#fff7ea;color:#2b0f1e;font-style:normal;box-shadow:0 .12em 0 rgb(0 0 0/.45)}
 .viel .tm>.key.zwei{font-size:calc(var(--u)*1.6)}
+#over h2+p{margin-top:.5em}.vzf [data-vz=mess]{display:none}.vzf .b{border:3px solid currentColor;box-shadow:none}
