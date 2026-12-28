@@ -144,12 +144,13 @@ Alles geht durch `punkte(i, p, {still, ohneJ, schild})`. Zurück kommt, was wirk
 
 ## Finale: Kampf um die Krone
 
-Alles in `krone.js`, das Aussehen in `finale.css`. Eine Runde: Einsatz (1 bis 3 Stufen), Frage, Einsätze ziehen, dann `tempoRunde()`.
+Alles in `krone.js`, das Aussehen in `finale.css`. Eine Runde: Einsatz (1 bis 3 Stufen), Frage, alle ziehen, dann wirken die Felder.
 
 - `frage()` liefert `{ok, zeit}`. `zeit` läuft in `stoppuhr()` ab dem Moment, in dem die Antworten dastehen, `null` heisst keine Antwort. Am Handy zählt das Einloggen des Teams, abzüglich der gemessenen Netzverzögerung (`laufzeit()`). Teams ohne Handy stoppen mit ihrer Taste (`zeitTasten()`), danach gilt sie `KNACH` Sekunden lang.
-- `tempoLohn(ok, zeit)` entscheidet, wer Rakete und Banane bekommt. Reine Rechnung, alle Sonderfälle stehen dort und in `finale_tempo_regel` in `tests/regeln.js`.
-- Jede Bewegung läuft durch `zug(i, f)`. Danach löst `kette()` aus, was auf der Stufe liegt, und wieder, was dort liegt, wo man dann landet. Ein Feld verschwindet beim Auslösen, darum endet jede Kette. Ab zwei Wirkungen gibt es `kombo()`.
-- Wer für das Tempo ausrutscht, lässt die Schale liegen (`legeFeld()`), neue Raketen bringt `nachschub()`. Sind die Überraschungen aus (`ev` 0), gibt es weder Felder noch Rakete und Banane.
+- `zuege(zeit, f)` lässt zuerst alle ziehen, danach löst `felderAus()` die Felder aus: Raketen von oben nach unten, Geschenke, dann Bananen von unten nach oben. Stehen mehrere auf einem Feld, sagt `werLoest()`, wen es trifft: bei Rakete und Geschenk wer zuerst geantwortet hat, bei der Banane wer zuletzt. `stechen()` zeigt das auf der Tafel. Die anderen auf dem Feld gehen leer aus.
+- `kette(i)` löst aus, was auf der Stufe liegt, und wieder, was dort liegt, wo man dann landet. Wer mit der Rakete auf einer Banane landet, löst sie also selbst aus, auch wenn dort schon jemand steht. Ein Feld verschwindet beim Auslösen, darum endet jede Kette. Ab zwei Wirkungen gibt es `kombo()`. Beim Buzzern zieht nur ein Team, dort reicht `zug(i, f)`.
+- Neue Raketen und Bananen bringt `nachschub()`, nie drei Bananen hintereinander. Sind die Überraschungen aus (`ev` 0), gibt es keine Felder.
+- Die Fälle stehen in `finale_feld_regel` und in `FELDFAELLE` in `tests/regeln.js`.
 - Kronenfrage: `katWahl()` zeigt drei Kategorien aus `schwereKats()`, `schwereFrage()` zieht daraus immer Stufe 3, auch wenn sonst «leicht» eingestellt ist.
 - `kpPasst()` macht die Schrift der Tafel (`#kp2`) mit `--z` nur so klein, dass sie nicht auf Treppe und Figuren steht. Nach jedem Einfügen in die Tafel aufrufen.
 
@@ -270,7 +271,7 @@ Daten in `ITEMS` und `ITEMREGEL` (`vorgaben.js`), Ablauf in `chaos.js`: `itemGru
 
 - **Schonzeit:** 20 Sekunden ohne Angriff, sobald der letzte vorbei ist. Nach zwei Angriffen innert drei Minuten sind es 75. Darum trifft es nie jemanden dreimal hintereinander. Schild und Spiegel geben ebenfalls 20 Sekunden.
 - **Lage:** `lage()` unterscheidet normal, Tempoquiz, Geschicklichkeit und Finale. Danach richtet sich die Dauer.
-- **Finale:** höchstens zwei Angriffe pro Team, eine Minute Schonzeit, der Spickzettel streicht nur eine Antwort. Das hält Rakete und Banane fair, denn wer ausgebremst wird, antwortet als Letzter.
+- **Finale:** höchstens zwei Angriffe pro Team, eine Minute Schonzeit, der Spickzettel streicht nur eine Antwort. Das hält die Felder fair, denn wer ausgebremst wird, antwortet später.
 
 Punkte im Schnitt laut `node tests/items.js`, normale Länge. Das ist eine Schätzung mit dem Modell aus `balance.js`:
 

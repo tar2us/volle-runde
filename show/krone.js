@@ -1,26 +1,20 @@
 // Finale: Kampf um die Krone. Alle steigen eine Treppe hoch, die Punkte des Abends geben Vorsprung.
 // Vor jeder Frage wählt jedes Team, wie viele Stufen es riskiert. Oben wartet die Kronenfrage.
-// Nach jeder Frage zählt auch das Tempo: Das schnellste richtige Team fliegt mit der Rakete, das langsamste rutscht auf der Banane aus.
-// Durchgerechnet mit vier Teams und 40’000 Finalen: Wer den Einsatz dem Thema anpasst, gewinnt 1.10-mal so oft wie im Schnitt, stur eins 0.87,
-// stur zwei 0.99, stur drei 1.04. Das gilt nur, solange die Fragen schwer genug sind, denn wer mehr als zwei von drei Fragen weiss, fährt mit
-// drei Stufen immer am besten. Weil Raketen und Felder das Finale beschleunigen, hat die Treppe zwei Stufen mehr als früher (gleich viele Runden)
+// Raketen, Bananen und Geschenke liegen auf der Treppe. Landen mehrere zusammen auf einem Feld, löst es nur ein Team aus: wer zuerst geantwortet hat,
+// bei der Banane wer zuletzt. Nachgerechnet mit 12’000 Finalen pro Fall: Mit 10, 12 und 14 Stufen dauert es etwa gleich viele Runden wie früher.
+// Stur immer gleich viel zu riskieren lohnt sich nicht, solange die Fragen schwer genug sind, denn wer mehr als zwei von drei Fragen weiss,
+// fährt mit drei Stufen immer am besten
 const KFELD={rakete:['Rakete! Zwei Stufen hoch.',2],banane:['Ausgerutscht! Zwei Stufen runter.',-2],geschenk:['Ein Item für unterwegs.',0]};
 // Falsch bei einer Stufe: stehen bleiben. Bei zwei: eine zurück. Bei drei: drei zurück
 const KVERL=[0,1,3],KTIEF=1,KNETZ=3,KNACH=5;// Hier startet das hinterste Team, und so viele Stufen unter den eigenen Start kann man fallen. KNACH: Sekunden zum Antippen nach der Zeittaste
-// Wer bekommt Rakete und Banane? zeit ist null, wenn keine Antwort kam.
-// Rakete: das schnellste Team, das richtig lag, sonst würde blindes Tippen belohnt. Banane: das langsamste, gleich ob richtig oder falsch.
-// Wer nicht antwortet, rutscht immer aus, auch wenn es mehrere sind, und dann sonst niemand: Nichtstun ist nie besser als Raten.
-// Die Rakete schlägt die Banane (zuletzt, aber als einziges Team richtig). Zu zweit wäre «zuletzt» nur ein anderes Wort für «nicht zuerst»,
-// und jede Runde ginge vier Stufen auseinander. Darum rutscht dort nur aus, wer zuletzt war und falsch lag
-function tempoLohn(ok,zeit){
- const da=ok.map((_,i)=>i).filter(i=>zeit[i]!==null).sort((a,b)=>zeit[a]-zeit[b]),stumm=ok.map((_,i)=>i).filter(i=>zeit[i]===null);
- const rakete=da.find(i=>ok[i])??null,l=da.at(-1),frei=l===undefined||stumm.length?'':l===rakete?'einzig':ok.length===2&&ok[l]?'zwei':'';
- return{rakete,banane:stumm.length?stumm:l===undefined||frei?[]:[l],stumm:stumm.length>0,frei,letzter:l??null}}
+// Wer löst das Feld aus, auf dem mehrere zusammen gelandet sind? l sind die Teams darauf, zeit ist null, wenn keine Antwort kam.
+// Rakete und Geschenk: wer zuerst geantwortet hat. Banane: wer zuletzt, und keine Antwort ist noch später. Genau gleich schnell: Das Los entscheidet
+function werLoest(z,l,zeit){const s=i=>zeit[i]??Infinity;return mix(l).reduce((a,b)=>s(a)===s(b)?a:z==='banane'===s(b)>s(a)?b:a)}
 // Läuft in Spielzeit und steht still, solange ein Fenster offen ist
 function stoppuhr(){let t0=performance.now(),l=t0;const iv=setInterval(()=>{const j=performance.now();if(offen())t0+=j-l;l=j},50);
  return{get s(){return(performance.now()-t0)*speed/1000},weg(){clearInterval(iv)}}}
 const sekT=z=>z===null?'keine Antwort':z.toFixed(1)+' s';
-// Wie lange die Antwort vom Handy hierher unterwegs war, in Sekunden Spielzeit. Wird abgezogen, damit langsames WLAN keine Rakete kostet.
+// Wie lange die Antwort vom Handy hierher unterwegs war, in Sekunden Spielzeit. Wird abgezogen, damit langsames WLAN keinen Nachteil bringt.
 // Gemessen in verzug.js: m.z ist die Uhr des Handys beim Antippen. Ohne Messung und bei mehreren Handys im Team gilt die Ankunft
 const laufzeit=(id,m)=>typeof Verzug==='undefined'||!m?0:Verzug.netz(id,m.z)*speed/1000;
 // Teams ohne Handy teilen sich eine Maus. Damit nicht zählt, wer sie zuerst erwischt, stoppt ihre Taste die Zeit. Danach müssen sie innert
@@ -115,15 +109,15 @@ function treppeB(ST,feld,pos,netz,{x,y,stelle,fb}){
   zeig(W,[{transform:warte},{transform:warte}],ab+5);zeig(W,bogen(dx,dy,u*(v===ST?5:8)/m,{a:.1,b:.05}),580,{delay:ab});zeig(Q,[{transform:'none'},{transform:'scale(1.2,.76)',offset:.7},{transform:'scale(1.24,.7)'}],ab+5);zeig(Q,[{transform:'scale(1.24,.7)'},{transform:'scale(.8,1.26) rotate(8deg)',offset:.2},{transform:'none',offset:.5},{transform:'scale(.86,1.16)',offset:.92},{transform:'scale(1.3,.7)'}],580,{delay:ab});federn(Q,1.2,ab+575);staub(e,u,{n:6,w:4,delay:ab+540});gibNach(ST,ab+530);
   $$('.schnipsel',T).forEach((p,q)=>{const w=(-165+q*30)*Math.PI/180,h=u*(8+Math.random()*3);p.style.left=px(e.offsetLeft+e.offsetWidth/2);p.style.top=px(e.offsetTop-u*4);zeig(p,[{opacity:1,transform:'scale(.3)'},{opacity:1,transform:`translate(${px(Math.cos(w)*h)},${px(Math.sin(w)*h)}) rotate(${q*80}deg) scale(1.6)`,offset:.35,easing:'ease-in'},{opacity:1,transform:`translate(${px(Math.cos(w)*h*1.6)},${px(u*16)}) rotate(${q*200}deg)`,offset:.96},{opacity:0}],1100,{delay:1320,easing:'ease-out'})})};
  return{html,gehe,treffer,fang,reagiere,kroenen}}
-async function krone(){sichern();schlussNach=false;const T=G.teams.length,ST=N(12,14,16),MAX=N(7,8,10),hl=opt('hilfe');
- const p0=G.teams.map(t=>t.p),mn=Math.min(...p0),mxp=Math.max(...p0),sc=Math.max(mxp-mn,800,mxp*.4),pos=p0.map(p=>KTIEF+Math.round((p-mn)/sc*N(2,3,4))),feld={},netz=G.teams.map(()=>0),felder=opt('ev')>0;let banane=[];
- // Zu Beginn: zwei Bananen hintereinander als Sperre, Raketen nur unten, ein Geschenk dazwischen. Später bleibt jede Schale liegen, auf der ein Team ausrutscht
- if(felder){const b=6+(Math.random()*(ST-9)|0);feld[b]=feld[b+1]='banane';banane=[b,b+1];const u=mix([3,4,5,6,7,8,9].filter(k=>k<ST-1&&!feld[k])).sort((x,y)=>pos.includes(x)-pos.includes(y));feld[u[0]]=feld[u[1]]='rakete';if(opt('items'))feld[u[2]]='geschenk'}
+async function krone(){sichern();schlussNach=false;const T=G.teams.length,ST=N(10,12,14),MAX=N(7,8,10),hl=opt('hilfe');
+ const p0=G.teams.map(t=>t.p),mn=Math.min(...p0),mxp=Math.max(...p0),sc=Math.max(mxp-mn,800,mxp*.4),pos=p0.map(p=>KTIEF+Math.round((p-mn)/sc*N(2,3,4))),feld={},netz=G.teams.map(()=>0),felder=opt('ev')>0;
+ // Zu Beginn: zwei Bananen hintereinander als Sperre, Raketen nur unten, ein Geschenk dazwischen. Später legt nachschub() neue dazu
+ if(felder){const b=6+(Math.random()*(ST-9)|0);feld[b]=feld[b+1]='banane';const u=mix([3,4,5,6,7,8,9].filter(k=>k<ST-1&&!feld[k])).sort((x,y)=>pos.includes(x)-pos.includes(y));feld[u[0]]=feld[u[1]]='rakete';if(opt('items'))feld[u[2]]='geschenk'}
  aktuell={n:'Finale',r:['Eure Punkte geben euch Vorsprung auf der Treppe.',
   'Ihr seht zuerst nur das Thema und wählt eine, zwei oder drei Stufen. Richtig: so viele hoch. Falsch: null, eine oder drei runter.',
-  ...(felder?[':rakete: Das schnellste Team mit der richtigen Antwort fliegt zwei Stufen extra hoch.',
-   T>2?':banane: Wer zuletzt antwortet, rutscht zwei Stufen runter. Wer gar nicht antwortet, rutscht immer aus.':':banane: Wer zuletzt antwortet und falsch liegt, rutscht zwei Stufen runter. Wer gar nicht antwortet, auch.',
-   'Dasselbe liegt auf der Treppe und wirkt, wenn ihr darauf landet. Eins kann das nächste auslösen: Kombo! Drüberspringen geht.',
+  ...(felder?['Auf der Treppe liegen Felder. Sie wirken, wenn ihr darauf landet: :rakete: zwei hoch, :banane: zwei runter, :geschenk: ein Item. Drüberspringen geht.',
+   'Landen mehrere Teams auf demselben Feld, löst es nur eines aus: bei :rakete: und :geschenk: wer zuerst geantwortet hat, bei :banane: wer zuletzt.',
+   'Ein Feld kann das nächste auslösen: Kombo! Fliegt ihr mit der Rakete auf eine Banane, rutscht ihr also aus.',
    'Ohne Handy stoppt eure Taste die Zeit. Danach habt ihr fünf Sekunden zum Antippen.']:[]),
   'Beim gestörten Bild wird gebuzzert: Nur das erste richtige Team steigt.',
   'Wer oben steht, wählt eine von drei Kategorien und bekommt daraus eine schwere Kronenfrage. Richtig gewinnt den Abend, falsch wirft euch drei Stufen zurück.']};
@@ -143,7 +137,7 @@ async function krone(){sichern();schlussNach=false;const T=G.teams.length,ST=N(1
   kpPasst();S.auf();const w=G.teams.map(()=>null),zeit=G.teams.map(()=>null),su=stoppuhr();let los=null;
   // Es zählt der Moment, in dem das Team einloggt. Mit mehreren Handys also, wenn es sich geeinigt hat
   try{if(mitH()){const k='kr'+nr();await handyRunde({sek:s,richtig:f.c,feld:i=>({art:'abcd',k,q:f.q,l:f.o,v:w[i]??-1}),an(i,m,fertig,_,id){if(fertig||m.t!=='abcd'||!f.o[m.v])return false;w[i]=m.v;zeit[i]=Math.max(0,su.s-laufzeit(id,m));return true}})}
-  else{const lauf=alleWaehlen(f.o.map((_,j)=>String(j+1)),undefined,{sek:s});if(felder&&!kopf)los=zeitTasten(zeit,su);(await lauf).forEach((j,i)=>w[i]=j)}}
+  else{const lauf=alleWaehlen(f.o.map((_,j)=>String(j+1)),undefined,{sek:s});if(felder)los=zeitTasten(zeit,su);(await lauf).forEach((j,i)=>w[i]=j)}}
   finally{los?.();su.weg()}w.forEach((j,i)=>{if(j===null)zeit[i]=null});
   stop?.(true);Ton.musik(null);$('.bereit')?.remove();const O=$$('.kopt>div');w.forEach((j,i)=>j!==null&&$('em',O[j]).insertAdjacentHTML('beforeend',`<span class="pop" ${st(i)}>${av(i)}</span>`));S.jetons();await sleep(700);S.wirbel(kopf?2.7:1.4);await sleep(kopf?3000:1650);
   if(H)H.richtig=null;O.forEach((e,j)=>e.classList.add(j===f.c?'ri':'fa'));S.auf();const ok=w.map(j=>j===f.c);ok.forEach((v,i)=>{gesicht(i,v?'yes':'sad');if(v)stat(i,'ok')});if(felder&&!kopf)$('#kp2').insertAdjacentHTML('beforeend',bereit(i=>sekT(zeit[i]).replace('keine Antwort','–')));await sleep(700);return{ok,zeit}};
@@ -152,32 +146,32 @@ async function krone(){sichern();schlussNach=false;const T=G.teams.length,ST=N(1
   tafelR(`<p class="pts"><span id="up">${w}</span> Stufen</p><canvas class="kbild gr" width="480" height="480"></canvas><p class="fact">Erkannt? Buzzern! Nur das erste richtige Team steigt.</p>`);const stop=stoerLauf($('.kbild'),b.bild,[mix(['pixel','kacheln','ringe','streifen'])[0]],BILDZEIT*1000);
   const raus=new Set(),s=await rateSchritt({sek:SEK,musik:'tempo',raus,auf:()=>{if(!$('#kp2 .reveal'))auf()},ans:b.a,ort:'#kp2',wert,einheit:n=>`${n} ${n===1?'Stufe':'Stufen'}`,lohn:()=>{},strafe:async i=>{gesicht(i,'sad');await zug(i,()=>sturz(i,2*mu))},tick(){t+=.1*speed;const q=wert();if(q!==w){w=q;$('#up').textContent=q;S.tick()}}});
   if(!$('#kp2 .reveal'))auf();if(s?.t!==undefined){gesicht(s.t,'yes');await zug(s.t,()=>gehe(s.t,s.w))}else S.staunen();await sleep(900);return true};
- // Ein Feld wirkt, sobald jemand darauf landet, und eins kann das nächste auslösen. Jedes Feld verschwindet dabei, darum hört die Kette immer auf.
- // Die Grenze von zehn ist nur ein Netz, falls doch einmal etwas nachwächst. n: was vorher schon gewirkt hat (Rakete oder Banane fürs Tempo)
+ // Was auf der Stufe liegt, wirkt, und eins kann das nächste auslösen. Jedes Feld verschwindet dabei, darum hört die Kette immer auf.
+ // Die Grenze von zehn ist nur ein Netz, falls doch einmal etwas nachwächst
  const uFeld=k=>$$('.treppe>i')[k]?.querySelector('u');
- const kette=async(i,n=0)=>{for(let q=0;q<10&&pos[i]<ST&&feld[pos[i]];q++){const k=pos[i],z=feld[k];S.auf();uFeld(k)?.classList.add('jub');treffer(i,k);if(++n>1)kombo(i,n);
-   toast(`${G.teams[i].n}: ${KFELD[z][0]}`);await sleep(900);delete feld[k];banane=banane.filter(x=>x!==k);uFeld(k)?.remove();
+ const kette=async i=>{let n=0;for(let q=0;q<10&&pos[i]<ST&&feld[pos[i]];q++){const k=pos[i],z=feld[k];S.auf();uFeld(k)?.classList.add('jub');treffer(i,k);if(++n>1)kombo(i,n);
+   toast(`${G.teams[i].n}: ${KFELD[z][0]}`);await sleep(900);delete feld[k];uFeld(k)?.remove();
    if(z==='geschenk'){gibItem(i);$(`.kf[data-i="${i}"]`)?.classList.remove('hopp');break}
    KFELD[z][1]<0?await sturz(i,2):await gehe(i,2);if(pos[i]===k)break}
   if(n>1)await sleep(500)};
  const kombo=(i,n)=>{$('.kombo')?.remove();$('.krone')?.insertAdjacentHTML('beforeend',`<div class="kombo" ${st(i)} role="status"><b>Kombo!</b><span>${esc(G.teams[i].n)} ×${n}</span></div>`);
   S.jubel(1+n*.4);konfetti(30*n);const e=$('.kombo');setTimeout(()=>e?.remove(),2200/speed)};
- // Eine Bewegung und was sie auslöst. Wer stehen bleibt, löst nichts aus
+ // Eine einzelne Bewegung und was sie auslöst, beim Buzzern. Wer stehen bleibt, löst nichts aus
  const zug=async(i,f)=>{const k=pos[i];await f();if(pos[i]!==k)await kette(i)};
- const legeFeld=(k,z)=>{if(!felder||k<1||k>=ST||feld[k])return;feld[k]=z;if(z==='banane'){banane.push(k);if(banane.length>5){const x=banane.shift();delete feld[x];uFeld(x)?.remove()}}
-  $$('.treppe>i')[k]?.insertAdjacentHTML('beforeend',`<u class="frisch">${sy(z)}</u>`);S.plopp()};
- // Raketen gehen aus, Bananen kommen von selbst nach. Darum taucht vor jeder Runde höchstens eine neue Rakete auf, bis wieder zwei bereitstehen
- const nachschub=()=>{if(!felder||Object.values(feld).filter(z=>z==='rakete').length>1)return;const m=Math.min(...pos),l=mix([...Array(ST-2).keys()].map(k=>k+1).filter(k=>k>m+1&&!feld[k]&&!pos.includes(k)));if(l.length)feld[l[0]]='rakete'};
- // Rakete und Banane fürs Tempo, mit Zeit und Grund am Fernseher. Oben auf der Treppe ist man vor der Banane sicher
- const tempoRunde=async(ok,zeit)=>{const l=tempoLohn(ok,zeit),R=l.rakete,B=l.banane.filter(i=>pos[i]<ST),oben=l.banane.length&&!B.length,n=i=>esc(G.teams[i].n);
-  const zeile=(z,titel,text)=>`<div class="${titel?'':'leer'}"><i>${sy(z)}</i><p>${titel?`<b>${titel}</b>`:''}<span>${text}</span></p></div>`;
-  tafelR(`<div class="tlohn">${R!==null?zeile('rakete',n(R),`Am schnellsten richtig: <em>${sekT(zeit[R])}</em>`):zeile('rakete','','Niemand lag richtig. Die Rakete bleibt am Boden.')}${B.length?zeile('banane',namen(B),l.stumm?'Keine Antwort. Das rutscht immer aus.':`Zuletzt geantwortet: <em>${sekT(zeit[B[0]])}</em>`):
-   zeile('banane','',oben?`${namen(l.banane)}: schon oben, dort rutscht niemand aus.`:l.frei==='einzig'?`${n(l.letzter)}: zuletzt, aber als einziges Team richtig. Keine Banane!`:`Beide richtig: Zu zweit gibt es dann keine Banane.`)}</div>${bereit(i=>sekT(zeit[i]).replace('keine Antwort','–'))}`);
-  S.auf();await sleep(1700);$('#kp2 .bereit')?.remove();
-  if(R!==null){if(pos[R]<ST){S.rakete(0);treffer(R,pos[R],'rakete',false);await sleep(900);await gehe(R,2);await kette(R,1)}else toast(`${G.teams[R].n}: schon oben, auch ohne Rakete.`);await sleep(500)}
-  // Die Schale bleibt liegen, wo jemand ausgerutscht ist. So entstehen neue Felder für Kombos, ohne dass jemand etwas legen muss
-  for(const i of B){const k=pos[i];S.auf();treffer(i,k,'banane',false);await sleep(900);await sturz(i,2);if(pos[i]!==k){legeFeld(k,'banane');await kette(i,1)}await sleep(300)}
-  await sleep(700)};
+ // Nach einer Frage ziehen zuerst alle, erst dann wirken die Felder. Sonst bekäme sie, wer zuerst zieht, statt wer zuerst geantwortet hat
+ const zuege=async(zeit,f)=>{const v=[...pos];await f();await felderAus(pos.map((k,i)=>k!==v[i]?i:-1).filter(i=>i>=0),zeit)};
+ // l: wer sich bewegt hat. Raketen zuerst, von oben nach unten: Wer damit auf einer Banane landet, löst sie selbst aus. Bananen von unten nach oben,
+ // damit niemand von weiter oben auf eine rutscht, um die es noch geht
+ const felderAus=async(l,zeit)=>{for(const[z,auf]of[['rakete',-1],['geschenk',1],['banane',1]])for(const k of[...new Set(l.map(i=>pos[i]))].filter(k=>feld[k]===z).sort((a,b)=>(a-b)*auf)){
+  const da=l.filter(i=>pos[i]===k);if(feld[k]!==z)continue;const i=werLoest(z,da,zeit);if(da.length>1)await stechen(z,da,i,zeit);l=l.filter(j=>!da.includes(j));await kette(i);await sleep(180)}};
+ // Mehrere auf einem Feld: Am Fernseher steht, wen es trifft und warum
+ const stechen=async(z,da,i,zeit)=>{const s=zeit[i],los=da.some(j=>j!==i&&zeit[j]===s);
+  tafelR(`<div class="tlohn"><div><i>${symB(z)}</i><p><b>${esc(G.teams[i].n)}</b><span>${s===null?'Keine Antwort':`${z==='banane'?'Zuletzt':'Zuerst'} geantwortet: <em>${sekT(s)}</em>`}<br>${da.length} Teams auf dem Feld${los?', das Los hat entschieden':''}</span></p></div></div>`);S.auf();await sleep(1900)};
+ // Felder gehen aus. Darum taucht vor jeder Runde höchstens eine neue Rakete auf, bis wieder zwei bereitstehen, und eine Banane, bis es vier sind,
+ // aber nicht auf den untersten zwei Stufen. Nie drei Bananen hintereinander, sonst käme man mit drei Stufen nicht mehr darüber
+ const nachschub=()=>{if(!felder)return;const m=Math.min(...pos),n=z=>Object.values(feld).filter(x=>x===z).length,b=k=>feld[k]==='banane',frei=(von,bis)=>mix([...Array(ST).keys()].filter(k=>k>von&&k<=bis&&!feld[k]&&!pos.includes(k)));
+  if(n('rakete')<2){const k=frei(m+1,ST-2)[0];if(k)feld[k]='rakete'}
+  if(n('banane')<4){const k=frei(Math.max(2,m),ST-1).find(k=>!(b(k-1)&&(b(k-2)||b(k+1))||b(k+1)&&b(k+2)));if(k)feld[k]='banane'}};
  // Wer die Krone holen kann, wählt eine von drei Kategorien. Bei mehreren Teams hat jedes eine Stimme, bei Gleichstand entscheidet das Los. Zeit um: Zufall
  let gehabt=new Set();const katWahl=async kand=>{const l=schwereKats(gehabt),mehr=kand.length>1,direkt=!mehr&&!hDa(kand[0]);if(l.length<2)return l[0];Ton.musik('denk');
   tafelR(`<p class="cat kz">Kronenfrage</p><h2>${namen(kand)}: Welche Kategorie?</h2><div class="kats">${l.map((c,j)=>`<button type="button" data-k="${j}" ${direkt?'':'tabindex="-1"'}><b>${j+1}</b><span>${esc(c)}</span></button>`).join('')}</div><p class="fact">Die Frage wird <b>schwer</b>, egal was ihr wählt.${mehr?' Jedes Team hat eine Stimme, bei Gleichstand entscheidet das Los.':''}</p>`);
@@ -190,10 +184,10 @@ async function krone(){sichern();schlussNach=false;const T=G.teams.length,ST=N(1
  const kronenFrage=async kand=>{for(let v=0;v<3;v++){document.body.classList.add('kronzeit');Ton.musik(null);$('.krn')?.classList.add('gross');S.fanfare();
    tafelR(`<div class="kron2">${normalLook()?kroneSvg():symB("krone")}<h2>Kronenfrage für ${namen(kand)}</h2><p class="fact">${kand.length>1?'Ihr wählt':'Ihr dürft wählen: eine'} ${kand.length>1?'gemeinsam eine':'von'} ${kand.length>1?'von drei':'drei'} Kategorien. Richtig: Der Abend gehört euch. Falsch: drei Stufen runter.<br>${kand.length<T?'Alle anderen antworten mit. Wer richtig liegt, steigt zwei Stufen.':''}</p></div>`);await weiter('Kategorie wählen');
    const kat=await katWahl(kand),schwer=kat?schwereFrage(kat):null;Ton.musik(null);
-   const hz=setInterval(()=>!offen()&&S.herz(),950/speed);let ok;try{({ok}=await frage(3,`<p class="cat kz">Kronenfrage für ${namen(kand)}</p>`,'quiz',schwer))}finally{clearInterval(hz);document.body.classList.remove('kronzeit')}
+   const hz=setInterval(()=>!offen()&&S.herz(),950/speed);let ok,zeit;try{({ok,zeit}=await frage(3,`<p class="cat kz">Kronenfrage für ${namen(kand)}</p>`,'quiz',schwer))}finally{clearInterval(hz);document.body.classList.remove('kronzeit')}
    const gut=kand.filter(i=>ok[i]);if(gut.length===1)return gut[0];
    if(gut.length>1){if(v===2)return gut.sort((a,b)=>G.teams[b].p-G.teams[a].p)[0];S.jubel();toast(`${gut.length>2?'Mehrere':'Beide'} richtig! Noch eine Frage.`);kand=gut;await kleinWeiter();continue}
-   S.bust();toast(`Knapp daneben. ${kand.length>1?'Alle fallen':'Es geht'} drei Stufen runter!`);for(const i of kand)await zug(i,()=>sturz(i,3));for(let i=0;i<T;i++)if(!kand.includes(i)&&ok[i])await zug(i,()=>gehe(i,2));
+   S.bust();toast(`Knapp daneben. ${kand.length>1?'Alle fallen':'Es geht'} drei Stufen runter!`);await zuege(zeit,async()=>{for(const i of kand)await sturz(i,3);for(let i=0;i<T;i++)if(!kand.includes(i)&&ok[i])await gehe(i,2)});
    const neu=pos.map((k,i)=>k===ST?i:-1).filter(i=>i>=0);await kleinWeiter();if(!neu.length)return null;kand=neu}return null};
  const sturz=async(i,n)=>{const f=G.teams[i].fx||{};if(f.schild&&n>0){delete f.schild;badges();S.ding();toast(`Schutzschild! ${G.teams[i].n} bleibt stehen.`);fang(i);return}await gehe(i,-n)};
  // Nach jeder Runde: Steht jemand oben, kommt die Kronenfrage. Liefert false, wenn der Abend entschieden ist
@@ -201,7 +195,7 @@ async function krone(){sichern();schlussNach=false;const T=G.teams.length,ST=N(1
   if(!kand.length){await kleinWeiter('Nächste Runde');return true}
   await kleinWeiter('Weiter',5);sieger=await kronenFrage(kand);if(sieger===null&&letzte){const m=Math.max(...pos);sieger=pos.map((k,i)=>k===m?i:-1).filter(i=>i>=0).sort((a,b)=>G.teams[b].p-G.teams[a].p)[0]}return sieger===null};
  try{spielM=modus==='heiss'?'normal':inhalt();imFinale=true;
-  szene(`<h2>${tx('Kampf um die Krone','Kampf um die Krone','Der letzte Boss: die Treppe')}</h2><ul class="klist"><li>Eure Punkte geben euch <b>Vorsprung</b>.</li><li>Ihr seht zuerst nur das Thema und wählt <b>eine, zwei oder drei Stufen</b>. Falsch kostet null, eine oder drei.</li>${felder?`<li>${sy('rakete')} <b>Am schnellsten richtig:</b> zwei extra hoch. ${sy('banane')} <b>${T>2?'Zuletzt':'Zuletzt und falsch'} oder keine Antwort:</b> zwei runter.</li><li>Beides liegt auch auf der Treppe. Eins löst das nächste aus: <b>Kombo!</b></li>`:''}<li>Oben wählt ihr eine Kategorie für die schwere <b>Kronenfrage</b>. Richtig gewinnt den Abend.</li>${hl>1?'<li>Und hinten gibt es <b>Rückenwind</b>.</li>':''}</ul>`);
+  szene(`<h2>${tx('Kampf um die Krone','Kampf um die Krone','Der letzte Boss: die Treppe')}</h2><ul class="klist"><li>Eure Punkte geben euch <b>Vorsprung</b>.</li><li>Ihr seht zuerst nur das Thema und wählt <b>eine, zwei oder drei Stufen</b>. Falsch kostet null, eine oder drei.</li>${felder?`<li>${sy('rakete')} zwei hoch, ${sy('banane')} zwei runter. <b>Drüberspringen geht.</b></li><li>Mehrere darauf? ${sy('rakete')} hat, wer <b>zuerst</b> geantwortet hat, ${sy('banane')} wer <b>zuletzt</b>.</li>`:''}<li>Oben wählt ihr eine Kategorie für die schwere <b>Kronenfrage</b>. Richtig gewinnt den Abend.</li>${hl>1?'<li>Und hinten gibt es <b>Rückenwind</b>.</li>':''}</ul>`);
   // Alle starten unten und steigen ihren Vorsprung hoch
   const ziel=[...pos];pos.fill(KTIEF);wo2();S.fanfare();await sleep(1500);for(const i of ziel.map((_,i)=>i).sort((a,b)=>ziel[a]-ziel[b]))if(ziel[i]>KTIEF){await gehe(i,ziel[i]-KTIEF);await sleep(150)}kpPasst();ziel.forEach((k,i)=>netz[i]=Math.max(0,k-KNETZ));await weiter('Los gehts',opt('auto')?opt('auto')+4:0);gestartet=true;
   for(r=1;sieger===null;r++){const letzte=r>=MAX,mu=letzte?2:1,hinten=Math.max(...pos)-Math.min(...pos)>=3&&hl>1?pos.map((k,i)=>k===Math.min(...pos)?i:-1).filter(i=>i>=0):[],art=letzte?'quiz':r%3===0?'bild':r%4===2?'echt':'quiz',h=r<3?2:3,vorab=art==='quiz'?ziehH(h):null,thema=vorab&&`Thema ${vorab.cat}, ${['','leicht','mittel','schwer'][vorab.h]||'mittel'}`,e=G.teams.map(()=>1);wo(`Finale, Runde ${r} von höchstens ${MAX}`);if(r>1)nachschub();
@@ -211,9 +205,9 @@ async function krone(){sichern();schlussNach=false;const T=G.teams.length,ST=N(1
    else(await alleWaehlen(['1','2','3'].map(z=>z*mu+' '),'Einsätze stehen',{sek:20})).forEach((z,i)=>{if(z!==null)e[i]=z+1});
    $$('.kf').forEach(f=>{const i=+f.dataset.i;f.insertAdjacentHTML('beforeend',`<u class="ein">${e[i]*mu}</u>`)});S.jetons();
    const{ok,zeit}=await frage(h,'',art,vorab),nach=pos.map((_,i)=>i).sort((a,b)=>pos[a]-pos[b]);
-   for(const i of nach.filter(i=>!ok[i]))if(e[i]>1)await zug(i,()=>sturz(i,KVERL[e[i]-1]*mu));
-   for(const i of nach.filter(i=>ok[i])){const b=hinten.includes(i)?1:0;if(b)toast(`Rückenwind für ${G.teams[i].n}!`);await zug(i,()=>gehe(i,e[i]*mu+b));await sleep(180)}
-   if(felder)await tempoRunde(ok,zeit);if(!await rundeAus(letzte))break}
+   await zuege(zeit,async()=>{for(const i of nach.filter(i=>!ok[i]))if(e[i]>1)await sturz(i,KVERL[e[i]-1]*mu);
+    for(const i of nach.filter(i=>ok[i])){const b=hinten.includes(i)?1:0;if(b)toast(`Rückenwind für ${G.teams[i].n}!`);await gehe(i,e[i]*mu+b);await sleep(180)}});
+   if(!await rundeAus(letzte))break}
   // Krönung
   const vorSt=pos[sieger],kb=normalLook();pos[sieger]=ST;szene(`<div class="kron2${kb?' sieg':''}">${kb?'':symB("krone")}<h1>${lettern(G.teams[sieger].n,800)}</h1><p class="pts">trägt die Krone!</p></div>`,'gelb');gesicht(sieger,'yes');kroenen(sieger,vorSt);$(`.kf[data-i="${sieger}"]`).classList.add('koenig');$('.krn').classList.add('auf');S.fanfare();S.jubel(4);
   // Gefeiert wird, sobald die Krone sitzt

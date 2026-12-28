@@ -105,10 +105,9 @@
 /* Wer sich bewegt, zeigt seinen Namen */
 :root .krone .kf:is(.hopp,.sturz) span{display:block;font-size:calc(var(--u)*1.7);white-space:nowrap}
 }
-/* Rakete und Banane fürs Tempo: wer, warum, wie schnell */
+/* Mehrere Teams auf einem Feld: wen es trifft und warum */
 .tlohn{display:grid;gap:calc(var(--u)*1.1);width:100%}.tlohn>div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:calc(var(--u)*1.6);align-items:center;box-sizing:border-box;padding:calc(var(--u)*1.2*var(--z,1)) calc(var(--u)*2);border-radius:calc(var(--u)*1.4);background:var(--paper);color:var(--ink);text-align:left;box-shadow:0 calc(var(--u)*.6) 0 rgb(0 0 0/.25)}
-.tlohn i{font-style:normal;font-size:calc(var(--u)*5*var(--z,1));line-height:1}.tlohn i vr-s{display:block;margin:0}.tlohn p{margin:0;font:600 max(calc(var(--u)*1.3),calc(var(--u)*2.4*var(--z,1)))/1.25 var(--l)}.tlohn b{display:block;font:400 max(calc(var(--u)*1.5),calc(var(--u)*3.4*var(--z,1)))/1.1 var(--f);overflow-wrap:anywhere}.tlohn em{font:400 1.25em var(--f);color:var(--hot);white-space:nowrap}
-.tlohn .leer{background:var(--ink);color:var(--paper)}.tlohn .leer i{font-size:calc(var(--u)*3.6*var(--z,1))}
+.tlohn i{width:calc(var(--u)*7.500*var(--z,1))}.tlohn i svg{display:block;width:100%;height:auto}.tlohn p{margin:0;font:600 max(calc(var(--u)*1.3),calc(var(--u)*2.4*var(--z,1)))/1.25 var(--l)}.tlohn b{display:block;font:400 max(calc(var(--u)*1.5),calc(var(--u)*3.4*var(--z,1)))/1.1 var(--f);overflow-wrap:anywhere}.tlohn em{font:400 1.25em var(--f);color:var(--hot);white-space:nowrap}
 .l-studio .tlohn>div{animation:karterein .36s cubic-bezier(.3,1.5,.5,1) backwards}.l-studio .tlohn>div+div{animation-delay:.18s}
 /* Kombo: ein Stempel über der Tafel, damit man die Figur auf der Treppe weiter sieht */
 .kombo{position:absolute;left:33%;top:27%;z-index:60;display:grid;justify-items:center;padding:calc(var(--u)*1.2) calc(var(--u)*4) calc(var(--u)*1.6);border-radius:calc(var(--u)*2);background:var(--gelb);color:#2b0f1e;box-shadow:0 0 0 calc(var(--u)*.6) #2b0f1e,0 calc(var(--u)*1.4) 0 calc(var(--u)*.6) rgb(0 0 0/.3);transform:translate(-50%,-50%) rotate(-4deg);animation:kombo .45s cubic-bezier(.3,1.6,.5,1);pointer-events:none;white-space:nowrap}

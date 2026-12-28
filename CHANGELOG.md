@@ -13,8 +13,8 @@ Neu dabei? Zuerst proben:
 
 Finale:
 
-- Wer am schnellsten richtig antwortet, bekommt die Rakete und fliegt zwei Stufen extra hoch. Wer zuletzt antwortet, rutscht auf der Banane zwei runter, wer gar nicht antwortet, immer. Zu zweit trifft die Banane nur, wer dazu falsch lag
-- Kombo: Landet ihr auf einem Feld, löst es aus, und das nächste auch. Vorher wirkte höchstens eines pro Zug. Bananen legt niemand mehr von Hand, dafür bleibt die Schale liegen, wo jemand ausrutscht
+- Landen mehrere Teams zusammen auf einem Feld, zählt das Tempo: Rakete und Geschenk löst aus, wer zuerst geantwortet hat, die Banane, wer zuletzt. Gar keine Antwort gilt als zuletzt. Vorher bekam das Feld, wer weiter unten stand
+- Kombo: Landet ihr auf einem Feld, löst es aus, und das nächste auch. Fliegt ihr mit der Rakete auf eine Banane, rutscht ihr also aus. Vorher wirkte höchstens eines pro Zug. Bananen legt niemand mehr von Hand, neue tauchen von allein auf
 - Kronenfrage: Wer oben steht, wählt eine von drei Kategorien. Daraus kommt immer eine schwere Frage
 - Grössere Schrift. Ohne Handy stoppt eure Taste die Zeit, danach tippt ihr die Antwort an
 
