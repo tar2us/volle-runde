@@ -37,7 +37,7 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 | `m`, `gm`, `teams`, `ich`, `feld`, `tasche`, `stop`, `wo`, `knapp`, `cd`, `fluche`, `fern`, `regie`, manchmal `bild` | Der ganze Zustand für dieses Handy. `feld` ist der Bildschirm, `tasche` sind die Items, `cd` ist das 3-2-1 vor der Auflösung, `fluche` sind die verfluchten Teams, `fern` und `regie` hat nur der Game Master |
 | `probe` | Proberunde: Knopf zum Wünschen oder das Band, siehe [Proberunde](#proberunde) |
 | `st` | Striche vom Mitmalen: `{k, s}` mit `v`, oder `leer`, `zur`, `alles` |
-| `fx` | Angriff eines anderen Teams: `{k, ms, von}`. `effekt()` in `telefon.js` macht daraus Störungen, die Buzzern, Wählen, Tippen und Zeichnen erschweren |
+| `fx` | Item eines anderen Teams: `{k, ms, von}`, beim Magneten auch `weg`. `effekt()` in `telefon.js` macht daraus Störungen, die Buzzern, Wählen, Tippen und Zeichnen erschweren |
 
 **Handy → PC**, unterschieden durch `t`. `k` ist die Kennung der Runde, `ab:1` heisst «abgeschickt»:
 
@@ -56,6 +56,7 @@ Der PC ist der Chef: Punkte, Fragen und Regeln leben nur in seinem Browser. Der 
 | `knopf` | `k` | Einführung: «Ich bin da!», «Verstanden» |
 | `nein`, `erw` | / `f` | Wort der Tickenden Bombe ablehnen, ein verfluchtes Team erwischt |
 | `probe` | | Proberunde wünschen, nochmals schicken nimmt den Wunsch zurück |
+| `fxaus` | | Der Angriff ist vorbei, die Schonzeit beginnt (`angriffAus()`) |
 | `item`, `emo`, `stopp` | `id, z` / `v` / | Item, Emoji, Stimme fürs Beenden |
 | `gm` | `an, auto, n` | Game Master werden oder abgeben |
 | `set`, `pkt`, `ton`, `ed`, `look`, `regeln`, `fuer`, `ev`, `geb`, `ende`, `f` | `k, v` / `f, d` / `k` / `v` / / `f` / `k` / `f` / `v` / `n, l` | nur Game Master: Einstellung, Punkte, Ton, Edition, Regeln zeigen, für ein Team tippen, Ereignis bestellen, Item schenken, beenden, Knopf drücken |
@@ -228,6 +229,30 @@ Alles liegt im `localStorage` des Browsers. Es hängt an Adresse und Port: Unter
 Am Handy: `vrh_team`, `vrh_name`, `vrh_figur`, `vrh_gm`, `vrh_tab`, `vrh_rauf`.
 
 Ältere Spielstände müssen ladbar bleiben. Fehlt ein neues Feld in den Teams, ergänzt es `nachruesten()`.
+
+## Items
+
+Daten in `ITEMS` und `ITEMREGEL` (`vorgaben.js`), Ablauf in `chaos.js`: `itemGrund()` sagt, warum etwas nicht geht, `zielGrund()` warum ein Team nicht geht, `einsetzen()` prüft Schild und Spiegel, `trifft()` wirkt, `itemsAbrechnen()` rechnet Wette und Handschlag am Ende des Spiels ab. `itemStand()` ergänzt den Zustand fürs Handy um `akt` (was wirkt), `ruhe` (Schonzeit) und `n` pro Item (Grund je Team). Aussehen in `items.css`.
+
+- **Schonzeit:** 20 Sekunden ohne Angriff, sobald der letzte vorbei ist. Nach zwei Angriffen innert drei Minuten sind es 75. Darum trifft es nie jemanden dreimal hintereinander. Schild und Spiegel geben ebenfalls 20 Sekunden.
+- **Lage:** `lage()` unterscheidet normal, Tempoquiz, Geschicklichkeit und Finale. Danach richtet sich die Dauer.
+- **Finale:** höchstens zwei Angriffe pro Team, eine Minute Schonzeit, der Spickzettel streicht nur eine Antwort. Das hält Rakete und Banane fair, denn wer ausgebremst wird, antwortet als Letzter.
+
+Punkte im Schnitt laut `node tests/items.js`, normale Länge. Das ist eine Schätzung mit dem Modell aus `balance.js`:
+
+| Item | 2 Teams | 4 Teams | 10 Teams | Bemerkung |
+| --- | --- | --- | --- | --- |
+| Turbo | 137 | 118 | 92 | wer gut wählt, holt bis 300 |
+| Glückslos | 105 | 105 | 105 | 30 % Niete, 45 % 100, 20 % 200, 5 % 400 |
+| Wette | 90 | 90 | 110 | schwächstes Team 38, stärkstes 142 bei vier Teams |
+| Handschlag | gesperrt | 77 | 59 | je Team, beide bekommen etwas |
+| Taschendieb | 75 | 63 | 49 | so viel verliert das andere Team zusätzlich |
+| Eis, Kopfstand, Tinte, Schrumpf, Salat | höchstens 125 | höchstens 101 | höchstens 83 | Obergrenze: das andere Team verpasst eine ganze Frage |
+| Fluch | 50 | bis 100 | bis 100 | nur wenn sie erwischt werden, zu zweit nur einmal |
+| Schild, Spiegel, Magnet | | | | so viel wert wie das Item, das sie abfangen oder holen |
+| Extrazeit, Spickzettel, Spion | | | | nicht gerechnet, hängen von der Frage ab |
+
+Wo Angriffe am Handy nichts bewirken: Im Wortverbot gibt es ausser dem Begriff nichts zu bedienen, dort sind sie gesperrt. In der Lootbox und bei der Bombe wirkt ein Angriff erst, wenn das Team an der Reihe ist.
 
 ## Probebühne und Fragenpakete
 

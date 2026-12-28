@@ -155,8 +155,8 @@ async function stItems(){
    if(G.teams.every((_,i)=>fertig(i)))res()},200);off(()=>clearInterval(iv));
   const c=$('#ctl');c.innerHTML='<button class="b">Genug gelitten</button>';c.firstChild.onclick=()=>res();off(()=>c.innerHTML='')});
  Ton.musik(null);S.lacher();G.teams.forEach(t=>{t.it=[];t.fx={}});for(const f in EISZ)delete EISZ[f];badges();
- const hilf=['schild','turbo','spick','zeit','spion','los'].filter(k=>!aus.includes(k)).slice(0,4);
- await sag('Gemein, oder? Es gibt auch <b>nette Items</b>, die euch selbst helfen:','Es gibt Angriffe und Hilfen. Ein Schutzschild wehrt den nächsten Angriff ab.',`<div class="sorten">${hilf.map((k,d)=>`<div style="--d:${d}"><i>${ITEMS[k].i}</i><b>${ITEMS[k].n}</b><span>${ITEMS[k].t}</span></div>`).join('')}</div>`,'nacht','lachen')}
+ const hilf=['schild','spiegel','turbo','spick','zeit','handschlag','wette','spion','los'].filter(k=>!aus.includes(k)).slice(0,4);
+ await sag('Gemein, oder? Es gibt auch <b>nette Items</b>, die euch selbst helfen:','Es gibt Angriffe und Hilfen. Ein Schutzschild wehrt den nächsten Angriff ab. Nach einem Treffer habt ihr Schonzeit.',`<div class="sorten">${hilf.map((k,d)=>`<div style="--d:${d}"><i>${ITEMS[k].i}</i><b>${ITEMS[k].n}</b><span>${ITEMS[k].t}</span></div>`).join('')}</div>`,'nacht','lachen')}
 
 /* 7 Überraschungen: Das Maskottchen läuft davon */
 async function stUeber(){

@@ -1,0 +1,29 @@
+/* Items am Fernseher und am Handy, in allen Looks. Das Banner selbst steht in extras.css und held.css */
+/* Fernseher: Das Item fliegt aus dem Banner auf die Kachel des Teams und klebt dort, solange es wirkt */
+.itf{position:fixed;z-index:27;pointer-events:none;font-style:normal;line-height:1;font-size:max(38px,calc(var(--u)*4.6))}
+.itf vr-s,.treff vr-s,#itb>i vr-s{background-image:var(--symg);vertical-align:0}
+.treff{position:absolute;right:calc(var(--u)*.5);top:calc(var(--u)*-2.6);z-index:3;line-height:1;font-size:max(26px,calc(var(--u)*3.4));pointer-events:none;transform-origin:50% 90%;animation:treff 1s infinite alternate ease-in-out}
+@keyframes treff{from{transform:rotate(-9deg)}to{transform:rotate(9deg) scale(1.08)}}
+#itb{width:max-content;gap:calc(var(--u)*2.2);padding:calc(var(--u)*1.1) calc(var(--u)*3)}
+#itb svg{width:max(56px,calc(var(--u)*7))}#itb>i{font-size:max(44px,calc(var(--u)*6))}
+#itb p{font-size:max(19px,calc(var(--u)*2.5));max-width:34ch}
+/* Bei wenigen Teams ist neben den Punkten Platz, oben lägen die Zeichen auf dem Namen */
+.wenig .fxb{top:auto;bottom:calc(var(--u)*.8);font-size:calc(var(--u)*1.9)}
+.spar .treff{animation:none}
+/* Handy: was gerade wirkt, als kleine Marken am unteren Rand der Kopfzeile */
+.fon #kopf{position:relative}
+#akt{position:absolute;right:142px;bottom:-19px;z-index:4;display:flex;gap:4px;pointer-events:none}
+#akt i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--paper);box-shadow:0 0 0 3px #1c8a4e;font-style:normal;font-size:19px;animation:aktda .4s cubic-bezier(.3,1.7,.5,1)}
+#akt .boes{box-shadow:0 0 0 3px var(--hot)}#akt vr-s{vertical-align:0}/* Beim Zeichnen lägen sie auf dem Begriff, dort steht es nur in der Tasche */.malt #akt{display:none}.l-pixel #akt i{border-radius:0}
+@keyframes aktda{from{transform:scale(0)}}
+.akl{display:grid;gap:4px;font-size:15px;font-weight:700;text-align:left;background:rgb(255 247 234/.12);border-radius:14px;padding:8px 12px}
+.iti small{display:block;margin-top:5px;font-size:.92em;opacity:.9}.fon .iti small b{font:inherit;font-weight:800;color:var(--gelb)}
+.iti em{display:block;margin-top:5px}.fon .iti .nicht{color:#ff9fb8}
+.zz button small{opacity:1}.fon:not(.l-studio) .zz .nein{opacity:.5}.fon .zz .nein small{color:#fff7ea}
+/* Handy: Meldung beim Treffer, wer es war und was hilft */
+.fon .fxs{display:flex;align-items:center;gap:12px;text-align:left}.fon .fxs>vr-s{width:56px;height:56px;margin:0;background-image:var(--symg)}
+.fxs b{display:block;font-weight:400;font-family:var(--f);font-size:21px;line-height:1.1}.fxs small{display:block;margin-top:4px;font:600 15px/1.25 var(--l)}
+.fon .fxs.nett{background:#1c8a4e}
+#boese{display:flex;gap:10px;align-items:center}#boese span{position:relative;display:flex;align-items:center;gap:6px;padding:2px 0 7px}#boese small{font:700 14px var(--l)}#boese b{font-weight:400;min-width:1.1em;text-align:center}
+#boese i{position:absolute;left:0;right:0;bottom:0;height:5px;border-radius:9px;background:var(--hot);transform-origin:0 0}
+@media(prefers-reduced-motion:reduce){.treff,#akt i{animation:none}}

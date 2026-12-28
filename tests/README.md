@@ -42,6 +42,6 @@ Das überschreibt den Spielstand im Browser. Läuft der Tab im Hintergrund, brem
 
 **Neue Regel geprüft haben wollen?** In `tests/regeln.js` eine Funktion ergänzen: `neueShow(3)`, Handys mit `await handy(0)`, das Spiel mit `await start('blitz')`, dann `soll('Was', ist, erwartet)`.
 
-**Punkteverteilung:** `node tests/balance.js 4` schätzt mit einem vereinfachten Modell, wie stark jedes Spiel zählt.
+**Punkteverteilung:** `node tests/balance.js 4` schätzt mit einem vereinfachten Modell, wie stark jedes Spiel zählt. `node tests/items.js 4` schätzt damit, wie viele Punkte ein Item bringt.
 
 **Handyansichten:** im Projektordner `python -m http.server 8095 --bind 127.0.0.1` starten und `http://localhost:8095/tests/ansichten.html` öffnen. `?nur=items,schrumpf` zeigt eine Auswahl, `&b=820&h=1100` ein Tablet.
