@@ -16,6 +16,7 @@ jobs:
       - run: node tests/pruefe.js
       - run: node tests/fragen.js
       - run: node tests/pakete.js
+      - run: node tests/aehnlich.js
       - run: node werkzeuge/fragen.js eichen
       - run: node tests/lieder.js
       - run: node tests/spiele.js

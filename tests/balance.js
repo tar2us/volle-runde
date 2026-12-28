@@ -14,6 +14,7 @@ const buzz = (p, wert, l = 1, malus = .5, raus = -1) => {
 };
 const stufen = (a, b, s) => () => Math.max(b, a - (r() * 5 | 0) * s), mal = (n, f) => p => { for (let i = 0; i < n; i++) f(p, i); };
 const jeder = f => p => alle.forEach(i => p[i] += f(k[i], i));
+const faellt = () => 300 - 10 * (r() * 16 | 0);
 const bild = n => mal(n, p => buzz(p, stufen(250, 50, 50), 1.5));
 const SPIELE = {
   // Zuerst schätzen, dann setzen: Wer sich auskennt, setzt mehr
@@ -31,13 +32,14 @@ const SPIELE = {
   ohr: mal(5, p => buzz(p, () => [300, 200, 100][r() * 3 | 0], 1.4)),
   hoelle: mal(5, p => platz(p, 2 / 3)), arena: mal(3, p => platz(p)),
   verbot: jeder(x => Math.max(0, Math.round(3 + x * 6 + (r() - .5) * 5)) * 80),
-  buehne: p => alle.forEach(t => { if (buzz(p, () => [300, 200, 150][r() * 3 | 0], 1.6, 0, t) >= 0) p[t] += 150; }),
+  // Der Wert fällt in Zehnerschritten von 300 auf 150, wer vorspielt oder zeichnet, bekommt 60 Prozent davon
+  buehne: p => alle.forEach(t => { const w = faellt(); if (buzz(p, () => w, 1.6, 0, t) >= 0) p[t] += Math.round(w * .06) * 10; }),
   euch: p => { for (let q = 0; q < 5; q++) { alle.forEach(i => p[i] += (r() < .5 ? 75 : 0) + (r() < .5 ? 75 : 0)); if (r() < .6) p[r() * T | 0] += 100; } },
   tempo: p => alle.forEach(i => { let s = 0; for (let q = 0; q < 9; q++) if (r() < .2 + k[i] * .9) p[i] += (50 + (r() * 6 | 0) * 10 + (++s > 2 ? 50 : 0)) * (q > 7 ? 2 : 1); else s = 0; }),
   // 20 Punkte pro Jeton und Runde. Wer sich sicher ist, setzt alles auf eine Tür und liegt damit öfter richtig, sonst liegen sechs von zehn auf der besten
   fall: jeder(x => { let j = 10, s = 0; [2, 2, 2, 3, 3].forEach(t => { const sicher = r() < x, v = sicher ? j : Math.ceil(j * .6), g = r() < (sicher ? (t < 3 ? .7 : .62) + x * .3 : (t < 3 ? .2 : .12) + x * .5) ? v : r() < .5 ? j - v : 0; s += g * 20; j = g || 2; }); return s; }),
-  flunker: mal(4, p => { const n = Math.max(4, Math.min(T + 1, 6)); alle.forEach(i => { if (r() < .15 + k[i] * .5) p[i] += 200; else { const z = r() * (n - 1) | 0; if (z < T && z !== i) p[z] += T > 6 ? 50 : 100; } }); }),
-  krakel: p => alle.forEach(t => { if (r() < .85) { const z = mix(alle.filter(i => i !== t)).sort((a, b) => k[b] + r() - k[a] - r())[0]; p[z] += [300, 200, 150][r() * 3 | 0]; p[t] += 150; } }),
+  flunker: mal(4, p => { const n = Math.max(4, T + 1); alle.forEach(i => { if (r() < .15 + k[i] * .5) p[i] += 200; else { const z = r() * (n - 1) | 0; if (z < T && z !== i) p[z] += T > 6 ? 50 : 100; } }); }),
+  krakel: p => alle.forEach(t => { if (r() < .85) { const z = mix(alle.filter(i => i !== t)).sort((a, b) => k[b] + r() - k[a] - r())[0]; const w = faellt(); p[z] += w; p[t] += Math.round(w * .06) * 10; } }),
   post: p => alle.forEach(i => { let z; do z = r() * T | 0; while (z === i); p[z] += 150; }),
   bombe: mal(7, p => { const d = alle.map(i => ({ i, v: r() * (1.3 - k[i]) })).sort((a, b) => b.v - a.v)[0].i; alle.forEach(i => p[i] += i === d ? -100 : 100); }),
   // Alle gleichzeitig, 60 Sekunden: gemeinsam gefunden 50, allein gefunden 100, drei Fehler sind das Ende

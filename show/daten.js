@@ -38,7 +38,6 @@ const DATEN={
 {"w":"Prinzessin","art":"Zeichnen"},
 {"w":"Nashorn","art":"Zeichnen"},
 {"w":"Herz","art":"Zeichnen"},
-{"w":"Pommes frites","art":"Zeichnen"},
 {"w":"Kuh","art":"Zeichnen"},
 {"w":"Hochhaus","art":"Zeichnen"},
 {"w":"Bett","art":"Zeichnen"},

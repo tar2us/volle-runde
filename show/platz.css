@@ -61,6 +61,8 @@
 #ein .seg.lang{grid-template-columns:repeat(var(--sp,1),minmax(0,auto))}#ein .seg.lang button{font-size:calc(var(--u)*1.55);height:calc(var(--u)*2.7)}
 .halb #ein .seg{gap:calc(var(--u)*.3)}.halb #ein .seg button{height:calc(var(--u)*2.9);font-size:calc(var(--u)*1.7)}.halb #ein .seg.lang button{font-size:calc(var(--u)*1.25)}
 .viel #ein .seg{gap:calc(var(--u)*.28);justify-content:stretch;grid-template-columns:repeat(var(--sp,1),minmax(0,1fr))}.viel #ein .seg button{height:calc(var(--u)*2.9);font-size:calc(var(--u)*1.7);border-radius:calc(var(--u)*.5)}.viel #ein .seg.lang button{font-size:calc(var(--u)*1.3);height:calc(var(--u)*1.95)}:is(.halb,.viel) #ein .seg:not(.lang):has(:nth-child(5)) button{height:calc(var(--u)*2);font-size:calc(var(--u)*1.4)}
+/* Elf Antworten sind drei Zeilen */
+.viel #ein .seg:not(.lang):has(:nth-child(11)){gap:calc(var(--u)*.2)}.viel #ein .seg:not(.lang):has(:nth-child(11)) button{height:calc(var(--u)*1.7)}
 #ein .seg button:disabled{opacity:.28}#ein .seg [aria-pressed=true]{background:var(--gelb)}
 #ein .seg:not(.lang) button{padding:0}#ein .kbu span{display:none}#ein .kbu kbd{all:unset}
 #ein .vt.verdeckt .seg button{background:#fff7ea;color:#2b0f1e;opacity:.55}#ein .vt.ab .seg button{opacity:.35}

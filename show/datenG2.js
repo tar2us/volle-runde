@@ -310,7 +310,7 @@ Dinge, die beim Update schiefgehen
 Fahrzeuge
 Helden aus Comics und Games
 `,t=>({t}));
-DATENG.mal=`Pac-Man;Controller;Pilz mit Punkten;Schwert;Drache;Schatztruhe;Lava;Burg;Zombie;Roboter;Ritter;Bombe;Heiltrank;Alien;Ladebalken;Rennauto;Fussballtor;Würfel;Maus;Tastatur;Kopfhörer;Game Boy;Tetris;Schach;Joystick;Totenkopf;Zauberstab;Krone;Diamant;Pfeil und Bogen;Schild;Münze;Bananenschale;Igel;Portal;Raumschiff;Labyrinth;Riesenspinne;Gorilla;Leiter;Schlüssel;Fallschirm;Ninja;Pirat;Prinzessin;Einhorn;Pizza;Energydrink;Dartscheibe;Bowling;Flipperkasten;Zauberwürfel;Jenga-Turm;Twister;Endgegner;Bauernhof;Hai;VR-Brille;Kaputter Bildschirm;Lagerfeuer;Fliegendes Auto;Schneeballschlacht;Geist;Trampolin;Magnet;Hubschrauber;Dinosaurier;Regenbogen;Blitz;Herz`.split(';').map(w=>({w}));
+DATENG.mal=`Controller;Schwert;Drache;Schatztruhe;Lava;Burg;Zombie;Roboter;Ritter;Bombe;Heiltrank;Alien;Ladebalken;Rennauto;Fussballtor;Würfel;Maus;Tastatur;Kopfhörer;Tetris;Schach;Joystick;Totenkopf;Zauberstab;Krone;Diamant;Schild;Münze;Bananenschale;Igel;Raumschiff;Labyrinth;Riesenspinne;Gorilla;Leiter;Schlüssel;Fallschirm;Ninja;Pirat;Prinzessin;Einhorn;Pizza;Energydrink;Dartscheibe;Bowling;Flipperkasten;Zauberwürfel;Twister;Endgegner;Bauernhof;Hai;Lagerfeuer;Schneeballschlacht;Geist;Trampolin;Magnet;Hubschrauber;Dinosaurier;Regenbogen;Blitz;Herz;Armbrust;Mikrochip;Lichtschwert;Axt;Handschellen;Zaubertrank;Säbel;Laserpistole;Schneemann;Skateboard;Kristallkugel;Spielkonsole`.split(';').map(w=>({w}));
 DATENG.post=zeilen(`
 Ein Drache spielt am Controller
 Ein Zombie isst einen Salat

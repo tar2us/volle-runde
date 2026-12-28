@@ -22,6 +22,13 @@ input:not([type=range]):not([type=checkbox]){font:700 30px var(--l);text-align:c
 .huepf{animation:hu .5s 3}@keyframes hu{50%{transform:translateY(-14px)}}:focus-visible{outline:4px solid #6cc4ff;outline-offset:2px}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 @media(orientation:landscape) and (max-height:480px){#m{padding-block:10px;gap:10px}.gross{font-size:30px}#bz{min-height:44dvh}}
 /* Neue Spiele */
+.wert,#lohn{font-weight:700;color:var(--gelb)}.a-malen #lohn{font-size:15px;line-height:1.2}
+/* Mehr als sieben Antworten: enger, damit möglichst alle auf einen Blick Platz haben */
+.a-liste .opt.viel{gap:7px}.a-liste .opt.viel .o{min-height:48px;padding:.3em .6em;font-size:18px;line-height:1.15}.a-liste:has(.viel){gap:8px;padding-block:10px}
+/* Flunkerrunde: angenommen oder abgelehnt */
+#lu{display:grid;gap:8px;justify-items:center;padding:18px 16px;border-radius:var(--r);color:#fff;line-height:1.25}#lu>vr-s{font-size:58px}#lu b{font:400 38px/1 var(--f)}#lu q{quotes:"«" "»";font:400 26px/1.15 var(--f);overflow-wrap:anywhere}#lu span{font-weight:700;font-size:19px}#lu small{font-size:16px}#lu .b{margin-top:8px}
+#lu.gut{background:#14703d;padding-block:28px}#lu.schlecht{background:#b3182f}#lu.gilt{padding:4px;gap:2px}#lu.gilt q{font-size:20px}.luweg #z{box-shadow:0 0 0 5px #ff7b7b}
+.lugut :is(.hin,label,#ideen,[data-ab]){display:none}
 .hin{min-height:1.3em;font-weight:700;color:var(--gelb)}.hin:empty{display:none}.ruck{animation:ruck .1s 5}@keyframes ruck{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 /* Antworten: ein Spieltisch, auf dem der eigene Jeton landet */
 .abcd{display:grid;flex:1;max-height:62dvh;min-height:46dvh;border:3px solid var(--paper);border-radius:var(--r);overflow:hidden}.abcd button{display:grid;grid-template-columns:1.5em 1fr 58px;align-items:center;gap:10px;padding:8px 12px;text-align:left;font:400 24px/1.12 var(--f);color:var(--paper);overflow-wrap:anywhere;hyphens:auto}.abcd button+button{border-top:3px solid var(--paper)}.abcd b{font-weight:400;font-size:1.7em;line-height:1;color:transparent;-webkit-text-stroke:2px var(--gelb)}.abcd i svg{width:54px;display:block;overflow:visible;animation:jeton .4s cubic-bezier(.3,1.5,.5,1) both}@keyframes jeton{from{transform:translateY(-70px) rotate(-120deg) scale(1.7);opacity:0}}.abcd button:disabled{color:rgb(255 247 234/.4)}.abcd button:disabled b{opacity:.4}.abcd .ge:disabled{background:var(--gelb);color:var(--ink)}.abcd .ge:disabled b{opacity:1;-webkit-text-stroke-color:var(--ink)}.ge{box-shadow:0 0 0 5px #fff}.abcd .ge{box-shadow:none}

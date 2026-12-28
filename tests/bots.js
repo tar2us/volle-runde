@@ -8,7 +8,7 @@ window.bots=(n,opt={})=>{const pro=opt.pro||1;BOT.ws.forEach(w=>{w.zu=1;w.close(
   if(f.art==='simon'){naechst=j+150/speed;const richtig=Math.random()<.93;send({t:'simon',k,v:window.FOLGE&&richtig?FOLGE[f.n]:R(4)});return}
   if(f.viele&&f.art!=='verteil'){const da=f.v>=0&&f.art!=='wette';if(da||(f.art==='wette'&&f.v>=0))return;naechst=j+(200+R(700))/speed;const du=f.tipps.find(t=>t.du),an=f.tipps.filter(t=>!t.du);BOT.tipp=(BOT.tipp||0)+1;if(!du){const o=f.l.map((x,q)=>x.z||f.zu?.[q]?-1:q).filter(q=>q>=0);send({t:'tipp',k,v:o[R(o.length)]})}else if(an.length&&Math.random()<.5)send({t:'tipp',k,v:an[R(an.length)].v});else if(Math.random()<.15){BOT.fix=(BOT.fix||0)+1;send({t:'fix',k})}return}
   if(f.nb&&Math.random()<.03){BOT.nein=(BOT.nein||0)+1;send({t:'nein'});return}
-  if(getan===key&&f.art!=='malen'){if(f.art==='text'&&/Wahrheit|steht schon/.test(f.hin||'')){}else return}
+  if(getan===key&&f.art!=='malen'){if(f.art==='text'&&(/steht schon/.test(f.hin||'')||f.lu?.n&&!f.lu.ok)){}else return}
   naechst=j+(300+R(1200))/speed;
   switch(f.art){
    case'knopf':if(f.b){send({t:'knopf',k});getan=key}break;
