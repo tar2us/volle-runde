@@ -412,11 +412,14 @@ const REGELN = {
   async ballon_geheim() {
     neueShow(4); const p = [await handy(0), await handy(1), await handy(2)], R0 = Math.random, toene = []; Ton.hook(n => toene.push(n)); let fertig = false;
     Math.random = () => .16; mini.ballon.f().then(() => fertig = true, e => { fertig = true; if (e !== ABBR) fehler.push(String(e.stack || e)); }); Math.random = R0; await drueck('Aufblasen'); await bis(() => p.every(h => h.z.feld.art === 'buzz'));
+    // Die Leiste blendet sich beim ersten Zeigen ein, das gehört nicht zum Ballon
+    await bis(() => !$('#hud').classList.contains('rein'), 3);
     const sicht = () => $('#leiste').outerHTML + '|' + $('.bl-tx').outerHTML + '|' + $('#ctl').innerHTML + $('#where').textContent + document.querySelectorAll('#stage *').length, vor = sicht(), andere = JSON.stringify(p[1].z); toene.length = 0;
     p[0].s({ t: 'b' }); await bis(() => p[0].z.feld.aus, 2); soll('Eigenes Handy bestätigt', [p[0].z.feld.aus, p[0].z.feld.l], [true, 'Draussen']); await ms(150);
     soll('Bildschirm verrät nichts', sicht() === vor, true); soll('Das andere Handy auch nicht', JSON.stringify(p[1].z) === andere, true); stimmt('Emojis nur für Ausgestiegene wären ein Hinweis', p[0].z.feld.art === 'buzz' && p[1].z.feld.art === 'buzz');
-    taste(3); await ms(200); soll('Auch die Taste am PC bleibt unsichtbar', sicht() === vor, true); p[1].s({ t: 'b' }); p[2].s({ t: 'b' }); await ms(500);
-    soll('Alle draussen: Bildschirm gleich, der Ballon wächst weiter', [sicht() === vor, !!$('#bl') && $('#bl').style.opacity !== '0', fertig], [true, true, false]); stimmt('Der Ton verrät den Ausstieg: ' + [...new Set(toene)], toene.every(t => ['pump', 'dehn'].includes(t)));
+    const anders = () => { const n = sicht(); let q = 0; while (q < n.length && n[q] === vor[q]) q++; return n === vor ? '' : `ab Zeichen ${q}: ${n.slice(Math.max(0, q - 60), q + 60)} | vorher: ${vor.slice(Math.max(0, q - 60), q + 60)}`; };
+    taste(3); await ms(200); soll('Auch die Taste am PC bleibt unsichtbar', anders(), ''); p[1].s({ t: 'b' }); p[2].s({ t: 'b' }); await ms(500);
+    soll('Alle draussen: Bildschirm gleich, der Ballon wächst weiter', [anders(), !!$('#bl') && $('#bl').style.opacity !== '0', fertig], ['', true, false]); stimmt('Der Ton verrät den Ausstieg: ' + [...new Set(toene)], toene.every(t => ['pump', 'dehn'].includes(t)));
     stimmt('Auflösung fehlt', !!await schnell(() => $$('.bsk-f').length === 4)); stimmt('Kommt nicht zum Schluss', !!await schnell(() => fertig)); soll('Zuletzt ausgestiegen gewinnt, Team 1 war das erste', [G.teams[0].p, Math.max(...punkteJetzt())], [0, 300]);
   },
   async uhr_bei_echt() {
