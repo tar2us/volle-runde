@@ -98,6 +98,7 @@
 :root .krone .kp h2{font-size:calc(var(--u)*5*var(--z));line-height:1.05}:root .krone .kp .fact{font-size:max(calc(var(--u)*1.25),calc(var(--u)*2.5*var(--z)));max-width:100%;line-height:1.25}
 :root .krone .klist{font-size:max(calc(var(--u)*1.25),calc(var(--u)*2.3*var(--z)));line-height:1.3}
 :root .krone .risk div{font-size:max(calc(var(--u)*1.25),calc(var(--u)*2.5*var(--z)));padding:calc(var(--u)*.7*var(--z)) calc(var(--u)*1.1)}:root .krone .risk b{font-size:calc(var(--u)*5.4*var(--z))}:root .krone .risk small{font-size:max(calc(var(--u)*1.25),calc(var(--u)*1.75*var(--z)));line-height:1.15}
+:root .krone .kron2{justify-items:start;gap:calc(var(--u)*1.2*var(--z))}:root .krone .kron2>svg{width:calc(var(--u)*11*var(--z))}.l-studio .krone .kp>.cat.kz{color:#2b0f1e!important}
 /* Zahlen auf den Stufen. Auf den tiefen Stufen liegt das Feld neben der Zahl, darunter wäre kein Platz */
 :root .krone .treppe>i b{font-size:min(calc(var(--u)*2.8),calc(var(--u)*40/var(--n)))!important}:root .krone .treppe>i:first-of-type b{font-size:min(calc(var(--u)*1.8),calc(var(--u)*24/var(--n)))!important}
 :root .krone .treppe>i.tief{flex-direction:row;align-items:start;justify-content:center;gap:.2em}:root .krone .treppe>i.tief u{margin:0;font-size:calc(var(--u)*2.7)!important}
@@ -115,13 +116,15 @@
 .l-gaming .kombo,.l-pixel .kombo{border-radius:0;transform:translate(-50%,-50%)}
 @keyframes kombo{0%{transform:translate(-50%,-50%) rotate(-24deg) scale(.2);opacity:0}30%{opacity:1}60%{transform:translate(-50%,-50%) rotate(3deg) scale(1.16)}}
 /* Drei Kategorien vor der Kronenfrage */
+@media(min-width:761px){:root .krone .kp:has(.kats) h2{font-size:max(calc(var(--u)*2.2),calc(var(--u)*4*var(--z)))}}
 .kats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(var(--u)*1.2);width:100%}
-.kats button{display:grid;align-content:center;justify-items:center;gap:calc(var(--u)*.6*var(--z,1));min-height:calc(var(--u)*13*var(--z,1));padding:calc(var(--u)*1);border:0;border-radius:calc(var(--u)*1.6);background:var(--paper);color:var(--ink);font:400 max(calc(var(--u)*1.4),calc(var(--u)*2.5*var(--z,1)))/1.12 var(--f);box-shadow:0 calc(var(--u)*.6) 0 rgb(0 0 0/.25);pointer-events:none;transition:transform .2s,opacity .2s;hyphens:auto;overflow-wrap:break-word;opacity:1;text-align:center}
+.kats button{display:grid;align-content:center;justify-items:center;gap:calc(var(--u)*.6*var(--z,1));min-height:calc(var(--u)*10*var(--z,1));padding:calc(var(--u)*1);border:0;border-radius:calc(var(--u)*1.6);background:var(--paper);color:var(--ink);font:400 max(calc(var(--u)*1.4),calc(var(--u)*2.5*var(--z,1)))/1.12 var(--f);box-shadow:0 calc(var(--u)*.6) 0 rgb(0 0 0/.25);pointer-events:none;transition:transform .2s,opacity .2s;hyphens:auto;overflow-wrap:break-word;opacity:1;text-align:center}
 .kats span{max-width:100%}.kats b{font:400 calc(var(--u)*4.4*var(--z,1))/1 var(--f);color:var(--hot)}.kats.direkt button{pointer-events:auto;cursor:pointer}.kats.direkt button:hover{transform:translateY(calc(var(--u)*-.5))}
 .kats .ri{background:var(--gelb);transform:scale(1.06)}.kats .fa{opacity:.35}
 .l-studio .kats button{animation:karterein .36s cubic-bezier(.3,1.5,.5,1) backwards}.l-studio .kats button:nth-child(2){animation-delay:.07s}.l-studio .kats button:nth-child(3){animation-delay:.14s}
 /* Teams ohne Handy: Die Taste sitzt oben auf der Kachel. Gedrückt zeigt sie die Zeit */
 #leiste.tempo .tm:not(.ph)>.key{display:grid!important;left:auto;right:calc(var(--u)*.6);top:calc(var(--u)*-1.5);bottom:auto;translate:none;min-width:calc(var(--u)*2.8);height:calc(var(--u)*2.6);padding:0 .4em;font-size:calc(var(--u)*1.7);border-radius:calc(var(--u)*.6);z-index:3;white-space:nowrap}#leiste.tempo .tm.steht>.key{background:var(--gelb)}
+@media(min-width:761px){#sw:has(.krone)+#ctl .wieb:has(.zt){display:block;box-sizing:border-box;width:25vw;flex:none;margin:calc(var(--u)*.5) 0 0;padding:.4em .9em .5em;border-radius:calc(var(--u)*1);background:#2b0f1e;color:#fff7ea;font:600 calc(var(--u)*1.35)/1.25 var(--l);text-align:left;opacity:1}#sw:has(.krone)+#ctl:has(.zt){flex-direction:column;align-items:start}}
 
 /* ---------- Siegerehrung ---------- */
 .l-studio .pst{gap:0;align-items:flex-end;position:relative;isolation:isolate;margin-top:calc(var(--u)*4)}
