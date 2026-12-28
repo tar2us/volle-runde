@@ -85,6 +85,47 @@
 .l-studio .risk div{box-shadow:0 calc(var(--u)*.6) 0 rgb(0 0 0/.25);animation:karterein .36s cubic-bezier(.3,1.5,.5,1) backwards}.l-studio .risk div:nth-child(2){animation-delay:.07s}.l-studio .risk div:nth-child(3){animation-delay:.14s}@keyframes karterein{from{transform:translateY(45%) rotate(-5deg) scale(.7);opacity:0}}
 .l-studio .kopt>div{animation:karterein .32s cubic-bezier(.3,1.4,.5,1) backwards}.l-studio .kopt>div:nth-child(2){animation-delay:.05s}.l-studio .kopt>div:nth-child(3){animation-delay:.1s}.l-studio .kopt>div:nth-child(4){animation-delay:.15s}
 
+/* Schrift vom Sofa lesbar, in allen Looks. kpPasst() in krone.js setzt --z zwischen 1 und .62, damit nichts auf Figuren und Stufen steht.
+   Die Untergrenzen sind bei 1920 × 1080: Frage 41 px, Antworten 33, alles andere 23. :root, weil platz.css später geladen wird */
+@media(min-width:761px){
+:root .krone .kp{--z:1;width:59vw;gap:calc(var(--u)*.95*var(--z))}
+:root .krone .kp .card{padding:calc(var(--u)*1.7*var(--z)) calc(var(--u)*2.4)}
+:root .krone .kp .card .q{font-size:max(calc(var(--u)*2.2),calc(var(--u)*3.7*var(--z)));line-height:1.18;max-width:none;text-wrap:pretty}:root .krone .kp .card .q.gr2{font-size:max(calc(var(--u)*2.2),calc(var(--u)*3.2*var(--z)))}:root .krone .kp .card .q.gr3{font-size:max(calc(var(--u)*2.2),calc(var(--u)*2.7*var(--z)))}
+:root .krone .kp .cat{font-size:max(calc(var(--u)*1.25),calc(var(--u)*2*var(--z)))}:root .krone .kp .cat.kz{font-size:max(calc(var(--u)*1.4),calc(var(--u)*2.5*var(--z)))!important}
+:root .krone .kopt{gap:calc(var(--u)*.7*var(--z))}:root .krone .kopt>div{font-size:max(calc(var(--u)*1.78),calc(var(--u)*2.8*var(--z)));padding:calc(var(--u)*.85*var(--z)) calc(var(--u)*1.2)}:root .krone .kopt.gr2>div{font-size:max(calc(var(--u)*1.78),calc(var(--u)*2.4*var(--z)))}:root .krone .kopt.gr3>div{font-size:max(calc(var(--u)*1.78),calc(var(--u)*2*var(--z)))}
+/* Stimmen viele für dieselbe Antwort, rücken die Figuren zusammen */
+:root .krone .kopt em{padding-left:calc(var(--u)*1)}:root .krone .kopt em>span{margin-left:calc(var(--u)*-1)}:root .krone .kopt em:has(:nth-child(4))>span{margin-left:calc(var(--u)*-1.7)}:root .krone .kopt span{min-width:0;overflow-wrap:anywhere}
+:root .krone .kp h2{font-size:calc(var(--u)*5*var(--z));line-height:1.05}:root .krone .kp .fact{font-size:max(calc(var(--u)*1.25),calc(var(--u)*2.5*var(--z)));max-width:100%;line-height:1.25}
+:root .krone .klist{font-size:max(calc(var(--u)*1.25),calc(var(--u)*2.3*var(--z)));line-height:1.3}
+:root .krone .risk div{font-size:max(calc(var(--u)*1.25),calc(var(--u)*2.5*var(--z)));padding:calc(var(--u)*.7*var(--z)) calc(var(--u)*1.1)}:root .krone .risk b{font-size:calc(var(--u)*5.4*var(--z))}:root .krone .risk small{font-size:max(calc(var(--u)*1.25),calc(var(--u)*1.75*var(--z)));line-height:1.15}
+:root .krone .kron2{justify-items:start;gap:calc(var(--u)*1.2*var(--z))}:root .krone .kron2>svg{width:calc(var(--u)*11*var(--z))}.l-studio .krone .kp>.cat.kz{color:#2b0f1e!important}
+/* Zahlen auf den Stufen. Auf den tiefen Stufen liegt das Feld neben der Zahl, darunter wäre kein Platz */
+:root .krone .treppe>i b{font-size:min(calc(var(--u)*2.8),calc(var(--u)*40/var(--n)))!important}:root .krone .treppe>i:first-of-type b{font-size:min(calc(var(--u)*1.8),calc(var(--u)*24/var(--n)))!important}
+:root .krone .treppe>i.tief{flex-direction:row;align-items:start;justify-content:center;gap:.2em}:root .krone .treppe>i.tief u{margin:0;font-size:calc(var(--u)*2.7)!important}
+/* Wer sich bewegt, zeigt seinen Namen */
+:root .krone .kf:is(.hopp,.sturz) span{display:block;font-size:calc(var(--u)*1.7);white-space:nowrap}
+}
+/* Rakete und Banane fürs Tempo: wer, warum, wie schnell */
+.tlohn{display:grid;gap:calc(var(--u)*1.1);width:100%}.tlohn>div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:calc(var(--u)*1.6);align-items:center;box-sizing:border-box;padding:calc(var(--u)*1.2*var(--z,1)) calc(var(--u)*2);border-radius:calc(var(--u)*1.4);background:var(--paper);color:var(--ink);text-align:left;box-shadow:0 calc(var(--u)*.6) 0 rgb(0 0 0/.25)}
+.tlohn i{font-style:normal;font-size:calc(var(--u)*5*var(--z,1));line-height:1}.tlohn i vr-s{display:block;margin:0}.tlohn p{margin:0;font:600 max(calc(var(--u)*1.3),calc(var(--u)*2.4*var(--z,1)))/1.25 var(--l)}.tlohn b{display:block;font:400 max(calc(var(--u)*1.5),calc(var(--u)*3.4*var(--z,1)))/1.1 var(--f);overflow-wrap:anywhere}.tlohn em{font:400 1.25em var(--f);color:var(--hot);white-space:nowrap}
+.tlohn .leer{background:var(--ink);color:var(--paper)}.tlohn .leer i{font-size:calc(var(--u)*3.6*var(--z,1))}
+.l-studio .tlohn>div{animation:karterein .36s cubic-bezier(.3,1.5,.5,1) backwards}.l-studio .tlohn>div+div{animation-delay:.18s}
+/* Kombo: ein Stempel über der Tafel, damit man die Figur auf der Treppe weiter sieht */
+.kombo{position:absolute;left:33%;top:27%;z-index:60;display:grid;justify-items:center;padding:calc(var(--u)*1.2) calc(var(--u)*4) calc(var(--u)*1.6);border-radius:calc(var(--u)*2);background:var(--gelb);color:#2b0f1e;box-shadow:0 0 0 calc(var(--u)*.6) #2b0f1e,0 calc(var(--u)*1.4) 0 calc(var(--u)*.6) rgb(0 0 0/.3);transform:translate(-50%,-50%) rotate(-4deg);animation:kombo .45s cubic-bezier(.3,1.6,.5,1);pointer-events:none;white-space:nowrap}
+.kombo b{font:400 calc(var(--u)*8)/1 var(--f)}.kombo span{margin-top:calc(var(--u)*.5);padding:.1em .8em .16em;border-radius:99px;background:var(--c);color:var(--ci);font:400 calc(var(--u)*2.8)/1.2 var(--f)}
+.l-gaming .kombo,.l-pixel .kombo{border-radius:0;transform:translate(-50%,-50%)}
+@keyframes kombo{0%{transform:translate(-50%,-50%) rotate(-24deg) scale(.2);opacity:0}30%{opacity:1}60%{transform:translate(-50%,-50%) rotate(3deg) scale(1.16)}}
+/* Drei Kategorien vor der Kronenfrage */
+@media(min-width:761px){:root .krone .kp:has(.kats) h2{font-size:max(calc(var(--u)*2.2),calc(var(--u)*4*var(--z)))}}
+.kats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(var(--u)*1.2);width:100%}
+.kats button{display:grid;align-content:center;justify-items:center;gap:calc(var(--u)*.6*var(--z,1));min-height:calc(var(--u)*10*var(--z,1));padding:calc(var(--u)*1);border:0;border-radius:calc(var(--u)*1.6);background:var(--paper);color:var(--ink);font:400 max(calc(var(--u)*1.4),calc(var(--u)*2.5*var(--z,1)))/1.12 var(--f);box-shadow:0 calc(var(--u)*.6) 0 rgb(0 0 0/.25);pointer-events:none;transition:transform .2s,opacity .2s;hyphens:auto;overflow-wrap:break-word;opacity:1;text-align:center}
+.kats span{max-width:100%}.kats b{font:400 calc(var(--u)*4.4*var(--z,1))/1 var(--f);color:var(--hot)}.kats.direkt button{pointer-events:auto;cursor:pointer}.kats.direkt button:hover{transform:translateY(calc(var(--u)*-.5))}
+.kats .ri{background:var(--gelb);transform:scale(1.06)}.kats .fa{opacity:.35}
+.l-studio .kats button{animation:karterein .36s cubic-bezier(.3,1.5,.5,1) backwards}.l-studio .kats button:nth-child(2){animation-delay:.07s}.l-studio .kats button:nth-child(3){animation-delay:.14s}
+/* Teams ohne Handy: Die Taste sitzt oben auf der Kachel. Gedrückt zeigt sie die Zeit */
+#leiste.tempo .tm:not(.ph)>.key{display:grid!important;left:auto;right:calc(var(--u)*.6);top:calc(var(--u)*-1.5);bottom:auto;translate:none;min-width:calc(var(--u)*2.8);height:calc(var(--u)*2.6);padding:0 .4em;font-size:calc(var(--u)*1.7);border-radius:calc(var(--u)*.6);z-index:3;white-space:nowrap}#leiste.tempo .tm.steht>.key{background:var(--gelb)}
+@media(min-width:761px){#sw:has(.krone)+#ctl .wieb:has(.zt){display:block;box-sizing:border-box;width:25vw;flex:none;margin:calc(var(--u)*.5) 0 0;padding:.4em .9em .5em;border-radius:calc(var(--u)*1);background:#2b0f1e;color:#fff7ea;font:600 calc(var(--u)*1.35)/1.25 var(--l);text-align:left;opacity:1}#sw:has(.krone)+#ctl:has(.zt){flex-direction:column;align-items:start}}
+
 /* ---------- Siegerehrung ---------- */
 .l-studio .pst{gap:0;align-items:flex-end;position:relative;isolation:isolate;margin-top:calc(var(--u)*4)}
 /* Dieselben Kreise wie über der Treppe gehen hinter dem Sieger auf */

@@ -10,7 +10,7 @@ const STATIONEN=[
  {id:'joker',i:sy('karte'),n:'Joker',f:stJoker,an:()=>MULT.some(m=>opt('j'+m)),get m(){return blind()?'Blind setzen, bevor das Rad dreht.':'Heimlich setzen, sobald feststeht, welches Spiel kommt.'}},
  {id:'items',i:sy('sack'),n:'Items',f:stItems,an:()=>!!opt('items'),m:'Rucksack oben am Handy: Item auf ein Team ziehen, jederzeit während eines Spiels.'},
  {id:'ueber',i:sy('wuerfel'),n:'Überraschungen',f:stUeber,an:()=>opt('ev')>0,m:'Können vor jedem Spiel auftauchen. Lest kurz, was sich ändert.'},
- {id:'finale',i:sy('krone'),n:'Finale',f:stFinale,an:()=>opt('finale')==='krone',m:'Eine, zwei oder drei Stufen riskieren. Bananen überspringen.'}];
+ {id:'finale',i:sy('krone'),n:'Finale',f:stFinale,an:()=>opt('finale')==='krone',m:'Stufen riskieren, schnell sein, Bananen überspringen. Oben wählt ihr die Kategorie der Kronenfrage.'}];
 const blind=()=>opt('jwann')==='rad'&&opt('folge')!=='reihe';
 const stationen=()=>STATIONEN.filter(s=>!s.an||s.an());
 
@@ -186,10 +186,13 @@ async function stFinale(){
   await TR.gehe(i,e[i]);await sleep(200);
   if(feld[pos[i]]){rutsch.push(i);S.auf();toast(`Ausgerutscht: ${G.teams[i].n}!`);TR.treffer(i,pos[i]);await sleep(900);$$('.treppe>i')[pos[i]].querySelector('u')?.remove();delete feld[pos[i]];await TR.gehe(i,-2)}}
  const drueber=gut.filter(i=>e[i]===3);await sleep(500);
- blase(drueber.length?`Über beide Bananen gesprungen: ${namen(drueber)}. <b>Genau so geht das!</b>${opt('hilfe')?' Übrigens: Das hinterste Team legt vor jeder Runde eine neue Banane.':''}`:`${rutsch.length?'Autsch! ':''}Mit <b>drei Stufen</b> wärt ihr über beide Bananen gesprungen. Schaut also immer, wo ihr landet.${opt('hilfe')?' Das hinterste Team legt vor jeder Runde eine neue Banane.':''}`,drueber.length?'froh':'nicken');
+ blase(drueber.length?`Über beide Bananen gesprungen: ${namen(drueber)}. <b>Genau so geht das!</b>`:`${rutsch.length?'Autsch! ':''}Mit <b>drei Stufen</b> wärt ihr über beide Bananen gesprungen. Schaut also immer, wo ihr landet.`,drueber.length?'froh':'nicken');
  await verstanden('Schaut vor dem Einsatz, wo ihr landet.');
+ // Ohne Überraschungen gibt es im Finale weder Felder noch Rakete und Banane fürs Tempo
+ if(opt('ev')>0){szene(`Im Finale zählt auch das <b>Tempo</b>. ${sy('rakete')} fliegt zwei hoch, ${sy('banane')} rutscht zwei runter:`,`<div class="tlohn"><div><i>${sy('rakete')}</i><p><b>Am schnellsten richtig</b><span>Blind tippen bringt also nichts.</span></p></div><div><i>${sy('banane')}</i><p><b>${G.teams.length>2?'Zuletzt':'Zuletzt und falsch'} oder gar keine Antwort</b><span>Landet ihr dabei auf einem Feld, wirkt es auch: Kombo!</span></p></div></div>`);
+  await verstanden('Am schnellsten richtig: zwei Stufen extra. Gar nicht antworten: zwei runter.')}
  const s=(drueber.length?mix(drueber):[...pos.keys()].sort((a,b)=>pos[b]-pos[a]))[0];
- szene(`Wer oben ankommt, bekommt die <b>Kronenfrage</b>. Richtig, und der Abend gehört euch! So wie ${tn(s)} jetzt, rein zu Übungszwecken.`);
+ szene(`Wer oben ankommt, wählt eine von drei Kategorien für die schwere <b>Kronenfrage</b>. Richtig, und der Abend gehört euch! So wie ${tn(s)} jetzt, rein zu Übungszwecken.`);
  await sleep(900);await TR.gehe(s,ST-pos[s]);$(`.kf[data-i="${s}"]`)?.classList.add('koenig');$('.krn')?.classList.add('auf');S.jubel(3);konfetti(120);heldTut('froh');
  await verstanden('Oben wartet die Kronenfrage. Sie entscheidet den Abend.')}
 

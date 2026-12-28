@@ -305,7 +305,7 @@ const REGELN = {
   },
   async finale_einsatz() {
     neueShow(3, { ev: 0, hilfe: 0 }, 'normal'); G.teams.forEach((t, i) => t.p = [2000, 1000, 0][i]);
-    const p = [await handy(0), await handy(1), await handy(2)], stufe = i => { const e = $(`.kf[data-i="${i}"]`); return e ? Math.round(parseFloat(/calc\(([\d.]+)%/.exec(e.style.left)[1]) / 100 * 13 - .5) : null; };
+    const p = [await handy(0), await handy(1), await handy(2)], stufe = i => { const e = $(`.kf[data-i="${i}"]`); return e ? Math.round(parseFloat(/calc\(([\d.]+)%/.exec(e.style.left)[1]) / 100 * $$('.treppe>i').length - .5) : null; };
     imSpiel = false; krone().catch(e => fehler.push(String(e.stack || e)));
     speed = 6; await drueck('Los gehts', 20); speed = 1;
     soll('Start: Vorsprung nach Punkten', [0, 1, 2].map(stufe), [4, 3, 1]);
@@ -336,24 +336,72 @@ const REGELN = {
     buehne('<div class="card"><p class="q">Frage?</p></div>', 'beere'); await ms(120); soll('studio: bei einer Frage steht der Hintergrund', laufen(), 0);
     stimmt('Kein Schnee hinter dem Text', !$('#schnee')); konfetti(40); await ms(60); soll('Konfetti liegt hinten', getComputedStyle($('#conf')).zIndex, '-1');
   },
-  async finale_banane() {
-    neueShow(3, { ev: .45, items: 0 }, 'normal'); G.teams.forEach((t, i) => t.p = [2000, 1000, 0][i]);
-    const p = [await handy(0), await handy(1), await handy(2)], lage = n => { const u = document.createElement('u'); u.innerHTML = sy(n); return u.firstChild.style.backgroundPosition; }, felder = () => [...document.querySelectorAll('.treppe>i')].map(e => { const s = e.querySelector('u vr-s'); return s ? ['banane', 'rakete', 'geschenk'].find(n => lage(n) === s.style.backgroundPosition) || 'unbekannt' : ''; });
-    krone().catch(e => fehler.push(String(e.stack || e)));
-    speed = 6; await drueck('Los gehts', 20);
-    const f0 = felder(); soll('Zu Beginn zwei Bananen nebeneinander', [f0.filter(x => x === 'banane').length, f0[f0.indexOf('banane') + 1]], [2, 'banane']); soll('Raketen', f0.filter(x => x === 'rakete').length, 2);
-    for (const h of p) { await h.art('liste'); h.s({ t: 'liste', k: h.z.feld.k, v: 0 }); }
-    await p[0].art('abcd', 15); for (const h of p) h.s({ t: 'abcd', k: h.z.feld.k, v: (H.richtig + 1) % 4 });
-    await drueck('Nächste Runde', 20); speed = 1;
-    const g = await bis(() => p[2].z.feld.art === 'liste' && /Banane/.test(p[2].z.feld.q || '') && p[2].z.feld);
-    stimmt('Das letzte Team darf keine Banane legen', !!g); if (!g) return;
-    soll('Die anderen schauen zu', [p[0].z.feld.art, p[1].z.feld.art], ['schau', 'schau']);
-    const k = +/\d+/.exec(g.l[0].t)[0]; stimmt('Das Feld ist schon belegt', !felder()[k]);
-    p[2].s({ t: 'liste', k: g.k, v: 0 }); await p[2].art('liste'); await ms(300);
-    soll('Die Banane liegt', felder()[k], 'banane');
+  // Wer bekommt Rakete und Banane? Die Regel für sich, mit allen Sonderfällen
+  async finale_tempo_regel() {
+    const l = (ok, zeit) => { const x = tempoLohn(ok, zeit); return [x.rakete, x.banane]; };
+    soll('Rakete dem schnellsten richtigen, Banane dem langsamsten, auch wenn er richtig lag', l([false, true, true], [1, 3, 5]), [1, [2]]);
+    soll('Banane auch für falsche Antworten', l([true, true, false], [1, 3, 5]), [0, [2]]);
+    soll('Niemand richtig: keine Rakete', l([false, false, false], [1, 3, 2]), [null, [1]]);
+    soll('Wer nicht antwortet, rutscht aus, und sonst niemand', l([true, false, true, false], [4, null, 9, null]), [0, [1, 3]]);
+    soll('Zuletzt, aber als einziges Team richtig', l([false, false, true], [1, 2, 5]), [2, []]);
+    soll('Zu zweit, beide richtig: keine Banane', l([true, true], [2, 4]), [0, []]);
+    soll('Zu zweit, der Langsamere falsch', l([true, false], [2, 4]), [0, [1]]);
+    soll('Zu zweit, der Schnellere falsch', l([false, true], [2, 4]), [1, []]);
+    soll('Zu zweit, beide falsch', l([false, false], [2, 4]), [null, [1]]);
+    soll('Zu zweit, eines schweigt', l([true, false], [4, null]), [0, [1]]);
+    soll('Niemand antwortet', l([false, false], [null, null]), [null, [0, 1]]);
+  },
+  // Rakete, Banane und Kettenreaktion im echten Ablauf mit Handys. Die Felder werden so gelegt, dass Kombos entstehen
+  async finale_tempo_kombo() {
+    neueShow(3, { ev: .45, items: 0, hilfe: 0 }, 'normal'); G.teams.forEach((t, i) => t.p = [2000, 1000, 0][i]);
+    const p = [await handy(0), await handy(1), await handy(2)], stufe = i => Math.round(parseFloat(/calc\(([\d.]+)%/.exec($(`.kf[data-i="${i}"]`).style.left)[1]) / 100 * $$('.treppe>i').length - .5);
+    // treppe() bekommt dieselben Felder wie das Finale, darüber lassen sie sich im Test legen
+    let F; const echt = treppe; window.treppe = treppe = (ST, feld, ...a) => { F = feld; return echt(ST, feld, ...a); };
+    try {
+      krone().catch(e => fehler.push(String(e.stack || e))); speed = 6; await drueck('Los gehts', 20);
+      const wert = Object.values(F); soll('Zu Beginn zwei Bananen und zwei Raketen', [wert.filter(x => x === 'banane').length, wert.filter(x => x === 'rakete').length], [2, 2]);
+      soll('Start', [0, 1, 2].map(stufe), [4, 3, 1]); await p[0].art('liste');
+      // Team 2 steigt von 3 auf 4 und fliegt mit der Tempo-Rakete auf die Rakete bei 6, die trägt es auf 8. Team 1 bleibt auf 4 und rutscht auf 2
+      for (const k in F) delete F[k]; F[6] = 'rakete';
+      for (const h of p) h.s({ t: 'liste', k: h.z.feld.k, v: 0 });
+      for (const h of p) await h.art('abcd', 15); speed = 1;
+      const k = p[0].z.feld.k, r = H.richtig, f = (r + 1) % p[0].z.feld.l.length;
+      p[2].s({ t: 'abcd', k, v: f }); await ms(250); p[1].s({ t: 'abcd', k, v: r }); await ms(250); p[0].s({ t: 'abcd', k, v: f });
+      speed = 4; stimmt('Anzeige zum Tempo fehlt', !!await bis(() => $('.tlohn'), 15)); const t = $('.tlohn')?.textContent || '';
+      stimmt('Rakete geht nicht ans schnellste richtige Team: ' + t, t.indexOf(G.teams[1].n) >= 0 && t.indexOf(G.teams[1].n) < t.indexOf(G.teams[0].n)); stimmt('Zeit fehlt: ' + t, (t.match(/\d+\.\d s/g) || []).length === 2);
+      stimmt('Kombo wird nicht gefeiert', !!await bis(() => $('.kombo'), 10)); await bis(() => knopf('Nächste Runde'), 20);
+      soll('Stufen nach Rakete, Kombo und Banane', [0, 1, 2].map(stufe), [2, 8, 1]);
+      soll('Die Rakete ist weg, die Schale liegt, wo Team 1 ausrutschte', [F[6], F[4]], [undefined, 'banane']);
+    } finally { window.treppe = treppe = echt; }
+  },
+  // Ohne Handy stoppt die Taste die Zeit. Wer danach zu lange wartet, dessen Klick zählt
+  async finale_zeittaste() {
+    neueShow(3); buehne('<h2>Test</h2>'); const zeit = [null, null, null], u = stoppuhr(), lauf = alleWaehlen(['1', '2']), los = zeitTasten(zeit, u), klick = (i, o) => $(`#ein [data-t="${i}"][data-o="${o}"]`).click();
+    stimmt('Die Taste steht nicht auf der Kachel', getComputedStyle($('.key', tm(0))).display !== 'none');
+    taste(0); await ms(400); taste(1); await ms(600); klick(1, 0); klick(0, 1); klick(2, 0);
+    stimmt('Team 1 hat zuerst gedrückt: ' + zeit, zeit[0] < .3 && zeit[1] > .3 && zeit[1] < .8 && zeit[2] > .9);
+    const vor = zeit[0]; await ms(200); klick(0, 1); soll('Nochmals dieselbe Antwort ändert nichts', zeit[0], vor); klick(0, 0); stimmt('Wer die Antwort wechselt, bekommt eine neue Zeit', zeit[0] > 1);
+    los(); u.weg(); soll('Danach steht wieder der Buchstabe da', $('.key', tm(0)).textContent, G.teams[0].k); await drueck('Auflösen'); await lauf;
+  },
+  // Vor der Kronenfrage wählt das Team oben eine von drei Kategorien. Die Frage ist schwer, auch wenn sonst «leicht» gilt
+  async finale_kategorie() {
+    neueShow(3, { ev: 0, hilfe: 0, fstufe: 'leicht' }, 'normal'); G.teams.forEach((t, i) => t.p = [2000, 1000, 0][i]); const p = [await handy(0), await handy(1), await handy(2)];
+    for (const [n, a] of [['quiz', null], ['games', ohneGames?.()]]) { if (a) setze('themaus', a); for (let i = 0; i < 20; i++) { const l = schwereKats(); soll(n + ': drei verschiedene Kategorien', [l.length, new Set(l).size], [3, 3]); for (const c of l) { const f = schwereFrage(c); soll(n + ': schwere Frage aus der Kategorie', [f.h, f.cat], [3, c]); } } } setze('themaus', []);
+    // Schwarzfahrer: gleich ganz oben
+    const echt = treppe; let stand; window.treppe = treppe = (ST, feld, pos, ...a) => { stand = [ST, pos]; return echt(ST, feld, pos, ...a); };
+    try {
+      krone().catch(e => fehler.push(String(e.stack || e))); speed = 6; await drueck('Los gehts', 20); await p[0].art('liste'); stand[1][0] = stand[0] - 1; stand[1][1] = stand[0] - 1;
+      for (const h of p) h.s({ t: 'liste', k: h.z.feld.k, v: 0 }); for (const h of p) await h.art('abcd', 15);
+      { const k = p[0].z.feld.k, r = H.richtig; p[0].s({ t: 'abcd', k, v: r }); p[1].s({ t: 'abcd', k, v: r }); p[2].s({ t: 'abcd', k, v: (r + 1) % 2 }); }
+      await drueck('Weiter', 20); await drueck('Kategorie wählen', 10); speed = 1;
+      const g = await p[0].art('wahl'); stimmt('Kategorien fehlen auf dem Handy', g?.l?.length === 3); stimmt('Uhr fehlt', !!$('#clock')); soll('Wer nicht oben steht, schaut zu', p[2].z.feld.art, 'schau'); if (!g) return;
+      p[0].s({ t: 'wahl', k: g.k, v: 1, ab: 1 }); p[1].s({ t: 'wahl', k: g.k, v: 1, ab: 1 }); speed = 4;
+      stimmt('Keine Kronenfrage', !!await bis(() => $('#kp2 .card .cat'), 20)); soll('Die Frage kommt aus der gewählten Kategorie', $('#kp2 .card .cat').textContent, g.l[1].trim());
+      const q = $('#kp2 .q').textContent, x = DATEN.quiz.find(y => y.q === q); soll('Die Kronenfrage ist schwer', x?.h, 3);
+    } finally { window.treppe = treppe = echt; }
   },
   async finale_duell() {
-    neueShow(3, { ev: 0, hilfe: 0 }, 'normal'); G.teams.forEach((t, i) => t.p = [3000, 1000, 0][i]); const p = [await handy(0), await handy(1), await handy(2)], stufe = i => Math.round(parseFloat(/calc\(([\d.]+)%/.exec($(`.kf[data-i="${i}"]`).style.left)[1]) / 100 * 13 - .5);
+    neueShow(3, { ev: 0, hilfe: 0 }, 'normal'); G.teams.forEach((t, i) => t.p = [3000, 1000, 0][i]); const p = [await handy(0), await handy(1), await handy(2)], stufe = i => Math.round(parseFloat(/calc\(([\d.]+)%/.exec($(`.kf[data-i="${i}"]`).style.left)[1]) / 100 * $$('.treppe>i').length - .5);
     krone().catch(e => fehler.push(String(e.stack || e))); speed = 8; await drueck('Los gehts', 20);
     for (let r = 0; r < 2; r++) { for (const h of p) { await bis(() => h.z.feld.art === 'liste'); h.s({ t: 'liste', k: h.z.feld.k, v: 0 }); } await bis(() => p.every(h => h.z.feld.art === 'abcd'), 15); for (const h of p) h.s({ t: 'abcd', k: h.z.feld.k, v: (H.richtig + 1) % h.z.feld.l.length }); await drueck('Nächste Runde', 20); }
     speed = 1; await p[0].art('buzz', 15); const vor = [0, 1, 2].map(stufe);

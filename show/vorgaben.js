@@ -30,7 +30,7 @@ const OPTS=[
   {k:'iaus',n:'Diese Items sind dabei',liste:'ITEMS',wenn:'items'}]},
  {g:'Überraschungen',i:sy('wuerfel'),l:[
   {k:'ev',n:'Wie oft?',v:[[0,'Nie'],[.2,'Selten'],[.45,'Manchmal'],[.8,'Oft']]},
-  {k:'hilfe',n:'Aufholhilfe',v:[[0,'Aus'],[1,'Sanft'],[2,'Stark']],h:'Wer hinten liegt, hat öfter Glück und legt im Finale die Bananen. Bei «Stark» gibt es dort auch Rückenwind.'},
+  {k:'hilfe',n:'Aufholhilfe',v:[[0,'Aus'],[1,'Sanft'],[2,'Stark']],h:'Wer hinten liegt, hat öfter Glück. Bei «Stark» gibt es im Finale auch Rückenwind.'},
   {k:'evaus',n:'Diese Ereignisse sind dabei',liste:'EREIG',wenn:'ev'}]},
  {g:'Bild und Ton',i:sy('glanz'),l:[
   {k:'lied',n:'Der Ohrwurm spielt',v:[['mix','Gemischt'],['eigen','Nur eigene Songs'],['nach','Nur nachgespielte']],h:'Eigene Songs kommen aus dem Ordner «Musik» neben dem Programm. Wie das geht, steht am PC in der Einrichtung unter «Spiele».'},
