@@ -389,7 +389,7 @@ const REGELN = {
     await start('buehne'); await drueck('Begriff aufs Handy'); const g = await p[0].art('geheim'); await drueck('Bereit');
     await p[1].art('buzz'); stimmt('Vorspielende sehen den Begriff nicht mehr', p[0].z.feld.art === 'geheim');
     p[1].s({ t: 'b' }); await p[1].art('laut'); p[1].s({ t: 'laut', v: 'gesagt' }); await bis(() => p[1].z.feld.s === 2); soll('Begriff zum Prüfen', p[1].z.feld.a, g.w);
-    p[1].s({ t: 'laut', v: 'ja' }); await bis(() => $('#stage .reveal')); await ms(200); soll('300 fürs Erkennen, 150 fürs Vorspielen', punkteJetzt(), [150, 300, 0]);
+    p[1].s({ t: 'laut', v: 'ja' }); await bis(() => $('#stage .reveal')); await ms(200); soll('300 fürs Erkennen, 60 Prozent davon fürs Vorspielen', punkteJetzt(), [180, 300, 0]);
   },
   async kein_urteil() {
     neueShow(3); const p = [await handy(0), await handy(1), await handy(2)];
