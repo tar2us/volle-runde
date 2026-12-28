@@ -137,8 +137,8 @@ Object.assign(mini,{
  riese:{g:1,n:'Riesenjeton',r:'Alle gegen den Ersten: Er schwebt als Riese über dem Feld und fällt auf Knopfdruck herunter. Die anderen laufen und weichen mit ihrem Knopf aus.',f:gegRiese},
  seil:{g:1,n:'Hauruck',r:'Alle gegen den Ersten: Tauziehen im Takt. Drückt genau dann, wenn der Ring den Kreis trifft. Wer genauer zieht, bleibt trocken.',f:gegSeil},
  ochs:{g:1,n:'Ochs am Berg',r:'Alle gegen den Ersten: Er bewacht die Glocke und dreht sich auf Knopfdruck um. Die anderen schleichen hin. Wer beim Umdrehen noch läuft, fliegt zurück.',f:gegOchs},
- torwart:{g:1,n:'Penalty',r:'Alle gegen den Ersten: Er steht im Tor, alle anderen schiessen. Jedes Team wählt heimlich links, Mitte oder rechts.',f:gegTor},
- huetchen:{g:1,n:'Hütchenspiel',r:'Alle gegen den Ersten: Er mischt die Hütchen und legt Tricks drauf. Die anderen müssen die Münze im Auge behalten.',f:gegHuet}});
+ torwart:{g:1,bed:['wahl','alle'],n:'Penalty',r:'Alle gegen den Ersten: Er steht im Tor, alle anderen schiessen. Jedes Team wählt heimlich links, Mitte oder rechts.',f:gegTor},
+ huetchen:{g:1,bed:['wahl','alle'],n:'Hütchenspiel',r:'Alle gegen den Ersten: Er mischt die Hütchen und legt Tricks drauf. Die anderen müssen die Münze im Auge behalten.',f:gegHuet}});
 Object.assign(PICS,{mi_riese:'schreck',mi_seil:'bund',mi_ochs:'glocke',mi_torwart:'ball',mi_huetchen:'zylinder'});
 Object.assign(miniG,{riese:{n:'Bodenstampfer'},seil:{n:'Tauziehen.exe'},ochs:{n:'Stealth-Mission'},torwart:{n:'Elfmeter-Raid'},huetchen:{n:'Lootbox-Trick'}});
 Object.assign(mini18,{riese:{n:'Schwerer Brocken'},seil:{n:'Zieh fester!'},ochs:{n:'Heimlich ins Zimmer'}});

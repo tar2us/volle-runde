@@ -1,7 +1,7 @@
 // Einrichtung: Teams, Spielmischung und Regeln. Jede Änderung läuft durch setze(), egal ob sie vom PC oder vom Game Master kommt
 const opt=k=>{if(k==='laut'&&!Ton.m)return 0;if(AMGERAET.includes(k))return store.get(k,OPT0[k]);const v=G.opt?.[k];return v===undefined?OPT0[k]:v};
 /* Jedes Minispiel und jedes Arena-Spiel gibt es auch einzeln */
-const MINIS=[...Object.keys(mini).map(k=>({id:'mi_'+k,mini:1,n:mini[k].n,g:'petrol',f:async()=>{await mini[k].f();await weiter()},get r(){return[mini[k].r,mini[k].g?gegPreise():'Platz eins bringt 300 Punkte.']},...(mini[k].h?{handy:2}:{}),...(mini[k].g?{gegen:1}:{})})),
+const MINIS=[...Object.keys(mini).map(k=>({id:'mi_'+k,mini:1,n:mini[k].n,g:'petrol',f:async()=>{await mini[k].f();await weiter()},get r(){return[mini[k].r,mini[k].g?gegPreise():'Platz eins bringt 300 Punkte.']},...(mini[k].h?{handy:2}:{}),...(mini[k].g?{gegen:1}:{}),...(mini[k].bed?{bed:mini[k].bed}:{})})),
  ...ARENA.map((a,i)=>({id:'ar_'+i,mini:1,n:a.n,g:'nacht',f:async()=>{await a.f();await weiter()},get r(){return[stufe?a.r+' '+a.h:a.r,'Platz eins bringt 300 Punkte.']}}))];
 for(const m of MINIS){const h=m.id.startsWith('mi_')&&mini18[m.id.slice(3)];if(h)H18[m.id]={...(h.n?{n:h.n}:{}),...(h.r?{r:[h.r,'Platz eins bringt 300 Punkte.']}:{})};HG[m.id]={n:miniG[m.id.slice(3)]?.n||m.n,...(miniG[m.id.slice(3)]?.r?{r:[miniG[m.id.slice(3)].r,'Platz eins bringt 300 Punkte.']}:{})}}
 // Gaming-Abend: alle Themen aus ausser Games
