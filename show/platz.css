@@ -187,3 +187,5 @@ body:not(.l-studio) .krone .kf{width:calc(var(--u)*var(--fb)*.74);margin-left:ca
 @media(min-width:761px){#stage .card.klein .q{font-size:calc(var(--u)*3.1)}}
 /* Studio bis vier Teams: etwas mehr Breite für lange Namen in der Rangliste */
 @media(min-width:761px){.hub:not(.eng):has(.rank .jks){grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);column-gap:calc(var(--u)*3)}}
+/* Falltür am PC mit sieben und mehr Teams: Lange Namen brauchen zwei Zeilen, die Eingaben beginnen darunter */
+#leiste.viel #ein .breit>*{padding-top:calc(var(--oben) + var(--nam)*2.5)}#leiste.viel:has(.breit) .tm>b{display:block;line-height:1.12}

@@ -151,3 +151,7 @@
 /* ---------- Sparmodus: Dauerbewegung aus ---------- */
 .spar :is(.radlauf,.rpup,.rnorm,.kfq,.krn,.krn .krfunk,.tbild s,.kron2>svg,.tst .frei::before,.sfig>s,.sfig>.krz){animation-iteration-count:1!important}
 @media(prefers-reduced-motion:reduce){.l-studio :is(.radlauf,.rpup,.rnorm,.kfq,.krn,.krfunk){animation:none!important}}
+/* Mit vielen Teams stapeln sich die Figuren am Fuss der Treppe. Die Regeln davor bleiben darüber */
+:root:has(#leiste.viel) .krone .klist{font-size:max(calc(var(--u)*1.25),calc(var(--u)*2*var(--z)));line-height:1.25}:root:has(#leiste.viel) .krone .kp:has(.klist) h2{font-size:calc(var(--u)*4*var(--z))}
+/* Bilderduell: Steht die Lösung da, macht das Bild Platz, sonst rutscht sie hinter die Teamleiste */
+:root .krone .kp:has(.reveal) .kbild.gr{width:min(24vh,30vw)!important}:root .krone .kp:has(.reveal)>.fact,:root .krone .kp:has(.reveal)>.pts:has(#up){display:none}
