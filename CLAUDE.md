@@ -37,6 +37,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | --- | --- |
 | `show.js` | Kern: Zustand `G`, Bühne, Knöpfe, Punkte, Uhr, Buzzer, Abbruch |
 | `runde.js` | Buzzern mit einer Chance für die anderen, 3-2-1 vor der Auflösung, Extrazeit |
+| `verzug.js`, `verzug.css` | Verspätetes Bild und WLAN ausgleichen, Zurückspulen für die Arena, zwei Tasten pro Team |
 | `start.js` | Liste `SPIELE`, Startseite, Studio mit Rad, Ablauf eines Spiels, Siegerehrung |
 | `spiele.js`, `neu.js`, `gleichzeitig.js`, `neu2.js`, `arena.js`, `stoerung.js` | die Spiele |
 | `quizneu.js`, `quizneu.css` | Zahlenstrahl von Bust!, Auswahl der Wand |
@@ -83,6 +84,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 - Flüssig bleiben: Dauerbewegung nur mit `transform` und `opacity`, nie zusammen mit `clip-path`, `mask` oder `filter` auf grossen Flächen. Was im Sparmodus wegfällt, steht unter `.spar` in `neu.css`. Text, der in der Bühne laufend tickt, gehört in `TICKER` in `show.js`. Steht eine Frage da, hält `.frage` den Hintergrund an (gesetzt in `buehne()`).
 - Kommt es Schlag auf Schlag (Maulwurf, Farbchaos), `padBleibt()` statt `padDruck()` nehmen. Sonst verschwindet der Knopf am Handy zwischen zwei Durchgängen.
 - Bilderrätsel laufen im gemeinsamen Tempo `BILDZEIT` und `bildWert()` in `stoerung.js`.
+- Ein Druck zählt für den gesehenen Moment: In `padDruck(cb)` und `bilder()` das Alter `alt` oder `t` auswerten, bei «wer zuerst» `schnellster()` nehmen. Siehe «Verzögerung ausgleichen» in `docs/AUFBAU.md`.
 - Text aus Daten oder von Handys immer mit `esc()` ins HTML setzen.
 - Fragen mit `zieh(topf, anzahl)` holen, das vermeidet Wiederholungen.
 
