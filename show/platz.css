@@ -183,3 +183,5 @@ body:not(.l-studio) .krone .kf{width:calc(var(--u)*var(--fb)*.74);margin-left:ca
 /* Falltür bei fünf und sechs Teams: Die Zeilen pro Tür dürfen die Bühne nicht zusammendrücken */
 #leiste.halb .ft>span{height:calc(var(--u)*2.6);font-size:calc(var(--u)*1.7);grid-template-columns:calc(var(--u)*2.6) calc(var(--u)*2.2) calc(var(--u)*1.9) calc(var(--u)*2.2)}
 @media(min-width:761px){#stage .card.klein .q{font-size:calc(var(--u)*3.1)}}
+/* Studio bis vier Teams: etwas mehr Breite für lange Namen in der Rangliste */
+@media(min-width:761px){.hub:not(.eng):has(.rank .jks){grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);column-gap:calc(var(--u)*3)}}
