@@ -227,6 +227,8 @@ In `neu2.js`, in `Object.assign(mini,{…})` nach `merk` (dort ein Komma ergänz
 - `bilder(schritt,taste)`: `schritt(sekunden)` liefert `true` am Ende, `taste(i,t,d)` kommt bei jedem Druck, am Handy oder an der Tastatur. `t` ist der Moment, den die Person **gesehen** hat, er kann vor der Zeit in `schritt` liegen. Darum mit `t` werten und nicht mit einer Variablen von jetzt. Verschwindet etwas oder ist die Zeit um, noch `Verzug.sek()` auf späte Drücke warten. «Wer drückt zuerst» immer mit `schnellster()`. Mehr unter «Verzögerung ausgleichen» in `AUFBAU.md`.
 - `preise(werte)` verteilt je nach Teamzahl 300, 200 und 100 Punkte. Der kleinste Wert gewinnt, mit `preise(werte,'gross')` der grösste. `null` heisst: nicht gewertet.
 - Vorspann und das letzte `weiter()` macht die Spielhölle. Braucht es zwingend Handys, `h:1` ergänzen.
+- **Alle gegen den Ersten** (`show/gegen.js`): `g:1` am Minispiel macht es mit der Einstellung `gegen` abschaltbar. `const e=await gegenAuf('Text für den Ersten','Text für die anderen')` bestimmt das führende Team (oder lost), sagt es an und schickt beide Rollen auf die Handys. Am Schluss `await gegenEnde(e,hatDerErsteGewonnen,leistung)` statt `preise()`. Die reinen Regeln gehören ohne Bild und Ton in `show/gegenregeln.js`, damit `node tests/gegen.js` nachrechnen kann, ob der Erste mit 2 bis 10 Teams in 40 bis 50 von 100 Spielen gewinnt.
+- Kommt es auf den Moment an, den zweiten Parameter der Taste auswerten: `(i,alt=0)` in `schleife()` ist das Alter des Drucks in Sekunden Spielzeit. `bilder()` liefert die Zeit des Drucks.
 - Eigene Namen: `miniG` in `gaming.js` und `mini18` in `heiss.js`, beides freiwillig.
 
 ## 9. Arena-Spiel

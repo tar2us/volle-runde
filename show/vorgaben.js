@@ -1,7 +1,7 @@
 // Einstellungen, Spielmischungen, Items und Ereignisse als reine Daten. Diese Datei lesen der Fernseher und das Handy des Game Masters
 // Gleich wie in der Datei VERSION, tests/pruefe.js vergleicht
 const STAND='1.6.0';
-const OPT0={proberunde:'knopf',probemini:1,mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,jd2:800,jd3:1500,jd5:2500,jwann:'spiel',spurt:0,stufe:1,items:1,istart:2,inach:'letzte',einb:0,iaus:[],ev:.45,hilfe:1,evaus:[],fx:'auto',laut:.2,verzug:0};
+const OPT0={proberunde:'knopf',probemini:1,mix:'bunt',folge:'rad',auto:0,finale:'krone',malus:1,j2:2,j3:1,j5:0,jd2:800,jd3:1500,jd5:2500,jwann:'spiel',spurt:0,stufe:1,gegen:1,items:1,istart:2,inach:'letzte',einb:0,iaus:[],ev:.45,hilfe:1,evaus:[],fx:'auto',laut:.2,verzug:0};
 OPT0.lied='mix';// Ohrwurm: eigene Songs, nachgespielte oder gemischt
 // g = Gruppe, k = Schlüssel, v = Auswahl [Wert, Text], h = Hilfe, wenn = nur zeigen, falls die andere Einstellung an ist
 const OPTS=[
@@ -13,6 +13,7 @@ const OPTS=[
   {k:'malus',n:'Falsch gebuzzert',v:[[1,'Kostet Punkte'],[0,'Kostet nichts']]},
   {k:'einb',n:'Mehrere Handys im Team',v:[[0,'Alle dürfen buzzern'],[1,'Reihum eines pro Team']],h:'Reihum ist fairer, wenn eure Teams verschieden gross sind: Pro Frage hat dann nur ein Handy im Team den Buzzer.'},
   {k:'stufe',n:'Schwierigkeit der Arena',v:[[0,'Locker'],[1,'Schwer'],[2,'Albtraum']],h:'Die Arena besteht aus Arcade-Spielen mit einem Knopf, bei den Leuchtschlangen mit zweien. Schwerer heisst schneller und mit mehr Hindernissen.'},
+  {k:'gegen',n:'Minispiele «Alle gegen den Ersten»',v:[[1,'An'],[0,'Aus']],h:'Das führende Team tritt allein gegen alle anderen an, in der Spielhölle, im Zwischenspiel und bei «Nur Minispiele». Einzeln antippen könnt ihr sie immer.'},
   {k:'finale',n:'Finale',v:[['krone','Kampf um die Krone'],['alt','Einsätze setzen'],['aus','Kein Finale']]}]},
  {g:'Joker',i:sy('karte'),l:[
   {k:'j2',n:'Joker ×2 pro Team',v:[[0,'0'],[1,'1'],[2,'2'],[3,'3']],h:'Ein Joker gilt für ein ganzes Spiel: Mit ×2 zählen eure Pluspunkte doppelt. Alle setzen ihn heimlich.'},

@@ -12,6 +12,7 @@ Quizshow für den Spieleabend. Der PC zeigt `show/index.html` am Fernseher, die 
 - Mit virtuellen Handys durchspielen: siehe `tests/README.md`
 - Punkteverteilung nachrechnen: `node tests/balance.js [Teams]`. Wer Punkte im Spiel ändert, ändert sie auch dort. Der Vorsprung des besten Teams soll überall ähnlich gross sein (0.5 bis 1.5)
 - Was ein Item ungefähr wert ist: `node tests/items.js [Teams]`. Ein Item soll um die 100 Punkte bringen
+- Gewinnchancen «Alle gegen den Ersten» und Bosskampf: `node tests/gegen.js`. Wer in `show/gegenregeln.js` etwas ändert, lässt es laufen
 - Alle Handyansichten auf einen Blick: `tests/ansichten.html`
 
 ## Regeln, die nicht brechen dürfen
@@ -42,6 +43,7 @@ Klassische Skripte ohne Module: Alle teilen sich einen globalen Namensraum, die 
 | `spiele.js`, `neu.js`, `gleichzeitig.js`, `neu2.js`, `arena.js`, `stoerung.js` | die Spiele |
 | `quizneu.js`, `quizneu.css` | Zahlenstrahl von Bust!, Auswahl der Wand |
 | `aehnlich.js` | `aehnlich(a, b)`: Meinen zwei Antworten dasselbe? Für die Flunkerrunde |
+| `gegenregeln.js`, `gegen.js`, `gegen.css` | Alle gegen den Ersten: fünf Minispiele, Ansage mit Los, Aussehen von Bosskampf und Nervenballon. Die Regeln stehen getrennt vom Bild, `node tests/gegen.js` rechnet die Chancen nach |
 | `gaming.js`, `heiss.js`, `modus.js` | Gamingwelt mit Boss und Lootbox, 18+, Umschalten von Look und 18+ |
 | `symbole.js`, `plaetze.js`, `looks.css`, `looks/` | Looks, Symbole (`sy()`), Maskottchen. Gezeichnet in `werkzeuge/zeichnen` |
 | `studio.css`, `leben.*`, `bilder*.*`, `held.*`, `finale.css`, `arena.css`, `handy.css` | der normale Look: lebendige Spielbilder, Baron Jeton, Bewegung |

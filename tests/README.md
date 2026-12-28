@@ -46,3 +46,5 @@ Das überschreibt den Spielstand im Browser. Läuft der Tab im Hintergrund, brem
 **Punkteverteilung:** `node tests/balance.js 4` schätzt mit einem vereinfachten Modell, wie stark jedes Spiel zählt. `node tests/items.js 4` schätzt damit, wie viele Punkte ein Item bringt.
 
 **Handyansichten:** im Projektordner `python -m http.server 8095 --bind 127.0.0.1` starten und `http://localhost:8095/tests/ansichten.html` öffnen. `?nur=items,schrumpf` zeigt eine Auswahl, `&b=820&h=1100` ein Tablet.
+
+**Gewinnchancen:** `node tests/gegen.js` spielt «Alle gegen den Ersten» und den Bosskampf mit nachgebauten Menschen durch, für 2 bis 10 Teams. Der Erste soll in 40 bis 50 von 100 Spielen gewinnen.

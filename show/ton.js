@@ -58,6 +58,8 @@ const Ton=(()=>{
   fanfare(){[['G4',0,.14],['G4',.16,.14],['G4',.32,.14],['C5',.48,.5],['G4',.98,.2],['C5',1.2,.18],['E5',1.4,1.3]].forEach(([n,t,d])=>{tone(F(n),t,d,{type:'sawtooth',v:.17,cut:2800,pan:-.25});tone(F(n)*1.004,t,d,{type:'sawtooth',v:.12,cut:2400,pan:.25});tone(F(n)/2,t,d,{type:'sawtooth',v:.12,cut:1400})});ch(['C4','G4','C5'],1.4,1.5,{type:'sawtooth',v:.08,cut:2200});for(const t of[0,.48,.98,1.4])noise(t,.16,{f:170,type:'lowpass',v:.6});noise(1.4,1.4,{f:5500,type:'highpass',v:.18})},
   zeit(){[0,.22,.44].forEach(t=>tone(440,t,.16,{type:'square',v:.2,cut:1500}))},
   pump(i=0){tone(120+i*6,0,.09,{v:.3,to:190+i*8,type:'sine'});noise(0,.08,{f:1500,v:.08})},
+  // Gummi unter Spannung, k von 0 bis 1
+  dehn(k=0){tone(420+k*760,.03,.2,{type:'sawtooth',v:.025+.075*k,to:560+k*1250,cut:2400,q:3,vib:.03})},
   peng(){noise(0,.35,{f:2500,to:200,v:1,type:'lowpass'});tone(200,0,.2,{to:50,v:.6,type:'square',cut:900})},
   level(){['C5','E5','G5','C6','E6','G6'].forEach((n,i)=>tone(F(n),i*.07,.12,{type:'square',v:.2}));tone(F('C6'),.44,.5,{type:'square',v:.16})},
   huepf(i=0){tone(280+i*30,0,.13,{type:'square',v:.13,to:620+i*40})},
