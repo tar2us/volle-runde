@@ -40,15 +40,17 @@ function verstanden(kurz,{l='Weiter',s=28}={}){return P((res,off)=>{
 const sag=(text,kurz,html,g,tut)=>{spricht(text,html,g,tut);return verstanden(kurz)};
 
 // Eine leichte Frage an alle, mit dem echten Ablauf. neben: im Finale steht sie rechts neben der Treppe. Liefert die Teams, die richtig lagen
-async function uebFrage(f,sek=20,neben=false){
+// zeit: Liste, in die pro Team kommt, wie lange es gebraucht hat (null: keine Antwort)
+async function uebFrage(f,sek=20,neben=false,zeit=null){
  const ort=neben?'#kp2':'#stage';
  add(`<div class="card klein"><p class="q">${esc(f.q)}</p></div>`,ort);
  add(neben?`<div class="kopt">${f.o.map((o,j)=>`<div data-j="${j}"><b>${j+1}</b><span>${esc(o)}</span><em></em></div>`).join('')}</div>`:antw(f.o),ort);S.auf();
- const w=G.teams.map(()=>-1);if(H)H.richtig=f.c;Ton.musik('tempo');
+ const w=G.teams.map(()=>-1),u=zeit&&stoppuhr();if(H)H.richtig=f.c;Ton.musik('tempo');
  if(mitH()){
   add(bereit(),ort);const k='ef'+nr();
-  await handyRunde({sek,richtig:f.c,feld:i=>({art:'abcd',k,q:f.q,l:f.o,v:w[i]}),an(i,m,fertig){if(fertig||m.t!=='abcd'||!f.o[m.v])return false;w[i]=m.v;return true}})}
- else(await alleWaehlen(f.o.map((_,j)=>String(j+1)),undefined,{sek})).forEach((j,i)=>w[i]=j??-1);
+  await handyRunde({sek,richtig:f.c,feld:i=>({art:'abcd',k,q:f.q,l:f.o,v:w[i]}),an(i,m,fertig,_,id){if(fertig||m.t!=='abcd'||!f.o[m.v])return false;w[i]=m.v;if(u)zeit[i]=Math.max(0,u.s-laufzeit(id,m));return true}})}
+ else{const lauf=alleWaehlen(f.o.map((_,j)=>String(j+1)),undefined,{sek}),los=u&&zeitTasten(zeit,u);try{(await lauf).forEach((j,i)=>w[i]=j??-1)}finally{los?.()}}
+ if(u){u.weg();w.forEach((j,i)=>{if(j<0)zeit[i]=null})}
  if(H)H.richtig=null;Ton.musik(null);$('.bereit')?.remove();
  const D=$$(neben?'.kopt>div':'.ant.neu>div');w.forEach((j,i)=>D[j]&&$('em',D[j]).insertAdjacentHTML('beforeend',`<span class="pop" ${st(i)}>${av(i)}</span>`));
  S.wirbel(.8);await sleep(1000);D.forEach((d,j)=>d.classList.add(j===f.c?'ri':'fa'));
@@ -178,19 +180,21 @@ async function stFinale(){
  else(await alleWaehlen(['1','2','3'],'Einsätze stehen',{sek:25})).forEach((z,i)=>{if(z!==null)e[i]=z+1});
  $$('.kf').forEach(f=>f.insertAdjacentHTML('beforeend',`<u class="ein">${e[+f.dataset.i]}</u>`));S.jetons();$('#kp2 .bereit')?.remove();
  blase('Die Einsätze stehen. Jetzt noch richtig antworten:');
- const gut=await uebFrage({q:'Was wollt ihr heute gewinnen?',o:['Die Krone','Einen Staubsauger','Ein Pferd','Nichts, danke'],c:0},20,true);
+ const zeit=G.teams.map(()=>null),gut=await uebFrage({q:'Was wollt ihr heute gewinnen?',o:['Die Krone','Einen Staubsauger','Ein Pferd','Nichts, danke'],c:0},20,true,zeit);
  await sleep(1100);$$('#kp2>.card,#kp2>.kopt').forEach(x=>x.remove());blase('Jetzt wird geklettert!');
- const rutsch=[];
+ const rutsch=[];let geteilt=false;
  for(const i of G.teams.map((_,i)=>i)){
   if(!gut.includes(i)){if(KVERL[e[i]-1])await TR.gehe(i,-KVERL[e[i]-1]);continue}
-  await TR.gehe(i,e[i]);await sleep(200);
-  if(feld[pos[i]]){rutsch.push(i);S.auf();toast(`Ausgerutscht: ${G.teams[i].n}!`);TR.treffer(i,pos[i]);await sleep(900);$$('.treppe>i')[pos[i]].querySelector('u')?.remove();delete feld[pos[i]];await TR.gehe(i,-2)}}
+  await TR.gehe(i,e[i]);await sleep(200)}
+ // Wie im echten Finale: erst alle ziehen, dann rutscht pro Banane nur aus, wer zuletzt geantwortet hat
+ for(const k of[3,4]){const da=gut.filter(i=>pos[i]===k);if(!da.length)continue;const i=werLoest('banane',da,zeit);rutsch.push(i);if(da.length>1)geteilt=true;
+  S.auf();toast(`Ausgerutscht: ${G.teams[i].n}!`);TR.treffer(i,k);await sleep(900);$$('.treppe>i')[k].querySelector('u')?.remove();delete feld[k];await TR.gehe(i,-2)}
  const drueber=gut.filter(i=>e[i]===3);await sleep(500);
- blase(drueber.length?`Über beide Bananen gesprungen: ${namen(drueber)}. <b>Genau so geht das!</b>`:`${rutsch.length?'Autsch! ':''}Mit <b>drei Stufen</b> wärt ihr über beide Bananen gesprungen. Schaut also immer, wo ihr landet.`,drueber.length?'froh':'nicken');
+ blase(drueber.length?`Über beide Bananen gesprungen: ${namen(drueber)}. <b>Genau so geht das!</b>`:`${geteilt?'Autsch! Sind mehrere darauf, rutscht nur aus, <b>wer zuletzt geantwortet hat</b>. ':rutsch.length?'Autsch! ':''}Mit <b>drei Stufen</b> wärt ihr über beide Bananen gesprungen. Schaut also immer, wo ihr landet.`,drueber.length?'froh':'nicken');
  await verstanden('Schaut vor dem Einsatz, wo ihr landet.');
- // Ohne Überraschungen gibt es im Finale weder Felder noch Rakete und Banane fürs Tempo
- if(opt('ev')>0){szene(`Im Finale zählt auch das <b>Tempo</b>. ${sy('rakete')} fliegt zwei hoch, ${sy('banane')} rutscht zwei runter:`,`<div class="tlohn"><div><i>${sy('rakete')}</i><p><b>Am schnellsten richtig</b><span>Blind tippen bringt also nichts.</span></p></div><div><i>${sy('banane')}</i><p><b>${G.teams.length>2?'Zuletzt':'Zuletzt und falsch'} oder gar keine Antwort</b><span>Landet ihr dabei auf einem Feld, wirkt es auch: Kombo!</span></p></div></div>`);
-  await verstanden('Am schnellsten richtig: zwei Stufen extra. Gar nicht antworten: zwei runter.')}
+ // Ohne Überraschungen liegt im Finale nichts auf der Treppe
+ if(opt('ev')>0){szene(`Landen mehrere Teams <b>auf demselben Feld</b>, löst es nur eines aus. Dann zählt, wie schnell ihr geantwortet habt:`,`<div class="tlohn"><div><i>${symB('rakete')}</i><p><b>Wer zuerst geantwortet hat</b><span>fliegt zwei Stufen hoch.</span></p></div><div><i>${symB('banane')}</i><p><b>Wer zuletzt geantwortet hat</b><span>rutscht zwei runter. Keine Antwort gilt als zuletzt.</span></p></div></div>`);
+  await verstanden('Mehrere auf einem Feld: Die Rakete bekommt, wer zuerst geantwortet hat, die Banane wer zuletzt.')}
  const s=(drueber.length?mix(drueber):[...pos.keys()].sort((a,b)=>pos[b]-pos[a]))[0];
  szene(`Wer oben ankommt, wählt eine von drei Kategorien für die schwere <b>Kronenfrage</b>. Richtig, und der Abend gehört euch! So wie ${tn(s)} jetzt, rein zu Übungszwecken.`);
  await sleep(900);await TR.gehe(s,ST-pos[s]);$(`.kf[data-i="${s}"]`)?.classList.add('koenig');$('.krn')?.classList.add('auf');S.jubel(3);konfetti(120);heldTut('froh');

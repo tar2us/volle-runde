@@ -563,43 +563,16 @@ const REGELN = {
     neueShow(2); stimmt('Kein Handschlag zu zweit', !zufallItem(200).includes('handschlag')); G.opt.iaus = Object.keys(ITEMS).filter(k => k !== 'magnet'); soll('Abgeschaltete fehlen', [...new Set(zufallItem(20))], ['magnet']);
     neueShow(2); await start('blitz'); const r = Math.random; for (const [x, w] of [[.1, 0], [.5, 100], [.8, 200], [.97, 400]]) { const p0 = G.teams[0].p; G.teams[0].it = ['los']; Math.random = () => x; einsetzen(0, 'los'); Math.random = r; await ms(1700); soll('Glückslos bei ' + x, G.teams[0].p - p0, w); }
   },
-  // Wer bekommt Rakete und Banane? Die Regel für sich, mit allen Sonderfällen
-  async finale_tempo_regel() {
-    const l = (ok, zeit) => { const x = tempoLohn(ok, zeit); return [x.rakete, x.banane]; };
-    soll('Rakete dem schnellsten richtigen, Banane dem langsamsten, auch wenn er richtig lag', l([false, true, true], [1, 3, 5]), [1, [2]]);
-    soll('Banane auch für falsche Antworten', l([true, true, false], [1, 3, 5]), [0, [2]]);
-    soll('Niemand richtig: keine Rakete', l([false, false, false], [1, 3, 2]), [null, [1]]);
-    soll('Wer nicht antwortet, rutscht aus, und sonst niemand', l([true, false, true, false], [4, null, 9, null]), [0, [1, 3]]);
-    soll('Zuletzt, aber als einziges Team richtig', l([false, false, true], [1, 2, 5]), [2, []]);
-    soll('Zu zweit, beide richtig: keine Banane', l([true, true], [2, 4]), [0, []]);
-    soll('Zu zweit, der Langsamere falsch', l([true, false], [2, 4]), [0, [1]]);
-    soll('Zu zweit, der Schnellere falsch', l([false, true], [2, 4]), [1, []]);
-    soll('Zu zweit, beide falsch', l([false, false], [2, 4]), [null, [1]]);
-    soll('Zu zweit, eines schweigt', l([true, false], [4, null]), [0, [1]]);
-    soll('Niemand antwortet', l([false, false], [null, null]), [null, [0, 1]]);
-  },
-  // Rakete, Banane und Kettenreaktion im echten Ablauf mit Handys. Die Felder werden so gelegt, dass Kombos entstehen
-  async finale_tempo_kombo() {
-    neueShow(3, { ev: .45, items: 0, hilfe: 0 }, 'normal'); G.teams.forEach((t, i) => t.p = [2000, 1000, 0][i]);
-    const p = [await handy(0), await handy(1), await handy(2)], stufe = i => Math.round(parseFloat(/calc\(([\d.]+)%/.exec($(`.kf[data-i="${i}"]`).style.left)[1]) / 100 * $$('.treppe>i').length - .5);
-    // treppe() bekommt dieselben Felder wie das Finale, darüber lassen sie sich im Test legen
-    let F; const echt = treppe; window.treppe = treppe = (ST, feld, ...a) => { F = feld; return echt(ST, feld, ...a); };
-    try {
-      krone().catch(e => fehler.push(String(e.stack || e))); speed = 6; await drueck('Los gehts', 20);
-      const wert = Object.values(F); soll('Zu Beginn zwei Bananen und zwei Raketen', [wert.filter(x => x === 'banane').length, wert.filter(x => x === 'rakete').length], [2, 2]);
-      soll('Start', [0, 1, 2].map(stufe), [4, 3, 1]); await p[0].art('liste');
-      // Team 2 steigt von 3 auf 4 und fliegt mit der Tempo-Rakete auf die Rakete bei 6, die trägt es auf 8. Team 1 bleibt auf 4 und rutscht auf 2
-      for (const k in F) delete F[k]; F[6] = 'rakete';
-      for (const h of p) h.s({ t: 'liste', k: h.z.feld.k, v: 0 });
-      for (const h of p) await h.art('abcd', 15); speed = 1;
-      const k = p[0].z.feld.k, r = H.richtig, f = (r + 1) % p[0].z.feld.l.length;
-      p[2].s({ t: 'abcd', k, v: f }); await ms(250); p[1].s({ t: 'abcd', k, v: r }); await ms(250); p[0].s({ t: 'abcd', k, v: f });
-      speed = 4; stimmt('Anzeige zum Tempo fehlt', !!await bis(() => $('.tlohn'), 15)); const t = $('.tlohn')?.textContent || '';
-      stimmt('Rakete geht nicht ans schnellste richtige Team: ' + t, t.indexOf(G.teams[1].n) >= 0 && t.indexOf(G.teams[1].n) < t.indexOf(G.teams[0].n)); stimmt('Zeit fehlt: ' + t, (t.match(/\d+\.\d s/g) || []).length === 2);
-      stimmt('Kombo wird nicht gefeiert', !!await bis(() => $('.kombo'), 10)); await bis(() => knopf('Nächste Runde'), 20);
-      soll('Stufen nach Rakete, Kombo und Banane', [0, 1, 2].map(stufe), [2, 8, 1]);
-      soll('Die Rakete ist weg, die Schale liegt, wo Team 1 ausrutschte', [F[6], F[4]], [undefined, 'banane']);
-    } finally { window.treppe = treppe = echt; }
+  // Mehrere auf einem Feld: Wer löst es aus? Die Regel für sich, mit allen Sonderfällen
+  async finale_feld_regel() {
+    neueShow(4);
+    soll('Rakete: wer zuerst geantwortet hat', werLoest('rakete', [0, 1, 2], [3, 1, 5]), 1);
+    soll('Geschenk: ebenso', werLoest('geschenk', [0, 1, 2], [3, 1, 5]), 1);
+    soll('Banane: wer zuletzt geantwortet hat', werLoest('banane', [0, 1, 2], [3, 1, 5]), 2);
+    soll('Nur wer darauf steht, zählt', [werLoest('rakete', [0, 2], [3, 1, 5]), werLoest('banane', [0, 1], [3, 1, 5])], [0, 0]);
+    soll('Keine Antwort ist die späteste', [werLoest('rakete', [0, 1], [null, 9]), werLoest('banane', [0, 1], [null, 9])], [1, 0]);
+    soll('Allein auf dem Feld', [werLoest('rakete', [2], [1, 1, null]), werLoest('banane', [2], [1, 1, null])], [2, 2]);
+    const l = new Set(Array.from({ length: 60 }, () => werLoest('banane', [0, 1, 2], [null, 4, null]))); soll('Zwei ohne Antwort: Los', [...l].sort(), [0, 2]);
   },
   // Ohne Handy stoppt die Taste die Zeit. Wer danach zu lange wartet, dessen Klick zählt
   async finale_zeittaste() {
@@ -881,6 +854,35 @@ for (const [name, l] of Object.entries(SCHNELL)) REGELN['verzug_' + name] = () =
     }
   } finally { clearInterval(iv); speed = 1; }
 });
+// Raketen und Bananen im echten Finale mit Handys. lage: Stufen, einsatz: 1 bis 3, gut: richtig?, folge: wer wann antwortet (wer fehlt, antwortet nicht),
+// felder: was wo liegt, ende: Stufen danach, rest: was liegen bleibt
+const FELDFAELLE = {
+  rakete_zuerst: { lage: [5, 4, 1], einsatz: [1, 2, 1], gut: [1, 1, 0], folge: [0, 1, 2], felder: { 6: 'rakete' }, ende: [8, 6, 1], tafel: /^Team 1Zuerst geantwortet: .*2 Teams/ },
+  rakete_zuerst_unten: { lage: [5, 4, 1], einsatz: [1, 2, 1], gut: [1, 1, 0], folge: [1, 0, 2], felder: { 6: 'rakete' }, ende: [6, 8, 1], tafel: /^Team 2Zuerst geantwortet: .*2 Teams/ },
+  banane_zuletzt: { lage: [5, 4, 9], einsatz: [1, 2, 1], gut: [1, 1, 0], folge: [1, 0, 2], felder: { 6: 'banane' }, ende: [4, 6, 9], tafel: /^Team 1Zuletzt geantwortet: .*2 Teams/ },
+  banane_stumm: { lage: [5, 4, 9], einsatz: [1, 2, 3], gut: [1, 1, 0], folge: [1, 0], felder: { 6: 'banane' }, ende: [6, 6, 4], tafel: /^Team 3Keine Antwort3 Teams/ },
+  rakete_auf_banane: { lage: [8, 3, 1], einsatz: [1, 1, 1], gut: [1, 1, 0], folge: [0, 1, 2], felder: { 4: 'rakete', 6: 'banane' }, ende: [9, 4, 1], kombo: 1 },
+  rakete_auf_besetzte_banane: { lage: [5, 3, 1], einsatz: [1, 1, 1], gut: [1, 1, 0], folge: [1, 0, 2], felder: { 4: 'rakete', 6: 'banane' }, ende: [6, 4, 1], kombo: 1 },
+  tempo_allein_zaehlt_nicht: { lage: [5, 5, 5], einsatz: [1, 1, 1], gut: [1, 1, 1], folge: [0, 1, 2], felder: {}, ende: [6, 6, 6] },
+};
+for (const [n, c] of Object.entries(FELDFAELLE)) REGELN['finale_' + n] = async () => {
+  neueShow(3, { ev: .45, items: 0, hilfe: 0 }, 'normal'); G.teams.forEach((t, i) => t.n = 'Team ' + (i + 1));
+  const p = [await handy(0), await handy(1), await handy(2)], echt = treppe; let F, S; let tafel = '', kombo = 0;
+  // treppe() bekommt dieselben Felder und Stufen wie das Finale, darüber lassen sie sich im Test legen
+  window.treppe = treppe = (ST, feld, pos, ...a) => { F = feld; S = pos; return echt(ST, feld, pos, ...a); };
+  const iv = setInterval(() => { tafel ||= $('.tlohn')?.textContent || ''; if ($('.kombo')) kombo = 1; }, 30);
+  try {
+    krone().catch(e => { if (e !== ABBR) fehler.push(String(e.stack || e)); }); speed = 6; await drueck('Los gehts', 20); await p[0].art('liste');
+    const wert = Object.values(F); soll('Zu Beginn zwei Bananen und zwei Raketen', [wert.filter(x => x === 'banane').length, wert.filter(x => x === 'rakete').length], [2, 2]);
+    for (const k in F) delete F[k]; Object.assign(F, c.felder); c.lage.forEach((k, i) => S[i] = k);
+    p.forEach((h, i) => h.s({ t: 'liste', k: h.z.feld.k, v: c.einsatz[i] - 1 })); for (const h of p) await h.art('abcd', 15); speed = 1;
+    const k = p[0].z.feld.k, r = H.richtig, f = (r + 1) % p[0].z.feld.l.length;
+    for (const i of c.folge) { p[i].s({ t: 'abcd', k, v: c.gut[i] ? r : f }); await ms(250); }
+    speed = 5; stimmt('Die Runde kommt nicht zum Schluss', !!await bis(() => knopf('Nächste Runde'), 25));
+    soll('Stufen am Ende', [...S], c.ende); soll('Ausgelöste Felder sind weg', Object.keys(F), []); soll('Kombo', kombo, c.kombo || 0);
+    if (c.tafel) stimmt('Tafel nennt nicht, wen es trifft: ' + tafel, c.tafel.test(tafel)); else soll('Keine Tafel, wenn niemand ein Feld teilt', tafel, '');
+  } finally { clearInterval(iv); window.treppe = treppe = echt; }
+};
 // Niemand tut etwas: Läuft jede Eingabe von allein ab?
 for (const id of ['euch', 'flunker', 'fall', 'bust', 'tempo', 'pferde', 'wand']) REGELN['uhr_' + id] = async () => {
   neueShow(3); let fertig = false; spielen(id).then(() => fertig = true, e => fehler.push(String(e.stack || e))); speed = id === 'wand' ? 24 : 14;
