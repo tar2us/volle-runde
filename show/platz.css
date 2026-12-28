@@ -2,9 +2,9 @@
    #leiste liegt unter der Bühne. #hud sind die Kacheln, #ein liegt genau darüber und trägt die Eingaben, eine Zelle pro Team.
    wenig = bis 4 Teams, halb = 5 und 6, viel = ab 7. Wird die Eingabe höher, wächst die Leiste mit */
 :root{--lh:max(80px,12vh);--kopf:60px}
-#leiste{--fig:calc(var(--u)*5.4);--nam:calc(var(--u)*1.8);--oben:calc(var(--u)*1.15);--sf:calc(var(--u)*3);position:relative;z-index:6;flex:none;display:grid;background:var(--ink);color:#fff7ea}
-#leiste.halb{--fig:calc(var(--u)*4.1);--nam:calc(var(--u)*1.36);--sf:calc(var(--u)*2.6)}
-#leiste.viel{--fig:calc(var(--u)*3.1);--nam:calc(var(--u)*1.2);--sf:calc(var(--u)*2);--oben:calc(var(--u)*1.05)}
+#leiste{--fig:calc(var(--u)*5.4);--nam:calc(var(--u)*1.8);--oben:calc(var(--u)*1.15);--sf:calc(var(--u)*3);--nh:calc(var(--nam)*1.14*var(--nz,1) + var(--nam)*.12);position:relative;z-index:6;flex:none;display:grid;background:var(--ink);color:#fff7ea}
+#leiste.halb{--fig:calc(var(--u)*4.1);--nam:max(14px,calc(var(--u)*1.5));--sf:calc(var(--u)*2.5)}
+#leiste.viel{--fig:calc(var(--u)*3.1);--nam:max(14px,calc(var(--u)*1.32));--sf:calc(var(--u)*1.85);--oben:calc(var(--u)*1.05)}
 #hud,#ein{grid-area:1/1;min-width:0}
 #hud{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));min-height:var(--lh)}#hud[hidden]{display:none}
 #ein{display:grid;pointer-events:none;z-index:1}#ein:empty{display:none}#ein :is(button,input){pointer-events:auto}
@@ -14,17 +14,19 @@
 .tm,#ein>*>*{display:grid;justify-content:center;align-content:start;column-gap:calc(var(--u)*1.1);padding:var(--oben) calc(var(--u)*.8) calc(var(--u)*.55);grid-template-columns:var(--fig) minmax(0,calc(var(--u)*17))}
 .halb .tm,.halb #ein>*>*{grid-template-columns:var(--fig) minmax(0,1fr);column-gap:calc(var(--u)*.7);padding-inline:calc(var(--u)*.6)}
 .viel .tm,.viel #ein>*>*{grid-template-columns:var(--fig) minmax(0,1fr);column-gap:calc(var(--u)*.6);padding-inline:calc(var(--u)*.6)}
-.tm{position:relative;grid-template-rows:calc(var(--nam)*1.25) minmax(0,auto);text-align:left;box-shadow:inset 0 calc(var(--u)*.55) 0 var(--c);transition:transform .25s,background-color .15s,color .15s,opacity .2s}
+.tm{position:relative;grid-template-rows:var(--nh) minmax(0,auto);text-align:left;box-shadow:inset 0 calc(var(--u)*.55) 0 var(--c);transition:transform .25s,background-color .15s,color .15s,opacity .2s}
 .tm+.tm{border-left:1.5px solid rgb(255 247 234/.14)}
 .tm .kor{position:absolute;inset:0;padding:0;border:0;background:none}
 .tm>svg{grid-area:1/1/3/2;align-self:center;width:var(--fig);margin-top:calc(var(--u)*.35);overflow:visible;pointer-events:none}
 .tm>b{grid-area:1/2;font-size:var(--nam);line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;pointer-events:none}
+/* Passt ein Name nicht auf eine Zeile, bekommen alle zwei (namenPassen() in show.js). Geht es auch dann nicht, wird nur dieser kleiner */
+.zweiz{--nz:2}.zweiz .tm>b{line-height:1.14;white-space:normal;overflow-wrap:anywhere;hyphens:auto;align-self:start;font-size:calc(var(--nam)*var(--kl,1))}
 .tm>:is(.wert,.pv,.wer){grid-area:2/2;align-self:start;pointer-events:none}
-.viel .tm>svg{grid-area:2/1}.viel .tm>svg{align-self:start;margin-top:calc(var(--u)*.55)}.viel .tm>b{grid-area:1/1/2/3;letter-spacing:-.01em}.viel .tm>:is(.wert,.pv,.wer){margin-top:calc(var(--u)*.95)}
-.l-club #leiste.viel{--nam:calc(var(--u)*1.08)}
+.viel .tm>svg{grid-area:2/1}.viel .tm>svg{align-self:start;margin-top:calc(var(--u)*.55)}.viel .tm>b{grid-area:1/1/2/3;letter-spacing:-.01em}.viel .tm>:is(.wert,.pv,.wer){margin-top:calc(var(--u)*.5)}
+.tm .sc{display:inline-block}.tm.vielp .sc{font-size:calc(var(--sf)*.86)}
 .tm .sc{font:var(--sf)/1.12 var(--f)}
-.tm .dj{display:inline-block;margin-left:.45em;padding:0 .5em;border-radius:99px;background:var(--gelb);color:var(--ink);font-weight:900;font-size:calc(var(--sf)*.55);vertical-align:.25em}.viel .tm .dj{position:absolute;right:calc(var(--u)*.4);bottom:calc(var(--u)*.35);margin:0;font-size:calc(var(--u)*1.15)}
-.tm>.pv{display:none;font:var(--sf)/1.12 var(--f);white-space:nowrap}.tm>.wer{display:none;font:700 calc(var(--nam)*.85)/1.3 var(--l);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.viel .tm>.pv{font-size:calc(var(--u)*1.75)}
+.tm .dj{display:inline-block;margin-left:.45em;padding:0 .5em;border-radius:99px;background:var(--gelb);color:var(--ink);font-weight:900;font-size:calc(var(--sf)*.55);vertical-align:.25em}.viel .tm .dj{position:absolute;right:calc(var(--u)*.4);bottom:calc(var(--u)*.35);margin:0;font-size:max(14px,calc(var(--u)*1.15))}
+.tm>.pv{display:none;font:var(--sf)/1.12 var(--f);white-space:nowrap}.tm>.wer{display:none;font:700 calc(var(--nam)*.85)/1.3 var(--l);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.viel .tm>.pv{font-size:max(14px,min(var(--u)*1.75,(100vw/var(--n) - var(--u)*4.9)/max(4,var(--pl,4))*1.75))}
 /* Die Taste: nur solange gedrückt werden darf, und nur für Teams ohne Handy */
 .tm>.key{display:none;position:absolute;right:calc(var(--u)*1.1);top:50%;translate:0 -42%;min-width:calc(var(--u)*3.8);height:calc(var(--u)*3.8);place-items:center;border:0;border-radius:calc(var(--u)*.8);background:#fff7ea;color:#2b0f1e;font:calc(var(--u)*2.5)/1 var(--f);padding:0;margin:0;opacity:1;box-shadow:0 calc(var(--u)*.35) 0 rgb(0 0 0/.45);pointer-events:none}
 .tasten .tm:not(.ph,.done,.off)>.key{display:grid}
@@ -33,7 +35,7 @@
 .viel .tm>.key{right:auto;left:calc(var(--u)*.6);top:auto;bottom:calc(var(--u)*.6);translate:none;min-width:var(--fig);height:calc(var(--u)*2.7);font-size:calc(var(--u)*1.8);border-radius:calc(var(--u)*.6)}.viel.tasten .tm:not(.ph,.done,.off)>svg{visibility:hidden}
 /* Items, Krone und fliegende Punkte */
 .fxb{position:absolute;right:calc(var(--u)*.7);top:calc(var(--u)*1);display:flex;gap:3px;align-items:center;font-size:calc(var(--u)*1.7);line-height:1;pointer-events:none}.tasten .tm:not(.ph) .fxb{display:none}.fxb i{font-style:normal;font-weight:700;font-size:.85em;opacity:.85}
-.halb .fxb{font-size:calc(var(--u)*1.4);top:auto;bottom:calc(var(--u)*.7)}.viel .fxb{top:auto;bottom:calc(var(--u)*.6);right:calc(var(--u)*.45);font-size:calc(var(--u)*1.1);flex-direction:column;align-items:end;gap:1px}
+.halb .fxb{font-size:calc(var(--u)*1.4);top:auto;bottom:calc(var(--u)*.7)}.viel .fxb{top:auto;bottom:calc(var(--u)*.6);right:calc(var(--u)*.5);bottom:calc(var(--u)*.3);font-size:max(14px,calc(var(--u)*1.1));gap:2px}.viel .fxb i{font-size:1em}
 .tm .fl{position:absolute;left:34%;top:calc(var(--u)*-1);z-index:4;font:calc(var(--u)*2.8) var(--f);color:var(--gelb);text-shadow:0 2px 0 var(--ink);animation:fl 1.6s forwards;pointer-events:none}.tm .fl.neg{color:#ff8b8b}.viel .tm .fl{left:14%;font-size:calc(var(--u)*2.1)}
 .l-studio .tm .fkr{left:calc(var(--u)*.2);top:calc(var(--u)*-2.1);width:calc(var(--u)*2.7)}
 /* Zustände */
@@ -52,7 +54,7 @@
 :root:has(.pads) .tm>.pv:empty~.wer:not(:empty){display:block}
 
 /* ---------- Eingaben ---------- */
-#ein>*>*{grid-column:calc(var(--i) + 1);padding-top:calc(var(--oben) + var(--nam)*1.25 + var(--u)*.3)}#ein>*>*>*{grid-column:2;min-width:0}
+#ein>*>*{grid-column:calc(var(--i) + 1);padding-top:calc(var(--oben) + var(--nh) + var(--u)*.3)}#ein>*>*>*{grid-column:2;min-width:0}
 #leiste:has(#ein>*) .tm>:is(.wert,.pv,.wer,.key,.fxb),#leiste:has(#ein>*) .fkr{display:none}
 .viel:has(#ein>*) .tm>svg{visibility:hidden}.viel #ein>*>*{grid-template-columns:minmax(0,1fr)}.viel #ein>*>*>*{grid-column:1}
 /* Tasten zum Wählen */
@@ -61,6 +63,8 @@
 #ein .seg.lang{grid-template-columns:repeat(var(--sp,1),minmax(0,auto))}#ein .seg.lang button{font-size:calc(var(--u)*1.55);height:calc(var(--u)*2.7)}
 .halb #ein .seg{gap:calc(var(--u)*.3)}.halb #ein .seg button{height:calc(var(--u)*2.9);font-size:calc(var(--u)*1.7)}.halb #ein .seg.lang button{font-size:calc(var(--u)*1.25)}
 .viel #ein .seg{gap:calc(var(--u)*.28);justify-content:stretch;grid-template-columns:repeat(var(--sp,1),minmax(0,1fr))}.viel #ein .seg button{height:calc(var(--u)*2.9);font-size:calc(var(--u)*1.7);border-radius:calc(var(--u)*.5)}.viel #ein .seg.lang button{font-size:calc(var(--u)*1.3);height:calc(var(--u)*1.95)}:is(.halb,.viel) #ein .seg:not(.lang):has(:nth-child(5)) button{height:calc(var(--u)*2);font-size:calc(var(--u)*1.4)}
+/* Elf Antworten sind drei Zeilen */
+.viel #ein .seg:not(.lang):has(:nth-child(11)){gap:calc(var(--u)*.2)}.viel #ein .seg:not(.lang):has(:nth-child(11)) button{height:calc(var(--u)*1.7)}
 #ein .seg button:disabled{opacity:.28}#ein .seg [aria-pressed=true]{background:var(--gelb)}
 #ein .seg:not(.lang) button{padding:0}#ein .kbu span{display:none}#ein .kbu kbd{all:unset}
 #ein .vt.verdeckt .seg button{background:#fff7ea;color:#2b0f1e;opacity:.55}#ein .vt.ab .seg button{opacity:.35}
@@ -80,7 +84,7 @@
 #ein .stk [aria-pressed=true]{background:var(--gelb)}
 #ein .rhw{display:flex;gap:.12em;margin:0;justify-content:start}.viel #ein .rhw{justify-content:center}#ein .rhw i{flex:0 1 1.45em;font:400 calc(var(--u)*1.7)/1.5 var(--f);text-align:center;border-radius:.3em;background:rgb(255 247 234/.18)}#ein .rhw i.ok{background:#1c8a4e;color:#fff}.viel #ein .rhw i{font-size:calc(var(--u)*1.35)}
 /* Falltür: pro Tür eine kleine Zeile. Die Nummer schickt alle Jetons dorthin */
-#leiste:has(.breit) .tm{display:block;text-align:center}#leiste:has(.breit) .tm>svg{display:none}#ein .breit>*{display:flex;flex-wrap:wrap;justify-content:center;align-content:start;gap:calc(var(--u)*.45) calc(var(--u)*.7);padding-top:calc(var(--oben) + var(--nam)*1.25 + var(--u)*.4)}
+#leiste:has(.breit) .tm{display:block;text-align:center}#leiste:has(.breit) .tm>svg{display:none}#ein .breit>*{display:flex;flex-wrap:wrap;justify-content:center;align-content:start;gap:calc(var(--u)*.45) calc(var(--u)*.7);padding-top:calc(var(--oben) + var(--nh) + var(--u)*.4)}
 .ft>span{display:grid;grid-template-columns:calc(var(--u)*2.5) calc(var(--u)*2.1) calc(var(--u)*1.7) calc(var(--u)*2.1);align-items:center;height:calc(var(--u)*2.4);border-radius:calc(var(--u)*.6);background:#fff7ea;color:#2b0f1e;overflow:hidden;font:calc(var(--u)*1.6)/1 var(--f)}.ft>span button{height:100%;min-height:0;padding:0;border:0;border-radius:0;background:none;color:inherit;font:inherit}.ft>span button:first-child{background:var(--hot);color:#fff}.ft>span button:hover{background:var(--gelb);color:#2b0f1e}.ft output{text-align:center}
 #leiste:not(.viel) .ft>span{height:calc(var(--u)*3.1);font-size:calc(var(--u)*2);grid-template-columns:calc(var(--u)*3) calc(var(--u)*2.6) calc(var(--u)*2.1) calc(var(--u)*2.6)}
 .ft>small{flex-basis:100%;text-align:center;font:700 calc(var(--u)*1.3)/1.2 var(--l);color:var(--gelb)}
@@ -144,3 +148,44 @@ body:not(.l-studio) .krone .kf{width:calc(var(--u)*var(--fb)*.74);margin-left:ca
 /* Schmale Fenster: Die Leiste rollt seitlich, alles andere fliesst */
 @media(max-width:760px){#leiste{position:sticky;bottom:0;overflow-x:auto}#hud,#ein>*{grid-template-columns:repeat(var(--n),minmax(132px,1fr))}
  #leiste .tm>.key{right:auto;left:calc(var(--u)*.8);top:auto;bottom:calc(var(--u)*.8);translate:none;min-width:var(--fig)}#leiste.tasten .tm:not(.ph,.done,.off)>svg{visibility:hidden}}
+
+
+#toast{bottom:calc(var(--lh) + var(--u)*8.5)}#toast.ruhm{bottom:auto}
+/* ---------- Schriftgrössen: vom Sofa aus lesbar. node tests/browser.js --lesbar misst nach ----------
+   Richtwerte bei 1920 × 1080: Frage 44, Antworten 34, Leiste 24, alles Kleine 20 Punkte. Das sind 2.4, 1.85, 1.3 und 1.1 mal --u, nie unter 14 */
+:root{--kle:max(14px,calc(var(--u)*1.1))}
+@media(min-width:761px){#top{font-size:var(--kle)}#top .ic,.wm button{font-size:max(15px,calc(var(--u)*.95))}#where{font-size:var(--kle)}
+ .hub .sm,.hub .left button{font-size:var(--kle)}.jks .leer,.jk small,.src,.b kbd{font-size:var(--kle)}.jk{font-size:max(15px,calc(var(--u)*1.25))}.aw div{font-size:max(15px,calc(var(--u)*1.45))}.fussz{font-size:max(15px,calc(var(--u)*.95))}}
+
+/* ---------- Studio: unter Rad und Rangliste stehen Hinweise und Spielwahl. Bei vielen Teams über die ganze Breite, dann bleibt oben Platz ---------- */
+.hubu{text-align:left}.hubu .left{margin-top:max(8px,calc(var(--u)*.7))}
+@media(min-width:761px){.hub:has(>.hubu){row-gap:calc(var(--u)*1.2)}.hub:has(>.hubu)>:first-child{grid-row:1/3}.hubu{grid-column:2;align-self:start}.hub:has(>.hubu)>:nth-child(2){align-self:end}
+ .hub.eng:has(>.hubu)>:first-child{grid-row:1}.hub.eng>.hubu{grid-column:1/-1}.hub.eng{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);column-gap:calc(var(--u)*3)}.hub.eng .wheel{width:min(100%,60vh)}.hub.eng>:nth-child(2){align-self:center!important}}
+/* Rangliste mit vielen Teams: enger, aber gleich gut lesbar */
+@media(min-width:761px){.rank:has(>:nth-child(7)){gap:calc(var(--u)*.35)}.rank:has(>:nth-child(7)) .rk>svg{width:calc(var(--u)*3.4)}.rank:has(>:nth-child(7)) .bar,.rank:has(>:nth-child(7)) .bar i{height:calc(var(--u)*3.2);min-width:calc(var(--u)*3.2)}.rank:has(>:nth-child(7)) .bar b{padding-left:calc(var(--u)*.7);font-size:calc(var(--u)*1.7)}.rank:has(>:nth-child(7)) .sc{font-size:calc(var(--u)*2.3)}.rank:has(>:nth-child(7)) .jk{min-height:0;padding:.15em .6em}.rank .bar b{font-size:calc(var(--u)*1.9)}}
+/* Siegerehrung: Namen dürfen auf zwei Zeilen, die übrigen Plätze stehen als Schilder da statt als Bandwurm */
+.pod p span:nth-child(2),.l-studio .pst .sock p>span:nth-child(2){white-space:normal;overflow-wrap:anywhere;hyphens:auto;overflow:visible;line-height:1.08;max-width:100%}
+.rest{display:flex;flex-wrap:wrap;justify-content:center;gap:.4em .5em;max-width:calc(var(--u)*92);font-size:max(16px,calc(var(--u)*1.55))}.rest span{padding:.2em .8em;border-radius:99px;background:rgb(255 247 234/.14);box-shadow:inset .45em 0 0 var(--c);padding-left:1.1em}.l-pixel .rest span{border-radius:0}.l-schnitt .rest span{border-radius:6px}
+.aw:has(>:nth-child(5):last-child),.aw:has(>:nth-child(6)){grid-template-columns:repeat(3,minmax(0,1fr))}
+/* Jokerwahl und andere Reihen mit vier Knöpfen: Bei vielen Teams müssen auch «×2 ×3 ×5» in ihre Knöpfe passen */
+.viel #ein .seg:not(.lang):has(:nth-child(4):last-child) button{font-size:calc(var(--u)*1.45)}
+#ein .seg.lang button{white-space:normal;overflow-wrap:anywhere;hyphens:auto;line-height:1.02;height:auto;min-height:calc(var(--u)*2.7);padding-block:.15em}.viel #ein .seg.lang button{height:auto;min-height:calc(var(--u)*1.95)}
+@media(min-width:761px){.stabs button{font-size:max(19px,calc(var(--u)*1.15))}#stage .fussz,#stage .fussz button{font-size:max(16px,calc(var(--u)*1.35))}#stage .card>.src,.boss #hpt{font-size:var(--kle)}.kuhl .kk small{font-size:max(15px,calc(var(--u)*1.75))}
+ /* Siegerehrung ab vier Teams: links das Treppchen, rechts die übrigen Plätze und die Preise */
+ #stage:has(>.pod):has(>.rest):has(>.aw>:nth-child(3)){display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);align-content:center;justify-items:center;gap:calc(var(--u)*1.6) calc(var(--u)*3)}
+ #stage:has(>.rest):has(>.aw>:nth-child(3))>:is(h2,.fact){grid-column:1/-1}#stage:has(>.rest):has(>.aw>:nth-child(3))>.pod{grid-column:1;grid-row:2/4;zoom:.78;align-self:end}#stage:has(>.rest):has(>.aw>:nth-child(3))>.rest{grid-column:2;align-self:end}#stage:has(>.rest) .aw:has(>:nth-child(3)){grid-template-columns:1fr 1fr;grid-column:2;width:100%;align-self:start}}
+.pod p{min-height:max-content}
+/* Lange Wörter statt Punkten («Trocken geblieben»): zwei Zeilen, und ist das Team fertig, macht die Figur Platz */
+.viel .tm>.pv{white-space:normal;line-height:1.02}.viel .tm.pvl>svg{visibility:hidden}.viel .tm.pvl>.pv{grid-column:1/3;text-align:center;font-size:max(14px,min(var(--u)*1.75,(100vw/var(--n) - var(--u)*1.4)/var(--pl,4)*1.7))}
+@media(min-width:761px){#stage .boss #hpt.sm{font-size:calc(var(--u)*2)}.bahn .lab{font-size:calc(var(--u)*1.9)}#stage .card>.src{font-size:max(14px,calc(var(--u)*1.25))}.frage #stage:has(.tueren)>.card:not(.reveal)>.cat{font-size:calc(var(--u)*2.1)}#stage .setup .sm{font-size:16px}}
+.frage #stage:has(.tueren)>.card:not(.reveal)>.q{font-size:calc(var(--u)*4.4)!important}
+#stage:has(>.rest) :is(.rest,.aw){position:relative;z-index:1}#stage:has(>.rest):has(>.aw>:nth-child(3))>.pod{zoom:.71}
+/* Rote Kategorie direkt auf dunklem Grund ist nicht lesbar */
+:is(.g-beere,.g-petrol,.g-nacht) #stage>.cat{color:var(--gelb)}
+/* Falltür bei fünf und sechs Teams: Die Zeilen pro Tür dürfen die Bühne nicht zusammendrücken */
+#leiste.halb .ft>span{height:calc(var(--u)*2.6);font-size:calc(var(--u)*1.7);grid-template-columns:calc(var(--u)*2.6) calc(var(--u)*2.2) calc(var(--u)*1.9) calc(var(--u)*2.2)}
+@media(min-width:761px){#stage .card.klein .q{font-size:calc(var(--u)*3.1)}}
+/* Studio bis vier Teams: etwas mehr Breite für lange Namen in der Rangliste */
+@media(min-width:761px){.hub:not(.eng):has(.rank .jks){grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);column-gap:calc(var(--u)*3)}}
+/* Falltür am PC mit sieben und mehr Teams: Lange Namen brauchen zwei Zeilen, die Eingaben beginnen darunter */
+#leiste.viel #ein .breit>*{padding-top:calc(var(--oben) + var(--nam)*2.5)}#leiste.viel:has(.breit) .tm>b{display:block;line-height:1.12}

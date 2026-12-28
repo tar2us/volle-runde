@@ -13,7 +13,6 @@ Hummer
 Seestern
 Libelle
 Raupe
-Bienenkorb
 Vogelhäuschen
 Vogelscheuche
 Iglu
@@ -34,7 +33,6 @@ Avocado
 Zwiebel
 Peperoni
 Pizzastück
-Cornet mit drei Kugeln
 Gugelhopf
 Cupcake
 Donut
@@ -49,7 +47,6 @@ Bügeleisen
 Föhn
 Badewanne
 Lavabo
-WC-Rolle
 Gummiente
 Kerze
 Taschenlampe
@@ -58,7 +55,6 @@ Zylinder
 Turnschuh
 Stöckelschuh
 Handschuh
-Socke mit Loch
 Krawatte
 Badehose
 Rucksack
@@ -90,7 +86,6 @@ Rollschuhe
 Skateboard
 Anker
 Rettungsring
-Verkehrsampel
 Briefkasten
 Hydrant
 Schaukel
@@ -98,12 +93,10 @@ Rutschbahn
 Trampolin
 Schaukelpferd
 Teddybär
-Jo-Jo
 Würfel
 Puzzleteil
 Tennisschläger
 Pokal
-Boxhandschuhe
 Schneeschuhe
 Schlittschuh
 Totenkopf
@@ -111,10 +104,8 @@ Zauberstab
 Hexenbesen
 Ufo
 Freiheitsstatue
-Schloss mit Zugbrücke
 Kuhglocke
 Fussabdruck
-Gebiss im Glas
 Schnuller
 Hundeknochen
 Aquarium
@@ -150,100 +141,28 @@ Papagei
 Storch
 Steinbock
 Murmeltier
-Zähne putzen
 Seilspringen
-Kuchen backen
-Wäsche aufhängen
-Fenster putzen
-Auto waschen
 Schneeschaufeln
-Holz hacken
-Fische füttern
-Mit dem Hund spazieren
-Unter der Dusche singen
-Im Regen tanzen
-Drachen steigen lassen
-Sandburg bauen
 Angeln
 Tauchen
 Surfen
 Skifahren
-Bungee-Jumping
-Klettern am Seil
-Gewichte stemmen
-Kopfstand machen
-Hula-Hoop
 Tauziehen
 Sackhüpfen
 Eierlauf
 Armdrücken
-Schwingen im Sägemehl
 Kegeln
 Minigolf
-Dart spielen
 Jonglieren
 Seiltanzen
-Feuer spucken
 Zaubern
 Karaoke
-Selfie machen
-Koffer packen
-Autostopp machen
-Zug verpassen
-Im Stau stehen
-Parkplatz suchen
-Reifen wechseln
 Tanken
-Strafzettel bekommen
-In Kaugummi treten
-Auf Bananenschale ausrutschen
-Über die Katze stolpern
-Kaffee verschütten
-Pizza ausliefern
-Marshmallow grillieren
-Guetzli ausstechen
-Brot im Fondue verlieren
-Omelette wenden
-Zwiebeln schneiden
-Spaghetti essen
-Glace schlecken
-Ballon aufblasen
-Kerzen ausblasen
-Geschenk auspacken
-Christbaum schmücken
-Eier verstecken
-Kürbis schnitzen
 Schneeballschlacht
 Kissenschlacht
-Schafe zählen
 Schlafwandeln
 Schnarchen
-Verschlafen
-Zum Zahnarzt gehen
-Haare schneiden
-Nägel lackieren
-Tattoo stechen
-Rücken eincremen
-Mücke jagen
-Spinne im Bad
-Möbel zusammenbauen
-Bild schief aufhängen
-Wand streichen
-Umzug mit Klavier
-Imker mit Bienen
-Kuh melken
-Pferd reiten
-Schaf scheren
-Trauben stampfen
-Pilze sammeln
-Brief einwerfen
-Handy fällt ins WC
-Kein Empfang
-Verstecken spielen
-Blinde Kuh
-Schach spielen
 Jassen
-Kartenhaus bauen
 Hochzeit
 Heiratsantrag
 Banküberfall
@@ -266,7 +185,6 @@ Bahnhof
 Tunnel
 Bergwerk
 Hafen
-Einsame Insel
 Wüste
 Dschungel
 Nordpol
@@ -285,157 +203,395 @@ Flohmarkt
 Museum
 Fussballstadion
 Schwingfest
-Open Air im Schlamm
 Schulzimmer
-Friedhof bei Nacht
 Baumhaus
 Wartezimmer
-Lift steckt fest
 Polizeikontrolle
 Tankstelle
 Fasnachtsumzug
 Hüpfburg
-Polonaise
-Luftgitarre spielen
-Limbo tanzen
 Yoga
-Rolltreppe falsch herum
-Stern vom Himmel holen
-Pinguin im Liegestuhl
-Elefant auf dem Trampolin
-Giraffe mit Halsweh
-Schnecke im Rennauto
-Hai beim Zahnarzt
-Igel mit Luftballon
-Vampir mit Zahnspange
-Gespenst in der Waschmaschine
-Schneemann in der Sauna
-Drache mit Feuerlöscher
-Einhorn im Stau
-Roboter mit Liebeskummer
-Pirat mit Schwimmflügeln
-Ritter auf der Toilette
-Meerjungfrau auf Rollschuhen
-Hexe mit Staubsauger
-Samichlaus am Strand
-Osterhase legt ein Ei
-Ausserirdischer im Tram
-Dinosaurier mit Regenschirm
-Krokodil putzt Zähne
-Tintenfisch am Schlagzeug
-Känguru mit Handtasche
-Faultier beim Marathon
-Schaf beim Coiffeur
-Huhn auf dem Velo
-Katze am Steuer
-Hund führt Mensch spazieren
-Maus jagt Katze
-Fisch mit Taucherbrille
-Goldfisch im Weinglas
-Frosch im Whirlpool
-Bär im Schlafanzug
-Eisbär mit Handschuhen
-Kamel im Schnee
-Nilpferd im Tutu
-Nashorn mit Nasenpiercing
-Maulwurf mit Sonnenbrille
-Eule trinkt Kaffee
-Papagei am Telefon
-Storch liefert Pizza
-Flamingo auf Stelzen
-Ente badet mit Gummimensch
-Schwein mit Flügeln
-Kuh springt über Mond
-Esel im Anzug
-Affe macht Selfie
-Gorilla mit Teddybär
-Löwe mit Lockenwicklern
-Schildkröte mit Raketenantrieb
-Tausendfüssler kauft Schuhe
-Spinne strickt Pullover
-Biene mit Heuschnupfen
-Mücke mit Strohhalm
-Ameise hebt Auto
-Marienkäfer mit Karomuster
-Wal in der Badewanne
-Qualle als Lampe
-Murmeltier mit Wecker
-Steinbock am Fallschirm
-Lama im Poncho
-Dackel als Hotdog
-Pudel mit Irokesenschnitt
-Wolf im Schafspelz
-Banane auf der Flucht
-Tanzende Bratwurst
-Spiegelei mit Schnauz
-Toast macht Köpfler
-Heulende Zwiebel
-Verliebte Ananas
-Kaktus umarmt Ballon
-Avocado mit Gehstock
-Kartoffel auf dem Sofa
-Rüebli mit Muskeln
-Käse am Fallschirm
-Cervelat im Schlafsack
-Pizza als Ufo
-Donut als Rettungsring
-Glace mit Sonnenbrand
-Popcorn als Feuerwerk
-Brezel im Yogakurs
-Wassermelone als Helm
-Spaghetti als Frisur
-Kaffeetasse mit Augenringen
-Beleidigte Leberwurst
-Toaster im Bikini
-Kühlschrank mit Schal
-Staubsauger frisst Socke
-Waschmaschine mit Reisekoffer
-Wütender Drucker
-Traktor auf dem Laufsteg
-Velo mit eckigen Rädern
-Auto mit Beinen
-Ufo entführt Kuh
-Rakete aus Käse
-U-Boot in der Badewanne
-Matterhorn mit Zipfelmütze
-Eiffelturm mit Turnschuhen
-Mond mit Nachttopf
-Wolke mit Schirm
-Vulkan spuckt Konfetti
-Baum mit Socken
-Schneemann isst Rüebli
-Gartenzwerg am Grill
-Vogelscheuche umarmt Krähe
-Skelett beim Röntgen
-Zyklop beim Optiker
-Yeti im Skilift
-Riese im Kleinwagen
-Zwerg beim Basketball
-Ninja im Bällebad
-Cowboy auf dem Schaukelpferd
-Superheld im Unterhemd
-König auf dem Trottinett
-Wikinger im Pedalo
-Höhlenmensch am Laptop
-Opa auf dem Skateboard
-Oma auf dem Motorrad
-Baby mit Aktenkoffer
-Zauberer mit Riesenhase
-Alphorn mit Knoten
-Velofahrer im Schwimmbad
-Dirigent mit Kochlöffel
-Koch mit brennender Mütze
-Pilot im Papierflieger
-Feuerwehrauto brennt
-Bademeister geht unter
-Fisch angelt Mensch
-Stier mit rotem Kleid
-Einbrecher klingelt
-Hamster im Fitnesscenter
-Eichhörnchen mit Riesennuss
-Taube als Briefträger
-Klavier fällt vom Himmel
-Socke sucht Partner
+Löwe
+Tiger
+Zebra
+Affe
+Gorilla
+Panda
+Koala
+Biber
+Fuchs
+Wolf
+Eichhörnchen
+Hamster
+Hirsch
+Wildschwein
+Schwein
+Ente
+Huhn
+Hahn
+Truthahn
+Specht
+Adler
+Pelikan
+Schmetterlingsnetz
+Kolibri
+Frosch
+Chamäleon
+Eidechse
+Skorpion
+Spinne
+Ameise
+Biene
+Mücke
+Regenwurm
+Heuschrecke
+Delfin
+Seehund
+Rochen
+Krebs
+Muschel
+Goldfisch
+Schwertfisch
+Dackel
+Pudel
+Bernhardiner
+Esel
+Ziege
+Schaf
+Nilpferd
+Stinktier
+Stachelschwein
+Ameisenbär
+Mammut
+Hundehütte
+Katzenklo
+Hamsterrad
+Vogelnest
+Vogelkäfig
+Apfel
+Birne
+Kirsche
+Traube
+Zitrone
+Kokosnuss
+Kürbis
+Karotte
+Tomate
+Knoblauch
+Aubergine
+Radieschen
+Erbsenschote
+Eiswürfel
+Glacecornet
+Strohhalm
+Milchshake
+Sektglas
+Bierkrug
+Weinflasche
+Milchpackung
+Ketchupflasche
+Senftube
+Honigglas
+Marmeladenbrot
+Toastbrot
+Pommes
+Döner
+Taco
+Fischstäbchen
+Suppenteller
+Kochtopf
+Bratpfanne
+Schneebesen
+Käsereibe
+Pfeffermühle
+Salzstreuer
+Dosenöffner
+Mixer
+Mikrowelle
+Kühlschrank
+Backofen
+Geschirrspüler
+Kochmütze
+Schokoladentafel
+Lutscher
+Gummibärchen
+Fonduegabel
+Essstäbchen
+Picknickdecke
+Grill
+Teebeutel
+Espressotasse
+Eierbecher
+Hochzeitstorte
+Kleiderschrank
+Bücherregal
+Nachttisch
+Kopfkissen
+Stehlampe
+Spiegel
+Bilderrahmen
+Treppe
+Kamin
+Schornstein
+Fenster
+Türklinke
+Türklingel
+Fussmatte
+Steckdose
+Batterie
+Ventilator
+Heizung
+Besen
+Schaufel
+Eimer
+Mülltonne
+Putzlappen
+Klobürste
+Klorolle
+Seifenblasen
+Zahnpasta
+Kamm
+Rasierer
+Nagelschere
+Parfümflasche
+Pflaster
+Spritze
+Thermometer
+Krücken
+Gips
+Rollstuhl
+Gebiss
+Hörgerät
+Stethoskop
+Kontaktlinse
+Augenklappe
+Regenmantel
+Gummistiefel
+Wollmütze
+Schal
+Hosenträger
+Gürtel
+Fliege
+Ohrring
+Perlenkette
+Ehering
+Armbanduhr
+Sonnenhut
+Cowboyhut
+Strohhut
+Unterhose
+Bikini
+Flipflops
+Pantoffeln
+Schuhbändel
+Reissverschluss
+Handtasche
+Portemonnaie
+Geldschein
+Bleistift
+Radiergummi
+Bleistiftspitzer
+Lineal
+Zirkel
+Stempel
+Briefumschlag
+Briefmarke
+Landkarte
+Taschenrechner
+Schreibmaschine
+Drucker
+Laptop
+Bildschirm
+Satellitenschüssel
+Drohne
+Selfiestange
+Zange
+Axt
+Nagel
+Schraube
+Pinsel
+Farbroller
+Werkzeugkasten
+Stacheldraht
+Gartenschlauch
+Heugabel
+Blumentopf
+Blumenstrauss
+Rose
+Tulpe
+Löwenzahn
+Edelweiss
+Seerose
+Bambus
+Baumstumpf
+Eichel
+Laubhaufen
+Auto
+Bus
+Tram
+Lastwagen
+Motorrad
+Taxi
+Postauto
+Krankenwagen
+Müllwagen
+Gabelstapler
+Betonmischer
+Kran
+Ruderboot
+Kanu
+Floss
+Kutsche
+Rikscha
+Wasserski
+Schneemobil
+Schneepflug
+Steuerrad
+Autoreifen
+Parkuhr
+Stoppschild
+Leitplanke
+Zapfsäule
+Bahnschranke
+Geisterfahrer
+Hängebrücke
+Staudamm
+Windsack
+Fernsehturm
+Fussball
+Basketballkorb
+Golfloch
+Hantel
+Medaille
+Siegerpodest
+Trillerpfeife
+Hockeyschläger
+Federball
+Pingpong
+Bogenschütze
+Torwart
+Schiedsrichter
+Taucher
+Kletterer
+Ballerina
+Handstand
+Purzelbaum
+Liegestütze
+Spagat
+Bogenschiessen
+Harfe
+Geige
+Flöte
+Saxofon
+Akkordeon
+Tuba
+Notenschlüssel
+Lautsprecher
+Schallplatte
+Dirigent
+Clown
+Koch
+Polizist
+Feuerwehrmann
+Samurai
+Wikinger
+Engel
+Teufel
+Riese
+Zwerg
+Fee
+Kentaur
+Zyklop
+Werwolf
+Medusa
+Sphinx
+Mönch
+König
+Butler
+Matrose
+Cowboy
+Detektiv
+Einbrecher
+Imker
+Gärtner
+Maler
+Bauarbeiter
+Seiltänzerin
+Zwillinge
+Schnurrbart
+Glatze
+Zahnlücke
+Zunge
+Fingerabdruck
+Knochen
+Muskelprotz
+Sixpack
+Sonne
+Mondfinsternis
+Saturn
+Komet
+Sternschnuppe
+Gewitter
+Eiszapfen
+Lawine
+Berggipfel
+Strand
+Oase
+Kornfeld
+Weinberg
+Mammutbaum
+Koralle
+Hexenhaus
+Lebkuchenhaus
+Blockhütte
+Schloss
+Zugbrücke
+Tempel
+Moschee
+Grabstein
+Sarg
+Totempfahl
+Wegweiser
+Ortstafel
+Telefonzelle
+Springbrunnen
+Sandburg
+Planschbecken
+Sprungbrett
+Karussell
+Zuckerstange
+Knallfrosch
+Feuerwerk
+Luftballon
+Geschenk
+Konfetti
+Maske
+Marionette
+Spielkarte
+Dominostein
+Schachbrett
+Kreisel
+Steckenpferd
+Rassel
+Armbrust
+Dolch
+Ritterrüstung
+Goldbarren
+Tresor
+Handschellen
+Dynamit
+Zeitmaschine
+Teleskop
+Papierflieger
+Origami
+Fliegenklatsche
+Wasserwaage
+Wunderlampe
+Kristallkugel
+Zauberbuch
+Glückskeks
+Glücksrad
+Schatzinsel
 `);
 fragen('post','party',`
 Ein Walross bügelt Krawatten auf einer Eisscholle
@@ -2502,9 +2658,7 @@ Pantomime|Hochzeitstanz mit zwei linken Füssen
 Pantomime|Einem Baby das Laufen beibringen
 Pantomime|Luftgitarre
 Zeichnen|Fonduecaquelon
-Zeichnen|Schweizer Taschenmesser
 Zeichnen|Kuhglocke
-Zeichnen|Bernhardiner mit Fässchen
 Zeichnen|Alphorn
 Zeichnen|Sesselbahn
 Zeichnen|Kapellbrücke
@@ -2512,58 +2666,25 @@ Zeichnen|Schokoladenbrunnen
 Zeichnen|Zahnradbahn
 Zeichnen|Apfelschuss
 Zeichnen|Murmeltierbau
-Zeichnen|Igel mit Regenschirm
-Zeichnen|Pinguin am Strand
-Zeichnen|Giraffe im Lift
-Zeichnen|Hai im Swimmingpool
-Zeichnen|Elefant auf dem Einrad
-Zeichnen|Schnecke auf der Autobahn
-Zeichnen|Katze im Karton
-Zeichnen|Kuh auf dem Mond
-Zeichnen|Oktopus beim Jonglieren
-Zeichnen|Flamingo mit Gummistiefeln
-Zeichnen|Maus klaut Käse aus der Falle
-Zeichnen|Faultier in der Hängematte
-Zeichnen|Papagei auf der Schulter
-Zeichnen|Storch mit Baby
-Zeichnen|Frosch mit Krone
 Zeichnen|Bienenstock
 Zeichnen|Spinnennetz
-Zeichnen|Dinosaurier-Ei
-Zeichnen|Drache mit Schnupfen
-Zeichnen|Einhorn mit Velohelm
-Zeichnen|Meerjungfrau in der Badewanne
-Zeichnen|Vampir beim Zahnarzt
-Zeichnen|Zombie im Pyjama
-Zeichnen|Mumie mit WC-Papier
-Zeichnen|Ufo über dem Bauernhof
-Zeichnen|Alien mit Koffer
 Zeichnen|Roboterhund
 Zeichnen|Schatzkarte
 Zeichnen|Piratenschiff
 Zeichnen|Flaschenpost
-Zeichnen|Einsame Insel
 Zeichnen|Vulkanausbruch
 Zeichnen|Regenbogen
 Zeichnen|Tornado
-Zeichnen|Iglu mit Fernsehantenne
 Zeichnen|Eiffelturm
-Zeichnen|Schiefer Turm von Pisa
-Zeichnen|Pyramide mit Sphinx
 Zeichnen|Stonehenge
-Zeichnen|Big Ben
-Zeichnen|Venezianische Gondel
 Zeichnen|Riesenrad
-Zeichnen|Achterbahn mit Looping
 Zeichnen|U-Boot
 Zeichnen|Zeppelin
 Zeichnen|Helikopter
-Zeichnen|Traktor mit Anhänger
 Zeichnen|Wohnmobil
 Zeichnen|Kreisverkehr
 Zeichnen|Zebrastreifen
 Zeichnen|Baustellenkran
-Zeichnen|Stau auf der Autobahn
 Zeichnen|Vogelscheuche
 Zeichnen|Wasserrutsche
 Zeichnen|Hängebrücke
@@ -2575,7 +2696,6 @@ Zeichnen|Kopfhörer
 Zeichnen|Kuckucksuhr
 Zeichnen|Sanduhr
 Zeichnen|Kaffeemaschine
-Zeichnen|Waage im Badezimmer
 Zeichnen|Bügelbrett
 Zeichnen|Rasensprenger
 Zeichnen|Kettensäge
@@ -2585,9 +2705,6 @@ Zeichnen|Spaghettiknoten
 Zeichnen|Sushi
 Zeichnen|Spiegelei
 Zeichnen|Brezel
-Zeichnen|Blinder Passagier
-Zeichnen|Schmetterlinge im Bauch
-Zeichnen|Tomaten auf den Augen
 Geräusch|Töff beim Anlassen
 Geräusch|Formel-1-Auto fährt vorbei
 Geräusch|Dampflokomotive
@@ -2653,12 +2770,7 @@ Geräusch|Katze faucht
 Geräusch|Schlange
 Geräusch|Affe
 Geräusch|Seehund
-Zeichnen|Lama mit Sonnenbrille
-Zeichnen|Golden Gate Bridge
-Zeichnen|Vogel im Goldfischglas
-Zeichnen|Toaster mit fliegendem Toast
 Zeichnen|Baumhaus
-Zeichnen|Fledermaus kopfüber
 Geräusch|Ente
 Geräusch|Truthahn
 Geräusch|Reissverschluss
@@ -2670,4 +2782,58 @@ Geräusch|Pfeil trifft die Zielscheibe
 Geräusch|Tennisspiel
 Geräusch|Laserschwert
 Geräusch|Velobremse quietscht
+Zeichnen|Sparschwein
+Zeichnen|Gartenzwerg
+Zeichnen|Seepferdchen
+Zeichnen|Osterhase
+Zeichnen|Samichlaus
+Zeichnen|Giesskanne
+Zeichnen|Zirkuszelt
+Zeichnen|Kaugummiautomat
+Zeichnen|Liegestuhl
+Zeichnen|Fallschirm
+Zeichnen|Gummiente
+Zeichnen|Mausefalle
+Zeichnen|Regenschirm
+Zeichnen|Totenkopf
+Zeichnen|Hängematte
+Zeichnen|Iglu
+Zeichnen|Schneekugel
+Zeichnen|Pinguin
+Zeichnen|Elefant
+Zeichnen|Känguru
+Zeichnen|Krokodil
+Zeichnen|Papagei
+Zeichnen|Fledermaus
+Zeichnen|Maulwurf
+Zeichnen|Kleeblatt
+Zeichnen|Ananas
+Zeichnen|Wassermelone
+Zeichnen|Erdbeere
+Zeichnen|Cupcake
+Zeichnen|Pommes
+Zeichnen|Popcorn
+Zeichnen|Taschenmesser
+Zeichnen|Kettenkarussell
+Zeichnen|Vampir
+Zeichnen|Zombie
+Zeichnen|Mumie
+Zeichnen|Alien
+Zeichnen|Ufo
+Zeichnen|Drache
+Zeichnen|Meerjungfrau
+Zeichnen|Pirat
+Zeichnen|Pyramide
+Zeichnen|Gondel
+Zeichnen|Papierflieger
+Zeichnen|Zahnbürste
+Zeichnen|Einkaufswagen
+Zeichnen|Schubkarre
+Zeichnen|Trompete
+Zeichnen|Fahrrad
+Zeichnen|Kinderwagen
+Zeichnen|Wolkenkratzer
+Zeichnen|Unterseeboot
+Zeichnen|Fussabdruck
+Zeichnen|Flamingo
 `);

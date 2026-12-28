@@ -16,6 +16,8 @@ Kochrezepte zum Abschreiben. Jedes Beispiel passt zum echten Code. Wie die Show 
 | ein ganz neues Spiel | [10](#10-ganz-neues-spiel) |
 | einen Klang oder Musik | [11](#11-klang-und-musik) |
 | eine neue Bedienung auf dem Handy | [12](#12-neue-handy-bedienung) |
+| Regeltexte ändern | [13](#13-regeltexte) |
+| die Proberunde für mein Spiel anpassen | [14](#14-proberunde) |
 | fertig werden | [Checkliste](#checkliste-vor-dem-pull-request) |
 
 ## 1. Neue Fragen
@@ -35,7 +37,7 @@ In `DATEI` steht zuerst eine Überschrift wie `@quiz schweiz`, darunter eine Fra
 | **bluff**: Flunkerrunde | `daten4.js` | `Frage\|Wahrheit\|Lüge;Lüge;Lüge;Lüge\|Zusatz` |
 | **top**: Topliste | `daten4.js` | siehe [Abschnitt 2](#2-neue-topliste) |
 | **bombe**: Tickende Bombe | `daten4.js` | `Kategorie` |
-| **mal**: Krakelmeister | `daten4.js` | alles in einer Zeile, getrennt mit `;` |
+| **mal**: Krakelmeister | `daten4.js` | alles in einer Zeile, getrennt mit `;`. Nur Begriffe aus einem einzigen Wort, auch bei **aktion** mit `Zeichnen` |
 | **post**: Stille Post | `daten4.js` | `Satz` |
 | **pixel**: Emojis im Bildersalat | `daten4.js` | `Emoji\|Lösung\|Tipp` |
 | **blitz**: Blitzduell, Jackpot | `daten2.js` | `Kategorie\|Frage\|Antwort` |
@@ -79,7 +81,7 @@ Welche Farbe hat das Leadertrikot der Tour de France?|Gelb
 Wie heisst die Rundfahrt durch Italien?|Giro d’Italia
 ```
 **Schwierigkeit**
-- `quiz`: 1 leicht, 2 mittel, 3 schwer. Ein Spiel zieht aus jeder Stufe etwa gleich viele und beginnt leicht. Im Finale steigt die Stufe mit den Runden.
+- `quiz`: 1 leicht, 2 mittel, 3 schwer. Ein Spiel zieht aus jeder Stufe etwa gleich viele und beginnt leicht. Im Finale steigt die Stufe mit den Runden. Die Kronenfrage ist immer Stufe 3, ihre drei Kategorien kommen aus den schweren Fragen.
 - `d` bei Umrissen, Flaggen, Logos und Fotos: 1 bis 3. Umrisse, Flaggen und Logos kommen nach `d` sortiert, Stufe 3 fehlt im Bildersalat. Fotos der Stufe 3 kommen nur in der zweiten Hälfte der Bildstörung.
 - Die Wand und «Wer bin ich?» leben von der Reihenfolge: Die Wand geht von leicht nach schwer, die Hinweise gehen von schwer nach leicht.
 - Bust: Der Faktor sagt, wie weit man daneben liegen darf. 1.5 bei Bekanntem, 3 oder 4 bei wilden Zahlen.
@@ -116,6 +118,7 @@ Die 5 Weltmeere nach Fläche|r|Pazifik/Pazifischer Ozean/Stiller Ozean;Atlantik/
 - `r` ist eine Rangliste: Platz 1 bringt 60 Punkte, jeder weitere 10 mehr. `s` ist eine Sammlung: überall 70.
 - `;` trennt die Antworten, `/` gültige Varianten. Angezeigt wird die erste.
 - Gross und klein, Umlaute, Artikel und kleine Tippfehler erkennt `guete()` von allein. Abkürzungen brauchen eine eigene Variante.
+- Die Flunkerrunde vergleicht strenger, mit `aehnlich()` aus `aehnlich.js`: auch Mehrzahl, Zahlwörter, Einheiten und Schweizer Wörter. Erkennt sie etwas falsch, das Paar in `tests/aehnlich.js` eintragen und dann dort Listen wie `GLEICH`, `PAARE` oder `GEGEN` ergänzen.
 
 ## 3. Foto, Logo, Flagge
 
@@ -142,27 +145,33 @@ F('Sierra Leone',3,h('#1eb53a',W,'#0072c6')),
 
 In `lieder2.js` ans Ende von `LIEDER.push(…)`: Titel, Urheber, Tempo in Schlägen pro Minute, Noten. Jede Zeile endet mit einem Komma.
 ```js
-['Ode an die Freude','Ludwig van Beethoven, 9. Sinfonie',132,'E4 E4 F4 G4 G4 F4 E4 D4 C4 C4 D4 E4 E4:1.5 D4:.5 D4:2'],
+['Jingle Bells','James Lord Pierpont',190,'E4 E4 E4:2 E4 E4 E4:2 E4 G4 C4:1.5 D4:.5 E4:4'],
 ```
 - Note: `C` bis `B` gross, dann `#` oder `b`, dann die Oktave. `B` ist das deutsche H, `Bb` das deutsche B.
 - `:` und die Länge in Schlägen: `:.5` ist ein halber, ohne Angabe ein ganzer. `-:1` ist eine Pause.
 - Zuerst erklingt ein Viertel der Noten (mindestens vier), dann gut die Hälfte, dann alles. Das Erkennbare gehört also an den Anfang. Nur ein kurzes Motiv nehmen, 10 bis 30 Noten.
 - Eine falsch geschriebene Note bricht das Spiel ab. Probehören in der Konsole: `Ton.init();Ton.melodie('E4 E4 F4 G4',132)`
 
-Was in `LIEDER` steht, spielt auch der Gaming-Abend. Nur für den Gaming-Abend ist `LIEDERG`, für 18+ `DATEN18.lieder` in `heiss.js`.
+- Nur Stücke aufschreiben, die gemeinfrei sind. Noten geschützter Lieder gehören nicht ins Projekt, auch keine Ausschnitte. Klassik ist bewusst nicht mehr dabei.
+- Die Klangfarbe steht in `KLANG` am Ende von `lieder2.js`, die Farben selbst in `FARBE` in `ton.js`. Ohne Eintrag spielt das Klavier.
+- Prüfen: `node tests/lieder.js`, mit `--liste` samt Dauer und Tonumfang.
+
+Was in `LIEDER` steht, spielen auch der Gaming-Abend und 18+. Nur für den Gaming-Abend ist `LIEDERG`, nur für 18+ stehen zwei in `DATEN18.lieder` in `heiss.js`.
+
+**Aktuelle Hits:** nicht nachspielen, sondern als Datei in den Ordner «Musik» neben dem Programm legen, siehe «Eigene Musik» in `AUFBAU.md`.
 
 ## 5. Item
 
 Beispiel «Trostpflaster»: 150 Punkte, aber nur für den letzten Platz.
-1. `vorgaben.js`, in `ITEMS`. `art` ist `ich` (hilft euch) oder `du` (trifft andere), `fin:1` heisst: geht auch im Finale. Der Schalter in den Einstellungen entsteht von allein.
+1. `vorgaben.js`, in `ITEMS`. `art` ist `ich` (hilft euch) oder `du` (trifft andere), `fin:1` heisst: geht auch im Finale. `wann` ist der Tipp am Handy. Angriffe brauchen dazu `o` («friert euch ein!») und `rat` für das getroffene Team. `freund:1` heisst: zielt auf ein anderes Team, ist aber kein Angriff. `sel` unter 1 macht es beim Nachschub seltener. Der Schalter in den Einstellungen entsteht von allein.
 ```js
- trost:{n:'Trostpflaster',i:'🩹',art:'ich',t:'150 Punkte, aber nur für den letzten Platz.'},
+ trost:{n:'Trostpflaster',i:sy('herz'),art:'ich',t:'150 Punkte, aber nur für den letzten Platz.',wann:'Sobald ihr hinten liegt.'},
 ```
 2. `chaos.js`, in `itemGrund()` vor dem letzten `return''`: Wann geht es nicht? Der Text erscheint auf dem Handy.
 ```js
 if(id==='trost'&&G.teams.some(x=>x.p<t.p))return'Nur für den letzten Platz';
 ```
-3. `chaos.js`, in `einsetzen()`: vorne im Objekt `sagt` der Satz für den Fernseher, danach die Wirkung als eigene Zeile vor ` else if(id==='blut')`.
+3. `chaos.js`, in `einsetzen()`: vorne im Objekt `sagt` der Satz für den Fernseher, danach die Wirkung als eigene Zeile vor ` else if(id==='los')`. Wirkt es, bis es gebraucht wird, reicht die Kennung in der Liste davor und in der bei «Ist schon aktiv». Angriffe kommen stattdessen in `trifft()`, damit Schild, Spiegel und Schonzeit gelten.
 ```js
 trost:`${w} klebt sich ein Trostpflaster auf.`,
 ```
@@ -171,7 +180,7 @@ trost:`${w} klebt sich ein Trostpflaster auf.`,
 ```
 4. Weiter unten in `einsetzen()` der Klang, neben `schild:S.ding`: `trost:S.ding`. Ohne Eintrag macht es «plopp».
 
-Wirkt ein Item nur auf Handys, gehört die Kennung in `HANDYI`. Items der Art `du` treffen nur Teams mit Handy, ausser sie stehen in `ziele()` neben `blut`, `fluch` und `eis`. Ein neuer Effekt auf dem Handy kommt in `effekt()` in `telefon.js`. Er muss Buzzern, Auswählen, Tippen und Zeichnen schwerer machen, blosse Optik genügt nicht. Ausprobieren: «Items ansehen» auf der Startseite. Dauerhafte Wirkungen in `fxT(i)` speichern und in `badges()` anzeigen.
+Wirkt ein Item nur auf Handys, gehört die Kennung in `HANDYI`. Items der Art `du` treffen nur Teams mit Handy, ausser sie stehen in `PCITEM`. Warum ein Team gerade nicht geht, sagt `zielGrund()`. Wie lange ein Angriff dauert, steht in `ITEMREGEL` in `vorgaben.js`. Ein neuer Effekt auf dem Handy kommt in `BOESE` und `boesTakt()` in `telefon.js`. Er muss Buzzern, Auswählen, Tippen und Zeichnen schwerer machen, blosse Optik genügt nicht. Ausprobieren: «Items ansehen» auf der Startseite. Dauerhafte Wirkungen in `fxT(i)` speichern, in `badges()` und `itemStand()` anzeigen. Was es ungefähr bringt, rechnet `node tests/items.js` vor: Ein Item soll um die 100 Punkte wert sein. Dazu eine Prüfung in `tests/regeln.js`.
 
 ## 6. Zufallsereignis
 
@@ -211,13 +220,15 @@ In `neu2.js`, in `Object.assign(mini,{…})` nach `merk` (dort ein Komma ergänz
 ```js
  haelfte:{n:'Halbe Sache',r:'Ein Balken füllt sich, immer schneller. Drückt genau bei der Hälfte. Die kleinste Abweichung gewinnt.',async f(){const w=G.teams.map(()=>null),v=4+Math.random()*4;let x=0;
   buehne(`<h2>Stoppt bei der Hälfte!</h2><div class="box"><div id="hb" style="width:100%;height:100%;background:var(--gelb);transform:scaleX(0);transform-origin:left"></div></div>${pads()}`,'petrol');await weiter('Start');S.start();
-  await bilder(t=>{x=Math.min(100,v*t*t);$('#hb').style.transform=`scaleX(${x/100})`;return x>=100||!w.includes(null)},i=>{if(w[i]!==null)return;w[i]=x;S.klick();pv(i,'Gestoppt',1)});
+  await bilder(t=>{x=Math.min(100,v*t*t);$('#hb').style.transform=`scaleX(${x/100})`;return x>=100&&t>10/Math.sqrt(v)+Verzug.sek()||!w.includes(null)},(i,t)=>{const y=v*t*t;if(w[i]!==null||t<0||y>=100)return;w[i]=y;S.klick();pv(i,'Gestoppt',1)});
   S.wirbel(1);await sleep(1100);w.forEach((y,i)=>pv(i,y===null?'zu spät':Math.round(y)+' %'));preise(w.map(y=>y===null?null:Math.abs(y-50)))}}
 ```
 - `pads()` zeigt die Tasten der Teams, `pv(i,text,1)` beschriftet eine und legt sie still.
-- `bilder(schritt,taste)`: `schritt(sekunden)` liefert `true` am Ende, `taste(i,sekunden)` kommt bei jedem Druck, am Handy oder an der Tastatur.
+- `bilder(schritt,taste)`: `schritt(sekunden)` liefert `true` am Ende, `taste(i,t,d)` kommt bei jedem Druck, am Handy oder an der Tastatur. `t` ist der Moment, den die Person **gesehen** hat, er kann vor der Zeit in `schritt` liegen. Darum mit `t` werten und nicht mit einer Variablen von jetzt. Verschwindet etwas oder ist die Zeit um, noch `Verzug.sek()` auf späte Drücke warten. «Wer drückt zuerst» immer mit `schnellster()`. Mehr unter «Verzögerung ausgleichen» in `AUFBAU.md`.
 - `preise(werte)` verteilt je nach Teamzahl 300, 200 und 100 Punkte. Der kleinste Wert gewinnt, mit `preise(werte,'gross')` der grösste. `null` heisst: nicht gewertet.
 - Vorspann und das letzte `weiter()` macht die Spielhölle. Braucht es zwingend Handys, `h:1` ergänzen.
+- **Alle gegen den Ersten** (`show/gegen.js`): `g:1` am Minispiel macht es mit der Einstellung `gegen` abschaltbar. `const e=await gegenAuf('Text für den Ersten','Text für die anderen')` bestimmt das führende Team (oder lost), sagt es an und schickt beide Rollen auf die Handys. Am Schluss `await gegenEnde(e,hatDerErsteGewonnen,leistung)` statt `preise()`. Die reinen Regeln gehören ohne Bild und Ton in `show/gegenregeln.js`, damit `node tests/gegen.js` nachrechnen kann, ob der Erste mit 2 bis 10 Teams in 40 bis 50 von 100 Spielen gewinnt.
+- Kommt es auf den Moment an, den zweiten Parameter der Taste auswerten: `(i,alt=0)` in `schleife()` ist das Alter des Drucks in Sekunden Spielzeit. `bilder()` liefert die Zeit des Drucks.
 - Eigene Namen: `miniG` in `gaming.js` und `mini18` in `heiss.js`, beides freiwillig.
 
 ## 9. Arena-Spiel
@@ -235,6 +246,7 @@ Danach ans **Ende** der Liste, hinter das bestehende `ARENA.push(…)`. Die Kenn
 ```js
 ARENA.push({n:'Schwebebahn',f:schwebebahn,r:'Eure Gondel sinkt. Jeder Druck hebt sie an. Wer oben oder unten anstösst, ist raus. Wer am längsten schwebt, gewinnt.',h:'Achtung: Die Gondeln sind schwerer.'});
 ```
+- Kommt es auf den Augenblick an, `spulen(16,{F,merke,stelle,schritt,mal,taste})` statt `schleife()` nehmen: Es gleicht ein verspätetes Bild aus. Vorbild ist `hagel()`. `merke()` kopiert den ganzen Zustand (`merkL(liste)`), `stelle(s)` stellt ihn zurück (`stellL`). In `schritt()` Zufall nur mit `wurf()`, Klänge und `pv()` nur in `ereignis(()=>…)`, gezeichnet wird `sicht(F)`.
 - `schleife(16,schritt,mal,taste)`: `schritt()` rechnet 16 Millisekunden weiter und liefert `true` am Ende, `mal()` zeichnet.
 - `L3(a,b,c)` wählt je nach Schwierigkeit. `h` ist die Zusatzregel für «Schwer» und «Albtraum».
 
@@ -284,6 +296,7 @@ async function mehrOderWeniger(){const fr=zieh('mehr',N(5,8,10)),n=fr.length;
 | Bild, Feld 120 × 120 | `BILD` in `show/bilder.js` für den normalen Look, `ico` in `werkzeuge/zeichnen/spielbilder.js` für die anderen, dann `node werkzeuge/zeichnen/bogen.js --nur spiele` | ja |
 | Standardprogramm | `WAHL` in `start.js`, für 18+ `WAHL18` (`heiss.js`), für den Gaming-Abend `MIXL.games` (`optionen.js`) | ja, hier oder in `MIXL` |
 | Spielmischung «Mitmachen», «Nur Quiz», «Bild und Ton» | `MIXL` in `optionen.js` | ja, hier oder in `WAHL` |
+| Bildhilfe im Vorspann | `BEDIEN` in `regeltexte.js`: was man tut, dann wer spielt. Die Wörter stehen in `BEDART` und `BEDWER` | ja |
 | Geschätzte Dauer | `DAUER` in `optionen.js`: Runden bei kurz, normal und Omega, Sekunden pro Runde, `1` wenn jedes Team einzeln dran ist | ja |
 | Regeln, wenn alle Handys haben | `RG` in `handy.js`, Text wie `r` | nur wenn sie anders lauten |
 | Name und Regeln der Editionen | `HG` in `gaming.js`, `H18` in `heiss.js` | freiwillig |
@@ -352,11 +365,39 @@ await handyRunde({sek:20,feld:i=>({art:'daumen',k,q:f.q,v:w[i]}),an(i,m){if(m.t!
 
 Bei mehreren Handys gilt so der letzte Tipp. Soll das Team gemeinsam einloggen, braucht es `TIPP` und `tippen` in `handy.js` und den Tipp-Zweig im `click`-Empfänger. Soll die Bedienung aus der Bühne entstehen statt aus `handyRunde()`, kommt ein Zweig in `roh()` dazu, und `nachricht()` muss die Antwort annehmen.
 
+## 13. Regeltexte
+
+Massstab: Wer die Show zum ersten Mal sieht, weiss nach acht Sekunden, was er womit tun muss und wofür es Punkte gibt. Aufbau: ein Satz Ziel, dann was man tut, dann die Punkte. Kurze Sätze, und jede Zahl stimmt mit dem Code überein.
+
+| Text | Wo |
+| --- | --- |
+| Spiel, allgemein und ohne Handys | `r` in `SPIELE`, `start.js` |
+| Spiel, wenn alle Teams ein Handy haben | `RG` in `handy.js`, geht vor |
+| Gaming-Abend, 18+ | `HG` in `gaming.js`, `H18` und `NUR18` in `heiss.js` |
+| Minispiel, Arena-Spiel | `MINIR` und `ARENAR` in `regeltexte.js`. Sie überschreiben `r` in `mini` und `ARENA` |
+| Bildhilfe im Vorspann | `BEDIEN` in `regeltexte.js` |
+
+- Den Satz über falsches Buzzern nie neu schreiben, sondern `FL` nehmen. Er muss mit «Falsch kostet» beginnen: Ohne Strafpunkte ersetzt ihn `regelText()`.
+- Regeln einer Zeile werden am Handy zu nummerierten Punkten. Texte von Minispielen zerlegt das Handy in Sätze.
+
+## 14. Proberunde
+
+Neue Spiele haben sie von allein. Ein Spiel muss dafür nur drei Dinge einhalten:
+
+1. **Zu Beginn jeder Runde `zaehl(runde, von)` rufen**, oder `wo()` mit «2 von 5» oder «noch 11 …». Daran erkennt die Probe, dass die erste Runde vorbei ist. Es muss im Ablauf des Spiels stehen und nicht in einem Zeitgeber.
+2. **`ABBR` durchlassen** und in `off()` oder `finally` aufräumen, wie für «Spiel beenden».
+3. **Nichts ausserhalb von `G` verändern.** Wer sich doch etwas merkt, zum Beispiel einen eigenen Stapel, trägt es in `proberunde.js` ein: `PROBMERK.push([()=>[...meinTopf],v=>meinTopf=v])`. Punkte nie mit `setTimeout` verbuchen, sie kämen sonst nach der Probe an.
+
+Abweichungen stehen in `PROBEN` oder als `probe:{…}` am Spiel in `SPIELE`: `bis` (letzter Schritt, der noch dazugehört), `sek` (keine Uhr läuft länger), `max` (Sekunden im Ganzen), `danach` (Satz für die Seite nach der Probe), `f` (ein anderes Spiel statt des echten).
+
+Prüfen: `node tests/browser.js --regeln probealle_KENNUNG`. Neue Spiele sind automatisch dabei.
+
 ## Checkliste vor dem Pull Request
 
 - [ ] Fakten geprüft, Deutsch mit ss und «Guillemets»
 - [ ] `node tests/pruefe.js`: Schreibfehler, doppelte Namen, Fotos
 - [ ] `node tests/fragen.js` und `node tests/pakete.js`: alle Fragen, Listen und Melodien
+- [ ] `node tests/lieder.js`: Melodien und Dateinamen eigener Songs
 - [ ] `node tests/spiele.js`: Spiele, Items, Ereignisse und Einstellungen vollständig angemeldet
 - [ ] `node tests/browser.js --spiele mehr`: spielt es im echten Browser durch
 - [ ] Einmal **mit** Handys gespielt, am besten mit zwei in einem Team

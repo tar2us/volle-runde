@@ -22,6 +22,13 @@ input:not([type=range]):not([type=checkbox]){font:700 30px var(--l);text-align:c
 .huepf{animation:hu .5s 3}@keyframes hu{50%{transform:translateY(-14px)}}:focus-visible{outline:4px solid #6cc4ff;outline-offset:2px}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 @media(orientation:landscape) and (max-height:480px){#m{padding-block:10px;gap:10px}.gross{font-size:30px}#bz{min-height:44dvh}}
 /* Neue Spiele */
+.wert,#lohn{font-weight:700;color:var(--gelb)}.a-malen #lohn{font-size:15px;line-height:1.2}
+/* Mehr als sieben Antworten: enger, damit möglichst alle auf einen Blick Platz haben */
+.a-liste .opt.viel{gap:7px}.a-liste .opt.viel .o{min-height:48px;padding:.3em .6em;font-size:18px;line-height:1.15}.a-liste:has(.viel){gap:8px;padding-block:10px}
+/* Flunkerrunde: angenommen oder abgelehnt */
+#lu{display:grid;gap:8px;justify-items:center;padding:18px 16px;border-radius:var(--r);color:#fff;line-height:1.25}#lu>vr-s{font-size:58px}#lu b{font:400 38px/1 var(--f)}#lu q{quotes:"«" "»";font:400 26px/1.15 var(--f);overflow-wrap:anywhere}#lu span{font-weight:700;font-size:19px}#lu small{font-size:16px}#lu .b{margin-top:8px}
+#lu.gut{background:#14703d;padding-block:28px}#lu.schlecht{background:#b3182f}#lu.gilt{padding:4px;gap:2px}#lu.gilt q{font-size:20px}.luweg #z{box-shadow:0 0 0 5px #ff7b7b}
+.lugut :is(.hin,label,#ideen,[data-ab]){display:none}
 .hin{min-height:1.3em;font-weight:700;color:var(--gelb)}.hin:empty{display:none}.ruck{animation:ruck .1s 5}@keyframes ruck{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 /* Antworten: ein Spieltisch, auf dem der eigene Jeton landet */
 .abcd{display:grid;flex:1;max-height:62dvh;min-height:46dvh;border:3px solid var(--paper);border-radius:var(--r);overflow:hidden}.abcd button{display:grid;grid-template-columns:1.5em 1fr 58px;align-items:center;gap:10px;padding:8px 12px;text-align:left;font:400 24px/1.12 var(--f);color:var(--paper);overflow-wrap:anywhere;hyphens:auto}.abcd button+button{border-top:3px solid var(--paper)}.abcd b{font-weight:400;font-size:1.7em;line-height:1;color:transparent;-webkit-text-stroke:2px var(--gelb)}.abcd i svg{width:54px;display:block;overflow:visible;animation:jeton .4s cubic-bezier(.3,1.5,.5,1) both}@keyframes jeton{from{transform:translateY(-70px) rotate(-120deg) scale(1.7);opacity:0}}.abcd button:disabled{color:rgb(255 247 234/.4)}.abcd button:disabled b{opacity:.4}.abcd .ge:disabled{background:var(--gelb);color:var(--ink)}.abcd .ge:disabled b{opacity:1;-webkit-text-stroke-color:var(--ink)}.ge{box-shadow:0 0 0 5px #fff}.abcd .ge{box-shadow:none}
@@ -86,3 +93,25 @@ input:not([type=range]):not([type=checkbox]){font:700 30px var(--l);text-align:c
 #erw{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;background:#3d1c5a;color:#fff;padding:7px 14px;font-size:15px;line-height:1.25}#erw button{min-height:40px;padding:0 14px;border-radius:99px;background:var(--gelb);color:#2b0f1e;font-weight:700}
 /* Einführung */
 .q.lang{font-size:24px;line-height:1.35}.b.fehlt{visibility:hidden}.mitnb #bz{min-height:38dvh}.b.riese{min-height:112px;font-size:28px;border-radius:26px;margin-top:10px}
+
+/* Proberunde: Wunsch vor dem Spiel und Band während der Probe */
+#pbd{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#ffc93c;color:#2b0f1e;padding:8px 14px;line-height:1.25;font-weight:700}#pbd[hidden]{display:none}#pbd small{display:block;font-weight:600}
+#pbd button{flex:none;min-height:44px;padding:0 16px;border-radius:99px;background:#2b0f1e;color:#fff;font-weight:700}
+#pbd.an{justify-content:center;gap:.7em;background:repeating-linear-gradient(-45deg,#ffc93c 0 12px,#ffdd7d 12px 24px)}#pbd.an b{font:22px/1 var(--f);text-transform:uppercase;letter-spacing:.06em}.l-pixel #pbd button{border-radius:0}
+/* Lenken mit zwei Daumen: zwei Flächen über den ganzen Platz, die Mitte bleibt frei. Kopfstand dreht beide um, damit sind die Seiten vertauscht. Salat tauscht sie ab und zu, Schrumpf macht sie klein und lässt sie huschen */
+.lkr{flex:1;min-height:56dvh;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:22px;touch-action:none;user-select:none;-webkit-user-select:none}
+.lk{display:grid;place-content:center;justify-items:center;gap:8px;min-width:0;border:0;border-radius:calc(var(--r)*2);background:var(--c);color:var(--ci);font:400 min(34px,8.5vw)/1 var(--f);box-shadow:inset 0 -14px 0 rgb(0 0 0/.25);touch-action:none}
+.lk svg{width:min(26vw,24dvh);pointer-events:none}.lk path{fill:none;stroke:currentColor;stroke-width:13;stroke-linecap:round;stroke-linejoin:round}.lk span{pointer-events:none}
+.lk.an{box-shadow:inset 0 10px 0 rgb(0 0 0/.3);filter:brightness(1.2)}.lkr.aus{opacity:.25}.l-pixel .lk{border-radius:0}.l-pixel .lk path{stroke-linecap:square;stroke-linejoin:miter}.l-schnitt .lk{border-radius:16px}
+.mitfern .lkr,.gm .lkr{min-height:38dvh}.fx-schrumpf .lk{place-self:center;width:30vw;height:30vw;max-width:150px;max-height:150px;font-size:16px}.fx-schrumpf .lk svg{width:52px}.fx-schrumpf #m .lk{transition:transform .7s ease-in-out}
+@media(orientation:landscape) and (max-height:480px){.lkr{min-height:50dvh}.lk svg{width:18dvh}}
+/* Schriftgrössen: am Handy nichts unter 16 Punkten. body.fon davor, damit es auch gegen die Regeln der Looks gewinnt */
+body.fon :is(.na span,.na em,.tw small,.o small,.zz small,.fe small,.jkr small,.wz button,.klein,.tps u,#ideen p,#erw,.rkarte small,.pinf small,.rkl p,.sg small){font-size:16px}
+body.fon .itl{font-size:16px;letter-spacing:-.02em;hyphens:auto;overflow-wrap:anywhere}body.fon .zz.eng button{font-size:16px}
+body.fon :is(#pu,#pu em,#pu u){font-size:16px}body.fon.malt .na b{font-size:16px}body.fon.malt:not(.l-studio) :is(#menu,#beutel){font-size:16px}body.fon.malt .na b{flex:0 1 auto}body.fon.malt .na span{flex:none}
+/* Neue Ansicht: Auch in den anderen Looks tritt der Inhalt kurz auf (Klasse frisch, telefon.js). Nach 300 ms steht alles */
+.fon:not(.l-studio) .frisch>*{animation:t-auf .26s backwards cubic-bezier(.2,.9,.3,1)}.fon:not(.l-studio) .frisch>:nth-child(2){animation-delay:.04s}.fon:not(.l-studio) .frisch>:nth-child(n+3){animation-delay:.08s}@keyframes t-auf{from{translate:0 14px;opacity:0}}
+.fon.l-pixel .frisch>*{animation-timing-function:steps(4)!important}
+@media(prefers-reduced-motion:reduce){.fon .frisch>*{animation:none!important}}
+/* Beim Zeichnen zählt der Platz fürs Blatt: Der Name bleibt ganz, Rang und Spielername fallen weg */
+body.fon.malt #kopf #pu em{display:none}

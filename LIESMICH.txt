@@ -49,6 +49,8 @@ VOR DEM START EINSTELLEN
 - Die Einstellungen merkt sich die Show fürs nächste Mal.
 
 SO LÄUFT DER ABEND
+- Neu dabei? Vor jedem Spiel gibt es neben «Los gehts» eine «Proberunde».
+  Dort zählt nichts. Am Handy könnt ihr sie euch auch wünschen.
 - Unten am Fernseher hat jedes Team eine Kachel mit seinen Punkten. Teams
   ohne Handy buzzern, antworten und schätzen dort mit Maus und Tastatur.
   Bei Teams mit Handy leuchtet die Kachel, sobald sie geantwortet haben.
@@ -67,17 +69,22 @@ SO LÄUFT DER ABEND
   lasst es dort los, auch mitten in der Runde. Antippen geht auch.
 - Angriffe erschweren, was das andere Team gerade tut: Der Buzzer rennt
   davon, Wörter sind verwürfelt, Tippen geht rückwärts. Hat es gerade nichts
-  zu tun, wartet der Angriff auf die nächste Aufgabe.
+  zu tun, wartet der Angriff auf die nächste Aufgabe. Danach hat das Team
+  eine Schonzeit. Im Finale gibt es höchstens zwei Angriffe pro Team.
 - Überraschungen können vor einem Spiel auftauchen. Liegt ein Team weit
   zurück, kommen eher solche, die den Abstand verkleinern.
 - Im Studio dreht ihr das Rad oder tippt ein Spiel direkt an. Ist nur noch
   ein Spiel übrig, startet ihr es ohne Rad.
 - Finale «Kampf um die Krone»: Eure Punkte geben Vorsprung auf der Treppe.
   Ihr seht zuerst nur das Thema und riskiert eine, zwei oder drei Stufen.
-  Die Fragen sind schwer, und falsch kostet keine, eine oder drei. Auf der Treppe liegen Bananen und Raketen. Sie
-  zählen, wenn ihr darauf landet, drüberspringen geht. Das hinterste Team
-  legt vor jeder Runde eine Banane. Beim gestörten Bild wird gebuzzert.
-  Wer oben steht, bekommt die Kronenfrage, und die entscheidet den Abend.
+  Die Fragen sind schwer, und falsch kostet keine, eine oder drei.
+  Auf der Treppe liegen Raketen (zwei hoch) und Bananen (zwei runter). Sie
+  wirken, wenn ihr darauf landet, und eine kann die nächste auslösen (Kombo).
+  Landen mehrere Teams auf demselben Feld, bekommt die Rakete, wer zuerst
+  geantwortet hat, und die Banane, wer zuletzt. Ohne Handy stoppt eure Taste die
+  Zeit, danach tippt ihr die Antwort an. Beim gestörten Bild wird gebuzzert.
+  Wer oben steht, wählt eine von drei Kategorien und bekommt daraus die
+  Kronenfrage. Sie ist immer schwer und entscheidet den Abend.
 - Zwischenspiel (Taste Z): Der Spielautomat zieht ein schnelles Minispiel
   mit halben Preisen. Gut, wenn jemand Nachschub holt.
 - Nach dem Finale: «Revanche mit denselben Teams» startet gleich die nächste.
@@ -108,10 +115,12 @@ DIE NEUEN SPIELE
 - Tempoquiz: vier Antworten, fünf bis sieben Sekunden. Wer schnell tippt,
   holt mehr.
 - Reihenfolge: Alle sortieren gleichzeitig dieselben fünf Karten.
-- Falltür: Jetons auf Antworten verteilen, falsche Klappen gehen auf. Was
+- Falltür: Jetons auf vier Antworten verteilen, falsche Klappen gehen auf. Was
   übrig bleibt, zahlt jede Runde aus. Wer sich sicher ist, setzt alle auf eine.
-- Flunkerrunde: Lügen erfinden und die Wahrheit finden.
+- Flunkerrunde: Lügen erfinden und die Wahrheit finden. Zu nah an der
+  Wahrheit geht nicht, das Handy sagt es euch.
 - Krakelmeister: Auf dem Handy zeichnen, am Fernseher raten. Mit Radierer.
+  Je schneller erkannt, desto mehr Punkte für beide Teams.
 - Stille Post: zeichnen, beschreiben, zeichnen. Braucht drei Teams mit Handy.
   Am Schluss hängen alle Bilder und Sätze an der Wand. Antippen macht sie gross.
   Danach stimmt ihr ab, welches Team am besten war.
@@ -126,8 +135,25 @@ DIE NEUEN SPIELE
 - Flaggen-Alarm und Logo-Alarm: zerlegt und grau, wird langsam klar.
 - Bildstörung: echte Fotos, verpixelt, verdreht oder viel zu nah.
 - Bildersalat: Fotos, Logos, Flaggen und Emojis, immer doppelt gestört.
-- Arena: neu mit Flatterhuhn, Jeton-Sumo und Schneeballhagel.
+- Arena: neu mit Flatterhuhn, Jeton-Sumo und Schneeballhagel. Eine Taste
+  genügt, nur die Leuchtschlangen haben zwei: links und rechts.
 - Spielhölle: sieben neue Minispiele, vom Tresorknacker bis zum Farbecho.
+  Dazu fünf, in denen alle gegen das führende Team antreten. Abschalten
+  unter «Alles einzeln einstellen», «Ablauf».
+- Bosskampf: Das führende Team ist der Boss, die anderen greifen mit
+  richtigen Antworten an.
+
+EIGENE MUSIK IM OHRWURM
+- Beim ersten Start entsteht neben dem Programm der Ordner «Musik». Legt
+  eure Songs direkt hinein: mp3, m4a, ogg oder wav, ohne Unterordner.
+- Benennt sie am besten so: Interpret - Titel.mp3
+- In der Einrichtung unter «Spiele» seht ihr, wie viele gefunden wurden. Dort
+  wählt ihr auch gemischt, nur eigene oder nur nachgespielte.
+- Songs aus Spotify, Apple Music und Co. sind geschützt und gehen nicht.
+- Die Musik bleibt auf dem PC. Ladet ihr eine neue Version herunter, nehmt
+  den Ordner «Musik» mit.
+- Fehlt der Ordner, darf das Programm dort nicht schreiben. Verschiebt es
+  zum Beispiel auf den Schreibtisch.
 
 ANDERES AUSSEHEN
 - Oben am Fernseher auf «Look» klicken: Normal, Pixel oder Scherenschnitt.
@@ -142,6 +168,12 @@ ES RUCKELT?
   Ton»: Dort die Effekte auf «Sparsam» stellen. Das geht auch in der Regie am
   Handy und gilt für diesen PC, bis ihr es wieder ändert.
 - Laptop ans Netzteil anschliessen. Im Akkubetrieb bremst Windows.
+
+BILD KOMMT VERSPÄTET AUF DEN FERNSEHER?
+- Das passiert, wenn ihr das Bild kabellos übertragt (Chromecast, AirPlay).
+  F8 drücken, «Bild verspätet?», «Jetzt messen» und alle tippen mit dem Ball
+  mit. Danach rechnen Arena und Minispiele die Verspätung ein.
+- Mit HDMI-Kabel braucht ihr das nicht. Es ist immer die beste Wahl.
 
 PROBLEME MIT DEM TON?
 - Steht oben «Für Ton hier klicken»? Einmal klicken. Der Browser spielt

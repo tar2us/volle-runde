@@ -1,0 +1,13 @@
+/* Verspätetes Bild messen und einstellen, zwei Tasten in der Teamleiste. Kommt nach platz.css */
+#bTakt{display:none}#top.offen:has(#bSkip:not([hidden])) #bTakt{display:block}
+.vzl{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.vzl input{flex:1 1 180px;min-width:140px;max-width:420px;height:34px;padding:0;background:none;border:0;box-shadow:none;accent-color:var(--hot,#e4264f)}.vzl output{min-width:4.2em;font:22px var(--f);text-align:right}.vzl [aria-pressed=true]{background:var(--gelb);color:#2b0f1e}
+.vzf{margin:18px 0 6px}.vzf>b{display:block;margin-bottom:6px}.vzs{flex-basis:100%;width:100%;display:block;text-align:center;font:max(15px,calc(var(--u)*1.5))/1.35 var(--l);opacity:.85}
+.vzt{font-size:21px}.vzb{position:relative;height:300px;margin:16px 0 8px;overflow:hidden}.vzb u{position:absolute;left:50%;bottom:26px;width:240px;height:10px;margin-left:-120px;border-radius:5px;background:currentColor}
+.vzb i{position:absolute;left:50%;bottom:36px;width:72px;height:72px;border-radius:50%;background:#e4264f;box-shadow:inset 0 0 0 7px #ffc93c;transform:translate(-50%,0);transform-origin:50% 100%;will-change:transform}
+.vzn{text-align:center;font:24px var(--f);min-height:1.4em}
+.tm>.key.zwei{display:none;gap:3px;background:none;box-shadow:none;grid-auto-flow:column;min-width:0;height:auto}.tasten .tm:not(.ph,.done,.off)>.key.zwei{display:grid}
+.key.zwei i{display:grid;place-items:center;min-width:1.35em;height:1.35em;padding:0 .1em;border-radius:.3em;background:#fff7ea;color:#2b0f1e;font-style:normal;box-shadow:0 .12em 0 rgb(0 0 0/.45)}
+.viel .tm>.key.zwei{font-size:calc(var(--u)*1.6)}
+#over h2+p{margin-top:.5em}.vzf [data-vz=mess]{display:none}.vzf .b{border:3px solid currentColor;box-shadow:none}
+/* Wenige Teams: unter dem Namen statt daneben, sonst verdecken zwei Tasten ihn */
+.wenig .tm>.key.zwei{top:auto;bottom:calc(var(--u)*.75);translate:none;font-size:calc(var(--u)*1.9)}

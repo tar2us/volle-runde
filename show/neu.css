@@ -41,6 +41,9 @@ body::before{content:"";position:fixed;inset:0;z-index:4;pointer-events:none;opa
 /* Flunkerrunde */
 .lueg{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*1.2);width:min(100%,calc(var(--u)*94))}.lg{background:var(--paper);color:var(--ink);border-radius:calc(var(--u)*1.6);padding:calc(var(--u)*1.1) calc(var(--u)*1.6);display:grid;grid-template-columns:auto 1fr auto;column-gap:.7em;align-items:center;text-align:left;font:700 max(18px,calc(var(--u)*2.4))/1.18 var(--l);min-height:calc(var(--u)*8);transition:.35s;animation:in .45s cubic-bezier(.2,1.5,.4,1) backwards;animation-delay:calc(var(--d)*.1s)}.lg b{font:1.15em var(--f);background:var(--ink);color:var(--paper);width:1.7em;height:1.7em;border-radius:50%;display:grid;place-items:center}.lg em{display:flex;flex-wrap:wrap;gap:2px;justify-content:flex-end}.lg em svg{width:max(32px,calc(var(--u)*4));overflow:visible;display:block}.lg small{grid-column:2/4;font-size:.68em;min-height:1.3em;color:var(--hot)}
 .lg.fa{opacity:.42}.lg.gel{opacity:1;background:#40202f;color:#fff}.lg.gel small{color:var(--gelb)}.lg.gel>span{text-decoration:line-through;text-decoration-thickness:.12em}.lg.ri{background:var(--gelb);transform:scale(1.04);box-shadow:0 0 0 calc(var(--u)*.6) #fff;animation:jub .5s 2}.gaming .lg{border-radius:0}
+/* Bis elf Antworten: drei Spalten, kleinere Schrift */
+.lueg.viel{grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*.9);width:min(100%,calc(var(--u)*126))}.lueg.viel .lg{font-size:max(17px,calc(var(--u)*2.15));padding:calc(var(--u)*.7) calc(var(--u)*1.1);min-height:calc(var(--u)*7.4);column-gap:.5em}.lueg.viel .lg em svg{width:max(26px,calc(var(--u)*3.2))}
+.pts.wert small{display:block;font:700 .55em/1.2 var(--l)}
 /* Zeichnen */
 .mal{width:min(100%,calc(var(--u)*41));aspect-ratio:1;background:#fff;border-radius:calc(var(--u)*1.6);box-shadow:0 0 0 calc(var(--u)*.9) var(--paper),0 calc(var(--u)*1.7) 0 calc(var(--u)*.6) rgb(0 0 0/.25);margin:calc(var(--u)*1)}.mal.fertig{width:min(100%,calc(var(--u)*29));transition:width .4s}.gaming .mal{border-radius:0}
 .stifte{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.stifte button{min-width:46px;height:46px;border-radius:50%;border:3px solid var(--paper);font-weight:900;color:#2b0f1e}.stifte button:not([data-c]){border-radius:99px;background:var(--paper);padding:0 16px}.stifte [aria-pressed=true]{box-shadow:0 0 0 4px var(--gelb);transform:scale(1.12)}
@@ -79,7 +82,7 @@ body::before{content:"";position:fixed;inset:0;z-index:4;pointer-events:none;opa
 /* Reaktionen der Handys */
 .tm.on svg{animation:gruebel .5s ease-in-out infinite alternate}
 #toast.ruhm{bottom:auto;top:90px}
-@media(max-width:760px){.lueg,.kuhl{grid-template-columns:1fr}.tueren{gap:8px}.slot>b{display:none}.bkreis{gap:8px}.loch{grid-template-columns:repeat(3,1fr);width:100%}}
+@media(max-width:760px){.lueg,.lueg.viel,.kuhl{grid-template-columns:1fr}.tueren{gap:8px}.slot>b{display:none}.bkreis{gap:8px}.loch{grid-template-columns:repeat(3,1fr);width:100%}}
 @media(prefers-reduced-motion:reduce){.slot ul{transition:none!important}.flg>svg,.bmb,.spur2 span{transition:none!important}}
 /* Kopfzeile bleibt einzeilig */
 @media(min-width:761px){#top .ic,#top .lnk{white-space:nowrap;flex:none}#top .sp{flex:1 0 4px}#where{flex:0 1 auto}}@media(min-width:761px) and (max-width:1180px){#top{gap:0}#top .ic{padding:6px 8px;font-size:14px}}

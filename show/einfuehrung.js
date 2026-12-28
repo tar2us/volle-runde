@@ -6,11 +6,11 @@ const STATIONEN=[
  {id:'da',i:sy('handy'),n:'Dabei sein',f:stDa,m:'Handy verbinden, Team antippen. Ohne Handy gilt die Taste im Kreis.'},
  {id:'antwort',i:sy('haken'),n:'Antworten',f:stAntwort,m:'Antwort antippen. Haben alle geantwortet, läuft 3, 2, 1.'},
  {id:'buzz',i:sy('glocke'),n:'Buzzern',f:stBuzz,m:'Drücken, laut antworten, dann am Handy selbst prüfen. Falsch? Nur ihr seid raus.'},
- {id:'spiele',i:sy('palette'),n:'Spielarten',f:stSpiele,m:'Jedes Spiel erklärt sich vor dem Start selbst. «Spiel beenden» geht immer.'},
+ {id:'spiele',i:sy('palette'),n:'Spielarten',f:stSpiele,get m(){return`Vor jedem Spiel stehen die Regeln${opt('proberunde')==='aus'?'':', und ihr könnt zuerst eine Proberunde spielen'}. «Spiel beenden» geht immer.`}},
  {id:'joker',i:sy('karte'),n:'Joker',f:stJoker,an:()=>MULT.some(m=>opt('j'+m)),get m(){return blind()?'Blind setzen, bevor das Rad dreht.':'Heimlich setzen, sobald feststeht, welches Spiel kommt.'}},
  {id:'items',i:sy('sack'),n:'Items',f:stItems,an:()=>!!opt('items'),m:'Rucksack oben am Handy: Item auf ein Team ziehen, jederzeit während eines Spiels.'},
  {id:'ueber',i:sy('wuerfel'),n:'Überraschungen',f:stUeber,an:()=>opt('ev')>0,m:'Können vor jedem Spiel auftauchen. Lest kurz, was sich ändert.'},
- {id:'finale',i:sy('krone'),n:'Finale',f:stFinale,an:()=>opt('finale')==='krone',m:'Eine, zwei oder drei Stufen riskieren. Bananen überspringen.'}];
+ {id:'finale',i:sy('krone'),n:'Finale',f:stFinale,an:()=>opt('finale')==='krone',m:'Stufen riskieren, schnell sein, Bananen überspringen. Oben wählt ihr die Kategorie der Kronenfrage.'}];
 const blind=()=>opt('jwann')==='rad'&&opt('folge')!=='reihe';
 const stationen=()=>STATIONEN.filter(s=>!s.an||s.an());
 
@@ -40,15 +40,17 @@ function verstanden(kurz,{l='Weiter',s=28}={}){return P((res,off)=>{
 const sag=(text,kurz,html,g,tut)=>{spricht(text,html,g,tut);return verstanden(kurz)};
 
 // Eine leichte Frage an alle, mit dem echten Ablauf. neben: im Finale steht sie rechts neben der Treppe. Liefert die Teams, die richtig lagen
-async function uebFrage(f,sek=20,neben=false){
+// zeit: Liste, in die pro Team kommt, wie lange es gebraucht hat (null: keine Antwort)
+async function uebFrage(f,sek=20,neben=false,zeit=null){
  const ort=neben?'#kp2':'#stage';
  add(`<div class="card klein"><p class="q">${esc(f.q)}</p></div>`,ort);
  add(neben?`<div class="kopt">${f.o.map((o,j)=>`<div data-j="${j}"><b>${j+1}</b><span>${esc(o)}</span><em></em></div>`).join('')}</div>`:antw(f.o),ort);S.auf();
- const w=G.teams.map(()=>-1);if(H)H.richtig=f.c;Ton.musik('tempo');
+ const w=G.teams.map(()=>-1),u=zeit&&stoppuhr();if(H)H.richtig=f.c;Ton.musik('tempo');
  if(mitH()){
   add(bereit(),ort);const k='ef'+nr();
-  await handyRunde({sek,richtig:f.c,feld:i=>({art:'abcd',k,q:f.q,l:f.o,v:w[i]}),an(i,m,fertig){if(fertig||m.t!=='abcd'||!f.o[m.v])return false;w[i]=m.v;return true}})}
- else(await alleWaehlen(f.o.map((_,j)=>String(j+1)),undefined,{sek})).forEach((j,i)=>w[i]=j??-1);
+  await handyRunde({sek,richtig:f.c,feld:i=>({art:'abcd',k,q:f.q,l:f.o,v:w[i]}),an(i,m,fertig,_,id){if(fertig||m.t!=='abcd'||!f.o[m.v])return false;w[i]=m.v;if(u)zeit[i]=Math.max(0,u.s-laufzeit(id,m));return true}})}
+ else{const lauf=alleWaehlen(f.o.map((_,j)=>String(j+1)),undefined,{sek}),los=u&&zeitTasten(zeit,u);try{(await lauf).forEach((j,i)=>w[i]=j??-1)}finally{los?.()}}
+ if(u){u.weg();w.forEach((j,i)=>{if(j<0)zeit[i]=null})}
  if(H)H.richtig=null;Ton.musik(null);$('.bereit')?.remove();
  const D=$$(neben?'.kopt>div':'.ant.neu>div');w.forEach((j,i)=>D[j]&&$('em',D[j]).insertAdjacentHTML('beforeend',`<span class="pop" ${st(i)}>${av(i)}</span>`));
  S.wirbel(.8);await sleep(1000);D.forEach((d,j)=>d.classList.add(j===f.c?'ri':'fa'));
@@ -80,7 +82,7 @@ async function stDa(){
 /* 2 Gemeinsam antworten */
 async function stAntwort(){
  const mehr=G.teams.some((_,i)=>H?.zahl(i)>1);
- await sag(`Bei den meisten Fragen antworten <b>alle gleichzeitig</b>. ${mitH()?'Tippt am Handy, je schneller, desto mehr Punkte.':'Beratet euch leise und wählt am PC. Die Antwort verschwindet sofort wieder.'}${mehr?' Mehrere Handys im Team? Ihr seht die Tipps der anderen. <b>Seid ihr euch einig, wird eingeloggt.</b>':''}`,
+ await sag(`Bei vielen Fragen antworten <b>alle gleichzeitig</b>. ${mitH()?'Tippt am Handy, je schneller, desto mehr Punkte.':'Beratet euch leise und wählt am PC. Die Antwort verschwindet sofort wieder.'}${mehr?' Mehrere Handys im Team? Ihr seht die Tipps der anderen. <b>Seid ihr euch einig, wird eingeloggt.</b>':''}`,
   mehr?'Tippt alle, was ihr denkt. Seid ihr euch einig, wird eingeloggt.':'Alle antworten gleichzeitig. Schnell sein lohnt sich.');
  spricht('Los, eine ganz schwere Frage:');
  const gut=await uebFrage({q:'Was trägt eine Königin auf dem Kopf?',o:['Einen Kochtopf','Eine Krone','Ein Huhn','Kein Kommentar'],c:1},25);
@@ -113,14 +115,14 @@ async function stBuzz(){
 async function stSpiele(){
  const V=['krakel','buehne','verbot','post','karten','spruch','euch','nie'],M=['hoelle','arena','pferde','bombe','loot'],P0=G[mk()]||[],zeig=l=>P0.filter(l).slice(0,3).map(id=>sp(id).k||sp(id).n).join(', ');
  const S4=[[sy('hirn'),'Alle gleichzeitig','Wissen, schätzen, sortieren, lügen',zeig(x=>!V.includes(x)&&!M.includes(x)&&!BUZZG.has(x)&&!/^(mi|ar)_/.test(x))],[sy('glocke'),'Buzzern','Wer es zuerst weiss, drückt',zeig(x=>BUZZG.has(x))],[sy('masken'),'Mitmachen','Zeichnen, vorspielen, erzählen',zeig(x=>V.includes(x))],[sy('joystick'),'Minispiele','Ein Knopf, viel Gefühl',zeig(x=>M.includes(x)||/^(mi|ar)_/.test(x))]];
- await sag('Ein Abend besteht aus vielen kurzen Spielen. Die <b>Regeln</b> stehen jedes Mal kurz davor, am Fernseher und am Handy. Es gibt vier Sorten:','Vor jedem Spiel stehen kurz die Regeln.',
+ await sag(`Ein Abend besteht aus vielen kurzen Spielen. Die <b>Regeln</b> stehen jedes Mal kurz davor, am Fernseher und am Handy.${opt('proberunde')==='aus'?'':' Wollt ihr zuerst üben, tippt auf <b>«Proberunde»</b>, dort zählt nichts.'} Es gibt vier Sorten:`,opt('proberunde')==='aus'?'Vor jedem Spiel stehen kurz die Regeln.':'Vor jedem Spiel stehen kurz die Regeln. Dort könnt ihr euch auch eine Proberunde wünschen.',
   `<div class="sorten">${S4.map(([i,n,t,h],d)=>`<div style="--d:${d}"><i>${i}</i><b>${n}</b><span>${t}</span>${h?`<small>Heute: ${esc(h)}</small>`:''}</div>`).join('')}</div>`,'beere');
  // Zeichnen: Teams mit Handy zuerst, sonst mit der Maus am PC
  const mitHd=G.teams.map((_,i)=>i).filter(i=>hDa(i)),t=mix(mitHd.length?mitHd:G.teams.map((_,i)=>i))[0],wort=mix(['Haus','Sonne','Fisch','Velo','Katze','Baum'])[0];
  await sag(`Zwei davon testen wir. Zuerst wird <b>gezeichnet</b>, und zwar von ${tn(t)}${hDa(t)?' am Handy':' hier am PC'}. Alle anderen buzzern, sobald sie es erkennen.`,'Ein Team zeichnet, alle anderen buzzern.','','pink');
  dran(t);if(!hDa(t))await wortZeigen(wort);
  const r=await malRunde(t,{w:wort,sek:45,tausch:0});
- if(r.sieg!==undefined)punkte(t,150,{still:1});await sleep(900);dran(-1);
+ if(r.sieg!==undefined)punkte(t,r.lohn,{still:1});await sleep(900);dran(-1);
  await sag(r.sieg!==undefined?`«${esc(r.w)}», erkannt von ${tn(r.sieg)}! Dafür gibt es Punkte, <b>auch für die Kunst</b>. Schön zeichnen lohnt sich also.`:`Gesucht war «${esc(r.w)}». Moderne Kunst, sage ich immer.`,'Erkennt jemand das Bild, bekommen beide Teams Punkte.','','pink',r.sieg!==undefined?'froh':'zwinkern');
  await sag('Jetzt ein <b>Minispiel</b>. Pro Team spielt eine Person mit einem einzigen Knopf. Der Ballon wächst: <b>Drückt, bevor er platzt.</b> Wer zuletzt aussteigt, gewinnt.','Drückt, bevor der Ballon platzt. Wer zuletzt aussteigt, gewinnt.','','pink');
  await mini.ballon.f();await sleep(2400);
@@ -155,8 +157,8 @@ async function stItems(){
    if(G.teams.every((_,i)=>fertig(i)))res()},200);off(()=>clearInterval(iv));
   const c=$('#ctl');c.innerHTML='<button class="b">Genug gelitten</button>';c.firstChild.onclick=()=>res();off(()=>c.innerHTML='')});
  Ton.musik(null);S.lacher();G.teams.forEach(t=>{t.it=[];t.fx={}});for(const f in EISZ)delete EISZ[f];badges();
- const hilf=['schild','turbo','spick','zeit','spion','los'].filter(k=>!aus.includes(k)).slice(0,4);
- await sag('Gemein, oder? Es gibt auch <b>nette Items</b>, die euch selbst helfen:','Es gibt Angriffe und Hilfen. Ein Schutzschild wehrt den nächsten Angriff ab.',`<div class="sorten">${hilf.map((k,d)=>`<div style="--d:${d}"><i>${ITEMS[k].i}</i><b>${ITEMS[k].n}</b><span>${ITEMS[k].t}</span></div>`).join('')}</div>`,'nacht','lachen')}
+ const hilf=['schild','spiegel','turbo','spick','zeit','handschlag','wette','spion','los'].filter(k=>!aus.includes(k)).slice(0,4);
+ await sag('Gemein, oder? Es gibt auch <b>nette Items</b>, die euch selbst helfen:','Es gibt Angriffe und Hilfen. Ein Schutzschild wehrt den nächsten Angriff ab. Nach einem Treffer habt ihr Schonzeit.',`<div class="sorten">${hilf.map((k,d)=>`<div style="--d:${d}"><i>${ITEMS[k].i}</i><b>${ITEMS[k].n}</b><span>${ITEMS[k].t}</span></div>`).join('')}</div>`,'nacht','lachen')}
 
 /* 7 Überraschungen: Das Maskottchen läuft davon */
 async function stUeber(){
@@ -178,18 +180,23 @@ async function stFinale(){
  else(await alleWaehlen(['1','2','3'],'Einsätze stehen',{sek:25})).forEach((z,i)=>{if(z!==null)e[i]=z+1});
  $$('.kf').forEach(f=>f.insertAdjacentHTML('beforeend',`<u class="ein">${e[+f.dataset.i]}</u>`));S.jetons();$('#kp2 .bereit')?.remove();
  blase('Die Einsätze stehen. Jetzt noch richtig antworten:');
- const gut=await uebFrage({q:'Was wollt ihr heute gewinnen?',o:['Die Krone','Einen Staubsauger','Ein Pferd','Nichts, danke'],c:0},20,true);
+ const zeit=G.teams.map(()=>null),gut=await uebFrage({q:'Was wollt ihr heute gewinnen?',o:['Die Krone','Einen Staubsauger','Ein Pferd','Nichts, danke'],c:0},20,true,zeit);
  await sleep(1100);$$('#kp2>.card,#kp2>.kopt').forEach(x=>x.remove());blase('Jetzt wird geklettert!');
- const rutsch=[];
+ const rutsch=[];let geteilt=false;
  for(const i of G.teams.map((_,i)=>i)){
   if(!gut.includes(i)){if(KVERL[e[i]-1])await TR.gehe(i,-KVERL[e[i]-1]);continue}
-  await TR.gehe(i,e[i]);await sleep(200);
-  if(feld[pos[i]]){rutsch.push(i);S.auf();toast(`Ausgerutscht: ${G.teams[i].n}!`);TR.treffer(i,pos[i]);await sleep(900);$$('.treppe>i')[pos[i]].querySelector('u')?.remove();delete feld[pos[i]];await TR.gehe(i,-2)}}
+  await TR.gehe(i,e[i]);await sleep(200)}
+ // Wie im echten Finale: erst alle ziehen, dann rutscht pro Banane nur aus, wer zuletzt geantwortet hat
+ for(const k of[3,4]){const da=gut.filter(i=>pos[i]===k);if(!da.length)continue;const i=werLoest('banane',da,zeit);rutsch.push(i);if(da.length>1)geteilt=true;
+  S.auf();toast(`Ausgerutscht: ${G.teams[i].n}!`);TR.treffer(i,k);await sleep(900);$$('.treppe>i')[k].querySelector('u')?.remove();delete feld[k];await TR.gehe(i,-2)}
  const drueber=gut.filter(i=>e[i]===3);await sleep(500);
- blase(drueber.length?`Über beide Bananen gesprungen: ${namen(drueber)}. <b>Genau so geht das!</b>${opt('hilfe')?' Übrigens: Das hinterste Team legt vor jeder Runde eine neue Banane.':''}`:`${rutsch.length?'Autsch! ':''}Mit <b>drei Stufen</b> wärt ihr über beide Bananen gesprungen. Schaut also immer, wo ihr landet.${opt('hilfe')?' Das hinterste Team legt vor jeder Runde eine neue Banane.':''}`,drueber.length?'froh':'nicken');
+ blase(drueber.length?`Über beide Bananen gesprungen: ${namen(drueber)}. <b>Genau so geht das!</b>`:`${geteilt?'Autsch! Sind mehrere darauf, rutscht nur aus, <b>wer zuletzt geantwortet hat</b>. ':rutsch.length?'Autsch! ':''}Mit <b>drei Stufen</b> wärt ihr über beide Bananen gesprungen. Schaut also immer, wo ihr landet.`,drueber.length?'froh':'nicken');
  await verstanden('Schaut vor dem Einsatz, wo ihr landet.');
+ // Ohne Überraschungen liegt im Finale nichts auf der Treppe
+ if(opt('ev')>0){szene(`Landen mehrere Teams <b>auf demselben Feld</b>, löst es nur eines aus. Dann zählt, wie schnell ihr geantwortet habt:`,`<div class="tlohn"><div><i>${symB('rakete')}</i><p><b>Wer zuerst geantwortet hat</b><span>fliegt zwei Stufen hoch.</span></p></div><div><i>${symB('banane')}</i><p><b>Wer zuletzt geantwortet hat</b><span>rutscht zwei runter. Keine Antwort gilt als zuletzt.</span></p></div></div>`);
+  await verstanden('Mehrere auf einem Feld: Die Rakete bekommt, wer zuerst geantwortet hat, die Banane wer zuletzt.')}
  const s=(drueber.length?mix(drueber):[...pos.keys()].sort((a,b)=>pos[b]-pos[a]))[0];
- szene(`Wer oben ankommt, bekommt die <b>Kronenfrage</b>. Richtig, und der Abend gehört euch! So wie ${tn(s)} jetzt, rein zu Übungszwecken.`);
+ szene(`Wer oben ankommt, wählt eine von drei Kategorien für die schwere <b>Kronenfrage</b>. Richtig, und der Abend gehört euch! So wie ${tn(s)} jetzt, rein zu Übungszwecken.`);
  await sleep(900);await TR.gehe(s,ST-pos[s]);$(`.kf[data-i="${s}"]`)?.classList.add('koenig');$('.krn')?.classList.add('auf');S.jubel(3);konfetti(120);heldTut('froh');
  await verstanden('Oben wartet die Kronenfrage. Sie entscheidet den Abend.')}
 

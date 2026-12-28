@@ -49,7 +49,7 @@ body:not(.l-studio) #rings{background:var(--kul) center bottom/cover no-repeat,r
 .l-club :is(.tile,.hint:not(.ph),.sort li,.kk,.spk){box-shadow:0 0 0 2px #dca03a,0 6px 14px rgb(0 0 0/.4)}.l-club .ant.neu{border-color:transparent;background:radial-gradient(ellipse at 50% 0,#5a0c28,#1c020b) padding-box,var(--rand) border-box;box-shadow:0 0 0 calc(var(--u)*.4) #16020a,0 0 calc(var(--u)*3.4) rgb(255 31 85/.4)}
 .l-club :is(.mixe,.lang,.schalt) button{border-color:#dca03a}
 /* Pixel: Sticker mit hellem Rand, damit dunkle Symbole auf dunklem Grund lesbar bleiben */
-.l-pixel .card,.l-pixel #over .card{background:#eef0ff}.l-pixel :is(.mixe,.lang,.schalt,.stabs) button{border-radius:0}.l-pixel .looks :is(button,img){border-radius:0}
+.l-pixel .card:where(:not(.reveal)),.l-pixel #over .card{background:#eef0ff}.l-pixel :is(.mixe,.lang,.schalt,.stabs) button{border-radius:0}.l-pixel .looks :is(button,img){border-radius:0}
 .l-pixel .treppe>i{background:#e3125f;box-shadow:inset 0 max(5px,calc(var(--u)*.7)) 0 #ff7ab0,inset max(2px,calc(var(--u)*.25)) 0 0 #0b0b22}.l-pixel .treppe>i:nth-child(even){background:#a30d47}.l-pixel .treppe>i.top{background:#ffd23f;box-shadow:inset 0 max(5px,calc(var(--u)*.7)) 0 #fff}
 /* Umschalter oben */
 .wm button b{font-weight:900}#top button{white-space:nowrap}.wm #bHot[aria-pressed=true]{background:var(--paper);color:var(--ink)}

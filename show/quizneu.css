@@ -1,0 +1,62 @@
+/* Bust!, die Wand und die Handyeingaben dazu. Bausteine in quizneu.js. Teamfarben (--c) markieren nur Teams */
+
+/* ---------- Zahlenstrahl ---------- */
+.zst{display:grid;gap:calc(var(--u)*1.2);width:min(100%,calc(var(--u)*99));margin:auto}
+.zst-k{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:calc(var(--u)*2.5);align-items:center;text-align:left}
+.zst-k .q{font-size:max(18px,calc(var(--u)*2.7))}
+.zst-l{min-width:calc(var(--u)*22);padding:calc(var(--u)*.7) calc(var(--u)*2);border-radius:calc(var(--u)*1.4);text-align:center;background:var(--paper);color:var(--ink)}
+.zst-l.reveal{background:var(--gelb);color:var(--ink)}.gaming .zst-l.reveal,.heiss .zst-l.reveal{background:var(--ink);color:var(--paper)}
+.zst-l .ans{font-size:max(26px,calc(var(--u)*4.4))}.zst-l .fact{font-size:max(15px,calc(var(--u)*1.7));min-height:1.4em}
+.zst-f{display:grid}
+/* Der Strahl: rot heisst Bust, hell heisst sicher */
+.za{position:relative;height:calc(var(--u)*4.6);border-radius:calc(var(--u)*.9);background:#b3182f;color:#fff;font:700 max(14px,calc(var(--u)*1.5))/1.1 var(--l);box-shadow:0 0 0 calc(var(--u)*.35) var(--ink)}
+.za-s{position:absolute;inset:0 calc(100% - var(--b)) 0 var(--a);background:var(--paper)}
+.za>span{position:absolute;top:50%;translate:0 -50%;white-space:nowrap}.za>span b{display:block;font:400 1.25em/1 var(--f)}
+.za-l{right:calc(100% - var(--a) + var(--u)*1)}.za-r{left:calc(var(--b) + var(--u)*.8);text-align:left}.za-l{text-align:right}
+.za-o{left:calc((var(--b) + 56%)/2);translate:-50% -50%!important;color:var(--ink)}
+.za>u{position:absolute;left:50%;top:50%;translate:-50% -50%;z-index:2;padding:.12em .5em;border-radius:99px;background:var(--ink);color:var(--gelb);font:400 max(17px,calc(var(--u)*2.2))/1.2 var(--f);text-decoration:none;scale:0}
+.za::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:calc(var(--u)*.5);translate:-50% 0;background:var(--ink)}
+.zst.an .za>u{scale:1;transition:scale .3s cubic-bezier(.3,1.6,.5,1)}
+.zp{position:absolute;z-index:3;left:var(--x);top:0;width:calc(var(--u)*1.7);height:calc(var(--u)*1.7);translate:-50% -50%;border-radius:50%;background:var(--c);box-shadow:0 0 0 calc(var(--u)*.35) var(--ink);scale:0}.zp.u{top:100%}
+.zl{display:block;width:100%;height:calc(var(--u)*3.4);overflow:visible}.zl path{fill:none;stroke-width:calc(var(--u)*.45);vector-effect:non-scaling-stroke;opacity:0}
+/* Schilder */
+.zr{display:flex;align-items:flex-end}.zl+.zr{align-items:flex-start}
+.zk{box-sizing:border-box;flex:none;width:calc(var(--w) - var(--u)*1);margin-left:calc(var(--l) + var(--u)*.5);margin-right:calc(var(--u)*.5);display:grid;grid-template-columns:calc(var(--u)*3.6) minmax(0,1fr);column-gap:calc(var(--u)*.7);align-items:center;padding:calc(var(--u)*.9) calc(var(--u)*.8) calc(var(--u)*.6);border-radius:calc(var(--u)*1);background:var(--paper);color:var(--ink);text-align:left;box-shadow:inset 0 calc(var(--u)*.55) 0 var(--c),0 calc(var(--u)*.45) 0 rgb(0 0 0/.28);opacity:0}
+.zk>svg{grid-area:1/1/3/2;width:100%;overflow:visible}
+.zk>b{align-self:end;font:800 max(14px,calc(var(--u)*1.45))/1.2 var(--l);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.zk-v{font:max(20px,calc(var(--u)*2.7))/1.05 var(--f);white-space:nowrap}
+.zk>:is(.zk-d,.zk-i,.zk-e){grid-column:1/-1;font:600 max(13px,calc(var(--u)*1.4))/1.3 var(--l)}
+.zk-i{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.8}
+.zk-e b{font-weight:900}
+.zk.da{opacity:1;animation:zk-rein .38s cubic-bezier(.3,1.5,.5,1)}@keyframes zk-rein{from{transform:translateY(calc(var(--u)*2)) scale(.8);opacity:0}}
+.zp.da{scale:1;transition:scale .25s cubic-bezier(.3,1.7,.5,1)}.zl path.da{opacity:1;transition:opacity .2s}
+.zk.bust .zk-v{color:#b3182f;text-decoration:line-through;text-decoration-thickness:.09em}.zk.bust .zk-e b{color:#b3182f}
+.zk.win{background:var(--gelb)}.zk.win .zk-e{font-size:max(15px,calc(var(--u)*1.7))}
+.zst-o{font-size:max(15px,calc(var(--u)*1.8))}
+.zst-h{visibility:hidden;font-size:max(15px,calc(var(--u)*1.7));line-height:1.3}.zst-h small{opacity:.8;font-size:.8em}.zst.fertig .zst-h{visibility:visible}
+/* Ab fünf Schildern stehen zwei Reihen da, darum alles flacher */
+.zst.voll{gap:calc(var(--u)*.7)}#stage:has(>.voll){padding-block:4px}
+.voll .q{font-size:max(17px,calc(var(--u)*2.3));line-height:1.15}.voll .zst-l{display:flex;align-items:baseline;justify-content:center;gap:.6em;padding:calc(var(--u)*.3) calc(var(--u)*1.6)}.voll .zst-l .ans{font-size:max(24px,calc(var(--u)*3.4))}.voll .zst-l .fact{margin:0}
+.voll .zl{height:calc(var(--u)*2.2)}.voll .za{height:calc(var(--u)*4)}.voll .za>span b{display:inline;font-size:1.1em}.voll .zp{width:calc(var(--u)*1.4);height:calc(var(--u)*1.4)}
+.voll .zk{padding:calc(var(--u)*.7) calc(var(--u)*.7) calc(var(--u)*.35)}.voll .zk>b{line-height:1.15}.voll .zk-v{font-size:max(19px,calc(var(--u)*2.4));line-height:1}.voll .zk>:is(.zk-d,.zk-i,.zk-e){line-height:1.22}.voll .zk>.zk-i{font-size:max(12px,calc(var(--u)*1.25))}.voll .zk.win .zk-e{font-size:max(14px,calc(var(--u)*1.5))}
+.voll .zst-o,.voll .zst-h{font-size:max(14px,calc(var(--u)*1.5));line-height:1.2}
+
+/* ---------- Die Wand ---------- */
+.wkopf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:calc(var(--u)*3);align-items:center;width:100%;max-width:calc(var(--u)*99);padding-right:calc(var(--u)*8);min-height:calc(var(--u)*4.4);text-align:left}
+.wkopf h3{font-size:max(20px,calc(var(--u)*2.9))}.wkopf p{font:max(17px,calc(var(--u)*2.2)) var(--f);white-space:nowrap}.wkopf p b{font-weight:400;color:var(--gelb);font-size:1.35em}
+#stage:has(>.wand){gap:calc(var(--u)*1);padding-block:calc(var(--u)*.6)}#stage:has(>.wand)>#clock{width:max(44px,calc(var(--u)*5));font-size:max(20px,calc(var(--u)*2.5));top:calc(var(--u)*.6)}
+.wkopf~.wand{max-width:calc(var(--u)*99);gap:calc(var(--u)*.7)}
+.wkopf~.wand .c{min-height:calc(var(--u)*6.2);padding:.25em .4em;font-size:max(14px,calc(var(--u)*1.85))}.wkopf~.wand .c small{font-size:max(12px,calc(var(--u)*1.25))}
+.wkopf~.wand button{height:calc(var(--u)*4.6);min-height:0;padding:0;font-size:max(18px,calc(var(--u)*3.2));line-height:1}
+/* Falltür: Verteilen viele Teams am PC, ist die Leiste hoch. Solange noch keine Jetons auf den Türen liegen, braucht es darüber keinen Platz */
+#sw:has(~#leiste .fvt) .stap{height:calc(var(--u)*1.2)}.l-studio #sw:has(~#leiste .fvt) .tuer::before{top:calc(var(--u)*1.2)}
+/* Das gewählte Feld, gross */
+.wzeig{position:absolute;inset:0;z-index:8;display:grid;place-items:center;text-align:center;color:var(--ink)}
+.wzeig>i{position:absolute;inset:4% 7%;border-radius:calc(var(--u)*2.4);background:var(--paper);box-shadow:0 0 0 calc(var(--u)*.6) var(--gelb),0 calc(var(--u)*1.4) 0 calc(var(--u)*.6) rgb(0 0 0/.3);transform-origin:0 0}
+.wzeig>div{position:relative;display:grid;justify-items:center;gap:calc(var(--u)*1.2);max-width:78%}
+.wz-t{display:flex;align-items:center;gap:.6em;padding:.25em 1em .25em .5em;border-radius:99px;background:var(--c);color:var(--ci);font:600 max(18px,calc(var(--u)*2.3))/1.2 var(--l)}.wz-t svg{width:calc(var(--u)*4.6);overflow:visible}
+.wzeig h2{font-size:max(32px,calc(var(--u)*7));overflow-wrap:anywhere;hyphens:auto}.wz-h{font-size:max(16px,calc(var(--u)*2.2))}
+.wz-p{font:max(24px,calc(var(--u)*4)) var(--f);color:var(--hot)}.wz-p b{font-weight:400;font-size:2em;line-height:1}.wz-p s{opacity:.5}
+.wzeig.dj>i{background:var(--gelb)}.wzeig.dj .wz-p{color:var(--ink)}.wzeig.dj .wz-t{padding:.25em 1em;background:var(--ink);color:var(--gelb);font:max(24px,calc(var(--u)*3.6)) var(--f)}
+.l-pixel .wzeig>i,.l-pixel :is(.zk,.za,.zst-l,.wz-t,.za>u){border-radius:0}
+@media(max-width:760px){.zst-k{grid-template-columns:1fr}.zst-f{overflow-x:auto}.wkopf{padding-right:70px}}

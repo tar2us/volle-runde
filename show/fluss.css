@@ -1,0 +1,23 @@
+/* Übergänge in allen Looks: das alte Bild geht (fluss.js), das neue tritt auf. Nur transform, scale und opacity, alles unter 700 ms.
+   Eigene Auftritte einzelner Szenen gehen vor, denn die allgemeine Regel steht in :where() und zählt nichts */
+#abgang{position:fixed;inset:0;z-index:6;width:100%;height:100%;border:0;background:none;color-scheme:light;pointer-events:none;visibility:hidden}#abgang.da{visibility:visible}
+/* Im Rahmen selbst: Kopie ohne Hintergrund. Dauer 0 statt none, damit auch aufgeklappte Tafeln offen bleiben */
+:root:not(:has(#top)) body:has(>#sw:only-child){background:none!important;color-scheme:light}:root:not(:has(#top)) #sw{position:absolute;overflow:hidden}:root:not(:has(#top)) :is(#sw *,#sw *::before,#sw *::after,body::before){animation-duration:0s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}:root:not(:has(#top)) #stage{will-change:transform}
+/* ---------- Auftritt ---------- */
+:where(#stage.frisch>:not(.arena,.krone,.treppe,#clock,.hub,.home,.setup,.intro,.jokw,.stb,.flg,.map)){animation:u-auf .3s backwards}
+:where(#stage.frisch>:nth-child(2)){animation-delay:.05s}:where(#stage.frisch>:nth-child(n+3)){animation-delay:.1s}
+@keyframes u-auf{from{scale:.94;opacity:0}}
+:where(.l-pixel #stage.frisch>*){animation-timing-function:steps(4)}:where(.l-studio #stage.frisch>*){animation-timing-function:cubic-bezier(.3,1.5,.5,1)}
+/* Studio: Rad von links, Rangliste von rechts */
+.frisch>.hub>:first-child{animation:u-links .4s cubic-bezier(.2,.9,.3,1) backwards}.frisch>.hub>:nth-child(2)>h2,.frisch>.hub>.hubu{animation:u-hoch .34s .14s cubic-bezier(.2,.9,.3,1) backwards}
+@keyframes u-links{from{transform:translateX(-14%) rotate(-8deg) scale(.92);opacity:0}}@keyframes u-hoch{from{transform:translateY(40%);opacity:0}}
+/* Rangliste und Leiste treten auch ausserhalb vom normalen Look gestaffelt auf */
+body:not(.l-studio) .frisch .rk{animation:u-reihe .32s calc(var(--z,0)*28ms) cubic-bezier(.2,.9,.3,1) backwards}@keyframes u-reihe{from{transform:translateX(9%);opacity:0}}
+.rk:nth-child(2){--z:1}.rk:nth-child(3){--z:2}.rk:nth-child(4){--z:3}.rk:nth-child(5){--z:4}.rk:nth-child(6){--z:5}.rk:nth-child(7){--z:6}.rk:nth-child(8){--z:7}.rk:nth-child(9){--z:8}.rk:nth-child(10){--z:9}
+body:not(.l-studio) #hud.rein .tm{animation:u-kachel .36s calc(var(--i)*28ms) cubic-bezier(.2,.9,.3,1) backwards}@keyframes u-kachel{from{transform:translateY(105%)}}
+body.l-pixel :is(#hud.rein .tm,.frisch .rk,.frisch>.hub>*){animation-timing-function:steps(5)}
+/* Vorspann und Jokerwahl ausserhalb vom normalen Look: Bild und Text kommen von ihrer Seite */
+body:not(.l-studio) .jokw .pic{animation:auftritt .5s cubic-bezier(.2,1.5,.4,1) both}body:not(.l-studio) .jokw :is(h2,p){animation:u-reihe .32s .08s cubic-bezier(.2,.9,.3,1) backwards}
+/* Knöpfe steigen auf, statt dazustehen */
+body:not(.l-studio) #ctl>.b{animation:u-knopf .26s cubic-bezier(.2,.9,.3,1) backwards}@keyframes u-knopf{from{transform:translateY(50%);opacity:0}}body.l-pixel #ctl>.b{animation-timing-function:steps(4)}
+.spar #stage.frisch>*{animation-delay:0s!important}
