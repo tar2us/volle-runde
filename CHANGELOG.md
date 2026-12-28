@@ -2,6 +2,63 @@
 
 Versionen nach dem Muster gross.mittel.klein: gross für Umbauten, mittel für neue Spiele und Funktionen, klein für Korrekturen.
 
+## 1.7.0 (2026-12-28)
+
+Die grosse Wunschliste nach den ersten Abenden: Proberunden, ein schnelleres Finale, Spiele gegen das führende Team und Ausgleich für verspätete Bilder.
+
+Neu dabei? Zuerst proben:
+
+- Vor jedem Spiel steht neben «Los gehts» neu «Proberunde»: eine echte Runde zum Üben, nichts davon zählt. Am Handy kann man sie sich wünschen, der Game Master startet sie allein. In Spielhölle, Arena und Zwischenspiel gibt es «Kurz proben» vor jedem Minispiel
+- Fast alle Erklärungen sind neu geschrieben: zuerst das Ziel, dann was ihr tut, dann die Punkte. Kleine Bilder zeigen, wie gespielt wird, wer dran ist und wie lange es dauert
+
+Finale:
+
+- Wer am schnellsten richtig antwortet, bekommt die Rakete und fliegt zwei Stufen extra hoch. Wer zuletzt antwortet, rutscht auf der Banane zwei runter, wer gar nicht antwortet, immer. Zu zweit trifft die Banane nur, wer dazu falsch lag
+- Kombo: Landet ihr auf einem Feld, löst es aus, und das nächste auch. Vorher wirkte höchstens eines pro Zug. Bananen legt niemand mehr von Hand, dafür bleibt die Schale liegen, wo jemand ausrutscht
+- Kronenfrage: Wer oben steht, wählt eine von drei Kategorien. Daraus kommt immer eine schwere Frage
+- Grössere Schrift. Ohne Handy stoppt eure Taste die Zeit, danach tippt ihr die Antwort an
+
+Alle gegen den Ersten:
+
+- Fünf neue Minispiele, in denen das führende Team allein gegen alle antritt: Riesenjeton, Hauruck, Ochs am Berg, Penalty und Hütchenspiel. Bei Gleichstand entscheidet das Los. Abschaltbar unter «Ablauf»
+- Bosskampf: Das führende Team ist jetzt der Boss. Liegt es richtig, prallt alles ab. Liegt es falsch, macht jede richtige Antwort der anderen Schaden
+
+Verspätetes Bild und WLAN:
+
+- Kommt das Bild kabellos auf den Fernseher, messt ihr die Verspätung einmal mit F8, «Bild verspätet?». Danach fällt der Block beim Turmbau dort, wo ihr ihn gesehen habt. Gilt für die ganze Arena und die schnellen Minispiele
+- Die Verzögerung jedes Handys misst die Show von allein. Beim Buzzern gewinnt, wer zuerst gedrückt hat
+
+Spiele:
+
+- Bust!: Ein Zahlenstrahl zeigt Schätzung, Abstand und Einsatz jedes Teams, von weit weg bis nah dran. Bei mehreren Handys im Team steht dabei, wer welche Idee hatte
+- Die Wand: sechs Kategorien mit fünf Feldern, gespielt werden 8, 12 oder 16 Fragen. Vor der Frage erscheinen gross Kategorie und Punkte. Jedes Team wählt mindestens einmal
+- Falltür: von Anfang an vier Türen und schwerere Fragen. Der Knopf am Handy heisst «Setzen»
+- Krakelmeister und Bühne frei: Gezeichnet werden nur noch Begriffe aus einem Wort. Je schneller erkannt, desto mehr Punkte, auch fürs Zeichnen und Vorspielen (180 bis 90)
+- Flunkerrunde: Das Handy zeigt gross, ob eure Lüge angenommen ist. Zu nah an der Wahrheit wird viel besser erkannt («Katzen» bei «Katze»). Durchprobieren kostet Punkte. Alle Lügen kommen dran, auch mit zehn Teams
+- Nervenballon: Niemand sieht mehr, wer schon ausgestiegen ist. Ballon, Pumpe und Knall sind neu gezeichnet, danach stehen alle auf einer Zeitskala
+- Leuchtschlangen: zwei Knöpfe, links und rechts. Ohne Handy zwei Tasten pro Team
+- Ohrwurm: Klassik ist weg, die übrigen Melodien haben eigene Klangfarben
+
+Eigene Musik:
+
+- Legt eure Songs in den Ordner «Musik» neben dem Programm, am besten als «Interpret - Titel.mp3». Der Ohrwurm spielt sie dann mit. In der Einrichtung unter «Spiele» seht ihr, wie viele gefunden wurden, und wählt gemischt, nur eigene oder nur nachgespielte
+
+Items:
+
+- Vier neue: Spiegel, Wette, Handschlag und Magnet
+- Schonzeit: Nach einem Angriff hat ein Team 20 Sekunden Ruhe, nach zwei kurz hintereinander 75. In schnellen Spielen dauern Angriffe kürzer, im Finale gibt es höchstens zwei pro Team
+- Das Handy sagt bei jedem Item, wann es sich lohnt und warum es gerade nicht geht. Wer getroffen wird, sieht wer es war und wie lange es dauert
+
+Bild und Platz:
+
+- Szenenwechsel fliessen in allen Looks, ohne dass jemand darauf wartet
+- Mit fünf bis zehn Teams passt alles: lange Namen auf zwei Zeilen, breiteres Studio, Siegerehrung nebeneinander
+- Kleine Schriften sind grösser. Im Pixel-Look war die Lösungskarte teils unlesbar, das ist behoben
+
+Zum Mitentwickeln:
+
+- Neue Prüfungen: `tests/aehnlich.js`, `tests/lieder.js`, `tests/gegen.js`, `tests/items.js` und `node tests/browser.js --lesbar`
+
 ## 1.6.0 (2026-12-26)
 
 Der Bildschirm wird besser genutzt, vor allem mit vielen Teams. Spielregeln und Punkte bleiben gleich.
