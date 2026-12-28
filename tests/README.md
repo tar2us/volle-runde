@@ -17,6 +17,7 @@ Alles braucht nur [Node.js](https://nodejs.org) 22 oder neuer, keine Zusatzpaket
 | `node tests/browser.js --teams 10 --handys 10` | mit zehn Teams | 6 Minuten |
 | `node tests/browser.js --ton` | nimmt am Browser auf, ob Ton herauskommt. Mit `--edge` in Edge | 1 Minute |
 | `node tests/browser.js --tempo` | Bilder pro Sekunde, zum Vergleichen vor und nach einer Änderung | 1 Minute |
+| `node tests/browser.js --lesbar --teams 10 --lang` | Schriftgrössen, gekürzte, verdeckte und abgeschnittene Texte, siehe `tests/lesbar.js`. Dazu `--bild 1366x768`, `--look pixel`, `--handyseite`, `--fotos ORDNER` | 8 bis 15 Minuten |
 
 Mehrere Browsertests gleichzeitig: jedem einen eigenen `--port` geben, zum Beispiel 8040 und 8050. Jeder braucht viel Arbeitsspeicher. Ist er voll, bleiben Uhren stehen, und Spiele scheinen zu hängen. Dann einzeln laufen lassen.
 

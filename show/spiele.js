@@ -138,7 +138,7 @@ const padDruck=(cb,o)=>druck(cb,o);
    dran(f): Ab jetzt gelten Drücke. leer(i): gedrückt, obwohl nichts da ist. weg(): ganz am Schluss aufrufen */
 // Hat die Person noch gar nicht gesehen, was jetzt dran ist, gilt ihr Druck dem leeren Bild davor
 function padBleibt(leer,o){let akt=null,ab=0;const weg=padDruck((i,alt,d)=>akt&&d.wann>=ab?akt(i,alt,d):leer?.(i,alt,d),o);return{dran(f,immer){akt=f;ab=immer?0:performance.now();return()=>akt=null},weg}}
-const pv=(i,t,done)=>{const p=tm(i);if(!p)return;$('.pv',p).textContent=t;p.classList.toggle('done',!!done)};
+const pv=(i,t,done)=>{const p=tm(i);if(!p)return;const v=$('.pv',p);v.textContent=t;const w=Math.max(...String(t).split(' ').map(x=>x.length));v.style.setProperty('--pl',w);p.classList.toggle('pvl',!!done&&w>5);p.classList.toggle('done',!!done)};
 let preisF=1;// Zwischenspiele zahlen die Hälfte
 const plaetze=()=>{const T=G.teams.length;return T<3?[300,100]:T<4?[300,200]:T<7?[300,200,100]:[300,250,200,150,100,50]};
 function preise(werte,gut='klein',lab=x=>x){const PL=plaetze();const s=werte.map((v,i)=>({v,i})).filter(x=>x.v!==null&&(gut==='klein'||x.v>0)).sort((a,b)=>gut==='klein'?a.v-b.v:b.v-a.v);let rg=0;s.forEach((x,j)=>{if(j&&x.v!==s[j-1].v)rg=j;const p=Math.round((PL[rg]||0)*preisF/10)*10;if(p)punkte(x.i,p,{still:1});if(rg===0)stat(x.i,'arcade')});if(s.length){S.gut();konfetti(60);add(`<p class="pts pop">Sieg für ${s.filter(x=>x.v===s[0].v).map(x=>esc(G.teams[x.i].n)).join(' und ')}!</p>`)}else add('<p class="pts">Niemand gewinnt</p>')}

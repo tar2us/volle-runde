@@ -328,6 +328,19 @@ Die Skripte liegen in `werkzeuge/zeichnen` und brauchen Node 22 und Chrome. `sho
 - **Hinter dem Text bewegt sich nichts Helles:** `#rings` darf nur im normalen Look wandern, Ton in Ton, und steht bei einer Frage still. Konfetti fliegt auf Ebene −1. Vorne sind nur Jetons, Rauch und Reaktionen.
 - **Kleid:** Karten, Knöpfe und Farben je Look stehen in `looks.css`, für Fernseher und Handy (`.fon`). Pixel und 18+ haben ihre Grundfarben in `gaming.css` und `heiss.css`.
 
+## Übergänge
+
+`buehne()` tauscht das Bild sofort aus, denn der Code danach greift gleich auf die neuen Elemente zu. Fliessend wirkt es trotzdem, weil `fluss.js` zwei Dinge tut:
+
+- `abgang(html)` kopiert die alte Bühne in `#abgang`, einen durchsichtigen Rahmen (iframe) mit denselben Stylesheets, und lässt sie dort 260 bis 380 ms lang abgehen: im normalen Look rollt sie mit dem Riesenjeton davon, bei Pixel verschwindet sie stufenweise nach unten, beim Scherenschnitt fällt das Blatt, bei 18+ blendet sie aus. Der Rahmen ist ein eigenes Dokument, darum findet `$('#stage …')` die Kopie nie, und das Handybild bleibt richtig.
+- `auftreten()` gibt der Bühne kurz die Klasse `frisch`. Alles ohne eigenen Auftritt bekommt dann einen aus `fluss.css`. Die Regel steht in `:where()`, eigene Animationen einer Szene gewinnen also immer.
+
+Kein Abgang: Sparmodus, `prefers-reduced-motion`, Vollbildszenen mit Leinwand (`.arena`, `.treppe`), schneller Wechsel unter 450 ms und dieselbe Szene nochmals gemalt (`abGleich()`).
+
+## Schriftgrössen messen
+
+`node tests/browser.js --lesbar` spielt alles durch, und `tests/lesbar.js` misst dabei laufend: Schrift unter der Grenze (samt `zoom` aus `fit()`), gekürzte, abgeschnittene und verdeckte Texte. Ist eine Szene zu hoch, verkleinert `fit()` alles. Dann hilft mehr Platz, nicht eine grössere Schrift. Lange Teamnamen verteilt `namenPassen()` in `show.js` auf zwei Zeilen.
+
 ## Flüssig bleiben
 
 Die Show läuft oft auf einem Laptop mit hoch auflösendem Bildschirm. Was schon gebremst hat, steht im [CHANGELOG](../CHANGELOG.md):
